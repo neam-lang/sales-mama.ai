@@ -9,7 +9,7 @@ import { WebSocketServer, type WebSocket } from 'ws';
 import { createServer as createVite } from 'vite';
 import { buildViewer } from './viewer';
 import { Run, skipPermissions } from './engine';
-import { findRepoRoot, listAccounts, listReports, listSkills, readData, readRail, readSource } from './repo';
+import { findRepoRoot, listAccounts, listReports, listSkills, readData, readGeo, readRail, readSource } from './repo';
 import type { ClientMsg, ServerMsg } from '../shared/protocol';
 import { voiceSession } from './voice/bridge';
 
@@ -49,6 +49,13 @@ const http = createServer((req, res) => {
     const d = readData(root, url.searchParams.get('path') ?? '');
     if (!d.ok) { res.writeHead(d.status, { 'content-type': 'text/plain' }).end(d.error); return; }
     res.writeHead(200, { 'content-type': 'application/json', 'cache-control': 'no-store' }).end(JSON.stringify(d.value));
+    return;
+  }
+  if (url.pathname === '/api/geo') {
+    // Planning-area outlines for 3D Insights (public open data, read-only).
+    const g = readGeo(root);
+    if (!g) { res.writeHead(404, { 'content-type': 'text/plain' }).end('knowledge/geo is missing: run python3 scripts/build_geo.py build'); return; }
+    res.writeHead(200, { 'content-type': 'application/geo+json', 'cache-control': 'no-cache' }).end(g);
     return;
   }
   if (url.pathname === '/api/viewer') {

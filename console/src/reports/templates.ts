@@ -2,7 +2,7 @@
 // do (ADR-0009): layout here, every number bound to the file with {"path": …}.
 import { parseBlock, type SurfaceBlock } from '../../shared/a2ui';
 
-export interface Report { path: string; kind: 'weekly' | 'allocation' | 'insights' | 'company' | 'view'; title: string; subtitle: string; updated: string; bytes: number }
+export interface Report { path: string; kind: 'weekly' | 'allocation' | 'insights' | 'map' | 'company' | 'view'; title: string; subtitle: string; updated: string; bytes: number }
 export interface CanvasPart { block: SurfaceBlock; issues: string[]; data?: unknown }
 
 type C = Record<string, unknown>;

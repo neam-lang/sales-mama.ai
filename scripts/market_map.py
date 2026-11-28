@@ -400,6 +400,12 @@ def next_prompts(seg: dict, area: str | None = None) -> list[dict]:
 # ----------------------------------------------------------------------------
 # Questions
 # ----------------------------------------------------------------------------
+def colour_for(mk: Market, preferred: str) -> str:
+    """The preferred colour measure when most areas have it; otherwise density (always known)."""
+    known = sum(1 for i in range(len(mk.geo.areas)) if mk.values(i)[preferred] is not None)
+    return preferred if known >= 25 else "density"
+
+
 def q_overview(mk: Market, seg: dict, who: str, args) -> dict:
     t = mk.total()
     order = ranked(mk, "base")
@@ -412,7 +418,7 @@ def q_overview(mk: Market, seg: dict, who: str, args) -> dict:
     halos = [mk.geo.areas[i]["id"] for i in ranked(mk, "whitespace")[:5]]
     parts = [
         ("overview", headline(mk, t, who, seg["title"])),
-        ("map", scene(mk, seg, args.height or "base", args.colour or "growth", [], "island", halos)),
+        ("map", scene(mk, seg, args.height or "base", args.colour or colour_for(mk, "growth"), [], "island", halos)),
         ("regions", ca.series("By region", "category", regions, share_of_total=True)),
         ("top", ca.rows_section("Biggest planning areas", [("area", "Area"), ("region", "Region"),
                                                            ("base", "Live companies", True), ("growth", "Growth 12m %", True)],
@@ -444,7 +450,7 @@ def q_area(mk: Market, seg: dict, who: str, args) -> dict:
     title = f"{name}: {seg['noun']}"
     order = ranked(mk, "base")
     parts = [("overview", headline(mk, t, who, title)),
-             ("map", scene(mk, seg, args.height or "base", args.colour or "growth", ids, "frame-focus",
+             ("map", scene(mk, seg, args.height or "base", args.colour or colour_for(mk, "growth"), ids, "frame-focus",
                            [a for a in ids if mk.values(mk.geo.index[a])["whitespace"] > 0][:5])),
              ("trend", ca.series(f"New registrations per year, {name}", "time", mk.by_year(idx)))]
     if kind == "region":

@@ -10,6 +10,7 @@ const KINDS: { key: Report['kind']; label: string; tone: string }[] = [
   { key: 'weekly', label: 'Weekly reviews', tone: 'mama' },
   { key: 'allocation', label: 'Allocations', tone: 'allocator' },
   { key: 'insights', label: 'Company insights', tone: 'researcher' },
+  { key: 'map', label: 'Market maps', tone: 'mama' },
   { key: 'company', label: 'Company checks', tone: 'scout' },
   { key: 'view', label: 'Saved views', tone: 'vam' },
 ];
@@ -27,7 +28,7 @@ export async function openReport(r: Report): Promise<CanvasContent> {
   return { key: r.path, title: r.title, parts: [reportPart(r, await res.json())], source: r.path };
 }
 
-export function ReportsView({ onOpen, current }: { onOpen: (c: CanvasContent) => void; current?: string }) {
+export function ReportsView({ onOpen, current, onMap }: { onOpen: (c: CanvasContent) => void; current?: string; onMap?: (path: string) => void }) {
   const [reports, setReports] = useState<Report[] | null>(null);
   const [q, setQ] = useState('');
   const [kind, setKind] = useState<Report['kind'] | 'all'>('all');
@@ -39,6 +40,7 @@ export function ReportsView({ onOpen, current }: { onOpen: (c: CanvasContent) =>
     .filter(r => kind === 'all' || r.kind === kind)
     .filter(r => !q || Math.max(fuzzy(q, r.title, false), fuzzy(q, r.subtitle, false), fuzzy(q, r.path, false)) > 0), [reports, q, kind]);
   const open = async (r: Report) => {
+    if (r.kind === 'map' && onMap) { onMap(r.path); return; }
     setOpening(r.path); setError(null);
     try { onOpen(await openReport(r)); } catch (e) { setError(`${r.path}: ${(e as Error).message}`); } finally { setOpening(null); }
   };

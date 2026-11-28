@@ -82,7 +82,8 @@ export const SHORTCUTS: [string, string][] = [
   ['Enter · Shift Enter', 'Send · new line'],
   ['Esc', 'Stop the run, or close a menu or panel'],
   ['⌘↓ / Ctrl ↓', 'Jump to the latest message'],
-  ['g then t · c · k · b · r', 'Go to Today · Chat · Calendar · Book · Reports'],
+  ['g then t · c · k · b · i · r', 'Go to Today · Chat · Calendar · Book · Insights · Reports'],
+  ['Q E · W S · 0 · T · [ ]', 'Insights: rotate · tilt · whole island · top view · step through areas'],
   ['t · d · w · m · ← →', 'In the calendar: today, day, week, month, previous / next'],
   ['?', 'This sheet'],
 ];

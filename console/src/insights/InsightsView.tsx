@@ -1,0 +1,318 @@
+// 3D Insights (docs/Sales-Mama-3D-Insights-design-spec.md §3, §6, §8): a panoramic Singapore where height is
+// size and colour is a second measure, with the insight stack beside it. Scenes are market_map.py data files
+// (company-check/reports/map-*.json); the console never computes a market number, it only draws and asks.
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { bboxOf, breaksOf, classLabels, colourOf, COLOUR_MEASURES, DIVERGING, fmt, HEIGHT_MEASURES, labelPoint, MEASURES, polysOf, rankBy,
+  sceneOf, type GeoCollection, type MapScene, type MarketSpec, type Measure } from '../../shared/geo';
+import type { StageArea, StageHandle } from './types';
+import { TopView } from './TopView';
+import { TableView } from './TableView';
+
+const Stage = lazy(() => import('./Stage'));
+type ViewMode = '3d' | 'top' | 'table';
+interface MapFile { path: string; title: string; subtitle: string; updated: string }
+
+const SEGMENTS: { id: string; label: string; flag: string }[] = [
+  { id: 'clinics', label: 'Clinics', flag: '--segment clinics' },
+  { id: 'fnb', label: 'F&B', flag: '--segment fnb' },
+  { id: 'retail', label: 'Retail', flag: '--segment retail' },
+  { id: 'logistics', label: 'Logistics', flag: '--segment logistics' },
+  { id: 'professional_services', label: 'Professional services', flag: '--segment professional_services' },
+  { id: 'education', label: 'Education', flag: '--segment education' },
+  { id: 'all', label: 'All live companies', flag: '' },
+];
+const OFFSHORE = new Set(['western-islands', 'southern-islands', 'north-eastern-islands', 'changi-bay', 'straits-view', 'marina-east', 'marina-south']);
+
+export function buildPrompt(seg: { id: string; label: string; flag: string }): string {
+  const file = `company-check/reports/map-${seg.id.replace(/_/g, '-')}.json`;
+  return `Build the 3D market map for ${seg.label.toLowerCase()}: run \`python3 scripts/market_map.py overview ${seg.flag} --out ${file}\`.`.replace(/\s+/g, ' ')
+    + ' Then answer with its first summary line only.';
+}
+
+function useResolvedTheme(theme: string): 'light' | 'dark' {
+  const q = typeof window !== 'undefined' ? window.matchMedia?.('(prefers-color-scheme: dark)') : null;
+  const [sys, setSys] = useState(!!q?.matches);
+  useEffect(() => {
+    if (!q) return;
+    const on = () => setSys(q.matches);
+    q.addEventListener('change', on);
+    return () => q.removeEventListener('change', on);
+  }, [q]);
+  return theme === 'dark' || (theme === 'system' && sys) ? 'dark' : 'light';
+}
+
+function webgl2(): boolean {
+  try { return !!document.createElement('canvas').getContext('webgl2'); } catch { return false; }
+}
+
+function param(k: string): string | null { return new URLSearchParams(location.search).get(k); }
+function setParams(next: Record<string, string | null>) {
+  const q = new URLSearchParams(location.search);
+  for (const [k, v] of Object.entries(next)) { if (v == null || v === '') q.delete(k); else q.set(k, v); }
+  const s = q.toString();
+  history.replaceState(null, '', `${location.pathname}${s ? `?${s}` : ''}`);
+}
+
+export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask: (text: string) => void; live: boolean; canAsk: boolean }) {
+  const resolved = useResolvedTheme(theme);
+  const reduced = useMemo(() => !!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches, []);
+  const gl = useMemo(webgl2, []);
+  const [files, setFiles] = useState<MapFile[] | null>(null);
+  const [path, setPath] = useState<string | null>(param('scene'));
+  const [spec, setSpec] = useState<MarketSpec | null>(null);
+  const [geo, setGeo] = useState<GeoCollection | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const [view, setView] = useState<ViewMode>(() => (param('view') as ViewMode) || (gl ? '3d' : 'top'));
+  const [heightKey, setHeightKey] = useState<Measure | null>(param('h') as Measure | null);
+  const [colourKey, setColourKey] = useState<Measure | null>(param('c') as Measure | null);
+  const [selected, setSelected] = useState<string | null>(param('area'));
+  const [showPins, setShowPins] = useState(true);
+  const [asked, setAsked] = useState(false);
+  const stage = useRef<StageHandle>(null);
+
+  const loadFiles = useCallback(async (pickNewest = false) => {
+    try {
+      const all = await fetch('/api/reports').then(r => r.json()) as (MapFile & { kind: string })[];
+      const maps = all.filter(r => r.kind === 'map');
+      setFiles(maps);
+      setPath(p => (pickNewest || !p || !maps.some(m => m.path === p) ? maps[0]?.path ?? null : p));
+    } catch (e) { setError(String(e)); }
+  }, []);
+  useEffect(() => { void loadFiles(); }, [loadFiles]);
+  useEffect(() => { fetch('/api/geo').then(r => (r.ok ? r.json() : Promise.reject(new Error('map outlines missing')))).then(setGeo).catch(e => setError(String(e))); }, []);
+  useEffect(() => {
+    if (!path) { setSpec(null); return; }
+    setParams({ scene: path });
+    fetch(`/api/data?path=${encodeURIComponent(path)}`).then(async r => (r.ok ? r.json() : Promise.reject(new Error(await r.text()))))
+      .then(d => { setSpec(d); setError(null); }).catch(e => setError(String(e)));
+  }, [path]);
+  // A map Sales Mama was asked to build appears as soon as the run ends.
+  const wasLive = useRef(live);
+  useEffect(() => {
+    if (wasLive.current && !live && asked) { setAsked(false); void loadFiles(true); }
+    wasLive.current = live;
+  }, [live, asked, loadFiles]);
+
+  const scene: MapScene | null = useMemo(() => sceneOf(spec), [spec]);
+  const height: Measure = heightKey ?? scene?.height.key ?? 'base';
+  const colour: Measure = colourKey ?? scene?.colour.key ?? 'growth';
+  useEffect(() => { setParams({ h: heightKey, c: colourKey, view, area: selected }); }, [heightKey, colourKey, view, selected]);
+
+  const areas = useMemo<StageArea[]>(() => {
+    if (!scene || !geo) return [];
+    const byId = new Map(scene.areas.map(a => [a.id, a]));
+    const regions = new Map(scene.regions.map(r => [r.id, r.name]));
+    return geo.features.flatMap(f => {
+      const a = byId.get(f.properties.id);
+      if (!a) return [];
+      const polys = polysOf(f);
+      return [{ ...a, regionName: regions.get(a.region) ?? f.properties.region_name, polys, bbox: bboxOf(polys), label: labelPoint(polys), mainland: !OFFSHORE.has(a.id) }];
+    });
+  }, [scene, geo]);
+
+  const breaks = useMemo(() => (scene && colour === scene.colour.key ? scene.colour.breaks : breaksOf(areas.map(a => a.values[colour] as number | null))),
+    [scene, colour, areas]);
+  const scheme = DIVERGING.has(colour) ? 'mama-div' : 'mama-seq';
+  const sel = areas.find(a => a.id === selected) ?? null;
+  const rank = useMemo(() => rankBy(areas, height).map(a => a.id), [areas, height]);
+
+  const doAsk = useCallback((text: string) => { if (!canAsk) return; setAsked(true); ask(text); }, [ask, canAsk]);
+
+  // Keyboard (spec §6.5): Q/E rotate, W/S tilt, 0 island, T top, Tab table, A accounts, Esc deselect. Arrows and +/- are deck.gl's own.
+  useEffect(() => {
+    const on = (e: KeyboardEvent) => {
+      const el = e.target as HTMLElement | null;
+      if (e.metaKey || e.ctrlKey || e.altKey || (el && (el.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName)))) return;
+      const k = e.key.toLowerCase();
+      if (k === 'q') stage.current?.rotate(-20);
+      else if (k === 'e') stage.current?.rotate(20);
+      else if (k === 'w') stage.current?.tilt(8);
+      else if (k === 's') stage.current?.tilt(-8);
+      else if (k === '0') { setView(v => (v === 'table' ? v : '3d')); stage.current?.home(); }
+      else if (k === 't') setView(v => (v === 'top' ? '3d' : 'top'));
+      else if (k === 'a') setShowPins(v => !v);
+      else if (k === 'escape' && selected) setSelected(null);
+      else if (k === '[' || k === ']') {
+        const i = selected ? rank.indexOf(selected) : -1;
+        const n = rank[(i + (k === ']' ? 1 : rank.length - 1) + rank.length) % rank.length];
+        if (n) { setSelected(n); stage.current?.frame([n]); }
+      } else return;
+      e.preventDefault();
+    };
+    window.addEventListener('keydown', on);
+    return () => window.removeEventListener('keydown', on);
+  }, [selected, rank]);
+
+  const selectArea = useCallback((id: string | null) => setSelected(id), []);
+  const announce = sel ? `${sel.name}, ${fmt(height, sel.values[height] as number | null, { approx: sel.approx, unit: true })}, rank ${rank.indexOf(sel.id) + 1} of ${rank.length}` : '';
+
+  if (files && !files.length) return <Empty canAsk={canAsk} live={live && asked} onAsk={doAsk} error={error} />;
+  return (
+    <section className="insights" aria-label="3D Insights">
+      <div className="in-main">
+        <header className="in-bar">
+          <div className="in-title">
+            <span className="in-eyebrow">3D Insights · Singapore</span>
+            <select className="in-scene" value={path ?? ''} onChange={e => { setPath(e.target.value); setSelected(null); }} aria-label="Market map">
+              {(files ?? []).map(f => <option key={f.path} value={f.path}>{f.title}</option>)}
+            </select>
+          </div>
+          <label className="in-pick">Height
+            <select value={height} onChange={e => setHeightKey(e.target.value as Measure)}>
+              {[...new Set<Measure>([height, ...HEIGHT_MEASURES])].map(k => <option key={k} value={k}>{MEASURES[k].label}</option>)}
+            </select>
+          </label>
+          <label className="in-pick">Colour
+            <select value={colour} onChange={e => setColourKey(e.target.value as Measure)}>
+              {[...new Set<Measure>([colour, ...COLOUR_MEASURES])].map(k => <option key={k} value={k}>{MEASURES[k].label}</option>)}
+            </select>
+          </label>
+          <div className="in-seg" role="group" aria-label="View">
+            {(['3d', 'top', 'table'] as ViewMode[]).map(v => (
+              <button key={v} type="button" className={view === v ? 'on' : ''} aria-pressed={view === v} disabled={v === '3d' && !gl}
+                title={v === '3d' && !gl ? 'WebGL2 is not available in this browser' : undefined} onClick={() => setView(v)}>
+                {v === '3d' ? '3D' : v === 'top' ? 'Top' : 'Table'}
+              </button>
+            ))}
+          </div>
+        </header>
+
+        <div className={`in-stage v-${view}`}>
+          {!scene || !areas.length ? <div className="in-loading" aria-live="polite">{error ?? 'Loading the market map…'}</div>
+            : view === 'table' ? <TableView areas={areas} height={height} colour={colour} selected={selected} onSelect={selectArea} />
+            : view === 'top' || !gl ? <TopView areas={areas} height={height} colour={colour} breaks={breaks} scheme={scheme} theme={resolved} selected={selected} onSelect={selectArea} halos={scene.halos} />
+            : (
+              <Suspense fallback={<div className="in-loading">Loading 3D…</div>}>
+                <Stage ref={stage} sceneKey={path ?? ''} areas={areas} height={height} colour={colour} breaks={breaks} scheme={scheme} theme={resolved}
+                  selected={selected} onSelect={selectArea} focus={scene.focus} camera={scene.camera} halos={scene.halos} pins={scene.accounts}
+                  showPins={showPins} reduced={reduced} />
+              </Suspense>
+            )}
+          {scene && view !== 'table' && <Legend height={height} colour={colour} breaks={breaks} scheme={scheme} theme={resolved} approxPct={scene.method.approx_pct}
+            halos={scene.halos.length > 0} pins={showPins && scene.accounts.length > 0} />}
+          {view === '3d' && gl && scene && (
+            <div className="in-cam" role="group" aria-label="Camera">
+              <button type="button" onClick={() => stage.current?.rotate(-20)} title="Rotate left (Q)" aria-label="Rotate left">⟲</button>
+              <button type="button" onClick={() => stage.current?.rotate(20)} title="Rotate right (E)" aria-label="Rotate right">⟳</button>
+              <button type="button" onClick={() => stage.current?.tilt(8)} title="Tilt up (W)" aria-label="Tilt up">W</button>
+              <button type="button" onClick={() => stage.current?.tilt(-8)} title="Tilt down (S)" aria-label="Tilt down">S</button>
+              <button type="button" onClick={() => stage.current?.home()} title="Whole island (0)" aria-label="Whole island">0</button>
+            </div>
+          )}
+          <div className="sr-only" aria-live="polite">{announce}</div>
+        </div>
+      </div>
+      {spec && scene && <Stack spec={spec} scene={scene} sel={sel} height={height} rank={rank} canAsk={canAsk} onAsk={doAsk} working={live && asked}
+        onClear={() => setSelected(null)} onFocus={id => { setSelected(id); stage.current?.frame([id]); }} areas={areas} />}
+    </section>
+  );
+}
+
+function Legend({ height, colour, breaks, scheme, theme, approxPct, halos, pins }: {
+  height: Measure; colour: Measure; breaks: number[]; scheme: 'mama-seq' | 'mama-div'; theme: 'light' | 'dark'; approxPct: number; halos: boolean; pins: boolean;
+}) {
+  const labels = classLabels(colour, breaks);
+  const swatch = (i: number) => {
+    const probe = i === 0 ? (breaks[0] ?? 0) - 1 : breaks[i - 1];
+    return `rgb(${colourOf(probe, breaks, scheme, theme).join(',')})`;
+  };
+  return (
+    <div className="in-legend" aria-label="Legend">
+      <div className="lg-row"><b>Height</b> {MEASURES[height].label} <span className="lg-dim">(square-root scale)</span></div>
+      <div className="lg-row"><b>Colour</b> {MEASURES[colour].label}</div>
+      <div className="lg-sw">
+        {labels.map((l, i) => <span key={l + i}><i style={{ background: swatch(i) }} />{l}</span>)}
+        <span><i className="lg-none" />no value</span>
+      </div>
+      <div className="lg-row lg-dim">
+        {halos && <span className="lg-halo">◯ whitespace</span>}{pins && <span className="lg-pin">● your accounts</span>}
+        <span>≈ estimated area count ({approxPct}% of placements)</span>
+      </div>
+    </div>
+  );
+}
+
+function Stack({ spec, scene, sel, height, rank, canAsk, onAsk, working, onClear, onFocus, areas }: {
+  spec: MarketSpec; scene: MapScene; sel: StageArea | null; height: Measure; rank: string[]; canAsk: boolean; onAsk: (t: string) => void;
+  working: boolean; onClear: () => void; onFocus: (id: string) => void; areas: StageArea[];
+}) {
+  const head = spec.sections?.overview?.kind === 'metrics' ? (spec.sections.overview.items as any[]) : null;
+  const next = Object.values(spec.sections ?? {}).flatMap((s: any) => (Array.isArray(s?.next) ? s.next : [])) as { label: string; prompt: string }[];
+  const top = rankBy(areas, height).slice(0, 5);
+  const noun = scene.title.replace(/^Singapore market: /, '');
+  return (
+    <aside className="in-stack" aria-label="Insights">
+      <div className="in-card in-lead">
+        <h2>{spec.title}</h2>
+        {spec.summary.map((s, i) => <p key={i} className={i === 0 ? 'lead' : ''}>{s}</p>)}
+        {working && <p className="in-working" aria-live="polite">Sales Mama is working on it…</p>}
+      </div>
+      {head && (
+        <div className="in-card in-kpis">
+          {head.filter(h => h.value != null).slice(0, 6).map(h => (
+            <div key={h.key} className="kpi"><b>{typeof h.value === 'number' ? h.value.toLocaleString('en-SG') : h.value}{h.unit === '%' ? '%' : ''}</b>
+              <span>{h.label}</span>{h.note && <small>{h.note}</small>}</div>
+          ))}
+        </div>
+      )}
+      {sel ? (
+        <div className="in-card in-area">
+          <div className="in-area-h">
+            <h3>{sel.name}{sel.approx && <span className="in-approx" title="Some of this count is estimated from the postal sector">≈</span>}</h3>
+            <button type="button" className="in-x" onClick={onClear} aria-label="Clear selection">×</button>
+          </div>
+          <p className="in-sub">{sel.regionName} region · rank {rank.indexOf(sel.id) + 1} of {rank.length} by {MEASURES[height].label.toLowerCase()} · {sel.area_km2} km²</p>
+          <dl>
+            {(['base', 'addressable', 'density', 'growth', 'age', 'ontime', 'hubs', 'accounts', 'whitespace', 'penetration'] as Measure[]).map(k => (
+              <div key={k}><dt>{MEASURES[k].label}</dt><dd>{fmt(k, sel.values[k] as number | null, { approx: sel.approx && (k === 'base' || k === 'addressable'), unit: true })}</dd></div>
+            ))}
+          </dl>
+          <button type="button" className="in-ask" disabled={!canAsk} onClick={() => onAsk(`Tell me about ${sel.name} on the market map for ${noun}: what stands out and where should we focus?`)}>
+            Ask Sales Mama about {sel.name}</button>
+        </div>
+      ) : (
+        <div className="in-card in-toplist">
+          <h3>Biggest by {MEASURES[height].label.toLowerCase()}</h3>
+          <ol>{top.map(a => (
+            <li key={a.id}><button type="button" onClick={() => onFocus(a.id)}><span>{a.name}</span><b>{fmt(height, a.values[height] as number | null, { approx: a.approx })}</b></button></li>
+          ))}</ol>
+          <p className="in-hint">Click a tower, or press ] and [ to step through the areas.</p>
+        </div>
+      )}
+      {next.length > 0 && (
+        <div className="in-card in-next">
+          <h3>Ask next</h3>
+          {next.slice(0, 3).map(n => <button key={n.label} type="button" disabled={!canAsk} onClick={() => onAsk(n.prompt)}>{n.label}</button>)}
+        </div>
+      )}
+      <details className="in-card in-how">
+        <summary>How this was computed</summary>
+        <p>{scene.method.note}</p>
+        <ul>{Object.entries(scene.method.definitions).map(([k, v]) => <li key={k}><b>{MEASURES[k as Measure]?.label ?? k}.</b> {v}</li>)}</ul>
+        <p>Placement: {Object.entries(scene.method.placement).map(([k, v]) => `${k} ${v.toLocaleString('en-SG')}`).join(' · ')}
+          {scene.method.excluded_hubs ? ` · ${scene.method.excluded_hubs.toLocaleString('en-SG')} at registration hubs left out` : ''}.</p>
+        <p className="in-src">Data as of {spec.as_of}. {spec.licence}</p>
+      </details>
+    </aside>
+  );
+}
+
+function Empty({ canAsk, live, onAsk, error }: { canAsk: boolean; live: boolean; onAsk: (t: string) => void; error: string | null }) {
+  return (
+    <section className="insights in-empty-wrap" aria-label="3D Insights">
+      <div className="in-empty">
+        <span className="in-eyebrow">3D Insights · Singapore</span>
+        <h1>See the whole market in 3D</h1>
+        <p>Pick a segment. Sales Mama builds the map from the registry index on this laptop: 55 planning areas, where height is the number of companies
+          and colour shows how fast new ones are registering.</p>
+        <div className="in-empty-segs">
+          {SEGMENTS.map(s => <button key={s.id} type="button" disabled={!canAsk || live} onClick={() => onAsk(buildPrompt(s))}>{s.label}</button>)}
+        </div>
+        {live && <p className="in-working" aria-live="polite">Sales Mama is building the map…</p>}
+        {error && <p className="in-err">{error}</p>}
+      </div>
+    </section>
+  );
+}
+
+export default InsightsView;

@@ -1,0 +1,37 @@
+// Shared props for the Insights views (3D stage, Top view, table). Kept apart from Stage.tsx so the
+// lazily loaded WebGL chunk is only fetched when the 3D view is shown.
+import type { BBox, MapArea, MapPin, Measure, Poly } from '../../shared/geo';
+
+export interface StageArea extends MapArea {
+  regionName: string;
+  polys: Poly[];
+  bbox: BBox;
+  label: [number, number];
+  mainland: boolean;          // false for the offshore island groups (left out of the island framing)
+}
+
+export interface StageProps {
+  sceneKey: string;
+  areas: StageArea[];
+  height: Measure;
+  colour: Measure;
+  breaks: number[];
+  scheme: 'mama-seq' | 'mama-div';
+  theme: 'light' | 'dark';
+  selected: string | null;
+  onSelect: (id: string | null) => void;
+  focus: string[];
+  camera: 'island' | 'frame-focus' | 'top';
+  halos: string[];
+  pins: MapPin[];
+  showPins: boolean;
+  reduced: boolean;
+}
+
+export interface StageHandle {
+  home: () => void;
+  frame: (ids: string[]) => void;
+  rotate: (deg: number) => void;
+  tilt: (deg: number) => void;
+  zoom: (d: number) => void;
+}

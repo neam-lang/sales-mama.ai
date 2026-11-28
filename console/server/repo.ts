@@ -171,7 +171,7 @@ export function listAccounts(root: string): AccountInfo[] {
 // ---------------------------------------------------------------------------------------------
 // Reports (spec §3, Phase 5): saved views and report data files, newest first. Read-only listing.
 // ---------------------------------------------------------------------------------------------
-export interface ReportInfo { path: string; kind: 'weekly' | 'allocation' | 'insights' | 'company' | 'view'; title: string; subtitle: string; updated: string; bytes: number }
+export interface ReportInfo { path: string; kind: 'weekly' | 'allocation' | 'insights' | 'map' | 'company' | 'view'; title: string; subtitle: string; updated: string; bytes: number }
 
 function jsonHead(file: string): Record<string, any> {
   try { return JSON.parse(readFileSync(file, 'utf8')); } catch { return {}; }
@@ -200,10 +200,29 @@ export function listReports(root: string): ReportInfo[] {
     const d = jsonHead(full);
     return { kind: 'insights', title: String(d.title ?? 'Company insights'), subtitle: (d.summary ?? [])[0] ? String(d.summary[0]).slice(0, 120) : 'Registry insights' };
   });
+  add('company-check/reports', /^map-.+\.json$/, (_, full) => {
+    const d = jsonHead(full);
+    return { kind: 'map', title: String(d.title ?? 'Market map'), subtitle: (d.summary ?? [])[0] ? String(d.summary[0]).slice(0, 120) : '3D market map' };
+  });
   add('company-check/reports', /^\d{4}-\d{2}-\d{2}-[0-9A-Z]+\.json$/, (_, full) => {
     const d = jsonHead(full);
     return d.verdict ? { kind: 'company', title: String(d.name ?? d.query ?? 'Company check'), subtitle: `${d.verdict} · ${d.score ?? '?'}/100 · UEN ${d.uen ?? '?'}` } : null;
   });
   add('company-check/reports', /\.(view|cards)\.md$/, name => ({ kind: 'view', title: name.replace(/\.(view|cards)\.md$/, ''), subtitle: 'Saved view' }));
   return out.sort((a, b) => b.updated.localeCompare(a.updated));
+}
+
+// ---------------------------------------------------------------------------------------------
+// 3D Insights (Sales-Mama-3D-Insights-design-spec.md §9): the planning-area outlines, read-only.
+// ---------------------------------------------------------------------------------------------
+const GEO_FILE = 'knowledge/geo/sg_planning_areas.geojson';
+let geoCache: { mtime: number; body: string } | null = null;
+
+/** The 55 URA planning areas as GeoJSON text (public open data, bundled in knowledge/geo/). */
+export function readGeo(root: string): string | null {
+  const f = join(root, GEO_FILE);
+  if (!existsSync(f)) return null;
+  const mtime = statSync(f).mtimeMs;
+  if (!geoCache || geoCache.mtime !== mtime) geoCache = { mtime, body: readFileSync(f, 'utf8') };
+  return geoCache.body;
 }

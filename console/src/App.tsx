@@ -12,7 +12,8 @@ import { NavRail, TabBar } from './app/Nav';
 import { ChatView } from './app/ChatView';
 import { TodayView } from './app/TodayView';
 import { BookView } from './app/BookView';
-import { IconAuto, IconBook, IconBolt, IconCalendar, IconChat, IconFire, IconPlus, IconReports, IconToday } from './app/Icons';
+import { IconAuto, IconBook, IconBolt, IconCalendar, IconChat, IconFire, IconMap, IconPlus, IconReports, IconToday } from './app/Icons';
+import { InsightsView } from './insights/InsightsView';
 import { Rail } from './components/Rail';
 import { SourceDrawer } from './components/SourceDrawer';
 import { CommandPalette, ShortcutSheet, type PaletteItem } from './palette/CommandPalette';
@@ -99,7 +100,7 @@ export function App() {
     slash: () => prefill('/'),
     jump: () => { go('chat'); window.dispatchEvent(new Event('mama:jump')); },
     help: () => setHelp(true),
-    go: k => go(({ t: 'today', c: 'chat', k: 'calendar', b: 'book', r: 'reports' } as Record<string, Route>)[k]),
+    go: k => go(({ t: 'today', c: 'chat', k: 'calendar', b: 'book', i: 'insights', r: 'reports' } as Record<string, Route>)[k]),
   });
 
   const paletteItems = useMemo<PaletteItem[]>(() => {
@@ -112,6 +113,7 @@ export function App() {
       { id: 'go-chat', group: 'Go to', label: 'Chat', keys: 'g c', icon: <IconChat size={16} />, run: () => go('chat') },
       { id: 'go-cal', group: 'Go to', label: 'Calendar', keys: 'g k', icon: <IconCalendar size={16} />, run: () => go('calendar') },
       { id: 'go-book', group: 'Go to', label: 'Book', keys: 'g b', icon: <IconBook size={16} />, run: () => go('book') },
+      { id: 'go-insights', group: 'Go to', label: 'Insights (3D market map)', keys: 'g i', icon: <IconMap size={16} />, run: () => go('insights') },
       { id: 'go-reports', group: 'Go to', label: 'Reports', keys: 'g r', icon: <IconReports size={16} />, run: () => go('reports') },
     ];
     for (const s of skills) {
@@ -147,7 +149,8 @@ export function App() {
               voiceSlot={vc.orb} voiceAbove={vc.above} />
           </div>
           {route === 'book' && <BookView rail={rail} ctx={ctx} />}
-          {route === 'reports' && <ReportsView onOpen={setCanvas} current={canvas?.source} />}
+          {route === 'insights' && <InsightsView theme={theme} ask={ask} live={live} canAsk={canAsk} />}
+          {route === 'reports' && <ReportsView onOpen={setCanvas} current={canvas?.source} onMap={p => { history.pushState(null, '', `/insights?scene=${encodeURIComponent(p)}`); dispatchEvent(new PopStateEvent('popstate')); }} />}
         </main>
         {showCanvas && canvas
           ? <Canvas content={canvas} width={canvasW} onWidth={setCanvasW} onClose={() => setCanvas(null)} ctx={ctx} />

@@ -160,7 +160,7 @@ export const LIVE_QUEUED = 'Got it, that is next.';
 
 /** Spoken confirmations for moving around (spec §16): short, friendly, fixed, so they are cached and instant. */
 export const NAV_PHRASES = {
-  today: 'Here is your day.', chat: 'Back to the chat.', calendar: 'Here is your calendar.', book: 'Here is your book.', reports: 'Here are your reports.',
+  today: 'Here is your day.', chat: 'Back to the chat.', calendar: 'Here is your calendar.', book: 'Here is your book.', insights: 'Here is Singapore in 3D.', reports: 'Here are your reports.',
   next: 'Moving ahead.', prev: 'Going back.', calToday: 'Back to today.', day: 'Day view.', week: 'Week view.', month: 'Month view.',
   canvas: 'Opening it wide.', close: 'Closed.', recent: 'Here is your last chat.', search: 'Search is open. What are you looking for?',
   newChat: 'New chat. What shall we work on?', top: 'Top of the chat.', bottom: 'Back to the latest.',
@@ -179,7 +179,7 @@ export function isApproval(text: string): boolean {
 // ---------------------------------------------------------------------------------------------
 // Spoken commands (spec §5.2): the same verbs as the keyboard map, nothing new.
 // ---------------------------------------------------------------------------------------------
-export type Route = 'today' | 'chat' | 'calendar' | 'book' | 'reports';
+export type Route = 'today' | 'chat' | 'calendar' | 'book' | 'insights' | 'reports';
 /** Voice navigation (spec §5.2, §16): every verb maps to something the keyboard or a click already does. */
 export type VoiceCommand =
   | { kind: 'stop' } | { kind: 'new_chat' } | { kind: 'repeat' } | { kind: 'end_conversation' }
@@ -234,6 +234,7 @@ export function parseCommand(text: string): VoiceCommand | null {
   const cv = /^(?:show |switch to |open )?(?:the |a )?(day|week|month) view$|^(?:show )?(?:the )?(day|week|month)$/.exec(t);
   if (cv) return { kind: 'calview', view: (cv[1] ?? cv[2]) as 'day' | 'week' | 'month' };
 
+  if (/^(?:open|show|go to|show me|take me to)(?: me)?(?: the| my)? (?:insights|3d (?:insights|map|view)|market map|3d market map|map)(?: view| page)?$/.test(t)) return { kind: 'go', route: 'insights' };
   const go = /^(?:open|show|go to|show me|take me to)(?: me)?(?: the| my)? (today|chat|calendar|book|reports?|schedule|agenda|accounts)(?: view| page)?$/.exec(t);
   if (go) {
     const r = go[1];

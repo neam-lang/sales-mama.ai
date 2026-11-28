@@ -9,5 +9,6 @@ import './styles/chat.css';
 import './styles/calendar.css';
 import './styles/canvas.css';
 import './styles/voice.css';
+import './styles/insights.css';
 
 createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>);
