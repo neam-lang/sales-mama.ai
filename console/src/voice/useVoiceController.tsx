@@ -8,6 +8,7 @@ import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } fro
 import type { AccountInfo } from '../../server/repo';
 import { findMentions, SURE, withMentions, type Mention } from '../../shared/mentions';
 import { answerText, leadOf, speakable, spokenAnswer } from '../../shared/speakable';
+import { setInsightsSpeaker, tryInsights } from '../insights/voiceLink';
 import { describeTool, type ToolItem } from '../../shared/stream';
 import {
   ackFor, APPROVAL_REPLY, isApproval, LIVE_BYE, LIVE_GREETING, LIVE_QUEUED, NAV_PHRASES, parseCommand, toolCommand, VOICE_HELP,
@@ -136,6 +137,8 @@ export function useVoiceController(d: Deps) {
   const voice = useVoice({
     onFinal: (text, mode) => {
       setLastHeard(text);
+      // On the 3D map, map phrases ("fly to Tampines", "rotate left") run there first (3D Insights spec §7.1).
+      if (dep.current.route === 'insights') { const r = tryInsights(text); if (r) { if (r.reply) voiceRef.current?.say(r.reply, 'notice'); return; } }
       const cmd = parseCommand(text);
       if (cmd) { runCommand(cmd); return; }
       if (isApproval(text)) { voiceRef.current?.say(APPROVAL_REPLY, 'notice'); return; }
@@ -159,6 +162,7 @@ export function useVoiceController(d: Deps) {
     },
     onToolPrompt: (callId, prompt) => {
       if (isApproval(prompt)) { voiceRef.current?.toolResult(callId, APPROVAL_REPLY); return; }
+      if (dep.current.route === 'insights') { const r = tryInsights(prompt); if (r) { voiceRef.current?.toolResult(callId, r.reply || 'Done.'); return; } }
       const cmd = parseCommand(prompt);
       if (cmd) { runCommand(cmd); voiceRef.current?.toolResult(callId, 'Done.'); return; }
       showReadback(prompt, 'tool', callId);
@@ -167,6 +171,16 @@ export function useVoiceController(d: Deps) {
   });
   const voiceRef = useRef(voice);
   voiceRef.current = voice;
+  // The map narrates its tour in Sales Mama's voice when spoken answers or a live conversation are on.
+  useEffect(() => {
+    setInsightsSpeaker({
+      say: (text, id) => voiceRef.current?.say(text, 'answer', id, 'mama'),
+      stop: () => voiceRef.current?.stopSpeaking(),
+      speaking: () => !!voiceRef.current?.speaking,
+      enabled: () => !!voiceRef.current && voiceRef.current.available !== false && (voiceRef.current.speakAnswers || voiceRef.current.mode === 'conversation'),
+    });
+    return () => setInsightsSpeaker(null);
+  }, []);
 
   /** Live conversation: on with a greeting, off with a goodbye. GPT live is the same gesture with the realtime engine. */
   const liveOn = voice.mode === 'conversation';

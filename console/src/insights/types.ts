@@ -29,6 +29,8 @@ export interface StageProps {
   arcs: { from: string; to: string; label: string; verdict: string }[];
   /** Told when the orbit stops by itself (user input), so the button can follow. */
   onOrbit?: (on: boolean) => void;
+  /** Mama Beam: the area the voice is talking about (spec §2, §7.3). */
+  beam: string | null;
 }
 
 export interface StageHandle {

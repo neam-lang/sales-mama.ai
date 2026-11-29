@@ -9,6 +9,8 @@ import type { StageArea, StageHandle } from './types';
 import { TopView } from './TopView';
 import { TableView } from './TableView';
 import { dwellFor, useTour, type TourStop } from './tour';
+import { insightReply, parseInsight } from '../../shared/insightsVoice';
+import { insightsSpeaker, setInsightsHandler } from './voiceLink';
 
 const Stage = lazy(() => import('./Stage'));
 /** Lower-case the first letter only, so 'Serviceable (SAM)' reads 'serviceable (SAM)'. */
@@ -85,6 +87,17 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
   const [tourHalos, setTourHalos] = useState<string[] | null>(null);
   const [autoTour, setAutoTour] = useState(false);
   const before = useRef<{ h: Measure | null; c: Measure | null } | null>(null);
+  const [beam, setBeam] = useState<string | null>(null);
+  // The Mama Beam stays while Sales Mama is speaking about the area, then fades (at most 10 s).
+  const pointAt = useCallback((id: string | null) => {
+    setBeam(id);
+    if (!id) return;
+    const t0 = Date.now();
+    const iv = setInterval(() => {
+      const sp = insightsSpeaker();
+      if (Date.now() - t0 > 10_000 || (Date.now() - t0 > 1500 && !sp?.speaking())) { clearInterval(iv); setBeam(b => (b === id ? null : b)); }
+    }, 300);
+  }, []);
 
   const loadFiles = useCallback(async (pickNewest = false) => {
     try {
@@ -125,18 +138,23 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
   const doAsk = useCallback((text: string) => { if (!canAsk) return; setAsked(true); ask(text); }, [ask, canAsk]);
 
   // The Market Tour: each stop sets the measures, the focus and the camera; the end puts the view back.
-  const onStop = useCallback((st: TourStop) => {
+  const onStop = useCallback((st: TourStop, i: number) => {
     setHeightKey(st.height); setColourKey(st.colour); setTourFocus(st.focus); setTourHalos(st.halos);
     setSelected(st.focus.length === 1 ? st.focus[0] : null);
     stage.current?.orbit(false);
+    // The camera starts its flight as Sales Mama starts the sentence (spec §7.3), and the beam marks the place.
+    const sp = insightsSpeaker();
+    if (sp?.enabled()) sp.say(st.text, `tour-${i}-${Date.now()}`);
     if (st.camera === 'island' || !st.focus.length) stage.current?.home(); else stage.current?.frame(st.focus);
-  }, []);
+    pointAt(st.focus.length ? st.focus[0] : null);
+  }, [pointAt]);
   const onEnd = useCallback(() => {
-    setTourFocus(null); setTourHalos(null); setSelected(null);
+    setTourFocus(null); setTourHalos(null); setSelected(null); setBeam(null);
     if (before.current) { setHeightKey(before.current.h); setColourKey(before.current.c); before.current = null; }
     stage.current?.home();
   }, []);
-  const { tour, start: startTour, end: endTour, next: nextStop, prev: prevStop, toggle: pauseTour } = useTour(scene?.story, reduced, onStop, onEnd);
+  const { tour, start: startTour, end: endTour, next: nextStop, prev: prevStop, toggle: pauseTour } = useTour(scene?.story, reduced, onStop, onEnd,
+    () => !!insightsSpeaker()?.speaking());
   const beginTour = useCallback(() => {
     if (scene?.story?.length) { before.current = { h: heightKey, c: colourKey }; if (view === 'table') setView(gl ? '3d' : 'top'); startTour(); return; }
     const existing = (files ?? []).find(f => /^Market tour/.test(f.title) && f.title.endsWith(scene?.title.replace(/^Singapore market: /, '') ?? ''));
@@ -186,6 +204,45 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
   }, [selected, rank, tour, toggleOrbit, beginTour, endTour, flyRegion, nextStop, prevStop, pauseTour]);
 
   const selectArea = useCallback((id: string | null) => setSelected(id), []);
+
+  // Voice (spec §7.1): map phrases run here first; anything else goes on to Sales Mama as a question.
+  const voiceState = useRef({ scene, areas, height, tour, view });
+  voiceState.current = { scene, areas, height, tour, view };
+  useEffect(() => {
+    setInsightsHandler(text => {
+      const { scene: sc, areas: ar, height: h, tour: tr, view: vw } = voiceState.current;
+      if (!sc || !ar.length) return null;
+      const a = parseInsight(text, { areas: ar, regions: sc.regions }, { tour: !!tr });
+      if (!a) return null;
+      const to3d = () => setView(v => (v === 'table' ? (gl ? '3d' : 'top') : v));
+      switch (a.kind) {
+        case 'island': to3d(); setSelected(null); stage.current?.home(); break;
+        case 'fly': to3d(); setSelected(a.area); stage.current?.frame(a.ids); pointAt(a.area ?? null); break;
+        case 'zoom': stage.current?.zoom(a.d); break;
+        case 'rotate': stage.current?.rotate(a.deg); break;
+        case 'tilt': stage.current?.tilt(a.deg); break;
+        case 'view': setView(a.view === '3d' && !gl ? 'top' : a.view); break;
+        case 'orbit': if (vw !== '3d') setView('3d'); setTimeout(() => stage.current?.orbit(a.on), vw === '3d' ? 0 : 400); break;
+        case 'height': setHeightKey(a.key); break;
+        case 'colour': setColourKey(a.key); break;
+        case 'pins': setShowPins(a.on); break;
+        case 'tour':
+          if (a.act === 'start') beginTour();
+          else if (a.act === 'next') nextStop();
+          else if (a.act === 'prev') prevStop();
+          else if (a.act === 'end') { insightsSpeaker()?.stop(); endTour(); }
+          else pauseTour();
+          break;
+        default: break;
+      }
+      const noun = sc.title.replace(/^.*?: /, '');
+      return { reply: insightReply(a, { noun, height: h, value: id => {
+        const x = ar.find(z => z.id === id);
+        return x ? { v: (x.values[h] as number | null) ?? null, approx: x.approx } : null;
+      } }) };
+    });
+    return () => setInsightsHandler(null);
+  }, [gl, beginTour, nextStop, prevStop, endTour, pauseTour, pointAt]);
   const announce = sel ? `${sel.name}, ${fmt(height, sel.values[height] as number | null, { approx: sel.approx, unit: true })}, rank ${rank.indexOf(sel.id) + 1} of ${rank.length}` : '';
 
   if (files && !files.length) return <Empty canAsk={canAsk} live={live && asked} onAsk={doAsk} error={error} />;
@@ -233,7 +290,7 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
               <Suspense fallback={<div className="in-loading">Loading 3D…</div>}>
                 <Stage ref={stage} sceneKey={path ?? ''} areas={areas} height={height} colour={colour} breaks={breaks} scheme={scheme} theme={resolved}
                   selected={selected} onSelect={selectArea} focus={tourFocus ?? scene.focus} camera={scene.camera} halos={tourHalos ?? scene.halos} pins={scene.accounts}
-                  arcs={tour ? [] : scene.arcs ?? []} showPins={showPins} reduced={reduced} onOrbit={setOrbit} />
+                  arcs={tour ? [] : scene.arcs ?? []} showPins={showPins} reduced={reduced} onOrbit={setOrbit} beam={beam} />
               </Suspense>
             )}
           {tour && <TourCaption tour={tour} reduced={reduced} onPrev={prevStop} onNext={nextStop} onPause={pauseTour} onEnd={endTour} />}

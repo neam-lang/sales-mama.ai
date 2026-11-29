@@ -12,6 +12,7 @@ import { join } from 'node:path';
 import type { WebSocket } from 'ws';
 import { speakable } from '../../shared/speakable';
 import { vocabulary } from '../../shared/mentions';
+import { PLACE_TERMS } from '../../shared/insightsVoice';
 import {
   ACKS, APPROVAL_REPLY, LIVE_BYE, LIVE_GREETING, LIVE_MORE, LIVE_QUEUED, NAV_PHRASES, MALE_VOICES, PROVIDERS, SPEAKER_RATE, ungroundedNumbers,
   type Provider, type ProviderStatus, type VoiceClientMsg, type VoiceOption, type VoiceServerMsg, type VoiceSettings,
@@ -29,7 +30,8 @@ const CACHE = () => process.env.MAMA_VOICE_CACHE ?? join(homedir(), '.cache', 's
 const DAILY_CHARS = () => Number(process.env.MAMA_VOICE_DAILY_CHARS ?? 20_000);
 const DAILY_LIVE_MIN = () => Number(process.env.MAMA_VOICE_REALTIME_MINUTES ?? 30);
 /** Sales Mama words the speech recognizer should expect ("tier A" was heard as "PRA" in a live test). */
-const STT_TERMS = ['Sales Mama', 'tier A', 'tier B', 'tier C', 'follow-up', 'send window', 'allocation', 'VAM', 'nightly', 'company insights', 'company check'];
+const STT_TERMS = ['Sales Mama', 'tier A', 'tier B', 'tier C', 'follow-up', 'send window', 'allocation', 'VAM', 'nightly', 'company insights', 'company check',
+  ...PLACE_TERMS];   // Singapore planning areas for the 3D Insights map (spec §9)
 const FIXED = new Set([...Object.values(ACKS), APPROVAL_REPLY, LIVE_GREETING, LIVE_BYE, LIVE_MORE, LIVE_QUEUED, ...Object.values(NAV_PHRASES)]);
 
 const today = () => new Date().toISOString().slice(0, 10);

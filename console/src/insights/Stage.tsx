@@ -4,7 +4,7 @@
 import { forwardRef, useCallback, useEffect, useImperativeHandle, useMemo, useRef, useState } from 'react';
 import DeckGL from '@deck.gl/react';
 import { AmbientLight, DirectionalLight, FlyToInterpolator, LightingEffect, MapView, WebMercatorViewport, type PickingInfo } from '@deck.gl/core';
-import { ArcLayer, PathLayer, PolygonLayer, ScatterplotLayer, TextLayer } from '@deck.gl/layers';
+import { ArcLayer, LineLayer, PathLayer, PolygonLayer, ScatterplotLayer, TextLayer } from '@deck.gl/layers';
 import { CollisionFilterExtension } from '@deck.gl/extensions';
 
 const collision = new CollisionFilterExtension();
@@ -41,7 +41,7 @@ function fit(box: BBox, w: number, h: number, pad: number, lean = 0.45): Pick<VS
 const towerScale = (zoom: number) => Math.round(Math.min(1, Math.max(0.22, 2 ** ((10.7 - zoom) * 0.9))) * 20) / 20;
 
 export const Stage = forwardRef<StageHandle, StageProps>(function Stage(p, ref) {
-  const { areas, height, colour, breaks, scheme, theme, selected, onSelect, focus, halos, pins, showPins, reduced, arcs } = p;
+  const { areas, height, colour, breaks, scheme, theme, selected, onSelect, focus, halos, pins, showPins, reduced, arcs, beam } = p;
   const box = useRef<HTMLDivElement>(null);
   const [size, setSize] = useState({ w: 900, h: 600 });
   const [vs, setVs] = useState<VS | null>(null);
@@ -111,12 +111,12 @@ export const Stage = forwardRef<StageHandle, StageProps>(function Stage(p, ref) 
 
   // Whitespace halos breathe slowly (off with reduced motion).
   useEffect(() => {
-    if (!halos.length || reduced) return;
+    if ((!halos.length && !beam) || reduced) return;
     let raf = 0, last = 0;
     const tick = (now: number) => { if (now - last > 50) { last = now; setPulse((now / 2400) % 1); } raf = requestAnimationFrame(tick); };
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
-  }, [halos.length, reduced]);
+  }, [halos.length, beam, reduced]);
 
   const max = useMemo(() => Math.max(1, ...areas.map(a => Number(a.values[height] ?? 0))), [areas, height]);
   const rows = useMemo<PolyRow[]>(() => areas.flatMap(a => a.polys.map(poly => ({ area: a, poly }))), [areas]);
@@ -147,6 +147,7 @@ export const Stage = forwardRef<StageHandle, StageProps>(function Stage(p, ref) 
   }, [pins, showPins, areas, top]);
 
   const haloRows = useMemo(() => areas.filter(a => halos.includes(a.id)), [areas, halos]);
+  const beamArea = beam ? areas.find(a => a.id === beam) ?? null : null;
   const sel = areas.find(a => a.id === selected);
 
   const layers = [
@@ -184,6 +185,18 @@ export const Stage = forwardRef<StageHandle, StageProps>(function Stage(p, ref) 
       getSourcePosition: (d: any) => [d.from.label[0], d.from.label[1], top(d.from) + 20], getTargetPosition: (d: any) => [d.to.label[0], d.to.label[1], top(d.to) + 20],
       getSourceColor: [...t.lime, 255] as any, getTargetColor: [...t.pin, 255] as any, getWidth: 4, widthUnits: 'pixels', getHeight: 0.6,
       updateTriggers: { getSourcePosition: [height, scale], getTargetPosition: [height, scale] },
+    }),
+    beamArea && new LineLayer({
+      id: 'mama-beam', data: [beamArea],
+      getSourcePosition: (a: StageArea) => [a.label[0], a.label[1], top(a) + 9000 * Math.max(0.4, scale)] as any,
+      getTargetPosition: (a: StageArea) => [a.label[0], a.label[1], top(a) + 10] as any,
+      getColor: [...t.pin, 230] as any, widthUnits: 'pixels', getWidth: 3,
+      updateTriggers: { getSourcePosition: [height, scale, beam], getTargetPosition: [height, scale, beam] },
+    }),
+    beamArea && new ScatterplotLayer({
+      id: 'mama-beam-foot', data: [beamArea], getPosition: (a: StageArea) => [a.label[0], a.label[1], top(a) + 12] as any,
+      radiusUnits: 'pixels', getRadius: 7 + 4 * pulse, stroked: true, filled: true, getFillColor: [...t.pin, 200] as any, getLineColor: t.card,
+      lineWidthUnits: 'pixels', getLineWidth: 2, updateTriggers: { getRadius: pulse, getPosition: [height, scale, beam] },
     }),
     pinRows.length && new ScatterplotLayer({
       id: 'pins', data: pinRows, getPosition: (d: any) => d.pos, radiusUnits: 'pixels', getRadius: 5, stroked: true,

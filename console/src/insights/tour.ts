@@ -13,7 +13,8 @@ export function dwellFor(stop: TourStop, reduced: boolean): number {
 
 export interface Tour { stops: TourStop[]; index: number; playing: boolean }
 
-export function useTour(stops: TourStop[] | undefined, reduced: boolean, onStop: (s: TourStop, i: number) => void, onEnd: () => void) {
+export function useTour(stops: TourStop[] | undefined, reduced: boolean, onStop: (s: TourStop, i: number) => void, onEnd: () => void,
+  busy: () => boolean = () => false) {
   const [tour, setTour] = useState<Tour | null>(null);
   const cb = useRef({ onStop, onEnd });
   cb.current = { onStop, onEnd };
@@ -36,7 +37,8 @@ export function useTour(stops: TourStop[] | undefined, reduced: boolean, onStop:
   }, [tour?.index, tour?.stops]);   // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
     if (!tour?.playing) return;
-    const id = setTimeout(() => go(1), dwellFor(tour.stops[tour.index], reduced) * 1000);
+    // Step on after the dwell, but never in the middle of Sales Mama's sentence.
+    let id = setTimeout(function step() { if (busy()) id = setTimeout(step, 300); else go(1); }, dwellFor(tour.stops[tour.index], reduced) * 1000);
     return () => clearTimeout(id);
   }, [tour?.playing, tour?.index, tour?.stops, reduced, go]);   // eslint-disable-line react-hooks/exhaustive-deps
 
