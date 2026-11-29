@@ -4,7 +4,7 @@
 import { forwardRef, useCallback, useEffect, useImperativeHandle, useMemo, useRef, useState } from 'react';
 import DeckGL from '@deck.gl/react';
 import { AmbientLight, DirectionalLight, FlyToInterpolator, LightingEffect, MapView, WebMercatorViewport, type PickingInfo } from '@deck.gl/core';
-import { PathLayer, PolygonLayer, ScatterplotLayer, TextLayer } from '@deck.gl/layers';
+import { ArcLayer, PathLayer, PolygonLayer, ScatterplotLayer, TextLayer } from '@deck.gl/layers';
 import { CollisionFilterExtension } from '@deck.gl/extensions';
 
 const collision = new CollisionFilterExtension();
@@ -41,7 +41,7 @@ function fit(box: BBox, w: number, h: number, pad: number, lean = 0.45): Pick<VS
 const towerScale = (zoom: number) => Math.round(Math.min(1, Math.max(0.22, 2 ** ((10.7 - zoom) * 0.9))) * 20) / 20;
 
 export const Stage = forwardRef<StageHandle, StageProps>(function Stage(p, ref) {
-  const { areas, height, colour, breaks, scheme, theme, selected, onSelect, focus, halos, pins, showPins, reduced } = p;
+  const { areas, height, colour, breaks, scheme, theme, selected, onSelect, focus, halos, pins, showPins, reduced, arcs } = p;
   const box = useRef<HTMLDivElement>(null);
   const [size, setSize] = useState({ w: 900, h: 600 });
   const [vs, setVs] = useState<VS | null>(null);
@@ -66,7 +66,7 @@ export const Stage = forwardRef<StageHandle, StageProps>(function Stage(p, ref) 
     const boxes = areas.filter(a => ids.includes(a.id)).map(a => a.bbox);
     if (!boxes.length) return;
     const one = boxes.length === 1;
-    const f = fit(unionBox(boxes), size.w, size.h, one ? 170 : 120, one ? 0.1 : -0.35);
+    const f = fit(unionBox(boxes), size.w, size.h, one ? 170 : 110, one ? 0.1 : boxes.length > 4 ? 0.35 : -0.2);
     fly({ ...f, zoom: Math.min(f.zoom, one ? 12.3 : 12), pitch: 50, bearing: BEARING }, ms);   // keep the neighbours in view
   }, [areas, fly, size]);
   const home = useCallback((ms?: number) => fly({ ...fit(islandBox, size.w, size.h, 30, 0.7), pitch: PITCH, bearing: BEARING }, ms), [fly, islandBox, size]);
@@ -157,6 +157,12 @@ export const Stage = forwardRef<StageHandle, StageProps>(function Stage(p, ref) 
       stroked: true, filled: false, radiusUnits: 'meters', getRadius: a => (300 + 260 * (reduced ? 0.5 : pulse) + Math.sqrt(a.area_km2) * 110) * Math.max(0.5, scale),
       getLineColor: [...t.lime, Math.round(255 * (reduced ? 0.9 : 1 - 0.6 * pulse))] as any, lineWidthUnits: 'pixels', getLineWidth: 2.5,
       updateTriggers: { getPosition: [height, scale], getRadius: [pulse, scale], getLineColor: [pulse, theme] },
+    }),
+    arcs.length && new ArcLayer({
+      id: 'compare-arcs', data: arcs.map(a => ({ a, from: areas.find(x => x.id === a.from), to: areas.find(x => x.id === a.to) })).filter(d => d.from && d.to),
+      getSourcePosition: (d: any) => [d.from.label[0], d.from.label[1], top(d.from) + 20], getTargetPosition: (d: any) => [d.to.label[0], d.to.label[1], top(d.to) + 20],
+      getSourceColor: [...t.lime, 255] as any, getTargetColor: [...t.pin, 255] as any, getWidth: 4, widthUnits: 'pixels', getHeight: 0.6,
+      updateTriggers: { getSourcePosition: [height, scale], getTargetPosition: [height, scale] },
     }),
     pinRows.length && new ScatterplotLayer({
       id: 'pins', data: pinRows, getPosition: (d: any) => d.pos, radiusUnits: 'pixels', getRadius: 5, stroked: true,

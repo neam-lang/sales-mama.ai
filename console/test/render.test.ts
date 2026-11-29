@@ -113,3 +113,25 @@ describe('rendering surfaces', () => {
     expect(html).toContain('Active');
   });
 });
+
+describe('Map3D in a chat answer', () => {
+  it('draws the planning areas, the top areas and the way into 3D, all from the bound scene', async () => {
+    const { readFileSync } = await import('node:fs');
+    const { join } = await import('node:path');
+    const geo = readFileSync(join(__dirname, '..', '..', 'knowledge', 'geo', 'sg_planning_areas.geojson'), 'utf8');
+    (globalThis as any).fetch = async (u: string) => ({ ok: u.startsWith('/api/geo'), json: async () => JSON.parse(geo) });
+    const ids = JSON.parse(geo).features.map((f: any) => f.properties);
+    const areas = ids.map((p: any, i: number) => ({ id: p.id, name: p.name, region: p.region, area_km2: p.area_km2, approx: i % 2 === 0,
+      values: { base: i === 0 ? 4321 : i * 10, density: i } }));
+    const data = { title: 'Singapore market: clinic companies', summary: ['x'], order: ['map'], sections: { map: {
+      kind: 'map3d', title: 't', segment: 'clinics', height: { key: 'base', label: 'Live companies', unit: 'companies' },
+      colour: { key: 'density', label: 'Companies per km²', unit: 'per km²', breaks: [10, 20, 30, 40], scheme: 'mama-seq' },
+      areas, regions: [{ id: 'central', name: 'Central' }], focus: [], camera: 'island', halos: [], accounts: [], arcs: [],
+      method: { placement: {}, approx_pct: 0, excluded_hubs: 0, definitions: {}, note: '' } } } };
+    const text = '```a2ui\n' + readFileSync(join(__dirname, 'fixtures', 'a2ui', 'market-clinics.json'), 'utf8') + '\n```';
+    const { html } = await render(text, data);
+    expect(html).toContain('Open in 3D Insights');
+    expect(html).toContain('≈ 4,321');                      // the biggest area, bound and marked as estimated
+    expect((html.match(/class="in-top-a/g) ?? []).length).toBe(55);
+  });
+});

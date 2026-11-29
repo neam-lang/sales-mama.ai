@@ -59,7 +59,7 @@ function company(): C[] {
 }
 
 /** Insights files carry {order, sections}; pick the visual from each section's kind and shape. */
-function insights(data: any): C[] {
+function insights(data: any, file?: string): C[] {
   const order: string[] = Array.isArray(data?.order) ? data.order : Object.keys(data?.sections ?? {});
   const comps: C[] = [];
   const kids: string[] = [];
@@ -85,6 +85,10 @@ function insights(data: any): C[] {
         { id: `c_${sid}`, component: 'CheckList', groups: { path: `${base}/groups` } }], true);
     } else if (sec.kind === 'compare') {
       panel([{ id: `x_${sid}`, component: 'CompareTable', companies: { path: `${base}/companies` }, rows: { path: `${base}/rows` } }], true);
+    } else if (sec.kind === 'map3d') {
+      panel([{ id: `g_${sid}`, component: 'Map3D', scene: { path: base }, ...(file ? { file } : {}) }], true);
+    } else if (sec.kind === 'stat') {
+      panel([{ id: `t_${sid}`, component: 'Callout', text: { path: `${base}/text` }, tone: sec.verdict === 'too-few' ? 'warn' : 'neutral' }]);
     } else if (sec.kind === 'comparison') {
       panel([{ id: `b_${sid}`, component: 'BarChart', data: { path: `${base}/items` }, x: 'measure', y: ['this', 'peer_median'], orientation: 'horizontal' }]);
     }
@@ -94,7 +98,7 @@ function insights(data: any): C[] {
 
 /** A canvas part for a data report; `data` is the file content (needed to lay out insights). */
 export function reportPart(r: Report, data: unknown): CanvasPart {
-  const components = r.kind === 'weekly' ? weekly(r) : r.kind === 'allocation' ? allocation() : r.kind === 'company' ? company() : insights(data);
+  const components = r.kind === 'weekly' ? weekly(r) : r.kind === 'allocation' ? allocation() : r.kind === 'company' ? company() : insights(data, r.kind === 'map' ? r.path : undefined);
   const p = parseBlock(JSON.stringify({ surfaceId: id(`rep_${r.path}`).slice(0, 60), title: r.title, subtitle: r.subtitle,
     agent: r.kind === 'allocation' ? 'allocator' : r.kind === 'weekly' ? 'mama' : 'researcher', dataRef: r.path, components }));
   if (p.kind !== 'surface') throw new Error(p.kind === 'bad' ? p.issues.join('; ') : 'not a surface');

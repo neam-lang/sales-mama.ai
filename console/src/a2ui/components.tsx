@@ -1,6 +1,6 @@
 // React implementations of the Sales Mama A2UI catalog (shared/a2ui-api.ts). Pure views: every
 // number arrives through a data binding; buttons only send a prompt or open a file (ADR-0006).
-import { createContext, useContext, useMemo, useState, type ReactNode } from 'react';
+import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { createComponentImplementation } from '@a2ui/react/v0_9';
 import {
   Area, AreaChart, Bar, BarChart, CartesianGrid, Cell, Legend, Line, LineChart, Pie, PieChart, ReferenceLine,
@@ -13,6 +13,9 @@ import { CardView } from '../components/Cards';
 import { Agenda } from '../calendar/Views';
 import { Week, weekDays } from '../calendar/Week';
 import { weekStart, ymd, type CalItem, type Calendar } from '../calendar/time';
+import { DIVERGING, fmt as fmtMeasure, rankBy, sceneOf, type GeoCollection, type MapScene } from '../../shared/geo';
+import { TopView } from '../insights/TopView';
+import { loadGeo, openInInsights, stageAreas } from '../insights/build';
 
 export interface SurfaceCtx {
   onPrompt: (p: string) => void; onSource: (p: string) => void; disabled: boolean; readOnly?: boolean;
@@ -500,8 +503,43 @@ export const LegacyCard = createComponentImplementation({ name: 'LegacyCard', sc
   return <CardView card={props.card as any} issues={(props.issues as string[]) ?? []} ctx={ctx} />;
 });
 
+/** A market_map.py scene in a chat answer (3D Insights spec §5): a flat preview of the 55 planning areas,
+ *  the top areas by the height measure and a button into the 3D view. Same data, same classes. */
+export const Map3D = createComponentImplementation({ name: 'Map3D', schema: API.Map3D.schema }, ({ props }) => {
+  const { readOnly } = useCtx();
+  const scene = useMemo(() => (props.scene && (props.scene as any).kind === 'map3d' ? props.scene as unknown as MapScene
+    : sceneOf({ title: '', summary: [], order: [], sections: { map: props.scene } })), [props.scene]);
+  const [geo, setGeo] = useState<GeoCollection | null>(null);
+  useEffect(() => { if (!readOnly) loadGeo().then(setGeo).catch(() => setGeo(null)); }, [readOnly]);
+  const theme = typeof document !== 'undefined' && (document.documentElement.dataset.theme === 'dark'
+    || (!document.documentElement.dataset.theme && window.matchMedia?.('(prefers-color-scheme: dark)').matches)) ? 'dark' : 'light';
+  if (!scene) return <div className="a2-empty">No map in this file.</div>;
+  const h = scene.height.key, c = scene.colour.key;
+  const areas = geo ? stageAreas(scene, geo) : [];
+  const top = rankBy(scene.areas, h).slice(0, 5);
+  const focus = new Set(scene.focus);
+  const file = typeof props.file === 'string' && /^company-check\/reports\/map-[\w.-]+\.json$/.test(props.file) ? props.file : null;
+  return (
+    <div className="m3d">
+      <div className="m3d-map" style={{ minHeight: typeof props.height === 'number' ? props.height : 240 }}>
+        {areas.length ? <TopView areas={areas} height={h} colour={c} breaks={scene.colour.breaks} scheme={DIVERGING.has(c) ? 'mama-div' : 'mama-seq'}
+          theme={theme} selected={scene.focus.length === 1 ? scene.focus[0] : null} halos={scene.halos}
+          onSelect={id => file && !readOnly && openInInsights(file, id)} /> : <div className="a2-empty">{readOnly ? 'Open Sales Mama to see the map.' : 'Loading the map…'}</div>}
+      </div>
+      <div className="m3d-side">
+        <h4>{scene.height.label}{focus.size ? ' · in focus first' : ''}</h4>
+        <ol>{[...top.filter(a => focus.has(a.id)), ...top.filter(a => !focus.has(a.id))].slice(0, 5).map(a => (
+          <li key={a.id}><span>{a.name}</span><b>{fmtMeasure(h, a.values[h] as number | null, { approx: a.approx })}</b></li>
+        ))}</ol>
+        <h4>Colour: {scene.colour.label}</h4>
+        {file && !readOnly && <button type="button" className="m3d-open" onClick={() => openInInsights(file)}>Open in 3D Insights</button>}
+      </div>
+    </div>
+  );
+});
+
 export const SALES_MAMA_COMPONENTS = [
   Panel, Grid, Callout, KpiTile, StatGrid, Gauge, BarChartView, LineChartView, DonutChart, Funnel, Heatmap,
-  ScoreBreakdown, DataTable, Verdict, CheckList, CompareTable, FactList, SourceChips, ActionBar, LegacyCard, AgendaList, CalendarWeek,
+  ScoreBreakdown, DataTable, Verdict, CheckList, CompareTable, FactList, SourceChips, ActionBar, LegacyCard, AgendaList, CalendarWeek, Map3D,
   ...OPERATIONAL_CARDS,
 ];

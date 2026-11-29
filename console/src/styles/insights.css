@@ -118,3 +118,19 @@
 @media (prefers-reduced-motion: reduce) {
   .in-seg button, .in-cam button, .in-ask, .in-next button { transition: none; }
 }
+.in-stat { border-color: var(--mama); background: var(--mama-t); }
+.in-stat.t-muted { border-color: var(--line); background: var(--surface); }
+.in-stat-t { font: 600 15px/1.45 var(--ui); color: var(--ink); margin: 6px 0; }
+.in-stat-m { font-size: 11px; line-height: 1.45; color: var(--muted); margin: 0; }
+
+/* Map3D in a chat answer: a flat preview, the top areas and a way into the 3D view */
+.m3d { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 14px; align-items: stretch; }
+.m3d-map { position: relative; min-height: 220px; border-radius: var(--r-tile); background: var(--ground); overflow: hidden; }
+.m3d-map .in-top { padding: 10px; }
+.m3d-side { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.m3d-side h4 { margin: 0; font: 600 12px var(--ui); color: var(--muted); }
+.m3d-side ol { margin: 0; padding: 0; list-style: none; }
+.m3d-side li { display: flex; justify-content: space-between; gap: 8px; padding: 5px 0; border-bottom: 1px dashed var(--line); font-size: 13px; }
+.m3d-side li b { font-variant-numeric: tabular-nums; }
+.m3d-open { margin-top: auto; min-height: 38px; border-radius: var(--r-pill); border: 1px solid var(--mama); background: var(--mama); color: #fff; font: 600 13px var(--ui); cursor: pointer; }
+@media (max-width: 700px) { .m3d { grid-template-columns: 1fr; } }

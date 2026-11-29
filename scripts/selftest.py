@@ -1400,7 +1400,44 @@ def t_market_map(r: Runner) -> None:
     txt = json.dumps(sp)
     r.record("market_map: says penetration, never market share", c == 0 and "Penetration" in txt
              and "market share" not in txt.replace("not market share", "").replace("Not market share", ""), txt[:200])
+    c, sp, raw = spec("compare", "--areas", "central,east")
+    st = (sp.get("sections") or {}).get("fresh") or {}
+    arcs = (sp.get("sections") or {}).get("map", {}).get("arcs", [])
+    r.record("market_map: compare of tiny groups says too few to tell, with an arc on the map",
+             c == 0 and st.get("kind") == "stat" and st.get("verdict") == "too-few" and len(arcs) == 1
+             and "Too few" in " ".join(sp.get("summary", [])), raw[-300:])
+    c, sp, raw = spec("compare", "--areas", "central,downtown core")
+    r.record("market_map: compare refuses overlapping places", c != 0 and "overlap" in raw, raw[-200:])
+    c, sp, raw = spec("size", "--product", "it-care")
+    k = {t["key"]: t["value"] for t in (sp.get("sections") or {}).get("overview", {}).get("items", [])}
+    base = {t["key"]: t["value"] for t in (spec("overview")[1].get("sections") or {}).get("overview", {}).get("items", [])}
+    win = (sp.get("sections") or {}).get("win") or {}
+    r.record("market_map: size = companies x the product value from knowledge/products; no SOM without history",
+             c == 0 and k.get("tam") == base.get("base", -1) * 5000 and k.get("sam") == base.get("addressable", -1) * 5000
+             and k.get("som") is None and win.get("verdict") == "too-few", f"{k} {base}")
+    c, sp, raw = spec("size", "--product", "rocket-fuel")
+    r.record("market_map: unknown product is refused", c != 0 and "unknown product" in raw, raw[-200:])
+    c, sp, raw = spec("stats", "--test", "concentration")
+    st = (sp.get("sections") or {}).get("stat") or {}
+    r.record("market_map: concentration reports the top-5 share and a Herfindahl index",
+             c == 0 and st.get("value", 0) > 0 and st.get("hhi", 0) > 0 and "Herfindahl" in sp.get("summary", [""])[0], raw[-300:])
+    c, sp, raw = spec("stats", "--test", "hotspots")
+    m = (sp.get("sections") or {}).get("map") or {}
+    r.record("market_map: hot spots colour the map by Gi*", c == 0 and m.get("colour", {}).get("key") == "hotspot"
+             and m.get("colour", {}).get("scheme") == "mama-div", raw[-300:])
+    c, sp, raw = spec("stats", "--test", "correlate", "--x", "density", "--y", "age")
+    r.record("market_map: a correlation over too few areas says so", c == 0
+             and (sp.get("sections") or {}).get("stat", {}).get("verdict") == "too-few", raw[-300:])
+    c, sp, raw = spec("stats", "--test", "trend")
+    st = (sp.get("sections") or {}).get("stat") or {}
+    r.record("market_map: trend uses Theil-Sen over complete years", c == 0 and "Theil-Sen" in st.get("method", ""), raw[-300:])
     import market_map as mm
+    r.record("market_map: statistics match textbook values",
+             abs(mm.two_prop(60, 100, 40, 100)["z"] - 2.83) < 0.01 and mm.two_prop(3, 10, 5, 10)["verdict"] == "too-few"
+             and [round(x, 3) for x in mm.wilson(5, 10)] == [0.237, 0.763]
+             and mm.spearman(list(range(12)), list(range(12)))["value"] == 1.0
+             and mm.theil_sen([(0, 1), (1, 3), (2, 5), (3, 7), (4, 100)])["value"] == 2.0
+             and mm.ranks([10, 20, 20, 30]) == [1.0, 2.5, 2.5, 4.0], "two_prop / wilson / spearman / theil_sen / ranks")
     r.record("market_map: largest remainder keeps the total", mm.largest_remainder([1.4, 2.4, 3.2], 7) == [2, 2, 3]
              and sum(mm.largest_remainder([0.33] * 3, 1)) == 1, str(mm.largest_remainder([1.4, 2.4, 3.2], 7)))
 

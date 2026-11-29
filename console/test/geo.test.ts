@@ -97,3 +97,19 @@ describe('scenes and prompts', () => {
     expect(parseCommand('what is the market size for clinics')).toBeNull();
   });
 });
+
+describe('Map3D surfaces', () => {
+  it('the mama-market worked example validates cleanly', async () => {
+    const { splitParts } = await import('../shared/a2ui');
+    const text = '```a2ui\n' + readFileSync(join(__dirname, 'fixtures', 'a2ui', 'market-clinics.json'), 'utf8') + '\n```';
+    const parts = splitParts(text);
+    expect(parts.map(p => p.kind)).toEqual(['surface']);
+    expect((parts[0] as any).issues).toEqual([]);
+  });
+  it('flags a Map3D with a typed-in scene', async () => {
+    const { splitParts } = await import('../shared/a2ui');
+    const bad = { surfaceId: 'm', dataRef: 'company-check/reports/map-x.json', components: [{ id: 'root', component: 'Map3D', scene: { kind: 'map3d', areas: [] } }] };
+    const parts = splitParts('```a2ui\n' + JSON.stringify(bad) + '\n```');
+    expect(JSON.stringify((parts[0] as any).issues ?? [])).toMatch(/scene|bind|path/i);
+  });
+});

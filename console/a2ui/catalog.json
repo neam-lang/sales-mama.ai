@@ -731,6 +731,29 @@
       ],
       "unevaluatedProperties": false
     },
+    "Map3D": {
+      "type": "object",
+      "properties": {
+        "component": {
+          "const": "Map3D"
+        },
+        "scene": {
+          "$ref": "common_types.json#/$defs/DynamicValue",
+          "description": "A value that can be a literal, a path, or a function call returning any type."
+        },
+        "file": {
+          "type": "string"
+        },
+        "height": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "component",
+        "scene"
+      ],
+      "unevaluatedProperties": false
+    },
     "PlanCard": {
       "type": "object",
       "properties": {
@@ -3458,6 +3481,9 @@
           "$ref": "#/components/CalendarWeek"
         },
         {
+          "$ref": "#/components/Map3D"
+        },
+        {
           "$ref": "#/components/PlanCard"
         },
         {
@@ -3618,6 +3644,7 @@
       "ActionBar",
       "AgendaList",
       "CalendarWeek",
+      "Map3D",
       "PlanCard",
       "AgentsCard",
       "DaySummaryCard",
@@ -3705,6 +3732,9 @@
       ],
       "CalendarWeek": [
         "calendar"
+      ],
+      "Map3D": [
+        "scene"
       ]
     },
     "docs": {
@@ -3729,6 +3759,7 @@
       "ActionBar": "Up to 4 buttons; each sends its prompt as the next turn. Never a send action (ADR-0007).",
       "AgendaList": "A day agenda from a calendar file (wiki/books/<rep>.calendar.json): items = {\"path\": \"/items\"}; day = YYYY-MM-DD to show one day (default: all items), max = rows. Read-only; each row opens its source.",
       "CalendarWeek": "A week time grid (the console calendar look) from a calendar file: calendar = {\"path\": \"/\"} (the whole file), start = YYYY-MM-DD Monday (default: this week). Read-only.",
+      "Map3D": "3D Insights scene from a market_map.py file (company-check/reports/map-*.json): scene = {\"path\": \"/sections/map\"}, file = the dataRef path (opens it in Insights). Shows a flat preview of the 55 planning areas and the top areas; never type numbers.",
       "PlanCard": "Steps of a multi-step skill. steps = [{label, status: pending|running|done|failed, agent?, note?}].",
       "AgentsCard": "Subagent lanes. lanes = [{agent, label, done, total, status}].",
       "DaySummaryCard": "The rep's morning: drafts ready, send window, hot accounts, at-risk count, what needs the rep.",

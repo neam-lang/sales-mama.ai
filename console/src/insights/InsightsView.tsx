@@ -2,13 +2,16 @@
 // size and colour is a second measure, with the insight stack beside it. Scenes are market_map.py data files
 // (company-check/reports/map-*.json); the console never computes a market number, it only draws and asks.
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { bboxOf, breaksOf, classLabels, colourOf, COLOUR_MEASURES, DIVERGING, fmt, HEIGHT_MEASURES, labelPoint, MEASURES, polysOf, rankBy,
+import { breaksOf, classLabels, colourOf, COLOUR_MEASURES, DIVERGING, fmt, HEIGHT_MEASURES, MEASURES, money, rankBy,
   sceneOf, type GeoCollection, type MapScene, type MarketSpec, type Measure } from '../../shared/geo';
+import { loadGeo, stageAreas } from './build';
 import type { StageArea, StageHandle } from './types';
 import { TopView } from './TopView';
 import { TableView } from './TableView';
 
 const Stage = lazy(() => import('./Stage'));
+/** Lower-case the first letter only, so 'Serviceable (SAM)' reads 'serviceable (SAM)'. */
+const lower = (s: string) => s.charAt(0).toLowerCase() + s.slice(1);
 type ViewMode = '3d' | 'top' | 'table';
 interface MapFile { path: string; title: string; subtitle: string; updated: string }
 
@@ -21,7 +24,6 @@ const SEGMENTS: { id: string; label: string; flag: string }[] = [
   { id: 'education', label: 'Education', flag: '--segment education' },
   { id: 'all', label: 'All live companies', flag: '' },
 ];
-const OFFSHORE = new Set(['western-islands', 'southern-islands', 'north-eastern-islands', 'changi-bay', 'straits-view', 'marina-east', 'marina-south']);
 
 export function buildPrompt(seg: { id: string; label: string; flag: string }): string {
   const file = `company-check/reports/map-${seg.id.replace(/_/g, '-')}.json`;
@@ -79,7 +81,7 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
     } catch (e) { setError(String(e)); }
   }, []);
   useEffect(() => { void loadFiles(); }, [loadFiles]);
-  useEffect(() => { fetch('/api/geo').then(r => (r.ok ? r.json() : Promise.reject(new Error('map outlines missing')))).then(setGeo).catch(e => setError(String(e))); }, []);
+  useEffect(() => { loadGeo().then(setGeo).catch(e => setError(String(e))); }, []);
   useEffect(() => {
     if (!path) { setSpec(null); return; }
     setParams({ scene: path });
@@ -98,17 +100,7 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
   const colour: Measure = colourKey ?? scene?.colour.key ?? 'growth';
   useEffect(() => { setParams({ h: heightKey, c: colourKey, view, area: selected }); }, [heightKey, colourKey, view, selected]);
 
-  const areas = useMemo<StageArea[]>(() => {
-    if (!scene || !geo) return [];
-    const byId = new Map(scene.areas.map(a => [a.id, a]));
-    const regions = new Map(scene.regions.map(r => [r.id, r.name]));
-    return geo.features.flatMap(f => {
-      const a = byId.get(f.properties.id);
-      if (!a) return [];
-      const polys = polysOf(f);
-      return [{ ...a, regionName: regions.get(a.region) ?? f.properties.region_name, polys, bbox: bboxOf(polys), label: labelPoint(polys), mainland: !OFFSHORE.has(a.id) }];
-    });
-  }, [scene, geo]);
+  const areas = useMemo<StageArea[]>(() => (scene && geo ? stageAreas(scene, geo) : []), [scene, geo]);
 
   const breaks = useMemo(() => (scene && colour === scene.colour.key ? scene.colour.breaks : breaksOf(areas.map(a => a.values[colour] as number | null))),
     [scene, colour, areas]);
@@ -184,7 +176,7 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
             : (
               <Suspense fallback={<div className="in-loading">Loading 3D…</div>}>
                 <Stage ref={stage} sceneKey={path ?? ''} areas={areas} height={height} colour={colour} breaks={breaks} scheme={scheme} theme={resolved}
-                  selected={selected} onSelect={selectArea} focus={scene.focus} camera={scene.camera} halos={scene.halos} pins={scene.accounts}
+                  selected={selected} onSelect={selectArea} focus={scene.focus} camera={scene.camera} halos={scene.halos} pins={scene.accounts} arcs={scene.arcs ?? []}
                   showPins={showPins} reduced={reduced} />
               </Suspense>
             )}
@@ -239,6 +231,7 @@ function Stack({ spec, scene, sel, height, rank, canAsk, onAsk, working, onClear
   const head = spec.sections?.overview?.kind === 'metrics' ? (spec.sections.overview.items as any[]) : null;
   const next = Object.values(spec.sections ?? {}).flatMap((s: any) => (Array.isArray(s?.next) ? s.next : [])) as { label: string; prompt: string }[];
   const top = rankBy(areas, height).slice(0, 5);
+  const stats = Object.entries(spec.sections ?? {}).filter(([, s]: [string, any]) => s?.kind === 'stat') as [string, any][];
   const noun = scene.title.replace(/^Singapore market: /, '');
   return (
     <aside className="in-stack" aria-label="Insights">
@@ -250,18 +243,19 @@ function Stack({ spec, scene, sel, height, rank, canAsk, onAsk, working, onClear
       {head && (
         <div className="in-card in-kpis">
           {head.filter(h => h.value != null).slice(0, 6).map(h => (
-            <div key={h.key} className="kpi"><b>{typeof h.value === 'number' ? h.value.toLocaleString('en-SG') : h.value}{h.unit === '%' ? '%' : ''}</b>
+            <div key={h.key} className="kpi"><b>{typeof h.value === 'number' ? (String(h.unit ?? '').startsWith('S$') ? money(h.value) : h.value.toLocaleString('en-SG')) : h.value}{h.unit === '%' ? '%' : ''}</b>
               <span>{h.label}</span>{h.note && <small>{h.note}</small>}</div>
           ))}
         </div>
       )}
+      {stats.map(([k, st]) => <StatCard key={k} st={st} />)}
       {sel ? (
         <div className="in-card in-area">
           <div className="in-area-h">
             <h3>{sel.name}{sel.approx && <span className="in-approx" title="Some of this count is estimated from the postal sector">≈</span>}</h3>
             <button type="button" className="in-x" onClick={onClear} aria-label="Clear selection">×</button>
           </div>
-          <p className="in-sub">{sel.regionName} region · rank {rank.indexOf(sel.id) + 1} of {rank.length} by {MEASURES[height].label.toLowerCase()} · {sel.area_km2} km²</p>
+          <p className="in-sub">{sel.regionName} region · rank {rank.indexOf(sel.id) + 1} of {rank.length} by {lower(MEASURES[height].label)} · {sel.area_km2} km²</p>
           <dl>
             {(['base', 'addressable', 'density', 'growth', 'age', 'ontime', 'hubs', 'accounts', 'whitespace', 'penetration'] as Measure[]).map(k => (
               <div key={k}><dt>{MEASURES[k].label}</dt><dd>{fmt(k, sel.values[k] as number | null, { approx: sel.approx && (k === 'base' || k === 'addressable'), unit: true })}</dd></div>
@@ -272,7 +266,7 @@ function Stack({ spec, scene, sel, height, rank, canAsk, onAsk, working, onClear
         </div>
       ) : (
         <div className="in-card in-toplist">
-          <h3>Biggest by {MEASURES[height].label.toLowerCase()}</h3>
+          <h3>Biggest by {lower(MEASURES[height].label)}</h3>
           <ol>{top.map(a => (
             <li key={a.id}><button type="button" onClick={() => onFocus(a.id)}><span>{a.name}</span><b>{fmt(height, a.values[height] as number | null, { approx: a.approx })}</b></button></li>
           ))}</ol>
@@ -294,6 +288,21 @@ function Stack({ spec, scene, sel, height, rank, canAsk, onAsk, working, onClear
         <p className="in-src">Data as of {spec.as_of}. {spec.licence}</p>
       </details>
     </aside>
+  );
+}
+
+/** One statistical result in plain words, with its method, n and interval underneath (spec §4.5). */
+function StatCard({ st }: { st: any }) {
+  const tone = st.verdict === 'too-few' || st.verdict === 'could-be-chance' || st.verdict === 'no-difference' || st.verdict === 'none' ? 'muted' : 'strong';
+  const n = Array.isArray(st.n) ? st.n.map((x: number) => x.toLocaleString('en-SG')).join(' and ') : typeof st.n === 'number' ? st.n.toLocaleString('en-SG') : '';
+  const p = typeof st.p === 'number' ? (st.p < 0.001 ? 'p < 0.001' : `p ${st.p}`) : '';
+  const ci = Array.isArray(st.ci) ? `interval ${st.ci[0]} to ${st.ci[1]}` : '';
+  return (
+    <div className={`in-card in-stat t-${tone}`}>
+      <span className="in-eyebrow">{st.title}</span>
+      <p className="in-stat-t">{st.text}</p>
+      <p className="in-stat-m">{[st.method, n && `n ${n}`, ci, p].filter(Boolean).join(' · ')}</p>
+    </div>
   );
 }
 

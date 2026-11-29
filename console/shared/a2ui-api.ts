@@ -168,6 +168,10 @@ export const API = {
     doc: 'A week time grid (the console calendar look) from a calendar file: calendar = {"path": "/"} (the whole file), start = YYYY-MM-DD Monday (default: this week). Read-only.',
     schema: z.object({ calendar: DV, start: opt(DS) }),
   },
+  Map3D: {
+    doc: '3D Insights scene from a market_map.py file (company-check/reports/map-*.json): scene = {"path": "/sections/map"}, file = the dataRef path (opens it in Insights). Shows a flat preview of the 55 planning areas and the top areas; never type numbers.',
+    schema: z.object({ scene: DV, file: opt(z.string()), height: opt(z.number()) }),
+  },
   ...cardApi,
   LegacyCard: {
     doc: 'Internal: renders a retired report card (book, allocation, stats, chart, …) from an old saved result. Do not emit.',
@@ -185,7 +189,7 @@ export const DATA_PROPS: Partial<Record<ComponentName, string[]>> = {
   BarChart: ['data'], LineChart: ['data'], DonutChart: ['data'], Funnel: ['data', 'compare'],
   Heatmap: ['data'], Gauge: ['value', 'max'], ScoreBreakdown: ['parts', 'total'],
   DataTable: ['rows'], CheckList: ['checks', 'groups'], CompareTable: ['companies', 'rows'],
-  FactList: ['data'], Verdict: ['score'], AgendaList: ['items'], CalendarWeek: ['calendar'],
+  FactList: ['data'], Verdict: ['score'], AgendaList: ['items'], CalendarWeek: ['calendar'], Map3D: ['scene'],
 };
 
 export const INSTRUCTIONS = `Sales Mama catalog (A2UI ${PROTOCOL}). Build report surfaces for a B2B sales team.

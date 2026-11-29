@@ -1,0 +1,19 @@
+{
+  "surfaceId": "market_clinics",
+  "title": "Singapore market: clinic companies",
+  "subtitle": "ACRA via data.gov.sg · registered addresses · ≈ estimated area counts",
+  "agent": "researcher",
+  "dataRef": "company-check/reports/map-clinics-2026-11-29.json",
+  "components": [
+    { "id": "root", "component": "Column", "children": ["lead", "map", "tiles", "top"] },
+    { "id": "lead", "component": "Callout", "tone": "neutral", "text": "Clinics cluster in the Central region; the suburbs are thin but have room, and we have touched almost none of them yet." },
+    { "id": "map", "component": "Map3D", "scene": { "path": "/sections/map" }, "file": "company-check/reports/map-clinics-2026-11-29.json" },
+    { "id": "tiles", "component": "StatGrid", "items": { "path": "/sections/overview/items" } },
+    { "id": "top", "component": "Panel", "title": "Biggest planning areas", "children": ["table", "next"] },
+    { "id": "table", "component": "DataTable", "rows": { "path": "/sections/top/rows" },
+      "columns": [{ "key": "area", "label": "Area" }, { "key": "region", "label": "Region" }, { "key": "base", "label": "Live companies", "numeric": true }] },
+    { "id": "next", "component": "ActionBar", "actions": [
+      { "label": "Where is the whitespace?", "prompt": "Where is the whitespace for clinic companies on the map?" },
+      { "label": "Size the IT Care market", "prompt": "Size the IT Care market for clinic companies" } ] }
+  ]
+}

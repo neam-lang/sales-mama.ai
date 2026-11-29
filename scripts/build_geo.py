@@ -105,6 +105,29 @@ def simplify(ring: list, eps: float) -> list:
     return out if len(out) >= 4 else ring
 
 
+def neighbours(areas: list[dict], cell: float = 0.0006) -> dict[str, list[str]]:
+    """Planning areas that touch (queen contiguity), from shared outline cells of ~65 m (spec §4.5 hot spots)."""
+    grid: dict[tuple[int, int], set[int]] = defaultdict(set)
+    for i, a in enumerate(areas):
+        for poly in a["polys"]:
+            ring = poly[0]
+            for k in range(len(ring)):
+                (x1, y1), (x2, y2) = ring[k - 1], ring[k]
+                steps = max(1, int(max(abs(x2 - x1), abs(y2 - y1)) / cell))
+                for t in range(steps + 1):
+                    x, y = x1 + (x2 - x1) * t / steps, y1 + (y2 - y1) * t / steps
+                    grid[(int(x / cell), int(y / cell))].add(i)
+    near: dict[int, set[int]] = defaultdict(set)
+    for (gx, gy), here in grid.items():
+        for dx in (-1, 0, 1):
+            for dy in (-1, 0, 1):
+                for j in grid.get((gx + dx, gy + dy), ()):
+                    for i in here:
+                        if i != j:
+                            near[i].add(j)
+    return {areas[i]["id"]: sorted(areas[j]["id"] for j in near.get(i, ())) for i in range(len(areas))}
+
+
 def norm_weights(c: dict, digits: int = 3) -> list[list]:
     tot = sum(c.values())
     items = sorted(((k, v / tot) for k, v in c.items() if v > 0), key=lambda kv: (-kv[1], kv[0]))
@@ -245,7 +268,7 @@ def build(root: Path, src: Path) -> int:
     fetched = src / "fetched.json"
     built = json.loads(fetched.read_text())["date"] if fetched.is_file() else mc.today().isoformat()
     geo = {"version": 1, "market": "SG", "data_date": built, "areas": ids,
-           "regions": {a["id"]: a["region"] for a in areas},
+           "regions": {a["id"]: a["region"] for a in areas}, "neighbours": neighbours(areas),
            "exact": {k: v for k, v in sorted(exact.items())}, "prefixes": prefixes, "sectors": sectors}
     (out / "sg_postal_geo.json").write_text(json.dumps(geo, separators=(",", ":"), ensure_ascii=False) + "\n")
     print(f"areas {len(areas)} · postal points {len(pts):,} · placed exactly {len(exact):,} · "
@@ -271,7 +294,11 @@ def check(root: Path, as_json: bool) -> int:
     for sec, s in geo["sectors"].items():
         if abs(sum(w for _, w in s["w"]) - 1) > 0.002:
             errs.append(f"sector {sec} weights do not sum to 1")
+    nb = geo.get("neighbours") or {}
+    if any(b not in nb.get(a, []) for a in nb for b in nb[a]):
+        errs.append("neighbours are not symmetric")
     res = {"areas": len(ids), "regions": dict(Counter(f["properties"]["region"] for f in fc["features"])),
+           "isolated": sorted(a for a in ids if not nb.get(a)),
            "exact_codes": len(geo["exact"]), "sectors": len(geo["sectors"]), "errors": errs}
     reg = root / "company-check" / "data" / "registry.sqlite"
     if reg.is_file():

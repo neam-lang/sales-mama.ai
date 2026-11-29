@@ -124,7 +124,9 @@ vam, allocate, assign, claim, release, lint, nightly, weekly, check, appointment
 Rep: mama-setup, mama-day, mama-book, mama-target, mama-research, mama-recommend,
 mama-draft, mama-send, mama-replies, mama-brief, mama-handover, mama-schedule.
 Manager: mama-manager, mama-allocate, mama-scan, mama-vam, mama-nightly, mama-weekly,
-mama-ingest (CRM). Anyone: company-check, company-insights. Prefer a skill over ad-hoc steps whenever one fits.
+mama-ingest (CRM). Anyone: company-check, company-insights, mama-market. Prefer a skill over ad-hoc steps whenever one fits.
+Market questions (where, how big, growth, our penetration, compare places, statistics) use mama-market: every
+figure comes from `scripts/market_map.py`; our share is "penetration", never "market share" (no competitor data).
 If a skill needs a script that does not exist yet, say which build phase adds it and stop.
 
 ## Console mode (cards)

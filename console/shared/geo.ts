@@ -3,7 +3,7 @@
 // area-name matching and number formatting. No DOM, no WebGL: tested in test/geo.test.ts.
 
 export type Measure = 'base' | 'addressable' | 'density' | 'growth' | 'age' | 'ontime' | 'accounts' | 'customers'
-  | 'penetration' | 'coverage' | 'whitespace' | 'hubs';
+  | 'penetration' | 'coverage' | 'whitespace' | 'hubs' | 'tam' | 'sam' | 'hotspot';
 
 export const MEASURES: Record<Measure, { label: string; unit: string; pct?: boolean }> = {
   base: { label: 'Live companies', unit: 'companies' },
@@ -18,11 +18,14 @@ export const MEASURES: Record<Measure, { label: string; unit: string; pct?: bool
   coverage: { label: 'Coverage', unit: '%', pct: true },
   whitespace: { label: 'Whitespace', unit: 'companies' },
   hubs: { label: 'At registration hubs', unit: '%', pct: true },
+  tam: { label: 'Market size (TAM)', unit: 'S$ / yr' },
+  sam: { label: 'Serviceable (SAM)', unit: 'S$ / yr' },
+  hotspot: { label: 'Hot spot score (Gi*)', unit: 'z' },
 };
 /** Measures that make sense as tower height (counts and densities, never rates). */
 export const HEIGHT_MEASURES: Measure[] = ['base', 'addressable', 'density', 'whitespace', 'accounts'];
 export const COLOUR_MEASURES: Measure[] = ['growth', 'age', 'ontime', 'hubs', 'penetration', 'coverage', 'density', 'base'];
-export const DIVERGING = new Set<Measure>(['growth']);
+export const DIVERGING = new Set<Measure>(['growth', 'hotspot']);
 
 export interface MapArea { id: string; name: string; region: string; area_km2: number; values: Partial<Record<Measure, number | null>>; approx: boolean }
 export interface MapPin { account: string; name: string; stage: string; area: string; approx: boolean }
@@ -32,6 +35,7 @@ export interface MapScene {
   colour: { key: Measure; label: string; unit: string; breaks: number[]; scheme: 'mama-seq' | 'mama-div' };
   areas: MapArea[]; regions: { id: string; name: string }[];
   focus: string[]; camera: 'island' | 'frame-focus' | 'top'; halos: string[]; accounts: MapPin[];
+  arcs?: { from: string; to: string; label: string; verdict: string }[];
   method: { placement: Record<string, number>; approx_pct: number; excluded_hubs: number; definitions: Record<string, string>; note: string };
 }
 export interface MarketSpec {
@@ -154,8 +158,15 @@ export function breaksOf(values: (number | null | undefined)[], k = 5): number[]
   return [...new Set(out)].sort((a, b) => a - b);
 }
 
+/** S$ amounts the way people say them: S$48.1M, S$950K. */
+export function money(v: number): string {
+  const a = Math.abs(v);
+  return a >= 1e9 ? `S$${(v / 1e9).toFixed(1)}B` : a >= 1e6 ? `S$${(v / 1e6).toFixed(1)}M` : a >= 1e3 ? `S$${Math.round(v / 1e3)}K` : `S$${Math.round(v)}`;
+}
+
 export function fmt(key: Measure, v: number | null | undefined, opts: { approx?: boolean; unit?: boolean } = {}): string {
   if (v == null) return 'too few to tell';
+  if (key === 'tam' || key === 'sam') return `${opts.approx ? '≈ ' : ''}${money(v)}`;
   const m = MEASURES[key];
   const n = m.pct ? `${v.toLocaleString('en-SG', { maximumFractionDigits: v < 1 && v > -1 ? 2 : 1 })}%`
     : Number.isInteger(v) ? v.toLocaleString('en-SG') : v.toLocaleString('en-SG', { maximumFractionDigits: 1 });

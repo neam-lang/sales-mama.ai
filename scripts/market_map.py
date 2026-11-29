@@ -24,6 +24,7 @@ import datetime as dt
 import json
 import math
 import re
+import statistics
 import sys
 from pathlib import Path
 from types import SimpleNamespace
@@ -52,6 +53,9 @@ MEASURES = {
     "coverage":    ("Coverage", "%"),
     "whitespace":  ("Whitespace", "companies"),
     "hubs":        ("At registration hubs", "%"),
+    "tam":         ("Market size (TAM)", "S$ / yr"),
+    "sam":         ("Serviceable (SAM)", "S$ / yr"),
+    "hotspot":     ("Hot spot score (Gi*)", "z"),
 }
 DEFINITIONS = {
     "base": "Live companies whose primary SSIC matches the segment, placed by registered postal code.",
@@ -67,6 +71,10 @@ DEFINITIONS = {
     "penetration": "Customers divided by addressable. Not market share: there is no competitor data.",
     "coverage": "Our accounts divided by addressable.",
     "whitespace": "Addressable minus our accounts.",
+    "tam": "Live companies x the product's typical yearly value (knowledge/products/*.yaml).",
+    "sam": "Addressable companies x the typical yearly value, only for industries the product fits.",
+    "hotspot": "Getis-Ord Gi* z-score of density over each area and the areas it touches; above 1.96 is a hot spot, "
+               "below -1.96 a cold spot (95%).",
     "hubs": f"Share of the base registered at a postal code with {HUB}+ live companies (corporate secretaries, "
             "serviced offices): the registered address is not where these companies operate.",
 }
@@ -290,6 +298,8 @@ class Market:
 def fmt(key: str, v) -> str:
     if v is None:
         return "too few to tell"
+    if key in ("tam", "sam"):
+        return money(v)
     if key in PCT:
         return f"{v:g}%"
     unit = MEASURES[key][1]
@@ -317,22 +327,22 @@ def measure(key: str) -> dict:
 
 
 def scene(mk: Market, seg: dict, height: str, colour: str, focus: list[str], camera: str, halos: list[str],
-          pins: bool = True) -> dict:
-    vals = [mk.values(i) for i in range(len(mk.geo.areas))]
+          pins: bool = True, extra: dict[str, dict] | None = None, arcs: list[dict] | None = None) -> dict:
+    vals = [{**mk.values(i), **((extra or {}).get(a["id"]) or {})} for i, a in enumerate(mk.geo.areas)]
     areas = []
     for i, a in enumerate(mk.geo.areas):
         approx = mk.base[i] > 0 and mk.est[i] / mk.base[i] > 0.1
         areas.append({"id": a["id"], "name": a["name"], "region": a["region"], "area_km2": a["area_km2"],
                       "values": vals[i], "approx": approx})
-    diverging = colour in ("growth",)
+    diverging = colour in ("growth", "hotspot")
     tot = mk.total()
     return ca.section(
         "map3d", seg["title"], refs=["knowledge/geo/sg_geo.meta.yaml", "docs/Sales-Mama-3D-Insights-design-spec.md"],
         segment=seg["id"], height=measure(height),
-        colour={**measure(colour), "breaks": breaks([v[colour] for v in vals]),
+        colour={**measure(colour), "breaks": [-1.96, -1.0, 1.0, 1.96] if colour == "hotspot" else breaks([v[colour] for v in vals]),
                 "scheme": "mama-div" if diverging else "mama-seq"},
         areas=areas, regions=[{"id": r["id"], "name": r["name"]} for r in mk.geo.regions.values()],
-        focus=focus, camera=camera, halos=halos,
+        focus=focus, camera=camera, halos=halos, arcs=arcs or [],
         accounts=mk.pins if pins else [],
         method={"placement": {k: v for k, v in mk.methods.items()}, "approx_pct": tot["approx_pct"],
                 "excluded_hubs": mk.excluded_hubs, "definitions": {k: DEFINITIONS[k] for k in {height, colour,
@@ -502,6 +512,366 @@ def q_rank(mk: Market, seg: dict, who: str, args) -> dict:
     return ca.spec_of(f"{seg['title']} by {label.lower()}", summary, parts)
 
 
+# ----------------------------------------------------------------------------
+# Statistics (spec §4.5): stdlib only, deterministic, each result carries n, method and interval
+# ----------------------------------------------------------------------------
+Z95, Z80 = 1.959964, 1.281552
+
+
+def money(v: float) -> str:
+    v = float(v)
+    if abs(v) >= 1e9:
+        return f"S${v / 1e9:,.1f}B"
+    if abs(v) >= 1e6:
+        return f"S${v / 1e6:,.1f}M"
+    if abs(v) >= 1e3:
+        return f"S${v / 1e3:,.0f}K"
+    return f"S${v:,.0f}"
+
+
+def wilson(k: float, n: float, z: float = Z95) -> tuple[float, float] | None:
+    if n <= 0:
+        return None
+    p = k / n
+    d = 1 + z * z / n
+    c = (p + z * z / (2 * n)) / d
+    h = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d
+    return max(0.0, c - h), min(1.0, c + h)
+
+
+def two_prop(k1: float, n1: float, k2: float, n2: float) -> dict:
+    """Two-proportion z-test (pooled). verdict: higher | lower | no-difference | too-few."""
+    if min(n1, n2) < 30 or min(k1, k2, n1 - k1, n2 - k2) < 5:
+        return {"method": "two-proportion z-test", "n": [round(n1), round(n2)], "verdict": "too-few"}
+    p1, p2 = k1 / n1, k2 / n2
+    pp = (k1 + k2) / (n1 + n2)
+    se = math.sqrt(pp * (1 - pp) * (1 / n1 + 1 / n2))
+    z = (p1 - p2) / se if se else 0.0
+    pv = math.erfc(abs(z) / math.sqrt(2))
+    se2 = math.sqrt(p1 * (1 - p1) / n1 + p2 * (1 - p2) / n2)
+    diff = p1 - p2
+    verdict = "no-difference" if pv >= 0.05 else ("higher" if diff > 0 else "lower")
+    return {"method": "two-proportion z-test", "n": [round(n1), round(n2)], "value": round(100 * diff, 1),
+            "ci": [round(100 * (diff - Z95 * se2), 1), round(100 * (diff + Z95 * se2), 1)], "z": round(z, 2),
+            "p": round(pv, 4), "verdict": verdict,
+            "rates": [round(100 * p1, 1), round(100 * p2, 1)],
+            "wilson": [[round(100 * x, 1) for x in (wilson(k1, n1) or (0, 0))], [round(100 * x, 1) for x in (wilson(k2, n2) or (0, 0))]]}
+
+
+def ranks(xs: list[float]) -> list[float]:
+    order = sorted(range(len(xs)), key=lambda i: xs[i])
+    r = [0.0] * len(xs)
+    i = 0
+    while i < len(order):
+        j = i
+        while j + 1 < len(order) and xs[order[j + 1]] == xs[order[i]]:
+            j += 1
+        for k in range(i, j + 1):
+            r[order[k]] = (i + j) / 2 + 1
+        i = j + 1
+    return r
+
+
+def pearson(a: list[float], b: list[float]) -> float:
+    ma, mb = sum(a) / len(a), sum(b) / len(b)
+    num = sum((x - ma) * (y - mb) for x, y in zip(a, b))
+    den = math.sqrt(sum((x - ma) ** 2 for x in a) * sum((y - mb) ** 2 for y in b))
+    return num / den if den else 0.0
+
+
+def spearman(x: list[float], y: list[float], shuffles: int = 1000, seed: int = 7) -> dict:
+    import random
+    n = len(x)
+    if n < 10:
+        return {"method": "Spearman rank correlation", "n": n, "verdict": "too-few"}
+    rx, ry = ranks(x), ranks(y)
+    rho = pearson(rx, ry)
+    rnd = random.Random(seed)
+    perm = list(ry)
+    hits = 0
+    for _ in range(shuffles):
+        rnd.shuffle(perm)
+        if abs(pearson(rx, perm)) >= abs(rho) - 1e-12:
+            hits += 1
+    pv = (hits + 1) / (shuffles + 1)
+    strength = "strong" if abs(rho) >= 0.6 else "moderate" if abs(rho) >= 0.3 else "weak"
+    return {"method": f"Spearman rank correlation, permutation p ({shuffles} shuffles, seed {seed})", "n": n,
+            "value": round(rho, 2), "p": round(pv, 3), "verdict": "real" if pv < 0.05 else "could-be-chance",
+            "strength": strength}
+
+
+def theil_sen(points: list[tuple[float, float]]) -> dict:
+    if len(points) < 4:
+        return {"method": "Theil-Sen slope", "n": len(points), "verdict": "too-few"}
+    slopes = sorted((y2 - y1) / (x2 - x1) for i, (x1, y1) in enumerate(points) for (x2, y2) in points[i + 1:] if x2 != x1)
+    m = statistics.median(slopes)
+    lo, hi = slopes[int(len(slopes) * 0.1)], slopes[min(len(slopes) - 1, int(len(slopes) * 0.9))]
+    verdict = "rising" if lo > 0 else "falling" if hi < 0 else "flat"
+    return {"method": "Theil-Sen slope (median of pairwise slopes; 10-90% range of slopes)", "n": len(points),
+            "value": round(m, 1), "ci": [round(lo, 1), round(hi, 1)], "verdict": verdict}
+
+
+def stat_section(title: str, res: dict, text: str) -> dict:
+    return ca.section("stat", title, **res, text=text)
+
+
+# ----------------------------------------------------------------------------
+# compare / size / stats
+# ----------------------------------------------------------------------------
+def resolve(mk: Market, query: str) -> tuple[str, list[int]]:
+    hit = mk.geo.find(query)
+    if not hit:
+        raise SystemExit(f"no planning area or region matches “{query}” (try a full name, e.g. 'jurong east', or east / west)")
+    kind, ids = hit
+    idx = [mk.geo.index[a] for a in ids]
+    if kind == "region":
+        return mk.geo.regions[mk.geo.areas[idx[0]]["region"]]["name"] + " region", idx
+    return mk.geo.areas[idx[0]]["name"], idx
+
+
+def q_compare(mk: Market, seg: dict, who: str, args) -> dict:
+    names = [x.strip() for x in re.split(r",|\bvs\b|\band\b", args.areas) if x.strip()]
+    if len(names) != 2:
+        raise SystemExit("compare needs exactly two areas or regions, e.g. --areas 'tampines,jurong east'")
+    (n1, i1), (n2, i2) = resolve(mk, names[0]), resolve(mk, names[1])
+    if set(i1) & set(i2):
+        raise SystemExit(f"{n1} and {n2} overlap; compare two separate places")
+    t1, t2 = mk.total(i1), mk.total(i2)
+    new1, new2 = sum(mk.new12[i] for i in i1), sum(mk.new12[i] for i in i2)
+    f1, f2 = sum(mk.filers[i] for i in i1), sum(mk.filers[i] for i in i2)
+    o1, o2 = sum(mk.ontime[i] for i in i1), sum(mk.ontime[i] for i in i2)
+    fresh = two_prop(new1, t1["base"], new2, t2["base"])
+    filing = two_prop(o1, f1, o2, f2)
+    approx = any(mk.base[i] and mk.est[i] / mk.base[i] > 0.1 for i in i1 + i2)
+    rows = [{"measure": MEASURES[k][0], "a": fmt(k, t1[k]), "b": fmt(k, t2[k])}
+            for k in ("base", "addressable", "density", "growth", "age", "ontime", "accounts", "whitespace")]
+    rows.insert(3, {"measure": "Registered in the last 12 months", "a": f"{fresh['rates'][0]}%" if "rates" in fresh else "-",
+                    "b": f"{fresh['rates'][1]}%" if "rates" in fresh else "-"})
+
+    def say(res: dict, what: str) -> str:
+        v = res["verdict"]
+        ptxt = "p < 0.001" if res.get("p", 1) < 0.001 else f"p {res.get('p')}"
+        if v == "too-few":
+            return f"Too few companies to tell whether {what} differs."
+        a, b = res["rates"]
+        if v == "no-difference":
+            return f"{what.capitalize()}: {a}% against {b}%, within noise ({ptxt})."
+        lead = n1 if v == "higher" else n2
+        return f"{what.capitalize()}: {a}% against {b}%; {lead} is clearly higher ({ptxt})."
+    bigger = n1 if t1["base"] >= t2["base"] else n2
+    summary = [f"{bigger} is bigger: {'about ' if approx else ''}{max(t1['base'], t2['base']):,} {seg['noun']} against "
+               f"{min(t1['base'], t2['base']):,}.",
+               say(fresh, "the share registered in the last 12 months"), say(filing, "filing on time")]
+    ids = [mk.geo.areas[i]["id"] for i in i1 + i2]
+    c1, c2 = (mk.geo.areas[max(i1, key=lambda i: mk.base[i])]["id"], mk.geo.areas[max(i2, key=lambda i: mk.base[i])]["id"])
+    arc = [{"from": c1, "to": c2, "label": {"higher": f"{n1} higher", "lower": f"{n2} higher"}.get(fresh["verdict"], "no real difference"),
+            "verdict": fresh["verdict"]}]
+    parts = [("compare", ca.rows_section(f"{n1} and {n2}: {seg['noun']}", [("measure", "Measure"), ("a", n1), ("b", n2)], rows,
+                                         next=[{"label": f"Size the market in {n1}", "prompt": f"Size the IT Care market for {seg['noun']} in {n1}"},
+                                               {"label": "Where is the whitespace?", "prompt": f"Where is the whitespace for {seg['noun']} on the map?"}])),
+             ("map", scene(mk, seg, args.height or "base", args.colour or colour_for(mk, "growth"), ids, "frame-focus", [], arcs=arc)),
+             ("fresh", stat_section("New registrations, last 12 months", fresh, summary[1])),
+             ("filing", stat_section("Filing on time", filing, summary[2]))]
+    return ca.spec_of(f"{n1} vs {n2}: {seg['noun']}", summary, parts)
+
+
+def products(root: Path) -> dict[str, dict]:
+    out = {}
+    for f in sorted((root / "knowledge" / "products").glob("*.yaml")):
+        d = mc.load_yaml(f, {}) or {}
+        if d.get("id"):
+            out[d["id"]] = d
+    return out
+
+
+def win_rate(root: Path) -> dict:
+    """Our own SG record: accounts handed over (won) over accounts contacted or later. Wilson 80% interval."""
+    touched = won = 0
+    for page in mc.iter_pages("account", root):
+        m = page.meta or {}
+        if mc.norm(m.get("market")).upper() != "SG":
+            continue
+        st = mc.norm(m.get("stage"))
+        if st in TOUCHED or st in ("nurture", "closed_lost"):
+            touched += 1
+            won += st in CUSTOMER
+    if touched < 30:
+        return {"method": "won / contacted, our SG accounts", "n": touched, "verdict": "too-few"}
+    lo, hi = wilson(won, touched, Z80)
+    return {"method": "won / contacted, our SG accounts; Wilson 80% interval", "n": touched, "value": round(won / touched, 4),
+            "ci": [round(lo, 4), round(hi, 4)], "verdict": "ok"}
+
+
+def q_size(mk: Market, seg: dict, who: str, args) -> dict:
+    cat = products(mk.ctx.root)
+    pids = list(cat) if args.product == "bundle" else [args.product]
+    if any(p not in cat for p in pids):
+        raise SystemExit(f"unknown product `{args.product}`; one of: {', '.join(cat)} or bundle")
+    industry = args.segment or ""
+    value, fits, skipped = 0.0, 0.0, []
+    for pid in pids:
+        d = cat[pid]
+        v = float(((d.get("typical_value") or {}).get("SG")) or 0)
+        if "SG" not in mc.as_list(d.get("available_in")) or not v:
+            skipped.append(f"{d.get('name', pid)} (not sold in SG)")
+            continue
+        ind = mc.as_list((d.get("fits") or {}).get("industries"))
+        if ind and industry not in ind:
+            skipped.append(f"{d.get('name', pid)} (does not fit {seg['noun']})")
+            value += v
+            continue
+        value += v
+        fits += v
+    label = "the bundle" if args.product == "bundle" else cat[pids[0]].get("name", pids[0])
+    idx = list(range(len(mk.geo.areas)))
+    where = "Singapore"
+    if args.area:
+        where, idx = resolve(mk, args.area)
+    t = mk.total(None if not args.area else idx)
+    tam, sam = t["base"] * value, t["addressable"] * fits
+    wr = win_rate(mk.ctx.root)
+    som = None if wr["verdict"] != "ok" else [round(sam * wr["ci"][0]), round(sam * wr["value"]), round(sam * wr["ci"][1])]
+    extra = {a["id"]: {"tam": round(mk.int_base[i] * value), "sam": round(mk.int_addr[i] * fits)} for i, a in enumerate(mk.geo.areas)}
+    regions = []
+    for r in mk.geo.regions.values():
+        ri = [mk.geo.index[a] for a in r["areas"]]
+        regions.append({"label": r["name"], "value": round(sum(mk.int_addr[i] for i in ri) * fits)})
+    regions.sort(key=lambda x: -x["value"])
+    focus = [mk.geo.areas[i]["id"] for i in idx] if args.area else []
+    items = [{"key": "tam", "label": "Market size (TAM)", "value": round(tam), "unit": "S$ / yr", "status": "neutral",
+              "note": f"{t['base']:,} live × S${value:,.0f}"},
+             {"key": "sam", "label": "Serviceable (SAM)", "value": round(sam), "unit": "S$ / yr", "status": "neutral",
+              "note": f"{t['addressable']:,} addressable × S${fits:,.0f}"},
+             {"key": "som", "label": "Obtainable (SOM)", "value": som[1] if som else None, "unit": "S$ / yr", "status": "neutral",
+              "note": f"{money(som[0])}–{money(som[2])} at our win rate" if som else
+                      f"not enough history: {wr['n']} SG accounts contacted, need 30"}]
+    summary = [f"{label} for {seg['noun']} in {where}: about {money(tam)} a year in total; {money(sam)} is serviceable.",
+               (f"At our win rate that is about {money(som[0])} to {money(som[2])} a year." if som else
+                "Too little sales history to estimate what we could win (SOM)."),
+               f"Inputs: {t['base']:,} live, {t['addressable']:,} addressable, S${value:,.0f} a year per customer "
+               f"(knowledge/products)."]
+    if skipped:
+        summary.append("Not counted as serviceable: " + "; ".join(skipped) + ".")
+    parts = [("overview", ca.section("metrics", f"{label}: market size, {where}", subtitle=f"ACRA data as of {mk.ctx.as_of}",
+                                     items=items)),
+             ("map", scene(mk, seg, "sam" if fits else "tam", args.colour or "density", focus, "frame-focus" if focus else "island",
+                           [], extra=extra)),
+             ("regions", ca.series("Serviceable market by region (S$ a year)", "category", regions, unit="S$")),
+             ("win", stat_section("Our win rate", wr, summary[1]))]
+    return ca.spec_of(f"Market size: {label}, {seg['noun']}, {where}", summary, parts)
+
+
+def gi_star(mk: Market, vals: list[float]) -> list[float | None]:
+    nb = mk.geo.geo.get("neighbours") or {}
+    n = len(vals)
+    xbar = sum(vals) / n
+    s = math.sqrt(sum(v * v for v in vals) / n - xbar * xbar)
+    out: list[float | None] = []
+    for i, a in enumerate(mk.geo.areas):
+        js = [i] + [mk.geo.index[b] for b in nb.get(a["id"], [])]
+        w = len(js)
+        if w < 2 or not s:
+            out.append(None)
+            continue
+        num = sum(vals[j] for j in js) - xbar * w
+        den = s * math.sqrt((n * w - w * w) / (n - 1))
+        out.append(round(num / den, 2) if den else None)
+    return out
+
+
+def q_stats(mk: Market, seg: dict, who: str, args) -> dict:
+    n_areas = len(mk.geo.areas)
+    vals = [mk.values(i) for i in range(n_areas)]
+    ids = [a["id"] for a in mk.geo.areas]
+    land = [i for i in range(n_areas) if mk.geo.areas[i]["area_km2"] >= 0.05]
+    test = args.test
+    extra, focus, halos, colour, height = None, [], [], args.colour or "density", args.height or "base"
+    if test == "outliers":
+        xs = [(i, vals[i]["density"]) for i in land if vals[i]["density"] is not None and mk.int_base[i] >= MIN_AREA]
+        med = statistics.median(v for _, v in xs)
+        mad = statistics.median(abs(v - med) for _, v in xs) * 1.4826
+        z = {i: (v - med) / mad if mad else 0.0 for i, v in xs}
+        out = sorted((i for i in z if abs(z[i]) > 2.5), key=lambda i: -abs(z[i]))
+        focus = [ids[i] for i in out[:6]]
+        names = ", ".join(mk.geo.areas[i]["name"] for i in out[:4])
+        res = {"method": "robust z-score of density (median and MAD), |z| > 2.5", "n": len(xs), "value": len(out),
+               "verdict": "found" if out else "none"}
+        text = (f"{len(out)} area{'s stand' if len(out) != 1 else ' stands'} out on density: {names}." if out
+                else "No area stands out on density.")
+        rows = [{"area": mk.geo.areas[i]["name"], "density": vals[i]["density"], "z": round(z[i], 1)} for i in out]
+        table = ca.rows_section("Areas that stand out", [("area", "Area"), ("density", "Companies per km²", True), ("z", "Robust z", True)], rows)
+    elif test == "concentration":
+        total = sum(mk.int_base) or 1
+        shares = sorted((mk.int_base[i] / total for i in range(n_areas)), reverse=True)
+        top5 = sum(shares[:5])
+        hhi = sum(x * x for x in shares) * 10000
+        order = ranked(mk, "base")[:5]
+        focus = [ids[i] for i in order]
+        level = "concentrated" if hhi >= 1500 else "moderately concentrated" if hhi >= 1000 else "spread out"
+        res = {"method": "top-5 share and Herfindahl index over the 55 areas", "n": total, "value": round(100 * top5, 1),
+               "hhi": round(hhi), "verdict": level}
+        text = f"Fairly {level}: the top five areas hold {100 * top5:.0f}% (Herfindahl {hhi:,.0f})." if level != "spread out" \
+            else f"Spread out: the top five areas hold {100 * top5:.0f}% (Herfindahl {hhi:,.0f})."
+        table = ca.rows_section("Top five areas", [("area", "Area"), ("base", "Live companies", True), ("share", "Share %", True)],
+                                [{"area": mk.geo.areas[i]["name"], "base": mk.int_base[i], "share": round(100 * mk.int_base[i] / total, 1)} for i in order])
+    elif test == "hotspots":
+        dens = [float(vals[i]["density"] or 0) for i in range(n_areas)]
+        g = gi_star(mk, dens)
+        extra = {ids[i]: {"hotspot": g[i]} for i in range(n_areas)}
+        hot = sorted((i for i in range(n_areas) if g[i] is not None and g[i] > 1.96), key=lambda i: -g[i])
+        cold = sorted((i for i in range(n_areas) if g[i] is not None and g[i] < -1.96), key=lambda i: g[i])
+        colour = "hotspot"
+        focus = [ids[i] for i in hot[:8]]
+        res = {"method": "Getis-Ord Gi* on density, queen contiguity (areas that touch), |z| > 1.96", "n": n_areas,
+               "value": len(hot), "cold": len(cold), "verdict": "found" if hot else "none"}
+        text = (f"Hot spot of {seg['noun']} around {', '.join(mk.geo.areas[i]['name'] for i in hot[:3])}." if hot
+                else "No significant hot spot.") + (f" Cold: {', '.join(mk.geo.areas[i]['name'] for i in cold[:2])}." if cold else "")
+        table = ca.rows_section("Hot and cold spots", [("area", "Area"), ("z", "Gi* z", True), ("kind", "Kind")],
+                                [{"area": mk.geo.areas[i]["name"], "z": g[i], "kind": "hot"} for i in hot]
+                                + [{"area": mk.geo.areas[i]["name"], "z": g[i], "kind": "cold"} for i in cold])
+    elif test == "trend":
+        idx = list(range(n_areas))
+        where = "Singapore"
+        if args.area:
+            where, idx = resolve(mk, args.area)
+            focus = [ids[i] for i in idx]
+        last = mk.ctx.as_of.year - 1                                     # complete years only
+        pts = [(y, sum(mk.years[i].get(y, 0.0) for i in idx)) for y in range(last - 9, last + 1)]
+        res = theil_sen(pts)
+        if res["verdict"] == "too-few":
+            text = "Too few years to tell a trend."
+        else:
+            text = {"rising": f"Rising by about {abs(res['value']):,.0f} new {seg['noun']} a year in {where} since {pts[0][0]}.",
+                    "falling": f"Falling by about {abs(res['value']):,.0f} new {seg['noun']} a year in {where} since {pts[0][0]}.",
+                    "flat": f"No clear trend in new {seg['noun']} in {where} since {pts[0][0]}."}[res["verdict"]]
+        res["note"] = "registrations of companies still live; older years undercount closed companies"
+        table = ca.series(f"New registrations per year, {where}", "time", [{"label": str(y), "value": round(v)} for y, v in pts])
+    else:   # correlate
+        x, y = args.x, args.y
+        pairs = [(vals[i][x], vals[i][y]) for i in land if vals[i][x] is not None and vals[i][y] is not None
+                 and mk.int_base[i] >= MIN_AREA]
+        res = spearman([a for a, _ in pairs], [b for _, b in pairs])
+        res.update({"x": x, "y": y})
+        if res["verdict"] == "too-few":
+            text = "Too few areas with both values to tell."
+        else:
+            link = {"strong": "A strong", "moderate": "A moderate", "weak": "Only a weak"}[res["strength"]]
+            direction = "" if res["value"] >= 0 else " inverse"
+            text = (f"{link}{direction} link between {MEASURES[x][0].lower()} and {MEASURES[y][0].lower()} "
+                    f"(rho {res['value']}), {'unlikely to be chance' if res['verdict'] == 'real' else 'and it could be chance'}. "
+                    "A link is not a cause.")
+        height, colour = (x if x in ("base", "addressable", "density", "whitespace", "accounts") else "base"), y
+        table = ca.rows_section("Areas compared", [("area", "Area"), ("x", MEASURES[x][0], True), ("y", MEASURES[y][0], True)],
+                                [{"area": mk.geo.areas[i]["name"], "x": vals[i][x], "y": vals[i][y]} for i in land
+                                 if vals[i][x] is not None and vals[i][y] is not None and mk.int_base[i] >= MIN_AREA])
+    title = {"outliers": "Areas that stand out", "concentration": "How concentrated is the market",
+             "hotspots": "Hot spots", "trend": "Trend in new registrations", "correlate": "Do two measures move together"}[test]
+    parts = [("stat", stat_section(title, res, text)),
+             ("map", scene(mk, seg, height, colour, focus, "frame-focus" if focus else "island", halos, extra=extra)),
+             ("detail", table)]
+    return ca.spec_of(f"{title}: {seg['noun']}", [text], parts)
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="Singapore market questions as data for the 3D Insights scene.")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -511,7 +881,17 @@ def main(argv: list[str] | None = None) -> int:
     r = sub.add_parser("rank", help="planning areas ranked by a measure")
     r.add_argument("--by", choices=[k for k in MEASURES if k != "customers"], default="base")
     r.add_argument("--top", type=int, default=10)
-    for p in (o, a, r):
+    c = sub.add_parser("compare", help="two planning areas or regions side by side, with tests")
+    c.add_argument("--areas", required=True, help="two places, e.g. 'tampines,jurong east' or 'east,west'")
+    z = sub.add_parser("size", help="market size (TAM, SAM, SOM) for a product")
+    z.add_argument("--product", required=True, help="it-care | cloud-phone | managed-wifi | bundle")
+    z.add_argument("--area", help="limit to a planning area or region")
+    t = sub.add_parser("stats", help="outliers, concentration, hot spots, trend or a correlation")
+    t.add_argument("--test", required=True, choices=["outliers", "concentration", "hotspots", "trend", "correlate"])
+    t.add_argument("--area", help="trend: a planning area or region")
+    t.add_argument("--x", default="density", choices=["base", "addressable", "density", "growth", "age", "ontime", "hubs", "whitespace"])
+    t.add_argument("--y", default="growth", choices=["base", "addressable", "density", "growth", "age", "ontime", "hubs", "whitespace"])
+    for p in (o, a, r, c, z, t):
         p.add_argument("--segment", help="ICP industry (knowledge/icp.md), e.g. clinics")
         p.add_argument("--ssic", help="SSIC code prefix, e.g. 86")
         p.add_argument("--owner", default="me", help="me (default) | team (manager only) | <rep id>")
@@ -534,7 +914,8 @@ def main(argv: list[str] | None = None) -> int:
     who, owner = scope(root, args.owner)
     seg, rows = segment_of(ctx, args)
     mk = Market(ctx, geo, rows, our_accounts(root, owner) if owner else {}, args.exclude_hubs)
-    spec = {"overview": q_overview, "area": q_area, "rank": q_rank}[args.cmd](mk, seg, who, args)
+    spec = {"overview": q_overview, "area": q_area, "rank": q_rank, "compare": q_compare, "size": q_size,
+            "stats": q_stats}[args.cmd](mk, seg, who, args)
     spec["as_of"] = ctx.as_of.isoformat()
     spec["licence"] = ctx.licence() + " " + geo.licence(geo.geo.get("data_date", ""))
     if args.out:

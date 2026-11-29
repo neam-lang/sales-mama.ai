@@ -26,6 +26,7 @@ export interface StageProps {
   pins: MapPin[];
   showPins: boolean;
   reduced: boolean;
+  arcs: { from: string; to: string; label: string; verdict: string }[];
 }
 
 export interface StageHandle {

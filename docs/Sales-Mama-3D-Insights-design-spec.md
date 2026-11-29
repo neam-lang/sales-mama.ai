@@ -1,6 +1,6 @@
 # Sales Mama 3D Insights: Design Spec and Implementation Plan v1
 
-> **Status:** in progress (2026-11-28). Phases 3D-0, 3D-1 and 3D-2 are built and tested on branch `feature/sales-mama-3d-insights` (see §11 Status). Owner: manager.
+> **Status:** in progress (2026-11-28). Phases 3D-0 to 3D-3 are built and tested on branch `feature/sales-mama-3d-insights` (see §11 Status). Owner: manager.
 > **Feature:** a panoramic 3D map of the Singapore market. Reps and the manager can orbit it, fly through it and question it by voice. Every answer becomes a 3D graph on the map, plus an insight card that explains it.
 > **Applies to:**
 > - `console/`: a new Insights route, the 3D scene, voice commands and a new A2UI component
@@ -480,7 +480,8 @@ Each phase ships alone, ends with green tests and leaves the console usable. The
 | 3D-0 · Geo data | **Done.** `build_geo.py` (fetch, build, check) and `knowledge/geo/`. 55 areas in 5 regions. Postal placement: 35.5% exact, 0.9% prefix, 63.6% sector, 6 codes unplaced. The OneMap token supplied on 2026-11-28 had expired (2026-10-05), so the open-data method is used |
 | 3D-1 · Market data engine | **Done.** `market_map.py` overview, area (planning area or region) and rank. All §4.3 measures, `map3d` section, scope (rule 16), registration hubs (300+ per postal code), 11 selftest checks (224/224 pass). Clinics: 9,618 on the map, the same as `company_analytics.py` |
 | 3D-2 · Insights route, static 3D | **Done.** `/insights` route (nav, `g i`, ⌘K, voice "open the market map"), lazy deck.gl stage (Island, Insight Towers, lime selection rim, whitespace halos, account pins, collision-free labels, tooltips), Top (SVG) and Table views with identical numbers, legend, insight stack (lead, KPIs, area card, top list, follow-ups, How computed), URL state, WebGL2 fallback, light and dark. deck.gl 9.4.2 (core, layers, react, extensions; D1 approved 2026-11-28). The 3D chunk is 256 KB gz, loaded only on Insights; the main bundle grew 8 KB gz. Maps are built by asking Sales Mama (empty state per segment); the browser computes no market number. 266 Vitest tests pass (13 new) |
-| 3D-3 to 3D-7 | Not started |
+| 3D-3 · Questions → scenes | **Done.** `market_map.py` compare (two areas or regions; two-proportion z-tests with Wilson intervals; an arc on the map), size (TAM/SAM from `knowledge/products`, SOM from our own win rate with a Wilson 80% interval, or "too little sales history"), stats (robust-z outliers, top-5 share + Herfindahl, Getis-Ord Gi* hot spots on area neighbours now built into `sg_postal_geo.json`, Theil–Sen trend, Spearman with a permutation p). `mama-market` skill + AGENTS.md rule; `Map3D` A2UI component (flat preview in chat, "Open in 3D Insights"); stat cards in the insight stack; map files in Reports render through the same templates. 21 market selftest checks (233/233), 269 Vitest tests |
+| 3D-4 to 3D-7 | Not started |
 
 ### Phases
 
