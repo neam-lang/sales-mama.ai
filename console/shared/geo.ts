@@ -36,6 +36,7 @@ export interface MapScene {
   areas: MapArea[]; regions: { id: string; name: string }[];
   focus: string[]; camera: 'island' | 'frame-focus' | 'top'; halos: string[]; accounts: MapPin[];
   arcs?: { from: string; to: string; label: string; verdict: string }[];
+  story?: { title: string; text: string; camera: 'island' | 'frame-focus'; focus: string[]; height: Measure; colour: Measure; halos: string[]; rule?: string }[];
   method: { placement: Record<string, number>; approx_pct: number; excluded_hubs: number; definitions: Record<string, string>; note: string };
 }
 export interface MarketSpec {

@@ -1,0 +1,44 @@
+// The Market Tour (3D Insights spec §2, §6.4): five stops from market_map.py `tour`, each one sentence and
+// one camera move. The script wrote every word and number; this only steps through them on a clock.
+import { useCallback, useEffect, useRef, useState } from 'react';
+import type { Measure } from '../../shared/geo';
+
+export interface TourStop { title: string; text: string; camera: 'island' | 'frame-focus'; focus: string[]; height: Measure; colour: Measure; halos: string[]; rule?: string }
+
+/** Seconds a stop stays on screen: the flight, then time to read the sentence (about 2.6 words a second). */
+export function dwellFor(stop: TourStop, reduced: boolean): number {
+  const words = stop.text.split(/\s+/).length;
+  return Math.min(12, Math.max(7, 2.4 + words / 2.6)) + (reduced ? -1 : 0);
+}
+
+export interface Tour { stops: TourStop[]; index: number; playing: boolean }
+
+export function useTour(stops: TourStop[] | undefined, reduced: boolean, onStop: (s: TourStop, i: number) => void, onEnd: () => void) {
+  const [tour, setTour] = useState<Tour | null>(null);
+  const cb = useRef({ onStop, onEnd });
+  cb.current = { onStop, onEnd };
+
+  const start = useCallback(() => { if (stops?.length) setTour({ stops, index: 0, playing: true }); }, [stops]);
+  const end = useCallback(() => { setTour(null); cb.current.onEnd(); }, []);
+  const go = useCallback((d: number) => setTour(t => {
+    if (!t) return t;
+    const index = t.index + d;
+    if (index < 0) return t;
+    if (index >= t.stops.length) { queueMicrotask(() => cb.current.onEnd()); return null; }
+    return { ...t, index };
+  }), []);
+  const toggle = useCallback(() => setTour(t => (t ? { ...t, playing: !t.playing } : t)), []);
+
+  // Each stop: move the camera and the measures, then wait and step on.
+  useEffect(() => {
+    if (!tour) return;
+    cb.current.onStop(tour.stops[tour.index], tour.index);
+  }, [tour?.index, tour?.stops]);   // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => {
+    if (!tour?.playing) return;
+    const id = setTimeout(() => go(1), dwellFor(tour.stops[tour.index], reduced) * 1000);
+    return () => clearTimeout(id);
+  }, [tour?.playing, tour?.index, tour?.stops, reduced, go]);   // eslint-disable-line react-hooks/exhaustive-deps
+
+  return { tour, start, end, next: () => go(1), prev: () => go(-1), toggle };
+}

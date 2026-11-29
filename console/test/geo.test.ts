@@ -113,3 +113,19 @@ describe('Map3D surfaces', () => {
     expect(JSON.stringify((parts[0] as any).issues ?? [])).toMatch(/scene|bind|path/i);
   });
 });
+
+describe('Market Tour', () => {
+  it('gives each stop time to read, and five stops take about 45 seconds', async () => {
+    const { dwellFor } = await import('../src/insights/tour');
+    const stop = (words: number) => ({ title: 't', text: Array(words).fill('w').join(' '), camera: 'island' as const, focus: [], height: 'base' as const, colour: 'growth' as const, halos: [] });
+    expect(dwellFor(stop(3), false)).toBe(7);
+    expect(dwellFor(stop(60), false)).toBe(12);
+    const total = [12, 16, 15, 12, 17].reduce((a, w) => a + dwellFor(stop(w), false), 0);
+    expect(total).toBeGreaterThanOrEqual(35); expect(total).toBeLessThanOrEqual(55);
+  });
+  it('asks Sales Mama for a tour with the right segment and file', async () => {
+    const { tourPrompt } = await import('../src/insights/InsightsView');
+    expect(tourPrompt('clinics', 'clinic companies')).toContain('market_map.py tour --segment clinics --out company-check/reports/map-clinics-tour.json');
+    expect(tourPrompt('all', 'live companies')).toContain('market_map.py tour --out company-check/reports/map-all-tour.json');
+  });
+});

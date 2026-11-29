@@ -46,6 +46,7 @@ export const Stage = forwardRef<StageHandle, StageProps>(function Stage(p, ref) 
   const [size, setSize] = useState({ w: 900, h: 600 });
   const [vs, setVs] = useState<VS | null>(null);
   const [pulse, setPulse] = useState(0);
+  const [orbiting, setOrbiting] = useState(false);
   const t = THEME[theme];
 
   useEffect(() => {
@@ -67,7 +68,7 @@ export const Stage = forwardRef<StageHandle, StageProps>(function Stage(p, ref) 
     if (!boxes.length) return;
     const one = boxes.length === 1;
     const f = fit(unionBox(boxes), size.w, size.h, one ? 170 : 110, one ? 0.1 : boxes.length > 4 ? 0.35 : -0.2);
-    fly({ ...f, zoom: Math.min(f.zoom, one ? 12.3 : 12), pitch: 50, bearing: BEARING }, ms);   // keep the neighbours in view
+    fly({ ...f, zoom: Math.min(f.zoom, one ? 11.9 : 12), pitch: 50, bearing: BEARING }, ms);   // keep the neighbours in view
   }, [areas, fly, size]);
   const home = useCallback((ms?: number) => fly({ ...fit(islandBox, size.w, size.h, 30, 0.7), pitch: PITCH, bearing: BEARING }, ms), [fly, islandBox, size]);
 
@@ -86,7 +87,27 @@ export const Stage = forwardRef<StageHandle, StageProps>(function Stage(p, ref) 
     rotate: (deg: number) => setVs(v => v && { ...v, bearing: v.bearing + deg, transitionDuration: reduced ? 0 : 500, transitionInterpolator: undefined }),
     tilt: (deg: number) => setVs(v => v && { ...v, pitch: Math.max(0, Math.min(70, v.pitch + deg)), transitionDuration: reduced ? 0 : 400, transitionInterpolator: undefined }),
     zoom: (d: number) => setVs(v => v && { ...v, zoom: v.zoom + d, transitionDuration: reduced ? 0 : 300, transitionInterpolator: undefined }),
+    orbit: (on: boolean) => setOrbiting(on && !reduced),
   }), [home, frame, reduced]);
+
+  // Panorama: +6 degrees a second, tilted to 60, until any input (spec §6.4). Off with reduced motion.
+  useEffect(() => {
+    p.onOrbit?.(orbiting);
+    if (!orbiting) return;
+    setVs(v => v && { ...v, pitch: Math.max(v.pitch, 58), transitionDuration: 0, transitionInterpolator: undefined });
+    let raf = 0, last = performance.now();
+    const tick = (now: number) => {
+      const dt = Math.min(0.1, (now - last) / 1000); last = now;
+      setVs(v => v && { ...v, bearing: v.bearing + 6 * dt, transitionDuration: 0, transitionInterpolator: undefined });
+      raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    const stop = () => setOrbiting(false);
+    const el = box.current;
+    el?.addEventListener('pointerdown', stop); el?.addEventListener('wheel', stop, { passive: true });
+    window.addEventListener('keydown', stop);
+    return () => { cancelAnimationFrame(raf); el?.removeEventListener('pointerdown', stop); el?.removeEventListener('wheel', stop); window.removeEventListener('keydown', stop); };
+  }, [orbiting]);   // eslint-disable-line react-hooks/exhaustive-deps
 
   // Whitespace halos breathe slowly (off with reduced motion).
   useEffect(() => {

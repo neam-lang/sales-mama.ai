@@ -327,7 +327,8 @@ def measure(key: str) -> dict:
 
 
 def scene(mk: Market, seg: dict, height: str, colour: str, focus: list[str], camera: str, halos: list[str],
-          pins: bool = True, extra: dict[str, dict] | None = None, arcs: list[dict] | None = None) -> dict:
+          pins: bool = True, extra: dict[str, dict] | None = None, arcs: list[dict] | None = None,
+          story: list[dict] | None = None) -> dict:
     vals = [{**mk.values(i), **((extra or {}).get(a["id"]) or {})} for i, a in enumerate(mk.geo.areas)]
     areas = []
     for i, a in enumerate(mk.geo.areas):
@@ -342,7 +343,7 @@ def scene(mk: Market, seg: dict, height: str, colour: str, focus: list[str], cam
         colour={**measure(colour), "breaks": [-1.96, -1.0, 1.0, 1.96] if colour == "hotspot" else breaks([v[colour] for v in vals]),
                 "scheme": "mama-div" if diverging else "mama-seq"},
         areas=areas, regions=[{"id": r["id"], "name": r["name"]} for r in mk.geo.regions.values()],
-        focus=focus, camera=camera, halos=halos, arcs=arcs or [],
+        focus=focus, camera=camera, halos=halos, arcs=arcs or [], story=story or [],
         accounts=mk.pins if pins else [],
         method={"placement": {k: v for k, v in mk.methods.items()}, "approx_pct": tot["approx_pct"],
                 "excluded_hubs": mk.excluded_hubs, "definitions": {k: DEFINITIONS[k] for k in {height, colour,
@@ -872,6 +873,61 @@ def q_stats(mk: Market, seg: dict, who: str, args) -> dict:
     return ca.spec_of(f"{title}: {seg['noun']}", [text], parts)
 
 
+def q_tour(mk: Market, seg: dict, who: str, args) -> dict:
+    """The Market Tour (spec §2, §6.4): five stops, each one sentence with numbers from this script."""
+    ids = [a["id"] for a in mk.geo.areas]
+    t = mk.total()
+    vals = [mk.values(i) for i in range(len(ids))]
+    colour = colour_for(mk, "growth")
+    stops = []
+    regions = sorted(mk.geo.regions.values(), key=lambda r: -sum(mk.int_base[mk.geo.index[a]] for a in r["areas"]))
+    big = regions[0]
+    big_n = sum(mk.int_base[mk.geo.index[a]] for a in big["areas"])
+    stops.append({"title": "The whole island", "camera": "island", "focus": [], "height": "base", "colour": colour, "halos": [],
+                  "text": f"Singapore has {t['base']:,} {seg['noun']}; the {big['name']} region holds the most, {big_n:,}."})
+    lead = max(big["areas"], key=lambda a: mk.int_base[mk.geo.index[a]])
+    stops.append({"title": f"The {big['name']} region", "camera": "frame-focus", "focus": list(big["areas"]), "height": "base",
+                  "colour": colour, "halos": [],
+                  "text": f"The {big['name']} region: {big_n:,} {seg['noun']} across {len(big['areas'])} planning areas; "
+                          f"the biggest is {mk.geo.areas[mk.geo.index[lead]]['name']} with {mk.int_base[mk.geo.index[lead]]:,}."})
+    grow = [i for i in range(len(ids)) if vals[i]["growth"] is not None and mk.int_base[i] >= 30]
+    if grow:
+        g = max(grow, key=lambda i: (vals[i]["growth"], ids[i]))
+        word = "up" if vals[g]["growth"] >= 0 else "down"
+        stops.append({"title": "Fastest growing", "camera": "frame-focus", "focus": [ids[g]], "height": "base", "colour": "growth",
+                      "halos": [], "text": f"Fastest growing: {mk.geo.areas[g]['name']}, new registrations {word} "
+                                           f"{abs(vals[g]['growth']):g}% on the year before, from {mk.int_base[g]:,} {seg['noun']}."})
+    else:
+        d = max((i for i in range(len(ids)) if vals[i]["density"] is not None), key=lambda i: (vals[i]["density"], ids[i]))
+        stops.append({"title": "Densest", "camera": "frame-focus", "focus": [ids[d]], "height": "base", "colour": "density", "halos": [],
+                      "text": f"Densest: {mk.geo.areas[d]['name']}, {vals[d]['density']:,.0f} {seg['noun']} per square kilometre."})
+    ws = ranked(mk, "whitespace")
+    if ws:
+        w = ws[0]
+        stops.append({"title": "Biggest whitespace", "camera": "frame-focus", "focus": [ids[w]], "height": "whitespace",
+                      "colour": colour, "halos": [ids[i] for i in ws[:3]],
+                      "text": f"Biggest whitespace: {mk.geo.areas[w]['name']}, about {vals[w]['whitespace']:,} addressable "
+                              f"{seg['noun']} we have not contacted."})
+    def score(i: int) -> float:
+        return vals[i]["whitespace"] * (1 + max(0.0, vals[i]["growth"] or 0.0) / 100)
+    pick = sorted((i for i in range(len(ids)) if mk.int_base[i] >= 30 and vals[i]["whitespace"] > 0),
+                  key=lambda i: (-score(i), ids[i]))[:3]
+    if pick:
+        names = [mk.geo.areas[i]["name"] for i in pick]
+        listed = ", ".join(names[:-1]) + (" and " if len(names) > 1 else "") + names[-1]
+        stops.append({"title": "Where to look next", "camera": "frame-focus", "focus": [ids[i] for i in pick], "height": "whitespace",
+                      "colour": colour, "halos": [ids[i] for i in pick],
+                      "text": f"Where to look next: {listed}. Large addressable bases"
+                              f"{', still growing' if any((vals[i]['growth'] or 0) > 0 for i in pick) else ''}, and few of our accounts.",
+                      "rule": "ranked by whitespace x (1 + growth, when positive); areas with 30+ companies"})
+    parts = [("map", scene(mk, seg, "base", colour, [], "island", [], story=stops)),
+             ("stops", ca.rows_section("Tour stops", [("stop", "Stop"), ("text", "What Sales Mama says")],
+                                       [{"stop": s["title"], "text": s["text"]} for s in stops],
+                                       next=[{"label": "Where is the whitespace?", "prompt": f"Where is the whitespace for {seg['noun']} on the map?"},
+                                             {"label": "Size the IT Care market", "prompt": f"Size the IT Care market for {seg['noun']}"}]))]
+    return ca.spec_of(f"Market tour: {seg['noun']}", [s["text"] for s in stops], parts)
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="Singapore market questions as data for the 3D Insights scene.")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -891,7 +947,8 @@ def main(argv: list[str] | None = None) -> int:
     t.add_argument("--area", help="trend: a planning area or region")
     t.add_argument("--x", default="density", choices=["base", "addressable", "density", "growth", "age", "ontime", "hubs", "whitespace"])
     t.add_argument("--y", default="growth", choices=["base", "addressable", "density", "growth", "age", "ontime", "hubs", "whitespace"])
-    for p in (o, a, r, c, z, t):
+    tour = sub.add_parser("tour", help="the five-stop Market Tour")
+    for p in (o, a, r, c, z, t, tour):
         p.add_argument("--segment", help="ICP industry (knowledge/icp.md), e.g. clinics")
         p.add_argument("--ssic", help="SSIC code prefix, e.g. 86")
         p.add_argument("--owner", default="me", help="me (default) | team (manager only) | <rep id>")
@@ -915,7 +972,7 @@ def main(argv: list[str] | None = None) -> int:
     seg, rows = segment_of(ctx, args)
     mk = Market(ctx, geo, rows, our_accounts(root, owner) if owner else {}, args.exclude_hubs)
     spec = {"overview": q_overview, "area": q_area, "rank": q_rank, "compare": q_compare, "size": q_size,
-            "stats": q_stats}[args.cmd](mk, seg, who, args)
+            "stats": q_stats, "tour": q_tour}[args.cmd](mk, seg, who, args)
     spec["as_of"] = ctx.as_of.isoformat()
     spec["licence"] = ctx.licence() + " " + geo.licence(geo.geo.get("data_date", ""))
     if args.out:

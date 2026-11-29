@@ -134,3 +134,29 @@
 .m3d-side li b { font-variant-numeric: tabular-nums; }
 .m3d-open { margin-top: auto; min-height: 38px; border-radius: var(--r-pill); border: 1px solid var(--mama); background: var(--mama); color: #fff; font: 600 13px var(--ui); cursor: pointer; }
 @media (max-width: 700px) { .m3d { grid-template-columns: 1fr; } }
+
+/* Motion buttons and the Market Tour caption (spec §6.4) */
+.in-motion { display: inline-flex; gap: 6px; }
+.in-motion button { font: 600 13px var(--ui); min-height: 34px; padding: 0 14px; border-radius: var(--r-pill); border: 1px solid var(--line-2); background: var(--surface);
+  color: var(--ink); cursor: pointer; }
+.in-motion button.on { background: var(--mama); border-color: var(--mama); color: #fff; }
+.in-motion button:disabled { opacity: .45; cursor: not-allowed; }
+.in-tour { position: absolute; left: 50%; bottom: 22px; transform: translateX(-50%); width: min(640px, calc(100% - 140px)); padding: 16px 18px 14px;
+  border-radius: var(--r-card); background: var(--night); color: #fff; box-shadow: var(--shadow-2); animation: in-tour-in var(--t-slow) var(--ease-out); }
+.in-tour .in-eyebrow { color: var(--lime); }
+.in-tour h3 { margin: 6px 0 4px; font: 700 20px/1.2 var(--display); }
+.in-tour p { margin: 0; font: 400 16px/1.45 var(--ui); color: #EDEAF6; }
+.in-tour .in-tour-rule { margin-top: 6px; font-size: 12px; color: var(--dim-on-ink); }
+.in-tour-h { display: flex; justify-content: space-between; align-items: center; }
+.in-tour-dots { display: inline-flex; gap: 6px; }
+.in-tour-dots i { width: 8px; height: 8px; border-radius: 50%; background: var(--track-on-ink); }
+.in-tour-dots i.done { background: var(--dim-on-ink); }
+.in-tour-dots i.on { background: var(--lime); }
+.in-tour-bar { height: 3px; margin-top: 12px; border-radius: 3px; background: var(--lime); transform-origin: left; animation: in-tour-bar linear forwards; }
+.in-tour-c { display: flex; gap: 8px; margin-top: 12px; }
+.in-tour-c button { font: 600 13px var(--ui); min-height: 34px; padding: 0 14px; border-radius: var(--r-pill); border: 1px solid #3A3449; background: var(--night-2); color: #fff; cursor: pointer; }
+.in-tour-c button:disabled { opacity: .4; }
+.in-tour-c button.x { margin-left: auto; }
+@keyframes in-tour-bar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes in-tour-in { from { opacity: 0; transform: translate(-50%, 10px); } to { opacity: 1; transform: translate(-50%, 0); } }
+@media (prefers-reduced-motion: reduce) { .in-tour { animation: none; } .in-tour-bar { animation: none; transform: none; opacity: .5; } }

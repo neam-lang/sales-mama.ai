@@ -1431,6 +1431,11 @@ def t_market_map(r: Runner) -> None:
     c, sp, raw = spec("stats", "--test", "trend")
     st = (sp.get("sections") or {}).get("stat") or {}
     r.record("market_map: trend uses Theil-Sen over complete years", c == 0 and "Theil-Sen" in st.get("method", ""), raw[-300:])
+    c, sp, raw = spec("tour")
+    story = (sp.get("sections") or {}).get("map", {}).get("story", [])
+    r.record("market_map: the Market Tour has up to five short stops, each with a camera and the script's own words",
+             c == 0 and 3 <= len(story) <= 5 and story[0]["camera"] == "island" and all(len(s["text"].split()) <= 25 for s in story)
+             and sp.get("summary") == [s["text"] for s in story], raw[-300:])
     import market_map as mm
     r.record("market_map: statistics match textbook values",
              abs(mm.two_prop(60, 100, 40, 100)["z"] - 2.83) < 0.01 and mm.two_prop(3, 10, 5, 10)["verdict"] == "too-few"

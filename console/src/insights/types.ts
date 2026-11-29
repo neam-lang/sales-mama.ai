@@ -27,6 +27,8 @@ export interface StageProps {
   showPins: boolean;
   reduced: boolean;
   arcs: { from: string; to: string; label: string; verdict: string }[];
+  /** Told when the orbit stops by itself (user input), so the button can follow. */
+  onOrbit?: (on: boolean) => void;
 }
 
 export interface StageHandle {
@@ -35,4 +37,6 @@ export interface StageHandle {
   rotate: (deg: number) => void;
   tilt: (deg: number) => void;
   zoom: (d: number) => void;
+  /** Slow panorama orbit (spec §6.4); any pointer, wheel or key input stops it. */
+  orbit: (on: boolean) => void;
 }

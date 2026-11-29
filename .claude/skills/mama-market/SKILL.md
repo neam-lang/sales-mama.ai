@@ -26,6 +26,7 @@ description: 'Answer Singapore market questions on the 3D Insights map: where a 
    | Biggest / fastest / whitespace / penetration | `market_map.py rank --segment <s> --by base\|growth\|whitespace\|penetration\|density --top 10` |
    | A vs B | `market_map.py compare --segment <s> --areas "<a>,<b>"` |
    | Size the market | `market_map.py size --segment <s> --product it-care\|cloud-phone\|managed-wifi\|bundle [--area <place>]` |
+   | "Give me the market tour" | `market_map.py tour --segment <s>` (five stops; in the console the tour plays on the map; answer with the first stop only) |
    | Stand-outs, concentration, hot spots, trend, link | `market_map.py stats --segment <s> --test outliers\|concentration\|hotspots\|trend\|correlate [--x .. --y ..] [--area ..]` |
    Add `--owner team` only for the manager (the script refuses it for reps), and `--exclude-hubs` when the
    question is about where companies operate rather than where they are registered.

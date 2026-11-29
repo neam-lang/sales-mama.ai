@@ -8,6 +8,7 @@ import { loadGeo, stageAreas } from './build';
 import type { StageArea, StageHandle } from './types';
 import { TopView } from './TopView';
 import { TableView } from './TableView';
+import { dwellFor, useTour, type TourStop } from './tour';
 
 const Stage = lazy(() => import('./Stage'));
 /** Lower-case the first letter only, so 'Serviceable (SAM)' reads 'serviceable (SAM)'. */
@@ -24,6 +25,14 @@ const SEGMENTS: { id: string; label: string; flag: string }[] = [
   { id: 'education', label: 'Education', flag: '--segment education' },
   { id: 'all', label: 'All live companies', flag: '' },
 ];
+
+const REGION_KEYS = ['central', 'east', 'north', 'north-east', 'west'];
+
+export function tourPrompt(segment: string, noun: string): string {
+  const flag = segment && segment !== 'all' && !segment.startsWith('ssic-') ? ` --segment ${segment}` : '';
+  const file = `company-check/reports/map-${(segment || 'all').replace(/_/g, '-')}-tour.json`;
+  return `Give me the market tour for ${noun}: run \`python3 scripts/market_map.py tour${flag} --out ${file}\`. Then answer with its first stop only.`;
+}
 
 export function buildPrompt(seg: { id: string; label: string; flag: string }): string {
   const file = `company-check/reports/map-${seg.id.replace(/_/g, '-')}.json`;
@@ -71,6 +80,11 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
   const [showPins, setShowPins] = useState(true);
   const [asked, setAsked] = useState(false);
   const stage = useRef<StageHandle>(null);
+  const [orbit, setOrbit] = useState(false);
+  const [tourFocus, setTourFocus] = useState<string[] | null>(null);
+  const [tourHalos, setTourHalos] = useState<string[] | null>(null);
+  const [autoTour, setAutoTour] = useState(false);
+  const before = useRef<{ h: Measure | null; c: Measure | null } | null>(null);
 
   const loadFiles = useCallback(async (pickNewest = false) => {
     try {
@@ -110,6 +124,35 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
 
   const doAsk = useCallback((text: string) => { if (!canAsk) return; setAsked(true); ask(text); }, [ask, canAsk]);
 
+  // The Market Tour: each stop sets the measures, the focus and the camera; the end puts the view back.
+  const onStop = useCallback((st: TourStop) => {
+    setHeightKey(st.height); setColourKey(st.colour); setTourFocus(st.focus); setTourHalos(st.halos);
+    setSelected(st.focus.length === 1 ? st.focus[0] : null);
+    stage.current?.orbit(false);
+    if (st.camera === 'island' || !st.focus.length) stage.current?.home(); else stage.current?.frame(st.focus);
+  }, []);
+  const onEnd = useCallback(() => {
+    setTourFocus(null); setTourHalos(null); setSelected(null);
+    if (before.current) { setHeightKey(before.current.h); setColourKey(before.current.c); before.current = null; }
+    stage.current?.home();
+  }, []);
+  const { tour, start: startTour, end: endTour, next: nextStop, prev: prevStop, toggle: pauseTour } = useTour(scene?.story, reduced, onStop, onEnd);
+  const beginTour = useCallback(() => {
+    if (scene?.story?.length) { before.current = { h: heightKey, c: colourKey }; if (view === 'table') setView(gl ? '3d' : 'top'); startTour(); return; }
+    const existing = (files ?? []).find(f => /^Market tour/.test(f.title) && f.title.endsWith(scene?.title.replace(/^Singapore market: /, '') ?? ''));
+    if (existing) { setAutoTour(true); setPath(existing.path); return; }
+    if (scene) { setAutoTour(true); doAsk(tourPrompt(scene.segment, scene.title.replace(/^Singapore market: |^.*?: /, ''))); }
+  }, [scene, files, heightKey, colourKey, view, gl, startTour, doAsk]);
+  useEffect(() => {
+    if (autoTour && scene?.story?.length && !tour) { setAutoTour(false); before.current = { h: heightKey, c: colourKey }; startTour(); }
+  }, [autoTour, scene, tour, startTour]);   // eslint-disable-line react-hooks/exhaustive-deps
+  const toggleOrbit = useCallback(() => { if (!reduced) stage.current?.orbit(!orbit); }, [orbit, reduced]);
+  const flyRegion = useCallback((n: number) => {
+    const r = REGION_KEYS[n];
+    const ids = areas.filter(a => a.region === r).map(a => a.id);
+    if (ids.length) { setView(v => (v === 'table' ? (gl ? '3d' : 'top') : v)); stage.current?.frame(ids); }
+  }, [areas, gl]);
+
   // Keyboard (spec §6.5): Q/E rotate, W/S tilt, 0 island, T top, Tab table, A accounts, Esc deselect. Arrows and +/- are deck.gl's own.
   useEffect(() => {
     const on = (e: KeyboardEvent) => {
@@ -123,6 +166,13 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
       else if (k === '0') { setView(v => (v === 'table' ? v : '3d')); stage.current?.home(); }
       else if (k === 't') setView(v => (v === 'top' ? '3d' : 'top'));
       else if (k === 'a') setShowPins(v => !v);
+      else if (k === 'p') toggleOrbit();
+      else if (k === 'g') { if (tour) endTour(); else beginTour(); }
+      else if (/^[1-5]$/.test(k)) flyRegion(Number(k) - 1);
+      else if (tour && (k === '.' || k === '>')) nextStop();
+      else if (tour && (k === ',' || k === '<')) prevStop();
+      else if (tour && k === ' ') pauseTour();
+      else if (k === 'escape' && tour) endTour();
       else if (k === 'escape' && selected) setSelected(null);
       else if (k === '[' || k === ']') {
         const i = selected ? rank.indexOf(selected) : -1;
@@ -133,7 +183,7 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
     };
     window.addEventListener('keydown', on);
     return () => window.removeEventListener('keydown', on);
-  }, [selected, rank]);
+  }, [selected, rank, tour, toggleOrbit, beginTour, endTour, flyRegion, nextStop, prevStop, pauseTour]);
 
   const selectArea = useCallback((id: string | null) => setSelected(id), []);
   const announce = sel ? `${sel.name}, ${fmt(height, sel.values[height] as number | null, { approx: sel.approx, unit: true })}, rank ${rank.indexOf(sel.id) + 1} of ${rank.length}` : '';
@@ -159,6 +209,12 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
               {[...new Set<Measure>([colour, ...COLOUR_MEASURES])].map(k => <option key={k} value={k}>{MEASURES[k].label}</option>)}
             </select>
           </label>
+          <div className="in-motion" role="group" aria-label="Motion">
+            <button type="button" className={tour ? 'on' : ''} aria-pressed={!!tour} disabled={!scene || (!scene.story?.length && !canAsk)}
+              onClick={() => (tour ? endTour() : beginTour())} title="Market tour (G)">{tour ? 'End tour' : 'Market tour'}</button>
+            <button type="button" className={orbit ? 'on' : ''} aria-pressed={orbit} disabled={view !== '3d' || !gl || reduced}
+              onClick={toggleOrbit} title={reduced ? 'Off: your system asks for reduced motion' : 'Panorama (P)'}>Panorama</button>
+          </div>
           <div className="in-seg" role="group" aria-label="View">
             {(['3d', 'top', 'table'] as ViewMode[]).map(v => (
               <button key={v} type="button" className={view === v ? 'on' : ''} aria-pressed={view === v} disabled={v === '3d' && !gl}
@@ -172,15 +228,16 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
         <div className={`in-stage v-${view}`}>
           {!scene || !areas.length ? <div className="in-loading" aria-live="polite">{error ?? 'Loading the market map…'}</div>
             : view === 'table' ? <TableView areas={areas} height={height} colour={colour} selected={selected} onSelect={selectArea} />
-            : view === 'top' || !gl ? <TopView areas={areas} height={height} colour={colour} breaks={breaks} scheme={scheme} theme={resolved} selected={selected} onSelect={selectArea} halos={scene.halos} />
+            : view === 'top' || !gl ? <TopView areas={areas} height={height} colour={colour} breaks={breaks} scheme={scheme} theme={resolved} selected={selected} onSelect={selectArea} halos={tourHalos ?? scene.halos} />
             : (
               <Suspense fallback={<div className="in-loading">Loading 3D…</div>}>
                 <Stage ref={stage} sceneKey={path ?? ''} areas={areas} height={height} colour={colour} breaks={breaks} scheme={scheme} theme={resolved}
-                  selected={selected} onSelect={selectArea} focus={scene.focus} camera={scene.camera} halos={scene.halos} pins={scene.accounts} arcs={scene.arcs ?? []}
-                  showPins={showPins} reduced={reduced} />
+                  selected={selected} onSelect={selectArea} focus={tourFocus ?? scene.focus} camera={scene.camera} halos={tourHalos ?? scene.halos} pins={scene.accounts}
+                  arcs={tour ? [] : scene.arcs ?? []} showPins={showPins} reduced={reduced} onOrbit={setOrbit} />
               </Suspense>
             )}
-          {scene && view !== 'table' && <Legend height={height} colour={colour} breaks={breaks} scheme={scheme} theme={resolved} approxPct={scene.method.approx_pct}
+          {tour && <TourCaption tour={tour} reduced={reduced} onPrev={prevStop} onNext={nextStop} onPause={pauseTour} onEnd={endTour} />}
+          {scene && view !== 'table' && !tour && <Legend height={height} colour={colour} breaks={breaks} scheme={scheme} theme={resolved} approxPct={scene.method.approx_pct}
             halos={scene.halos.length > 0} pins={showPins && scene.accounts.length > 0} />}
           {view === '3d' && gl && scene && (
             <div className="in-cam" role="group" aria-label="Camera">
@@ -288,6 +345,31 @@ function Stack({ spec, scene, sel, height, rank, canAsk, onAsk, working, onClear
         <p className="in-src">Data as of {spec.as_of}. {spec.licence}</p>
       </details>
     </aside>
+  );
+}
+
+/** The tour caption: the stop's sentence, where we are, and the controls (spec §2 Market Tour). */
+function TourCaption({ tour, reduced, onPrev, onNext, onPause, onEnd }: {
+  tour: { stops: TourStop[]; index: number; playing: boolean }; reduced: boolean; onPrev: () => void; onNext: () => void; onPause: () => void; onEnd: () => void;
+}) {
+  const st = tour.stops[tour.index];
+  return (
+    <div className="in-tour" role="region" aria-label="Market tour" aria-live="polite">
+      <div className="in-tour-h">
+        <span className="in-eyebrow">Market tour · {tour.index + 1} of {tour.stops.length}</span>
+        <span className="in-tour-dots" aria-hidden="true">{tour.stops.map((_, i) => <i key={i} className={i < tour.index ? 'done' : i === tour.index ? 'on' : ''} />)}</span>
+      </div>
+      <h3>{st.title}</h3>
+      <p>{st.text}</p>
+      {st.rule && <p className="in-tour-rule">Rule: {st.rule}.</p>}
+      {tour.playing && <div className="in-tour-bar" key={tour.index} style={{ animationDuration: `${dwellFor(st, reduced)}s` }} />}
+      <div className="in-tour-c">
+        <button type="button" onClick={onPrev} disabled={tour.index === 0} aria-label="Previous stop">Back</button>
+        <button type="button" onClick={onPause} aria-label={tour.playing ? 'Pause' : 'Play'}>{tour.playing ? 'Pause' : 'Play'}</button>
+        <button type="button" onClick={onNext} aria-label="Next stop">{tour.index === tour.stops.length - 1 ? 'Finish' : 'Next'}</button>
+        <button type="button" onClick={onEnd} className="x" aria-label="End tour">End</button>
+      </div>
+    </div>
   );
 }
 
