@@ -1,6 +1,6 @@
 // Shared props for the Insights views (3D stage, Top view, table). Kept apart from Stage.tsx so the
 // lazily loaded WebGL chunk is only fetched when the 3D view is shown.
-import type { BBox, MapArea, MapPin, Measure, Poly } from '../../shared/geo';
+import type { BBox, HexBins, MapArea, MapPin, Measure, Poly } from '../../shared/geo';
 
 export interface StageArea extends MapArea {
   regionName: string;
@@ -31,6 +31,9 @@ export interface StageProps {
   onOrbit?: (on: boolean) => void;
   /** Mama Beam: the area the voice is talking about (spec §2, §7.3). */
   beam: string | null;
+  /** Building-level hexagons; when shown the towers lie flat and pale underneath. */
+  hexes: HexBins | null;
+  showHexes: boolean;
 }
 
 export interface StageHandle {

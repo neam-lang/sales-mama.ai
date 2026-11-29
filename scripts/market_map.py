@@ -31,6 +31,7 @@ from types import SimpleNamespace
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import company_analytics as ca  # noqa: E402
+import geo_cache as gc  # noqa: E402
 import mama_common as mc  # noqa: E402
 
 GEO = Path("knowledge/geo")
@@ -93,6 +94,7 @@ class Geo:
         self.geo = json.loads((root / GEO / "sg_postal_geo.json").read_text())
         self.meta = mc.load_yaml(root / GEO / "sg_geo.meta.yaml", {}) or {}
         self.areas = [f["properties"] for f in self.fc["features"]]
+        self.cache = gc.load(root)               # Phase 3D-6: postal -> (lon, lat, area) from geo.sqlite
         self.index = {a["id"]: i for i, a in enumerate(self.areas)}
         if [a["id"] for a in self.areas] != self.geo["areas"]:
             raise SystemExit("knowledge/geo is out of step: run `python3 scripts/build_geo.py build`")
@@ -101,11 +103,18 @@ class Geo:
             self.regions.setdefault(a["region"], {"id": a["region"], "name": a["region_name"], "areas": []})
             self.regions[a["region"]]["areas"].append(a["id"])
 
+    def coord(self, postal: str) -> tuple[float, float] | None:
+        hit = self.cache.get(re.sub(r"\D", "", str(postal or "")).zfill(6))
+        return (hit[0], hit[1]) if hit else None
+
     def place(self, postal: str) -> tuple[list[tuple[int, float]], str]:
         """[(area index, weight)] and the method: exact | prefix | sector | none."""
         code = re.sub(r"\D", "", str(postal or "")).zfill(6)
         if code in self.geo["exact"]:
             return [(self.geo["exact"][code], 1.0)], "exact"
+        hit = self.cache.get(code)
+        if hit and hit[2] in self.index:
+            return [(self.index[hit[2]], 1.0)], "exact"
         for key, table in ((code[:3], "prefixes"), (code[:2], "sectors")):
             hit = self.geo[table].get(key)
             if hit:
@@ -192,6 +201,7 @@ class Market:
         self.years: list[dict] = [{} for _ in range(n)]
         self.methods = {"exact": 0, "prefix": 0, "sector": 0, "none": 0}
         self.pins: list[dict] = []
+        self.points: list[tuple[float, float]] = []
         self.hub_codes = {p for (p,) in ctx.con.execute(
             "SELECT postal FROM live WHERE postal != '' GROUP BY postal HAVING COUNT(*) >= ?", (HUB,))}
         self.excluded_hubs = 0
@@ -203,6 +213,9 @@ class Market:
                 self.excluded_hubs += 1
                 continue
             weights, how = geo.place(r.get("postal"))
+            xy = geo.coord(r.get("postal")) if how == "exact" else None
+            if xy:
+                self.points.append(xy)
             self.methods[how] += 1
             if not weights:
                 continue
@@ -238,7 +251,8 @@ class Market:
             if acct:
                 top = max(weights, key=lambda iw: iw[1])[0]
                 self.pins.append({"account": acct["id"], "name": acct["name"], "stage": acct["stage"],
-                                  "area": geo.areas[top]["id"], "approx": how != "exact"})
+                                  "area": geo.areas[top]["id"], "approx": how != "exact",
+                                  **({"lon": xy[0], "lat": xy[1]} if xy else {})})
         self.segment_total = len(rows) - self.excluded_hubs
         self.placed = self.segment_total - self.methods["none"]
         self.int_base = largest_remainder(self.base, self.placed)
@@ -345,6 +359,8 @@ def scene(mk: Market, seg: dict, height: str, colour: str, focus: list[str], cam
         areas=areas, regions=[{"id": r["id"], "name": r["name"]} for r in mk.geo.regions.values()],
         focus=focus, camera=camera, halos=halos, arcs=arcs or [], story=story or [],
         accounts=mk.pins if pins else [],
+        hexes={"radius_m": 175, "min_n": 5, "cells": gc.hexbin(mk.points),
+               "coverage_pct": round(100 * len(mk.points) / mk.placed, 1) if mk.placed else 0.0} if mk.points else None,
         method={"placement": {k: v for k, v in mk.methods.items()}, "approx_pct": tot["approx_pct"],
                 "excluded_hubs": mk.excluded_hubs, "definitions": {k: DEFINITIONS[k] for k in {height, colour,
                                                                                             "base", "addressable", "penetration"}},
@@ -948,6 +964,11 @@ def main(argv: list[str] | None = None) -> int:
     t.add_argument("--x", default="density", choices=["base", "addressable", "density", "growth", "age", "ontime", "hubs", "whitespace"])
     t.add_argument("--y", default="growth", choices=["base", "addressable", "density", "growth", "age", "ontime", "hubs", "whitespace"])
     tour = sub.add_parser("tour", help="the five-stop Market Tour")
+    gq = sub.add_parser("geocode", help="building-level positions: --seed from open data, or OneMap for a segment (opt-in)")
+    gq.add_argument("--seed", action="store_true", help="cache the open-data points (no network)")
+    gq.add_argument("--limit", type=int, default=2000, help="OneMap look-ups in this run (resumable)")
+    gq.add_argument("--dry-run", action="store_true", help="only count what would be looked up")
+    gq.add_argument("--segment"); gq.add_argument("--ssic")
     for p in (o, a, r, c, z, t, tour):
         p.add_argument("--segment", help="ICP industry (knowledge/icp.md), e.g. clinics")
         p.add_argument("--ssic", help="SSIC code prefix, e.g. 86")
@@ -967,6 +988,16 @@ def main(argv: list[str] | None = None) -> int:
         print("No registry index: run `python3 scripts/registry_data.py refresh` first (company-check/README.md).")
         return 1
     ctx = ca.Ctx(root)
+    if args.cmd == "geocode":
+        if args.seed:
+            res = gc.seed(root)
+        else:
+            seg, rows = segment_of(ctx, SimpleNamespace(segment=args.segment, ssic=args.ssic))
+            res = gc.geocode(root, [re.sub(r"\D", "", str(r.get("postal") or "")).zfill(6) for r in rows if r.get("postal")],
+                             args.limit, args.dry_run)
+            res["segment"] = seg["noun"]
+        print(json.dumps(res, indent=2))
+        return 0
     geo = Geo(root)
     who, owner = scope(root, args.owner)
     seg, rows = segment_of(ctx, args)

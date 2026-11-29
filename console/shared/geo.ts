@@ -28,7 +28,9 @@ export const COLOUR_MEASURES: Measure[] = ['growth', 'age', 'ontime', 'hubs', 'p
 export const DIVERGING = new Set<Measure>(['growth', 'hotspot']);
 
 export interface MapArea { id: string; name: string; region: string; area_km2: number; values: Partial<Record<Measure, number | null>>; approx: boolean }
-export interface MapPin { account: string; name: string; stage: string; area: string; approx: boolean }
+export interface MapPin { account: string; name: string; stage: string; area: string; approx: boolean; lon?: number; lat?: number }
+/** Building-level counts (Phase 3D-6): ~300 m hexagons, cells under min_n left out. */
+export interface HexBins { radius_m: number; min_n: number; cells: [number, number, number][]; coverage_pct: number }
 export interface MapScene {
   kind: 'map3d'; title: string; segment: string;
   height: { key: Measure; label: string; unit: string };
@@ -36,6 +38,7 @@ export interface MapScene {
   areas: MapArea[]; regions: { id: string; name: string }[];
   focus: string[]; camera: 'island' | 'frame-focus' | 'top'; halos: string[]; accounts: MapPin[];
   arcs?: { from: string; to: string; label: string; verdict: string }[];
+  hexes?: HexBins | null;
   story?: { title: string; text: string; camera: 'island' | 'frame-focus'; focus: string[]; height: Measure; colour: Measure; halos: string[]; rule?: string }[];
   method: { placement: Record<string, number>; approx_pct: number; excluded_hubs: number; definitions: Record<string, string>; note: string };
 }

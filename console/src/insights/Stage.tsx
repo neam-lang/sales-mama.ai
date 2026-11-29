@@ -4,11 +4,11 @@
 import { forwardRef, useCallback, useEffect, useImperativeHandle, useMemo, useRef, useState } from 'react';
 import DeckGL from '@deck.gl/react';
 import { AmbientLight, DirectionalLight, FlyToInterpolator, LightingEffect, MapView, WebMercatorViewport, type PickingInfo } from '@deck.gl/core';
-import { ArcLayer, LineLayer, PathLayer, PolygonLayer, ScatterplotLayer, TextLayer } from '@deck.gl/layers';
+import { ArcLayer, ColumnLayer, LineLayer, PathLayer, PolygonLayer, ScatterplotLayer, TextLayer } from '@deck.gl/layers';
 import { CollisionFilterExtension } from '@deck.gl/extensions';
 
 const collision = new CollisionFilterExtension();
-import { colourOf, fmt, heightOf, MEASURES, rankBy, unionBox, type BBox, type Measure, type Poly, type RGB } from '../../shared/geo';
+import { breaksOf, colourOf, fmt, heightOf, MEASURES, rankBy, unionBox, type BBox, type Measure, type Poly, type RGB } from '../../shared/geo';
 import type { StageArea, StageProps, StageHandle } from './types';
 
 const hex = (h: string): RGB => [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)];
@@ -41,7 +41,8 @@ function fit(box: BBox, w: number, h: number, pad: number, lean = 0.45): Pick<VS
 const towerScale = (zoom: number) => Math.round(Math.min(1, Math.max(0.22, 2 ** ((10.7 - zoom) * 0.9))) * 20) / 20;
 
 export const Stage = forwardRef<StageHandle, StageProps>(function Stage(p, ref) {
-  const { areas, height, colour, breaks, scheme, theme, selected, onSelect, focus, halos, pins, showPins, reduced, arcs, beam } = p;
+  const { areas, height, colour, breaks, scheme, theme, selected, onSelect, focus, halos, pins, showPins, reduced, arcs, beam, hexes, showHexes } = p;
+  const hexOn = !!(showHexes && hexes?.cells.length);
   const box = useRef<HTMLDivElement>(null);
   const [size, setSize] = useState({ w: 900, h: 600 });
   const [vs, setVs] = useState<VS | null>(null);
@@ -122,7 +123,7 @@ export const Stage = forwardRef<StageHandle, StageProps>(function Stage(p, ref) 
   const rows = useMemo<PolyRow[]>(() => areas.flatMap(a => a.polys.map(poly => ({ area: a, poly }))), [areas]);
   const scale = towerScale(vs?.zoom ?? 10.5);
   const elev = useCallback((a: StageArea) => heightOf(a.values[height] as number | null, max) * (a.id === selected ? 1.08 : 1), [height, max, selected]);
-  const top = useCallback((a: StageArea) => elev(a) * scale, [elev, scale]);
+  const top = useCallback((a: StageArea) => (hexOn ? 0 : elev(a) * scale), [elev, scale, hexOn]);
   const dimmed = focus.length > 1 ? new Set(focus) : null;
 
   const labels = useMemo<LabelRow[]>(() => {
@@ -140,13 +141,16 @@ export const Stage = forwardRef<StageHandle, StageProps>(function Stage(p, ref) 
     return pins.map(pin => {
       const a = areas.find(x => x.id === pin.area);
       if (!a) return null;
+      if (pin.lon != null && pin.lat != null) return { pin, pos: [pin.lon, pin.lat, hexOn ? 40 : top(a) + 30] as [number, number, number] };   // building position
       const k = by.get(a.id) ?? 0; by.set(a.id, k + 1);
       const ang = k * 2.39996, r = 0.0016 * Math.sqrt(k + 1);          // a small sunflower around the label point
-      return { pin, pos: [a.label[0] + Math.cos(ang) * r, a.label[1] + Math.sin(ang) * r, top(a) + 30] as [number, number, number] };
+      return { pin, pos: [a.label[0] + Math.cos(ang) * r, a.label[1] + Math.sin(ang) * r, hexOn ? 40 : top(a) + 30] as [number, number, number] };
     }).filter(Boolean) as { pin: typeof pins[number]; pos: [number, number, number] }[];
-  }, [pins, showPins, areas, top]);
+  }, [pins, showPins, areas, top, hexOn]);
 
   const haloRows = useMemo(() => areas.filter(a => halos.includes(a.id)), [areas, halos]);
+  const hexMax = useMemo(() => Math.max(1, ...(hexes?.cells ?? []).map(c => c[2])), [hexes]);
+  const hexBreaks = useMemo(() => breaksOf((hexes?.cells ?? []).map(c => c[2])), [hexes]);
   const beamArea = beam ? areas.find(a => a.id === beam) ?? null : null;
   const sel = areas.find(a => a.id === selected);
 
@@ -159,14 +163,23 @@ export const Stage = forwardRef<StageHandle, StageProps>(function Stage(p, ref) 
     new PolygonLayer<PolyRow>({
       id: 'towers', data: rows, getPolygon: d => d.poly as any, extruded: true, wireframe: false, pickable: true, autoHighlight: true,
       highlightColor: [200, 240, 49, 90],
-      getElevation: d => elev(d.area), elevationScale: scale,
+      getElevation: d => (hexOn ? 0 : elev(d.area)), elevationScale: scale,
       getFillColor: d => {
         const c = colourOf(d.area.values[colour] as number | null, breaks, scheme, theme);
+        if (hexOn) return [...c, 70] as any;
         return dimmed && !dimmed.has(d.area.id) ? [...c, Math.round(255 * t.dim)] as any : [...c, 255] as any;
       },
       material: { ambient: 0.55, diffuse: 0.6, shininess: 8, specularColor: [40, 40, 40] },
       transitions: reduced ? undefined : { getElevation: { duration: 650 }, getFillColor: { duration: 400 } },
-      updateTriggers: { getElevation: [height, max, selected], getFillColor: [colour, breaks.join(','), scheme, theme, focus.join(',')] },
+      updateTriggers: { getElevation: [height, max, selected, hexOn], getFillColor: [colour, breaks.join(','), scheme, theme, focus.join(','), hexOn] },
+    }),
+    hexOn && new ColumnLayer<[number, number, number]>({
+      id: 'hexes', data: hexes!.cells, diskResolution: 6, radius: hexes!.radius_m * 0.92, angle: 90, extruded: true, pickable: true,
+      getPosition: d => [d[0], d[1]], getElevation: d => Math.sqrt(d[2] / hexMax) * 3200, elevationScale: scale,
+      getFillColor: d => [...colourOf(d[2], hexBreaks, 'mama-seq', theme), 255] as any,
+      material: { ambient: 0.55, diffuse: 0.6, shininess: 8, specularColor: [40, 40, 40] },
+      transitions: reduced ? undefined : { getElevation: { duration: 650 } },
+      updateTriggers: { getFillColor: [theme, hexBreaks.join(',')], getElevation: hexMax },
     }),
     sel && new PathLayer({
       id: 'selected-rim', data: sel.polys.map(poly => poly[0]),
@@ -218,7 +231,8 @@ export const Stage = forwardRef<StageHandle, StageProps>(function Stage(p, ref) 
   const tooltip = useCallback((info: PickingInfo) => {
     const o: any = info.object;
     if (!o) return null;
-    if (o.pin) return { text: `${o.pin.name}\n${o.pin.stage}${o.pin.approx ? ' · area estimated' : ''}`, className: 'in-tip' };
+    if (o.pin) return { text: `${o.pin.name}\n${o.pin.stage}${o.pin.lon != null ? ' · building position' : o.pin.approx ? ' · area estimated' : ''}`, className: 'in-tip' };
+    if (Array.isArray(o) && o.length === 3) return { text: `${o[2].toLocaleString('en-SG')} companies within about 300 m`, className: 'in-tip' };
     const a: StageArea = o.area;
     if (!a) return null;
     const hv = fmt(height, a.values[height] as number | null, { approx: a.approx, unit: true });

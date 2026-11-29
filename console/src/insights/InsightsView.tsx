@@ -80,6 +80,7 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
   const [colourKey, setColourKey] = useState<Measure | null>(param('c') as Measure | null);
   const [selected, setSelected] = useState<string | null>(param('area'));
   const [showPins, setShowPins] = useState(true);
+  const [showHexes, setShowHexes] = useState(false);
   const [asked, setAsked] = useState(false);
   const stage = useRef<StageHandle>(null);
   const [orbit, setOrbit] = useState(false);
@@ -184,6 +185,7 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
       else if (k === '0') { setView(v => (v === 'table' ? v : '3d')); stage.current?.home(); }
       else if (k === 't') setView(v => (v === 'top' ? '3d' : 'top'));
       else if (k === 'a') setShowPins(v => !v);
+      else if (k === 'h') { if (voiceState.current.scene?.hexes?.cells.length) { setView(v => (v === '3d' || !gl ? v : '3d')); setShowHexes(v => !v); } }
       else if (k === 'p') toggleOrbit();
       else if (k === 'g') { if (tour) endTour(); else beginTour(); }
       else if (/^[1-5]$/.test(k)) flyRegion(Number(k) - 1);
@@ -226,6 +228,9 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
         case 'height': setHeightKey(a.key); break;
         case 'colour': setColourKey(a.key); break;
         case 'pins': setShowPins(a.on); break;
+        case 'hexes':
+          if (!sc.hexes?.cells.length) return { reply: 'This map has no building positions yet. Ask Sales Mama to geocode the segment.' };
+          if (gl) setView('3d'); setShowHexes(a.on); break;
         case 'tour':
           if (a.act === 'start') beginTour();
           else if (a.act === 'next') nextStop();
@@ -269,6 +274,10 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
           <div className="in-motion" role="group" aria-label="Motion">
             <button type="button" className={tour ? 'on' : ''} aria-pressed={!!tour} disabled={!scene || (!scene.story?.length && !canAsk)}
               onClick={() => (tour ? endTour() : beginTour())} title="Market tour (G)">{tour ? 'End tour' : 'Market tour'}</button>
+            {scene?.hexes?.cells.length ? (
+              <button type="button" className={showHexes ? 'on' : ''} aria-pressed={showHexes} disabled={view !== '3d' || !gl}
+                onClick={() => setShowHexes(v => !v)} title={`Building level (H): ${scene.hexes.coverage_pct}% of companies have a building position`}>Buildings</button>
+            ) : null}
             <button type="button" className={orbit ? 'on' : ''} aria-pressed={orbit} disabled={view !== '3d' || !gl || reduced}
               onClick={toggleOrbit} title={reduced ? 'Off: your system asks for reduced motion' : 'Panorama (P)'}>Panorama</button>
           </div>
@@ -290,12 +299,13 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
               <Suspense fallback={<div className="in-loading">Loading 3D…</div>}>
                 <Stage ref={stage} sceneKey={path ?? ''} areas={areas} height={height} colour={colour} breaks={breaks} scheme={scheme} theme={resolved}
                   selected={selected} onSelect={selectArea} focus={tourFocus ?? scene.focus} camera={scene.camera} halos={tourHalos ?? scene.halos} pins={scene.accounts}
-                  arcs={tour ? [] : scene.arcs ?? []} showPins={showPins} reduced={reduced} onOrbit={setOrbit} beam={beam} />
+                  arcs={tour ? [] : scene.arcs ?? []} showPins={showPins} reduced={reduced} onOrbit={setOrbit} beam={beam}
+                  hexes={scene.hexes ?? null} showHexes={showHexes} />
               </Suspense>
             )}
           {tour && <TourCaption tour={tour} reduced={reduced} onPrev={prevStop} onNext={nextStop} onPause={pauseTour} onEnd={endTour} />}
           {scene && view !== 'table' && !tour && <Legend height={height} colour={colour} breaks={breaks} scheme={scheme} theme={resolved} approxPct={scene.method.approx_pct}
-            halos={scene.halos.length > 0} pins={showPins && scene.accounts.length > 0} />}
+            halos={scene.halos.length > 0} pins={showPins && scene.accounts.length > 0} hexes={showHexes && view === '3d' ? scene.hexes ?? null : null} />}
           {view === '3d' && gl && scene && (
             <div className="in-cam" role="group" aria-label="Camera">
               <button type="button" onClick={() => stage.current?.rotate(-20)} title="Rotate left (Q)" aria-label="Rotate left">⟲</button>
@@ -314,9 +324,17 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
   );
 }
 
-function Legend({ height, colour, breaks, scheme, theme, approxPct, halos, pins }: {
+function Legend({ height, colour, breaks, scheme, theme, approxPct, halos, pins, hexes }: {
   height: Measure; colour: Measure; breaks: number[]; scheme: 'mama-seq' | 'mama-div'; theme: 'light' | 'dark'; approxPct: number; halos: boolean; pins: boolean;
+  hexes: MapScene['hexes'] | null;
 }) {
+  if (hexes) return (
+    <div className="in-legend" aria-label="Legend">
+      <div className="lg-row"><b>Buildings</b> companies within about 300 m, one hexagon each <span className="lg-dim">(square-root height, violet = more)</span></div>
+      <div className="lg-row lg-dim"><span>{hexes.coverage_pct}% of these companies have a building position (open data{hexes.coverage_pct > 60 ? ' and OneMap' : ''}); cells under {hexes.min_n} are hidden.</span></div>
+      <div className="lg-row lg-dim"><span>Pale shapes underneath: the planning areas, coloured by {MEASURES[colour].label.toLowerCase()}.</span></div>
+    </div>
+  );
   const labels = classLabels(colour, breaks);
   const swatch = (i: number) => {
     const probe = i === 0 ? (breaks[0] ?? 0) - 1 : breaks[i - 1];

@@ -12,6 +12,8 @@ licence: >-
   Contains information from URA Master Plan 2025 Planning Area Boundary, HDB Existing Building, CHAS Clinics and
   Hawker Centres accessed on {date} from data.gov.sg, made available under the terms of the Singapore Open Data
   Licence version 1.0 (https://data.gov.sg/open-data-licence).
+onemap:                     # Phase 3D-6, manager decision D2: send postal codes (only) to OneMap for building positions
+  enabled: true             # approved 2026-11-28 when the owner supplied a OneMap token; set false to stop all look-ups
 build:
   simplify_m: 15            # Douglas-Peucker tolerance for the map outlines
   min_sector_points: 20     # fewer known postal points than this in a 2-digit sector -> sg_sectors.yaml decides

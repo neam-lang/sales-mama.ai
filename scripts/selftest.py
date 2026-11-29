@@ -1436,6 +1436,35 @@ def t_market_map(r: Runner) -> None:
     r.record("market_map: the Market Tour has up to five short stops, each with a camera and the script's own words",
              c == 0 and 3 <= len(story) <= 5 and story[0]["camera"] == "island" and all(len(s["text"].split()) <= 25 for s in story)
              and sp.get("summary") == [s["text"] for s in story], raw[-300:])
+    # Phase 3D-6: building-level cache (no network: a tiny open-data fixture and a fake OneMap)
+    import geo_cache as gc
+    raw = r.root / "company-check" / "data" / "geo-fixture"
+    raw.mkdir(parents=True, exist_ok=True)
+    sq = lambda x, y: [[[x, y], [x + 0.0003, y], [x + 0.0003, y + 0.0003], [x, y + 0.0003], [x, y]]]  # noqa: E731
+    (raw / "hdb_buildings.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": [
+        {"type": "Feature", "properties": {"POSTAL_COD": "529999"}, "geometry": {"type": "Polygon", "coordinates": sq(103.944, 1.353)}}]}))
+    seeded = gc.seed(r.root, raw)
+    calls = []
+    def fake(code):
+        calls.append(code)
+        return (103.8457, 1.2757) if code == "079903" else None   # Anson Road
+    res = gc.geocode(r.root, ["079903", "048616", "529999", "bad"], 10, lookup=fake, sleep=lambda s: None)
+    again = gc.geocode(r.root, ["079903", "048616"], 10, lookup=fake, sleep=lambda s: None)
+    cache = gc.load(r.root)
+    r.record("market_map: geocode cache seeds from open data, caches OneMap hits and misses, never asks twice",
+             seeded["seeded"] == 1 and res["looked_up"] == 2 and res["found"] == 1 and res["missing"] == 1 and again["looked_up"] == 0
+             and sorted(calls) == ["048616", "079903"] and cache.get("079903", (0, 0, ""))[2] == "downtown-core"
+             and cache.get("529999", (0, 0, ""))[2] == "tampines", f"{seeded} {res} {again} {cache}")
+    c, sp, raw_out = spec("overview")
+    m = (sp.get("sections") or {}).get("map") or {}
+    hx = m.get("hexes") or {}
+    r.record("market_map: cached positions make placements exact and feed hexagons (cells under 5 hidden)",
+             c == 0 and hx.get("min_n") == 5 and hx.get("coverage_pct", 0) > 0 and all(cell[2] >= 5 for cell in hx.get("cells", [])),
+             str(hx)[:200])
+    cells = gc.hexbin([(103.85, 1.30)] * 7 + [(103.95, 1.35)] * 3)
+    r.record("market_map: hexbin counts points per ~300 m cell", len(cells) == 1 and cells[0][2] == 7, str(cells))
+    code, out, err = r.py("market_map.py", "geocode", "--segment", "clinics", "--dry-run", email=MEI)
+    r.record("market_map: geocode --dry-run only counts", code == 0 and "todo" in out, (out + err)[-200:])
     import market_map as mm
     r.record("market_map: statistics match textbook values",
              abs(mm.two_prop(60, 100, 40, 100)["z"] - 2.83) < 0.01 and mm.two_prop(3, 10, 5, 10)["verdict"] == "too-few"

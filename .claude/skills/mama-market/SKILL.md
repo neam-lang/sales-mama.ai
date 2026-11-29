@@ -28,6 +28,10 @@ description: 'Answer Singapore market questions on the 3D Insights map: where a 
    | Size the market | `market_map.py size --segment <s> --product it-care\|cloud-phone\|managed-wifi\|bundle [--area <place>]` |
    | "Give me the market tour" | `market_map.py tour --segment <s>` (five stops; in the console the tour plays on the map; answer with the first stop only) |
    | Stand-outs, concentration, hot spots, trend, link | `market_map.py stats --segment <s> --test outliers\|concentration\|hotspots\|trend\|correlate [--x .. --y ..] [--area ..]` |
+   Building level (hexagons, accounts at their buildings) comes from `company-check/data/geo.sqlite`:
+   `market_map.py geocode --seed` (open data, no network) once, then `market_map.py geocode --segment <s>` to fill the
+   rest from OneMap (postal codes only; it is switched on in `knowledge/geo/sg_geo.meta.yaml`; ask before a run over
+   a few thousand codes, it takes about 10 minutes per 2,000). Re-run the map command afterwards.
    Add `--owner team` only for the manager (the script refuses it for reps), and `--exclude-hubs` when the
    question is about where companies operate rather than where they are registered.
 2. Run it with `--out company-check/reports/map-<slug>-<YYYY-MM-DD>.json`.

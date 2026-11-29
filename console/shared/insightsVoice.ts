@@ -15,6 +15,7 @@ export type InsightAction =
   | { kind: 'height'; key: Measure }
   | { kind: 'colour'; key: Measure }
   | { kind: 'pins'; on: boolean }
+  | { kind: 'hexes'; on: boolean }
   | { kind: 'tour'; act: 'start' | 'next' | 'prev' | 'pause' | 'resume' | 'end' }
   | { kind: 'help' };
 
@@ -26,7 +27,7 @@ export const PLACE_TERMS = ['Ang Mo Kio', 'Bedok', 'Bishan', 'Bukit Batok', 'Buk
   'Sembawang', 'Sengkang', 'Serangoon', 'Tampines', 'Tanglin', 'Toa Payoh', 'Woodlands', 'Yishun', 'whitespace', 'penetration', 'market tour'];
 
 export const INSIGHTS_HELP = 'On the map, try: fly to Tampines, show the East, rotate left, top view, colour by growth, '
-  + 'height by whitespace, panorama, or start the market tour.';
+  + 'height by whitespace, show buildings, panorama, or start the market tour.';
 
 const MEASURE_WORDS: [RegExp, Measure][] = [
   [/^(?:live )?(?:companies|company count|count|size|base|market base|number of companies)$/, 'base'],
@@ -94,6 +95,9 @@ export function parseInsight(text: string, places: PlaceList, ctx: { tour: boole
   if (h) { const k = measureOf(h[1]); if (k && HEIGHT_MEASURES.includes(k)) return { kind: 'height', key: k }; return null; }
   const c = /^(?:colou?r|shade)(?: it| the map| the towers)?(?: by| for| as| with)+ (.+)$/.exec(t);
   if (c) { const k = measureOf(c[1]); return k ? { kind: 'colour', key: k } : null; }
+  const hx = /^(show|hide)(?: me)?(?: the)? (?:hexagons?|hexes|buildings|building level|street level)$/.exec(t);
+  if (hx) return { kind: 'hexes', on: hx[1] === 'show' };
+  if (/^(?:building level|zoom to (?:building|street) level)$/.test(t)) return { kind: 'hexes', on: true };
   const pins = /^(show|hide)(?: me)? (?:my |our |the )?accounts$/.exec(t);
   if (pins) return { kind: 'pins', on: pins[1] === 'show' };
 
@@ -127,6 +131,7 @@ export function insightReply(a: InsightAction, scene: { noun: string; height: Me
     case 'height': return `Height now shows ${MEASURES[a.key].label.toLowerCase()}.`;
     case 'colour': return `Colour now shows ${MEASURES[a.key].label.toLowerCase()}.`;
     case 'pins': return a.on ? 'Your accounts are in violet.' : 'Accounts hidden.';
+    case 'hexes': return a.on ? 'Here it is building by building: each hexagon is about 300 metres.' : 'Back to the planning areas.';
     case 'tour': return { start: '', next: '', prev: '', pause: 'Paused.', resume: 'Carrying on.', end: 'Tour ended.' }[a.act];
     case 'help': return INSIGHTS_HELP;
   }

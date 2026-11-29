@@ -70,3 +70,12 @@ describe('spoken replies', () => {
     expect(v.length).toBeLessThanOrEqual(100);
   });
 });
+
+describe('building level', () => {
+  it('shows and hides the hexagons by voice', () => {
+    expect(p('show buildings')).toEqual({ kind: 'hexes', on: true });
+    expect(p('show the hexagons')).toEqual({ kind: 'hexes', on: true });
+    expect(p('building level')).toEqual({ kind: 'hexes', on: true });
+    expect(p('hide hexagons')).toEqual({ kind: 'hexes', on: false });
+  });
+});
