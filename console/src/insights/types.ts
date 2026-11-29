@@ -44,4 +44,6 @@ export interface StageHandle {
   zoom: (d: number) => void;
   /** Slow panorama orbit (spec §6.4); any pointer, wheel or key input stops it. */
   orbit: (on: boolean) => void;
+  /** The current 3D frame as a PNG data URL (for Share), or null. */
+  snapshot: () => string | null;
 }

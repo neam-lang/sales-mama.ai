@@ -129,3 +129,26 @@ describe('Market Tour', () => {
     expect(tourPrompt('all', 'live companies')).toContain('market_map.py tour --out company-check/reports/map-all-tour.json');
   });
 });
+
+describe('Share page', () => {
+  it('is self-contained: no scripts, no network, all 55 areas and how it was computed', async () => {
+    const { sharePage } = await import('../shared/insightsShare');
+    const areas = names.map((n, i) => ({ id: n.id, name: n.name, region: n.region, area_km2: n.area_km2, approx: i % 3 === 0, values: { base: 100 + i, growth: i - 20 } }));
+    const html = sharePage({ title: 'Singapore market: clinic companies <b>', summary: ['Lead.', 'More.'], asOf: '2026-10-14', licence: 'Contains information from … (https://data.gov.sg/open-data-licence).',
+      height: 'base', colour: 'growth', png: 'data:image/png;base64,AAAA', svg: '<svg><path d="M0,0Z" onclick="x()"/><script>alert(1)</script></svg>',
+      areas, method: { note: 'Registered address.', definitions: { base: 'Live companies.' }, placement: { exact: 5, sector: 4 } },
+      legend: [{ label: '< 0%', swatch: 'rgb(1,2,3)' }], generated: '2026-11-29T00:00:00Z' });
+    expect(html).not.toMatch(/<script|onclick|<link|src="http|url\(http/i);
+    expect(html).toContain('&lt;b&gt;');                                   // titles are escaped
+    expect((html.match(/<tr><th scope="row">/g) ?? []).length).toBe(55);
+    expect(html).toContain('≈ 154');                                       // estimated counts keep their mark
+    expect(html).toContain('How this was computed');
+    expect(html).toContain('data:image/png;base64,AAAA');
+  });
+  it('drops an image that is not a PNG data URL', async () => {
+    const { sharePage } = await import('../shared/insightsShare');
+    const html = sharePage({ title: 't', summary: [], height: 'base', colour: 'growth', png: 'https://evil.example/x.png', svg: '<svg/>', areas: [],
+      method: { note: '', definitions: {}, placement: {} }, legend: [], generated: '2026-11-29' });
+    expect(html).not.toContain('evil.example');
+  });
+});

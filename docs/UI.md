@@ -147,6 +147,19 @@ browser (localhost:4173) ──WebSocket── console server (Node) ──spawn
 
 ---
 
+## 3b. 3D Insights (`/insights`)
+
+The market map (docs/Sales-Mama-3D-Insights-design-spec.md). Scenes are `market_map.py` files in `company-check/reports/map-*.json`, listed under Reports as *Market maps*; a chat answer shows one through the `Map3D` component with *Open in 3D Insights*.
+
+- **Views:** 3D (deck.gl, a lazy chunk), Top (SVG, also the no-WebGL fallback and the shared page) and Table. All three show the same bound numbers; `≈` marks area counts estimated from the postal sector.
+- **Stack:** lead, KPIs, the selected area, statistical results as cards (sentence, method, n, interval, p), follow-ups, *How this was computed*.
+- **Motion:** fly-to, Market Tour (G; `.`/`,`/Space/Esc), panorama (P), regions (1–5), building hexagons (H). Reduced motion gives cuts, no orbit, no pulsing.
+- **Voice:** map phrases run on the map before anything reaches the model (`shared/insightsVoice.ts`); replies take numbers from the scene; the tour is narrated and the Mama Beam marks the place.
+- **Rules:** the browser computes no market number and a key never sends a prompt (G plays a tour that exists; asking for a new one is the button or a spoken request). *Share* downloads a page with a PNG of the 3D view, the SVG map, the table and the method; no script, no network.
+- **Tests:** Vitest (`test/geo.test.ts`, `test/insightsVoice.test.ts`), Playwright (`npm --prefix console run e2e`, prompts blocked), bundle budget (`npm --prefix console run budget`).
+
+---
+
 ## 4. Visual language (2026)
 
 | Token | Value | Use |

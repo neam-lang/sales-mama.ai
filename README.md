@@ -169,6 +169,19 @@ Verdicts: **Verified · Likely legitimate · Registry OK · Caution · Red flag 
 
 Also: *"how clean is my book?"* and *"compare SIA, Singtel and DBS"*. Real ACRA data (14 Oct 2026); numbers come from scripts, never the model.
 
+## 🗺️ 3D Insights
+
+**The whole Singapore market in 3D.** The console's Insights view turns the registry into a panoramic island of 55 planning areas: height is how many companies, colour is a second measure (growth, density, penetration, hot spots). Ask in chat or by voice, and the answer comes back as a scene: *"compare Tampines and Jurong East"*, *"size the IT Care market for clinics"*, *"any hot spots for F&B?"*, *"give me the market tour"*.
+
+<table>
+<tr>
+<td width="50%"><img src="docs/assets/insights-3d-tour.jpg" alt="Market tour on the 3D map: stop 3 of 5, fastest growing, Bedok, with the area card"><br><sub><b>"Give me the market tour"</b> · five stops, narrated in Sales Mama's voice, every sentence from the script.</sub></td>
+<td width="50%"><img src="docs/assets/insights-3d-buildings.jpg" alt="Building-level hexagons of F&B companies across Singapore"><br><sub><b>"Show buildings"</b> · companies within about 300 m, hexagon by hexagon, from open data and OneMap.</sub></td>
+</tr>
+</table>
+
+Fly with your voice (*"fly to Choa Chu Kang"*, *"rotate left"*, *"colour by growth"*), the keyboard (Q/E, W/S, 1–5, G, P, H) or the mouse; a Top view and a table carry the same numbers. Every figure, test and market size comes from `scripts/market_map.py` (stdlib statistics, stated n, method and interval); our share is *penetration*, never "market share". Spec: [docs/Sales-Mama-3D-Insights-design-spec.md](docs/Sales-Mama-3D-Insights-design-spec.md).
+
 ## 🖥️ The console
 
 `npm run console` opens a local web console on the same repo. It only reads: every change still goes through a skill in chat, and every send through `/mama-send` (ADR-0006, ADR-0007).
@@ -362,6 +375,6 @@ Every pilot mistake becomes a failing eval case before it is fixed.
 
 ## 📚 Docs
 
-[GUIDE](GUIDE.md) · [PLAN](PLAN.md) · [SETUP](SETUP.md) · [AGENTS](AGENTS.md) · [UI](docs/UI.md) · [SECURITY](docs/SECURITY.md) · [ADRs](docs/adr/)
+[GUIDE](GUIDE.md) · [PLAN](PLAN.md) · [SETUP](SETUP.md) · [AGENTS](AGENTS.md) · [UI](docs/UI.md) · [3D Insights](docs/Sales-Mama-3D-Insights-design-spec.md) · [SECURITY](docs/SECURITY.md) · [ADRs](docs/adr/)
 
 <p align="center"><sub>Built with <a href="https://claude.com/claude-code">Claude Code</a> · Apache 2.0 · Screens use fictional demo data</sub></p>

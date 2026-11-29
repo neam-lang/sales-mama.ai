@@ -44,6 +44,7 @@ export const Stage = forwardRef<StageHandle, StageProps>(function Stage(p, ref) 
   const { areas, height, colour, breaks, scheme, theme, selected, onSelect, focus, halos, pins, showPins, reduced, arcs, beam, hexes, showHexes } = p;
   const hexOn = !!(showHexes && hexes?.cells.length);
   const box = useRef<HTMLDivElement>(null);
+  const deckRef = useRef<any>(null);
   const [size, setSize] = useState({ w: 900, h: 600 });
   const [vs, setVs] = useState<VS | null>(null);
   const [pulse, setPulse] = useState(0);
@@ -89,6 +90,11 @@ export const Stage = forwardRef<StageHandle, StageProps>(function Stage(p, ref) 
     tilt: (deg: number) => setVs(v => v && { ...v, pitch: Math.max(0, Math.min(70, v.pitch + deg)), transitionDuration: reduced ? 0 : 400, transitionInterpolator: undefined }),
     zoom: (d: number) => setVs(v => v && { ...v, zoom: v.zoom + d, transitionDuration: reduced ? 0 : 300, transitionInterpolator: undefined }),
     orbit: (on: boolean) => setOrbiting(on && !reduced),
+    snapshot: () => {
+      const d = deckRef.current?.deck;
+      if (!d) return null;
+      try { d.redraw('share'); const c: HTMLCanvasElement | null = d.getCanvas?.() ?? d.canvas; return c ? c.toDataURL('image/png') : null; } catch { return null; }
+    },
   }), [home, frame, reduced]);
 
   // Panorama: +6 degrees a second, tilted to 60, until any input (spec §6.4). Off with reduced motion.
@@ -244,6 +250,7 @@ export const Stage = forwardRef<StageHandle, StageProps>(function Stage(p, ref) 
     <div className="in-deck" ref={box}>
       {vs && (
         <DeckGL
+          ref={deckRef}
           views={new MapView({ repeat: false, farZMultiplier: 3 } as any)}
           viewState={vs as any}
           onViewStateChange={({ viewState }) => setVs(viewState as VS)}

@@ -163,3 +163,5 @@
 
 /* Read by screen readers, never seen (the area announcer and the table caption) */
 .insights .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+.in-notice { position: absolute; top: 16px; left: 50%; transform: translateX(-50%); padding: 10px 16px; border-radius: var(--r-pill); background: var(--night); color: #fff; font: 500 13px var(--ui); box-shadow: var(--shadow-1); }

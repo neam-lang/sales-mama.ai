@@ -89,6 +89,8 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
   const [autoTour, setAutoTour] = useState(false);
   const before = useRef<{ h: Measure | null; c: Measure | null } | null>(null);
   const [beam, setBeam] = useState<string | null>(null);
+  const [notice, setNotice] = useState<string | null>(null);
+  useEffect(() => { if (!notice) return; const id = setTimeout(() => setNotice(null), 5000); return () => clearTimeout(id); }, [notice]);
   // The Mama Beam stays while Sales Mama is speaking about the area, then fades (at most 10 s).
   const pointAt = useCallback((id: string | null) => {
     setBeam(id);
@@ -156,10 +158,11 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
   }, []);
   const { tour, start: startTour, end: endTour, next: nextStop, prev: prevStop, toggle: pauseTour } = useTour(scene?.story, reduced, onStop, onEnd,
     () => !!insightsSpeaker()?.speaking());
-  const beginTour = useCallback(() => {
+  const beginTour = useCallback((mayAsk = true) => {
     if (scene?.story?.length) { before.current = { h: heightKey, c: colourKey }; if (view === 'table') setView(gl ? '3d' : 'top'); startTour(); return; }
     const existing = (files ?? []).find(f => /^Market tour/.test(f.title) && f.title.endsWith(scene?.title.replace(/^Singapore market: /, '') ?? ''));
     if (existing) { setAutoTour(true); setPath(existing.path); return; }
+    if (!mayAsk) { setNotice('This map has no tour yet. Press Market tour to ask Sales Mama for one.'); return; }
     if (scene) { setAutoTour(true); doAsk(tourPrompt(scene.segment, scene.title.replace(/^Singapore market: |^.*?: /, ''))); }
   }, [scene, files, heightKey, colourKey, view, gl, startTour, doAsk]);
   useEffect(() => {
@@ -187,7 +190,7 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
       else if (k === 'a') setShowPins(v => !v);
       else if (k === 'h') { if (voiceState.current.scene?.hexes?.cells.length) { setView(v => (v === '3d' || !gl ? v : '3d')); setShowHexes(v => !v); } }
       else if (k === 'p') toggleOrbit();
-      else if (k === 'g') { if (tour) endTour(); else beginTour(); }
+      else if (k === 'g') { if (tour) endTour(); else beginTour(false); }
       else if (/^[1-5]$/.test(k)) flyRegion(Number(k) - 1);
       else if (tour && (k === '.' || k === '>')) nextStop();
       else if (tour && (k === ',' || k === '<')) prevStop();
@@ -278,6 +281,12 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
               <button type="button" className={showHexes ? 'on' : ''} aria-pressed={showHexes} disabled={view !== '3d' || !gl}
                 onClick={() => setShowHexes(v => !v)} title={`Building level (H): ${scene.hexes.coverage_pct}% of companies have a building position`}>Buildings</button>
             ) : null}
+            <button type="button" disabled={!scene || !spec} title="Download a page with the 3D view, the flat map, the table and how it was computed"
+              onClick={async () => {
+                if (!scene || !spec) return;
+                const { downloadShare } = await import('./share');
+                downloadShare({ spec, scene, areas, height, colour, breaks, scheme, png: view === '3d' ? stage.current?.snapshot() ?? null : null, file: path });
+              }}>Share</button>
             <button type="button" className={orbit ? 'on' : ''} aria-pressed={orbit} disabled={view !== '3d' || !gl || reduced}
               onClick={toggleOrbit} title={reduced ? 'Off: your system asks for reduced motion' : 'Panorama (P)'}>Panorama</button>
           </div>
@@ -316,6 +325,7 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
             </div>
           )}
           <div className="sr-only" aria-live="polite">{announce}</div>
+          {notice && <div className="in-notice" role="status">{notice}</div>}
         </div>
       </div>
       {spec && scene && <Stack spec={spec} scene={scene} sel={sel} height={height} rank={rank} canAsk={canAsk} onAsk={doAsk} working={live && asked}
