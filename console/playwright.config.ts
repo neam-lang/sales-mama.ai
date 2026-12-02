@@ -1,6 +1,6 @@
 // Browser tests for 3D Insights (docs/Sales-Mama-3D-Insights-design-spec.md, Phase 3D-7). Starts its own console on
-// port 4199 against this repo and a fixture map (public aggregates, no account names). No prompt ever leaves the
-// browser: the tests drop prompt frames on the /mama socket.
+// port 4199; the fixture map (public aggregates, no account names) is served to the browser, never written into the
+// repo. No prompt ever leaves the browser: the tests drop prompt frames on the /mama socket.
 import { defineConfig } from '@playwright/test';
 
 const PORT = 4199;
@@ -12,7 +12,6 @@ export default defineConfig({
   workers: 1,
   retries: process.env.CI ? 1 : 0,
   updateSnapshots: 'missing',
-  globalSetup: './e2e/setup.ts',
   reporter: process.env.CI ? 'line' : 'list',
   use: {
     baseURL: `http://localhost:${PORT}`,

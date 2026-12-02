@@ -166,7 +166,8 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
     () => !!insightsSpeaker()?.speaking());
   const beginTour = useCallback((mayAsk = true) => {
     if (scene?.story?.length) { before.current = { h: heightKey, c: colourKey }; if (view === 'table') setView(gl ? '3d' : 'top'); startTour(); return; }
-    const existing = (files ?? []).find(f => /^Market tour/.test(f.title) && f.title.endsWith(scene?.title.replace(/^Singapore market: /, '') ?? ''));
+    const noun = scene ? scene.title.replace(/^.*?: /, '') : '';
+    const existing = noun ? (files ?? []).find(f => f.title === `Market tour: ${noun}`) : undefined;
     if (existing) { setAutoTour(true); setPath(existing.path); return; }
     if (!mayAsk) { setNotice('This map has no tour yet. Press Market tour to ask Sales Mama for one.'); return; }
     if (scene) { setAutoTour(true); doAsk(tourPrompt(scene.segment, scene.title.replace(/^Singapore market: |^.*?: /, ''))); }

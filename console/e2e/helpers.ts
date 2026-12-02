@@ -1,11 +1,22 @@
 // Shared by the browser tests: open the fixture map with prompts blocked.
 import { expect, type Page } from '@playwright/test';
+import { readFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const FILE = 'company-check/reports/map-e2e-clinics.json';
+export const FIXTURE = readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'fixtures', 'map-e2e-clinics.json'), 'utf8');
 
 const SCENE = `/insights?scene=${encodeURIComponent('company-check/reports/map-e2e-clinics.json')}`;
 
 /** Safety: nothing typed or clicked in a test may reach Claude Code. Prompt frames are dropped and counted. */
 export async function guard(page: Page): Promise<string[]> {
   const dropped: string[] = [];
+  // The fixture map is served to the browser only: the tests never write into company-check/reports, where
+  // Sales Mama's own sync would pick it up. The report list holds just this map.
+  await page.route('**/api/reports', route => route.fulfill({ json: [{ path: FILE, kind: 'map', title: 'E2E fixture: clinic companies',
+    subtitle: 'fixture', updated: '2026-11-29T00:00:00.000Z', bytes: FIXTURE.length }] }));
+  await page.route(`**/api/data?path=${encodeURIComponent(FILE)}`, route => route.fulfill({ contentType: 'application/json', body: FIXTURE }));
   await page.routeWebSocket(/\/mama$/, ws => {
     const server = ws.connectToServer();
     ws.onMessage(m => { if (String(m).includes('"type":"prompt"')) dropped.push(String(m).slice(0, 160)); else server.send(m); });

@@ -1,6 +1,6 @@
 // 3D Insights in a real browser: route, views with identical numbers, keyboard, tour, fallbacks, share, snapshots.
 import { expect, test } from '@playwright/test';
-import { guard, open } from './helpers';
+import { FIXTURE, guard, open } from './helpers';
 
 let dropped: string[] = [];
 test.beforeEach(async ({ page }) => { dropped = await guard(page); });
@@ -47,12 +47,9 @@ test('keyboard: step through areas, clear, tour, end', async ({ page }) => {
 });
 
 test('G on a map without a tour never asks Sales Mama', async ({ page }) => {
-  await page.route('**/api/data?**', async route => {
-    const res = await route.fetch();
-    const d = await res.json().catch(() => null);
-    if (d?.sections?.map) delete d.sections.map.story;
-    await route.fulfill(d ? { response: res, json: d } : { response: res });
-  });
+  const noTour = JSON.parse(FIXTURE);
+  delete noTour.sections.map.story;
+  await page.route('**/api/data?**', route => route.fulfill({ json: noTour }));
   await open(page);
   await page.keyboard.press('g');
   await expect(page.locator('.in-notice')).toContainText('no tour yet');
