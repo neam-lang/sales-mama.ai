@@ -18,6 +18,23 @@ export function setInsightsHandler(h: Handler | null) { handler = h; }
 /** The map's answer to a spoken phrase, or null to treat it as a question. */
 export function tryInsights(text: string): { reply: string } | null { return handler ? handler(text) : null; }
 
+// The live greeting waits for the realistic face (so the first words come with lips), at most GREET_WAIT_MS.
+export const GREET_WAIT_MS = 9000;
+let faceGreets = false;
+let greeter: { say: () => void; timer: ReturnType<typeof setTimeout> } | null = null;
+/** The face is on the map and can be joined: it will greet when it is on screen. */
+export function setFaceGreets(on: boolean) { faceGreets = on; if (!on) greetNow(); }
+export function faceWillGreet() { return faceGreets; }
+/** Hold a greeting for the face; it is said by greetNow() or, failing that, after GREET_WAIT_MS. */
+export function holdGreeting(say: () => void) {
+  if (greeter) clearTimeout(greeter.timer);
+  greeter = { say, timer: setTimeout(greetNow, GREET_WAIT_MS) };
+}
+/** Say the held greeting now (the face is on screen, or it could not join). */
+export function greetNow() { const g = greeter; greeter = null; if (g) { clearTimeout(g.timer); g.say(); } }
+/** Drop a held greeting (the conversation ended first). */
+export function dropGreeting() { if (greeter) clearTimeout(greeter.timer); greeter = null; }
+
 let asked: (() => void) | null = null;
 /** The map is told when a question was sent from it, so it opens the scene that comes back. */
 export function setInsightsAskListener(f: (() => void) | null) { asked = f; }

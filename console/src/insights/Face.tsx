@@ -6,6 +6,7 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { LogLevel, SimliClient } from 'simli-client';
 import { setAudioTap } from '../voice/audio';
+import { greetNow, setFaceGreets } from './voiceLink';
 import { Down24to16 } from '../../shared/resample';
 import type { AvatarFeed } from './Avatar';
 
@@ -36,6 +37,9 @@ export default function Face({ feed, label, onTalk, reduced, lookLeft, active }:
   const video = useRef<HTMLVideoElement>(null);
   const audio = useRef<HTMLAudioElement>(null);
 
+  // While the face can join, the live greeting waits for it (voiceLink); leaving the map or failing releases it.
+  useEffect(() => { setFaceGreets(!!available && phase !== 'failed'); }, [available, phase]);
+  useEffect(() => () => setFaceGreets(false), []);
   useEffect(() => { fetch('/api/face').then(r => r.json()).then(s => { setFaceName(String(s.face ?? '')); setAvailable(!!s.available); }).catch(() => setAvailable(false)); }, []);
 
   const keepStill = (v: HTMLVideoElement | null) => {
@@ -93,6 +97,7 @@ export default function Face({ feed, label, onTalk, reduced, lookLeft, active }:
         push: pcm => { try { const out = down.push(pcm); if (out.length) client?.sendAudioData(new Uint8Array(out.buffer, out.byteOffset, out.byteLength)); } catch { /* not open yet */ } },
         interrupt: () => { down.reset(); client?.ClearBuffer(); },
       });
+      greetNow();                                            // the face is on screen and wired: now say hello
       // Refresh the still of the presenter for when no session is running.
       setTimeout(() => keepStill(video.current), 1500);
     })().catch(e => end('failed', busy(String((e as Error).message ?? e)).slice(0, 160)));

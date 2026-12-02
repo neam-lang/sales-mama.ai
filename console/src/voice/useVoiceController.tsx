@@ -8,7 +8,7 @@ import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } fro
 import type { AccountInfo } from '../../server/repo';
 import { findMentions, SURE, withMentions, type Mention } from '../../shared/mentions';
 import { answerText, leadOf, speakable, spokenAnswer } from '../../shared/speakable';
-import { notifyInsightsAsked, setInsightsSpeaker, tryInsights } from '../insights/voiceLink';
+import { dropGreeting, faceWillGreet, holdGreeting, notifyInsightsAsked, setInsightsSpeaker, tryInsights } from '../insights/voiceLink';
 import { describeTool, type ToolItem } from '../../shared/stream';
 import {
   ackFor, APPROVAL_REPLY, isApproval, LIVE_BYE, LIVE_GREETING, LIVE_QUEUED, NAV_PHRASES, parseCommand, toolCommand, VOICE_HELP,
@@ -199,11 +199,15 @@ export function useVoiceController(d: Deps) {
   const startLive = useCallback(async () => {
     const v = voiceRef.current;
     await v.listen('conversation');
-    if (v.settings.engine === 'cascade') v.say(LIVE_GREETING, 'notice');
+    if (v.settings.engine !== 'cascade') return;
+    // On the map with the realistic face, the greeting waits until the face is on screen (lips from the first word).
+    if (dep.current.route === 'insights' && faceWillGreet()) holdGreeting(() => voiceRef.current?.say(LIVE_GREETING, 'notice'));
+    else v.say(LIVE_GREETING, 'notice');
   }, []);
   function endLive() {
     const v = voiceRef.current;
     if (v.mode !== 'conversation') return;
+    dropGreeting();
     v.cancelListen();
     v.say(LIVE_BYE, 'notice');
   }
