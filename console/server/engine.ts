@@ -22,13 +22,19 @@ export const VOICE_NOTE = 'MAMA_VOICE=on. This request was spoken in a live voic
  *  the header shows a red "PERMISSIONS SKIPPED" chip while it is on. */
 export const skipPermissions = () => process.env.MAMA_SKIP_PERMISSIONS === '1';
 
-export function buildArgs(prompt: string, sessionId?: string, voice = false, skip = skipPermissions()): string[] {
+/** Added when a question is asked on the 3D Insights map (docs/Sales-Mama-3D-Insights-design-spec.md §7.2). */
+export const INSIGHTS_NOTE = 'MAMA_VIEW=insights. This request was asked on the 3D Insights map. If it is a market question, '
+  + 'answer with the mama-market skill and save the scene with --out company-check/reports/map-<slug>-<YYYY-MM-DD>.json: '
+  + 'the map opens the newest scene by itself. If it is not about the market, answer normally.';
+
+export function buildArgs(prompt: string, sessionId?: string, voice = false, skip = skipPermissions(), view?: 'insights'): string[] {
+  const notes = ['MAMA_CARDS=on', ...(voice ? [VOICE_NOTE] : []), ...(view === 'insights' ? [INSIGHTS_NOTE] : [])];
   const args = [
     '-p',
     '--output-format', 'stream-json',
     '--verbose',
     '--include-partial-messages',
-    '--append-system-prompt', voice ? `MAMA_CARDS=on\n${VOICE_NOTE}` : 'MAMA_CARDS=on',
+    '--append-system-prompt', notes.join('\n'),
   ];
   if (skip) args.push('--dangerously-skip-permissions');
   if (sessionId && SESSION_ID.test(sessionId)) args.push('--resume', sessionId);
@@ -51,8 +57,8 @@ export class Run {
   private stderr = '';
   private ended = false;
 
-  constructor(cwd: string, prompt: string, sessionId: string | undefined, h: RunHandlers, voice = false) {
-    this.child = spawn(claudeBin(), buildArgs(prompt, sessionId, voice), {
+  constructor(cwd: string, prompt: string, sessionId: string | undefined, h: RunHandlers, voice = false, view?: 'insights') {
+    this.child = spawn(claudeBin(), buildArgs(prompt, sessionId, voice, skipPermissions(), view), {
       cwd,
       env: process.env,
       stdio: ['ignore', 'pipe', 'pipe'], // no stdin: avoids the CLI's 3 s wait for piped input

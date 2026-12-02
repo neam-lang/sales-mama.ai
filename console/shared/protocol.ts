@@ -25,7 +25,7 @@ export interface Rail {
 }
 
 export type ClientMsg =
-  | { type: 'prompt'; text: string; sessionId?: string; voice?: boolean }   // voice: spoken in a live conversation (short answer first)
+  | { type: 'prompt'; text: string; sessionId?: string; voice?: boolean; view?: 'insights' }   // voice: spoken (short answer first); view: asked on the 3D map
   | { type: 'stop' };
 
 export type ServerMsg =

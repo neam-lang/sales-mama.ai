@@ -8,7 +8,7 @@ import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } fro
 import type { AccountInfo } from '../../server/repo';
 import { findMentions, SURE, withMentions, type Mention } from '../../shared/mentions';
 import { answerText, leadOf, speakable, spokenAnswer } from '../../shared/speakable';
-import { setInsightsSpeaker, tryInsights } from '../insights/voiceLink';
+import { notifyInsightsAsked, setInsightsSpeaker, tryInsights } from '../insights/voiceLink';
 import { describeTool, type ToolItem } from '../../shared/stream';
 import {
   ackFor, APPROVAL_REPLY, isApproval, LIVE_BYE, LIVE_GREETING, LIVE_QUEUED, NAV_PHRASES, parseCommand, toolCommand, VOICE_HELP,
@@ -24,7 +24,7 @@ import { VoiceSettingsPanel } from './VoiceSettings';
 
 interface Deps {
   turns: ChatTurn[]; accounts: AccountInfo[]; canAsk: boolean; live: boolean; followUps: FollowUp[]; route: Route;
-  ask: (t: string, voice?: boolean) => void; stop: () => void; go: (r: Route) => void; newChat: () => void; queue: (t: string) => void;
+  ask: (t: string, voice?: boolean, view?: 'insights') => void; stop: () => void; go: (r: Route) => void; newChat: () => void; queue: (t: string) => void;
   edit: (t: string) => void; openRecent: () => boolean; openPalette: () => void; showHelp: () => void;
 }
 
@@ -43,6 +43,8 @@ export function useVoiceController(d: Deps) {
   const spoken = useRef(new Set<string>());
   const liveTurns = useRef(new Set<string>());
   const livePending = useRef<string | null>(null);      // spoken while a run is going: sent (as voice) when it ends
+  const livePendingView = useRef<'insights' | undefined>(undefined);
+  const liveMapTurn = useRef(false);                     // the next turn was asked on the map: speak it as a live answer
   const focus = useRef<number | null>(null);               // the answer in focus for voice navigation (null = latest)
 
   /** Read answer i aloud, with where it is ("Answer 2 of 5"). */
@@ -142,6 +144,15 @@ export function useVoiceController(d: Deps) {
       const cmd = parseCommand(text);
       if (cmd) { runCommand(cmd); return; }
       if (isApproval(text)) { voiceRef.current?.say(APPROVAL_REPLY, 'notice'); return; }
+      if (dep.current.route === 'insights') {
+        // On the 3D map: the question goes to Sales Mama from the map, and the answer's scene opens on the map.
+        const prompt = withMentions(text, findMentions(text, dep.current.accounts).filter(m => m.conf >= SURE));
+        notifyInsightsAsked();
+        liveMapTurn.current = true;                          // its short answer is spoken, live or push-to-talk
+        if (dep.current.canAsk) dep.current.ask(prompt, true, 'insights');
+        else { livePending.current = prompt; livePendingView.current = 'insights'; voiceRef.current?.say(LIVE_QUEUED, 'notice'); }
+        return;
+      }
       if (mode === 'conversation') {
         // Live: straight to Sales Mama. Only an unsure account name stops to ask.
         const mentions = findMentions(text, dep.current.accounts);
@@ -207,7 +218,7 @@ export function useVoiceController(d: Deps) {
         focus.current = null;
         clearFocus();
         if (pendingCall.current) { callFor.current.set(t.id, pendingCall.current); pendingCall.current = null; }
-        else if (cascadeLive) { liveTurns.current.add(t.id); voice.say(ackFor(t.prompt), 'ack'); }
+        else if (cascadeLive || liveMapTurn.current) { liveMapTurn.current = false; liveTurns.current.add(t.id); voice.say(ackFor(t.prompt), 'ack'); }
         else if (voice.speakAnswers && !voice.live) voice.say(ackFor(t.prompt), 'ack');
       }
       if (liveTurns.current.has(t.id) && !t.running && !spoken.current.has(t.id)) {
@@ -230,7 +241,7 @@ export function useVoiceController(d: Deps) {
 
   // A request spoken during a run goes out (still as voice) as soon as the run ends.
   useEffect(() => {
-    if (d.canAsk && livePending.current) { const p = livePending.current; livePending.current = null; d.ask(p, true); }
+    if (d.canAsk && livePending.current) { const p = livePending.current, v = livePendingView.current; livePending.current = null; livePendingView.current = undefined; d.ask(p, true, v); }
   }, [d.canAsk, d]);
 
   // Keys: hold ⌥Space to talk, ⌥⇧Space for live mode, ⌘. to repeat, Esc stops the voice first.
@@ -326,7 +337,7 @@ export function useVoiceController(d: Deps) {
 
   const headerExtra: ReactNode = (
     <>
-      {d.route !== 'chat' && !liveOn && <span className="hdr-orb">{orbEl}</span>}
+      {d.route !== 'chat' && d.route !== 'insights' && !liveOn && <span className="hdr-orb">{orbEl}</span>}
       {liveOn && (
         <button type="button" className="mic-on" onClick={endLive} title="End the live conversation">
           <i aria-hidden="true" />{voice.live ? 'GPT LIVE' : 'LIVE'}
@@ -343,7 +354,8 @@ export function useVoiceController(d: Deps) {
   );
 
   const settings = useMemo(() => (settingsOpen ? <VoiceSettingsPanel voice={voice} onClose={() => setSettingsOpen(false)} /> : null), [settingsOpen, voice]);
-  const panel: ReactNode = <>{settings}{livePanel}</>;
+  // On the 3D map the live panel sits on the map itself (InsightsView), not over the toolbar.
+  const panel: ReactNode = <>{settings}{d.route === 'insights' ? null : livePanel}</>;
 
-  return { voice, orb, above, headerExtra, panel };
+  return { voice, orb, above, headerExtra, panel, livePanel, liveOn };
 }

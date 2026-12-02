@@ -1,7 +1,7 @@
 // 3D Insights (docs/Sales-Mama-3D-Insights-design-spec.md §3, §6, §8): a panoramic Singapore where height is
 // size and colour is a second measure, with the insight stack beside it. Scenes are market_map.py data files
 // (company-check/reports/map-*.json); the console never computes a market number, it only draws and asks.
-import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { breaksOf, classLabels, colourOf, COLOUR_MEASURES, DIVERGING, fmt, HEIGHT_MEASURES, MEASURES, money, rankBy,
   sceneOf, type GeoCollection, type MapScene, type MarketSpec, type Measure } from '../../shared/geo';
 import { loadGeo, stageAreas } from './build';
@@ -10,7 +10,7 @@ import { TopView } from './TopView';
 import { TableView } from './TableView';
 import { dwellFor, useTour, type TourStop } from './tour';
 import { insightReply, parseInsight } from '../../shared/insightsVoice';
-import { insightsSpeaker, setInsightsHandler } from './voiceLink';
+import { insightsSpeaker, setInsightsAskListener, setInsightsHandler } from './voiceLink';
 
 const Stage = lazy(() => import('./Stage'));
 /** Lower-case the first letter only, so 'Serviceable (SAM)' reads 'serviceable (SAM)'. */
@@ -66,7 +66,11 @@ function setParams(next: Record<string, string | null>) {
   history.replaceState(null, '', `${location.pathname}${s ? `?${s}` : ''}`);
 }
 
-export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask: (text: string) => void; live: boolean; canAsk: boolean }) {
+export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, voiceOn }: {
+  theme: string; ask: (text: string) => void; live: boolean; canAsk: boolean;
+  /** Voice on the map: the orb and GO LIVE, and the live conversation panel (what you said, what Mama says). */
+  voiceDock?: ReactNode; livePanel?: ReactNode; voiceOn?: boolean;
+}) {
   const resolved = useResolvedTheme(theme);
   const reduced = useMemo(() => !!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches, []);
   const gl = useMemo(webgl2, []);
@@ -118,6 +122,8 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
     fetch(`/api/data?path=${encodeURIComponent(path)}`).then(async r => (r.ok ? r.json() : Promise.reject(new Error(await r.text()))))
       .then(d => { setSpec(d); setError(null); }).catch(e => setError(String(e)));
   }, [path]);
+  // A question spoken on the map: open the scene that comes back.
+  useEffect(() => { setInsightsAskListener(() => setAsked(true)); return () => setInsightsAskListener(null); }, []);
   // A map Sales Mama was asked to build appears as soon as the run ends.
   const wasLive = useRef(live);
   useEffect(() => {
@@ -258,6 +264,7 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
     <section className="insights" aria-label="3D Insights">
       <div className="in-main">
         <header className="in-bar">
+          {voiceDock && <div className="in-voice" aria-label="Talk to Sales Mama about the map">{voiceDock}</div>}
           <div className="in-title">
             <span className="in-eyebrow">3D Insights · Singapore</span>
             <select className="in-scene" value={path ?? ''} onChange={e => { setPath(e.target.value); setSelected(null); }} aria-label="Market map">
@@ -325,6 +332,8 @@ export function InsightsView({ theme, ask, live, canAsk }: { theme: string; ask:
             </div>
           )}
           <div className="sr-only" aria-live="polite">{announce}</div>
+          {voiceOn && livePanel ? <div className="in-live">{livePanel}</div> : null}
+          {voiceOn && !live && !tour && <div className="in-voice-hint">Say: “fly to Tampines”, “compare the East and the West”, “size the IT Care market”, “start the tour”</div>}
           {notice && <div className="in-notice" role="status">{notice}</div>}
         </div>
       </div>

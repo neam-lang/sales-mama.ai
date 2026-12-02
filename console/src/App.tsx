@@ -149,7 +149,7 @@ export function App() {
               voiceSlot={vc.orb} voiceAbove={vc.above} />
           </div>
           {route === 'book' && <BookView rail={rail} ctx={ctx} />}
-          {route === 'insights' && <InsightsView theme={theme} ask={ask} live={live} canAsk={canAsk} />}
+          {route === 'insights' && <InsightsView theme={theme} ask={ask} live={live} canAsk={canAsk} voiceDock={vc.orb} livePanel={vc.livePanel} voiceOn={vc.liveOn} />}
           {route === 'reports' && <ReportsView onOpen={setCanvas} current={canvas?.source} onMap={p => { history.pushState(null, '', `/insights?scene=${encodeURIComponent(p)}`); dispatchEvent(new PopStateEvent('popstate')); }} />}
         </main>
         {showCanvas && canvas

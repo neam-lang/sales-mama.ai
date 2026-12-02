@@ -193,3 +193,13 @@ describe('surface data (dataRef)', () => {
     expect(!r.ok && r.status).toBe(422);
   });
 });
+
+describe('questions asked on the 3D map', () => {
+  it('carry the Insights note to Claude Code, and only then', async () => {
+    const { buildArgs, INSIGHTS_NOTE, VOICE_NOTE } = await import('../server/engine');
+    const sys = (a: string[]) => a[a.indexOf('--append-system-prompt') + 1];
+    expect(sys(buildArgs('compare the east and the west', undefined, true, false, 'insights'))).toBe(`MAMA_CARDS=on\n${VOICE_NOTE}\n${INSIGHTS_NOTE}`);
+    expect(sys(buildArgs('hi', undefined, false, false))).toBe('MAMA_CARDS=on');
+    expect(INSIGHTS_NOTE).toContain('mama-market');
+  });
+});

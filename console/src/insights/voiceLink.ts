@@ -18,5 +18,10 @@ export function setInsightsHandler(h: Handler | null) { handler = h; }
 /** The map's answer to a spoken phrase, or null to treat it as a question. */
 export function tryInsights(text: string): { reply: string } | null { return handler ? handler(text) : null; }
 
+let asked: (() => void) | null = null;
+/** The map is told when a question was sent from it, so it opens the scene that comes back. */
+export function setInsightsAskListener(f: (() => void) | null) { asked = f; }
+export function notifyInsightsAsked() { asked?.(); }
+
 export function setInsightsSpeaker(s: InsightsSpeaker | null) { speaker = s; }
 export function insightsSpeaker(): InsightsSpeaker | null { return speaker; }

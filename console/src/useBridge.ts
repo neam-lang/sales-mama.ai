@@ -137,9 +137,9 @@ export function useBridge() {
 
   const send = useCallback((m: ClientMsg) => ws.current?.readyState === WebSocket.OPEN && ws.current.send(JSON.stringify(m)), []);
 
-  const ask = useCallback((text: string, voice = false) => {
+  const ask = useCallback((text: string, voice = false, view?: 'insights') => {
     if (!text.trim()) return;
-    send({ type: 'prompt', text: text.trim(), sessionId, ...(voice ? { voice: true } : {}) });
+    send({ type: 'prompt', text: text.trim(), sessionId, ...(voice ? { voice: true } : {}), ...(view ? { view } : {}) });
   }, [send, sessionId]);
 
   const stop = useCallback(() => send({ type: 'stop' }), [send]);
