@@ -17,6 +17,9 @@ export async function guard(page: Page): Promise<string[]> {
   await page.route('**/api/reports', route => route.fulfill({ json: [{ path: FILE, kind: 'map', title: 'E2E fixture: clinic companies',
     subtitle: 'fixture', updated: '2026-11-29T00:00:00.000Z', bytes: FIXTURE.length }] }));
   await page.route(`**/api/data?path=${encodeURIComponent(FILE)}`, route => route.fulfill({ contentType: 'application/json', body: FIXTURE }));
+  // Never start a paid face session from a test (and keep runs the same with or without a Simli key on the machine).
+  await page.route('**/api/face', route => route.fulfill({ json: { available: false, provider: 'simli', face: null } }));
+  await page.route('**/api/face/token', route => route.fulfill({ status: 503, body: 'no face in tests' }));
   await page.routeWebSocket(/\/mama$/, ws => {
     const server = ws.connectToServer();
     ws.onMessage(m => { if (String(m).includes('"type":"prompt"')) dropped.push(String(m).slice(0, 160)); else server.send(m); });
