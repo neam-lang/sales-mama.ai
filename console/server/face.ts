@@ -7,7 +7,8 @@ import { join } from 'node:path';
 
 const FILE = join(homedir(), '.config', 'sales-mama', 'simli.json');
 const TOKEN_URL = 'https://api.simli.ai/compose/token';
-/** Simli's documented default Trinity-2 stock face ("Anna"); a synthetic presenter, not a real person. */
+/** Simli's documented default Trinity-2 stock face ("Anna"); a synthetic presenter, not a real person. The owner's
+ *  simli.json picks another preset, e.g. "Mateo" (99767950-9d68-4783-a305-9118006d3363), to match a male voice. */
 export const DEFAULT_FACE = { id: '14c60d62-6ebf-424d-b626-1f4f91c33b04', name: 'Anna' };
 
 interface FaceConfig { apiKey: string; faceId: string; faceName: string; framing: Record<string, unknown> }
@@ -31,16 +32,16 @@ export function faceStatus() {
 }
 
 let lastToken = 0;
-/** A session token for one face session. Rate-limited (one every 5 s) so a page can't run up the bill. */
+/** A session token for one face session. Rate-limited (one every 2 s) so a page can't run up the bill. */
 export async function faceToken(fetchImpl: typeof fetch = fetch): Promise<{ ok: true; token: string } | { ok: false; status: number; error: string }> {
   const c = faceConfig();
   if (!c) return { ok: false, status: 503, error: `The realistic face is not set up: add {"api_key": "..."} to ${FILE}` };
-  if (Date.now() - lastToken < 5000) return { ok: false, status: 429, error: 'Too many face sessions; wait a few seconds.' };
+  if (Date.now() - lastToken < 2000) return { ok: false, status: 429, error: 'Too many face sessions; wait a few seconds.' };
   lastToken = Date.now();
   const res = await fetchImpl(TOKEN_URL, {
     method: 'POST',
     headers: { 'content-type': 'application/json', 'x-simli-api-key': c.apiKey },
-    body: JSON.stringify({ faceId: c.faceId, apiVersion: 'v2', handleSilence: true, maxSessionLength: 1800, maxIdleTime: 120,
+    body: JSON.stringify({ faceId: c.faceId, apiVersion: 'v2', handleSilence: true, maxSessionLength: 1800, maxIdleTime: 60,   // an abandoned session frees the plan's seat within a minute
       audioInputFormat: 'pcm16', ...c.framing }),
   });
   const body = await res.json().catch(() => ({})) as { session_token?: string; detail?: unknown };

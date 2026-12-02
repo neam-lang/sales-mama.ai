@@ -206,11 +206,11 @@ describe('questions asked on the 3D map', () => {
 
 describe('the realistic face (Simli)', () => {
   it('is off without a key, and the key never reaches the browser', async () => {
-    const { faceToken, DEFAULT_FACE } = await import('../server/face');
+    // Isolate from the owner's real ~/.config/sales-mama/simli.json: the module reads the home folder when loaded.
     const prev = process.env.SIMLI_API_KEY, home = process.env.HOME;
     process.env.HOME = '/nonexistent-home'; delete process.env.SIMLI_API_KEY;
-    // faceConfig reads ~/.config via os.homedir(); with no key in env this machine may still have a file, so only
-    // assert the key-handling contract with an explicit key below.
+    const { faceToken, faceStatus, DEFAULT_FACE } = await import('../server/face');
+    expect(faceStatus().available).toBe(false);
     process.env.SIMLI_API_KEY = 'sk-test-key';
     const calls: { url: string; init: any }[] = [];
     const fake = (async (url: string, init: any) => { calls.push({ url, init }); return new Response(JSON.stringify({ session_token: 'tok-123', warnings: [] }), { status: 200 }); }) as any;
@@ -220,7 +220,7 @@ describe('the realistic face (Simli)', () => {
     expect(calls[0].init.headers['x-simli-api-key']).toBe('sk-test-key');
     expect(JSON.parse(calls[0].init.body)).toMatchObject({ faceId: DEFAULT_FACE.id, handleSilence: true, audioInputFormat: 'pcm16' });
     expect(JSON.stringify(r)).not.toContain('sk-test-key');
-    const again = await faceToken(fake);                      // rate limit: one session every 5 s
+    const again = await faceToken(fake);                      // rate limit: one session every 2 s
     expect(again).toMatchObject({ ok: false, status: 429 });
     process.env.SIMLI_API_KEY = prev ?? ''; if (!prev) delete process.env.SIMLI_API_KEY; process.env.HOME = home;
   });
