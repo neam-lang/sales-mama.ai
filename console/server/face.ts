@@ -10,7 +10,7 @@ const TOKEN_URL = 'https://api.simli.ai/compose/token';
 /** Simli's documented default Trinity-2 stock face ("Anna"); a synthetic presenter, not a real person. */
 export const DEFAULT_FACE = { id: '14c60d62-6ebf-424d-b626-1f4f91c33b04', name: 'Anna' };
 
-interface FaceConfig { apiKey: string; faceId: string; faceName: string }
+interface FaceConfig { apiKey: string; faceId: string; faceName: string; framing: Record<string, unknown> }
 
 export function faceConfig(): FaceConfig | null {
   let d: Record<string, unknown> = {};
@@ -18,7 +18,11 @@ export function faceConfig(): FaceConfig | null {
   const apiKey = String(process.env.SIMLI_API_KEY ?? d.api_key ?? '').trim();
   if (!apiKey) return null;
   const faceId = String(d.face_id ?? DEFAULT_FACE.id).trim();
-  return { apiKey, faceId, faceName: String(d.face_name ?? (faceId === DEFAULT_FACE.id ? DEFAULT_FACE.name : 'custom')) };
+  // Framing: Simli's own 768x768 frame by default (a smaller canvas crops a window off-centre). Optional overrides in
+  // simli.json "framing": streaming_width/height (1:1, 16:9 or 9:16, min 512), avatar_position_x/y (0..1), camera {zoom, ...}.
+  const f = (d.framing && typeof d.framing === 'object' ? d.framing : {}) as Record<string, unknown>;
+  const framing = Object.fromEntries(Object.entries(f).filter(([k]) => ['streaming_width', 'streaming_height', 'avatar_position_x', 'avatar_position_y', 'camera'].includes(k)));
+  return { apiKey, faceId, faceName: String(d.face_name ?? (faceId === DEFAULT_FACE.id ? DEFAULT_FACE.name : 'custom')), framing };
 }
 
 export function faceStatus() {
@@ -37,7 +41,7 @@ export async function faceToken(fetchImpl: typeof fetch = fetch): Promise<{ ok: 
     method: 'POST',
     headers: { 'content-type': 'application/json', 'x-simli-api-key': c.apiKey },
     body: JSON.stringify({ faceId: c.faceId, apiVersion: 'v2', handleSilence: true, maxSessionLength: 1800, maxIdleTime: 120,
-      audioInputFormat: 'pcm16', streaming_width: 512, streaming_height: 512 }),
+      audioInputFormat: 'pcm16', ...c.framing }),
   });
   const body = await res.json().catch(() => ({})) as { session_token?: string; detail?: unknown };
   if (!res.ok || !body.session_token || body.session_token === 'FAIL TOKEN') {
