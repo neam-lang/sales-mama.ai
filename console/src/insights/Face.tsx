@@ -27,6 +27,32 @@ export default function Face({ feed, label, onTalk, reduced, lookLeft, active }:
 
   useEffect(() => { fetch('/api/face').then(r => r.json()).then(s => setAvailable(!!s.available)).catch(() => setAvailable(false)); }, []);
 
+  const keepStill = (v: HTMLVideoElement | null) => {
+    if (!v || !v.videoWidth) return false;
+    const c = document.createElement('canvas'); c.width = 360; c.height = Math.round(360 * v.videoHeight / v.videoWidth);
+    c.getContext('2d')?.drawImage(v, 0, 0, c.width, c.height);
+    try { const u = c.toDataURL('image/jpeg', 0.85); localStorage.setItem(POSTER, u); setPoster(u); return true; } catch { return false; }
+  };
+
+  // First visit: bring the presenter in for a moment, keep a still, and let her go, so the card shows her face
+  // from then on (a few seconds of face time, once per browser).
+  useEffect(() => {
+    if (!available || poster || active || !video.current || !audio.current) return;
+    let client: SimliClient | null = null, done = false;
+    setPhase('connecting');
+    (async () => {
+      const res = await fetch('/api/face/token', { method: 'POST' });
+      if (!res.ok) throw new Error(await res.text());
+      const { session_token } = await res.json() as { session_token: string };
+      if (done) return;
+      client = new SimliClient(session_token, video.current!, audio.current!, null, LogLevel.ERROR);
+      await client.start();
+      await new Promise(r => setTimeout(r, 1200));
+      keepStill(video.current);
+    })().catch(() => { /* the placeholder stays; a tap still works */ }).finally(() => { done = true; if (client) void client.stop(); setPhase(ph => (ph === 'connecting' ? 'off' : ph)); });
+    return () => { done = true; if (client) void client.stop(); };
+  }, [available, poster, active]);
+
   useEffect(() => {
     if (!active || !available || !video.current || !audio.current) return;
     let client: SimliClient | null = null, closed = false;
@@ -49,14 +75,8 @@ export default function Face({ feed, label, onTalk, reduced, lookLeft, active }:
         push: pcm => { try { const out = down.push(pcm); if (out.length) client?.sendAudioData(new Uint8Array(out.buffer, out.byteOffset, out.byteLength)); } catch { /* not open yet */ } },
         interrupt: () => { down.reset(); client?.ClearBuffer(); },
       });
-      // Keep a still of the presenter for when no session is running.
-      setTimeout(() => {
-        const v = video.current;
-        if (!v || !v.videoWidth) return;
-        const c = document.createElement('canvas'); c.width = 320; c.height = Math.round(320 * v.videoHeight / v.videoWidth);
-        c.getContext('2d')?.drawImage(v, 0, 0, c.width, c.height);
-        try { const u = c.toDataURL('image/jpeg', 0.85); localStorage.setItem(POSTER, u); setPoster(u); } catch { /* private mode */ }
-      }, 1500);
+      // Refresh the still of the presenter for when no session is running.
+      setTimeout(() => keepStill(video.current), 1500);
     })().catch(e => end('failed', String((e as Error).message ?? e).slice(0, 160)));
     return () => { closed = true; setAudioTap(null); if (client) void client.stop(); setPhase('off'); };
   }, [active, available]);
@@ -69,13 +89,13 @@ export default function Face({ feed, label, onTalk, reduced, lookLeft, active }:
       </Suspense>
     );
   }
-  const status = phase === 'connecting' ? 'Joining…' : phase === 'failed' ? `Face unavailable: ${why || 'try again'}` : label;
+  const status = phase === 'connecting' ? (active ? 'Joining…' : 'Saying hello…') : phase === 'failed' ? `Face unavailable: ${why || 'try again'}` : label;
   return (
     <button type="button" className={`in-face p-${phase}`} onClick={onTalk} aria-label={`Sales Mama, an AI assistant. ${status}. ${onTalk ? 'Tap to talk.' : ''}`}>
       <div className="in-face-frame">
         <video ref={video} autoPlay playsInline muted aria-hidden="true" />
         <audio ref={audio} autoPlay />
-        {phase !== 'live' && (poster ? <img src={poster} alt="" aria-hidden="true" /> : <span className="in-face-ph" aria-hidden="true">Sales Mama</span>)}
+        {phase !== 'live' && !(phase === 'connecting' && !active) && (poster ? <img src={poster} alt="" aria-hidden="true" /> : <span className="in-face-ph" aria-hidden="true">Tap to bring Sales Mama in</span>)}
       </div>
       <span className="in-avatar-tag"><b>Sales Mama · AI assistant</b><span>{status}</span></span>
     </button>
