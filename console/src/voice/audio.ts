@@ -157,6 +157,20 @@ export class Player {
 
   clock(): number { return this.playing ? audioContext().currentTime - this.startAt : -1; }
 
+  /** Energy in three bands of what is playing (for the avatar's mouth shape): low, mid, high, each 0..1. */
+  private freq = new Uint8Array(256);
+  bands(): [number, number, number] {
+    if (!this.analyser || !this.playing) return [0, 0, 0];
+    this.analyser.getByteFrequencyData(this.freq);
+    const bin = audioContext().sampleRate / this.analyser.fftSize;          // Hz per bin
+    const band = (lo: number, hi: number) => {
+      let s = 0, n = 0;
+      for (let i = Math.floor(lo / bin); i < Math.min(this.freq.length, Math.ceil(hi / bin)); i++) { s += this.freq[i]; n++; }
+      return n ? s / (n * 255) : 0;
+    };
+    return [band(150, 900), band(900, 2500), band(2500, 6000)];
+  }
+
   level(): number {
     if (!this.analyser || !this.playing) return 0;
     this.analyser.getFloatTimeDomainData(this.data);

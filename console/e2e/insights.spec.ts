@@ -65,6 +65,20 @@ test('share downloads a self-contained page', async ({ page }) => {
   expect((html.match(/<tr><th scope="row">/g) ?? []).length).toBe(55);
 });
 
+test('Sales Mama fronts the map: visible, tap to talk, M hides her', async ({ page }) => {
+  await open(page);
+  const av = page.locator('.in-avatar');
+  await expect(av).toBeVisible();
+  await expect(av.locator('canvas')).toBeVisible();
+  await expect(av).toHaveAttribute('aria-label', /Sales Mama/);
+  await page.keyboard.press('m');
+  await expect(av).toHaveCount(0);
+  await page.keyboard.press('m');
+  await expect(av).toBeVisible();
+  await page.getByRole('button', { name: 'Table' }).click();
+  await expect(av).toHaveCount(0);
+});
+
 test('phone width: no sideways scroll', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await open(page);
@@ -80,10 +94,10 @@ test.describe('reduced motion', () => {
 });
 
 test.describe('snapshots', () => {
-  test('top, light', async ({ page }) => { await open(page, '&view=top'); await expect(page.locator('.in-stage')).toHaveScreenshot('top-light.png'); });
+  test('top, light', async ({ page }) => { await page.emulateMedia({ reducedMotion: 'reduce' }); await open(page, '&view=top'); await expect(page.locator('.in-stage')).toHaveScreenshot('top-light.png'); });
   test('table', async ({ page }) => { await open(page, '&view=table'); await expect(page.locator('.in-stage')).toHaveScreenshot('table.png'); });
   test('top, dark', async ({ page }) => {
-    await page.emulateMedia({ colorScheme: 'dark' });
+    await page.emulateMedia({ colorScheme: 'dark', reducedMotion: 'reduce' });
     await open(page, '&view=top');
     await expect(page.locator('.in-stage')).toHaveScreenshot('top-dark.png');
   });

@@ -248,11 +248,12 @@ export function useVoice(handlers: VoiceHandlers) {
 
   const level = useCallback(() => (speaking ? player.current.level() * 3 : (micRef.current?.level ?? 0) * 6), [speaking]);
   const clock = useCallback(() => player.current.clock(), []);
+  const bands = useCallback(() => player.current.bands(), []);
 
   return {
     available, problem, providers, error, mic, mode, partial, heard, caption, speaking, live,
     speakAnswers: prefs.speakAnswers, settings, defaults,
-    listen, release, cancelListen, toggleConversation, say, sayStream, toolResult, repeat, stopSpeaking, setSpeakAnswers, setSettings, resetSettings, level, clock,
+    listen, release, cancelListen, toggleConversation, say, sayStream, toolResult, repeat, stopSpeaking, setSpeakAnswers, setSettings, resetSettings, level, clock, bands,
   };
 }
 

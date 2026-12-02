@@ -180,7 +180,7 @@ Also: *"how clean is my book?"* and *"compare SIA, Singtel and DBS"*. Real ACRA 
 </tr>
 </table>
 
-Fly with your voice (*"fly to Choa Chu Kang"*, *"rotate left"*, *"colour by growth"*), the keyboard (Q/E, W/S, 1–5, G, P, H) or the mouse; a Top view and a table carry the same numbers. Every figure, test and market size comes from `scripts/market_map.py` (stdlib statistics, stated n, method and interval); our share is *penetration*, never "market share". Spec: [docs/Sales-Mama-3D-Insights-design-spec.md](docs/Sales-Mama-3D-Insights-design-spec.md).
+A 3D Sales Mama avatar fronts the map and lip-syncs to her own voice: tap her and talk. Fly with your voice (*"fly to Choa Chu Kang"*, *"rotate left"*, *"colour by growth"*), ask market questions without leaving the map, or use the keyboard (Q/E, W/S, 1–5, G, P, H, M) or the mouse; a Top view and a table carry the same numbers. Every figure, test and market size comes from `scripts/market_map.py` (stdlib statistics, stated n, method and interval); our share is *penetration*, never "market share". Spec: [docs/Sales-Mama-3D-Insights-design-spec.md](docs/Sales-Mama-3D-Insights-design-spec.md).
 
 ## 🖥️ The console
 

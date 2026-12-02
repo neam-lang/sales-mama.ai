@@ -84,7 +84,7 @@ export const SHORTCUTS: [string, string][] = [
   ['⌘↓ / Ctrl ↓', 'Jump to the latest message'],
   ['g then t · c · k · b · i · r', 'Go to Today · Chat · Calendar · Book · Insights · Reports'],
   ['Q E · W S · 0 · T · [ ]', 'Insights: rotate · tilt · whole island · top view · step through areas'],
-  ['G · P · H · 1–5', 'Insights: Market tour · panorama · building level · fly to a region (Central, East, North, North-East, West)'],
+  ['G · P · H · M · 1–5', 'Insights: Market tour · panorama · building level · show or hide Sales Mama · fly to a region'],
   ['. , · Space · Esc', 'Market tour: next · previous · pause · end'],
   ['t · d · w · m · ← →', 'In the calendar: today, day, week, month, previous / next'],
   ['?', 'This sheet'],

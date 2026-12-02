@@ -514,6 +514,11 @@ Each phase ships alone, ends with green tests and leaves the console usable. The
 
 ---
 
+### Added after 3D-7 (2026-12-02): voice and avatar on the map
+
+- **Talk on the map.** On the Insights tab the orb and GO LIVE sit in the map toolbar and the live panel sits on the stage. A spoken question that is not a map command stays on the map: it goes to Sales Mama with `view: insights`, which adds a system note (`INSIGHTS_NOTE`, `server/engine.ts`) to answer with mama-market and save the scene; the newest scene opens on the map when the run ends, and the short answer is spoken.
+- **The Sales Mama avatar** (`console/src/insights/Avatar.tsx`, three.js 0.187, a lazy 135 KB gzip chunk): an original stylised character built from primitives in the Sales Mama palette, bottom-right of the map; tap her to talk, M hides her. Lip-sync (`shared/lipsync.ts`): the word under the playback clock (Inworld word timings) gives the mouth shape (ah, ee, oh, oo, closed for m/b/p, lip-on-teeth for f/v), the voice's loudness how far it opens; without timings the frequency bands pick the shape. Moods: idle (breathing, blinking), listening (leans in), hearing (nods with your voice), thinking (eyes up), speaking (lip-sync and small head bobs); she turns toward the area the Mama Beam points at. Reduced motion keeps only the mouth.
+
 ## 12. Testing and evals
 
 | Layer | Tests |

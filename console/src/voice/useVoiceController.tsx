@@ -354,8 +354,21 @@ export function useVoiceController(d: Deps) {
   );
 
   const settings = useMemo(() => (settingsOpen ? <VoiceSettingsPanel voice={voice} onClose={() => setSettingsOpen(false)} /> : null), [settingsOpen, voice]);
+  // The avatar's feed (3D Insights): read every frame through refs, so she never re-renders the page.
+  const feedState = useRef<'idle' | 'listening' | 'hearing' | 'thinking' | 'speaking'>('idle');
+  feedState.current = voice.speaking ? 'speaking' : voice.mic === 'hearing' ? 'hearing' : running ? 'thinking' : voice.mic === 'listening' ? 'listening' : 'idle';
+  const avatarFeed = useMemo(() => ({
+    state: () => feedState.current,
+    level: () => voiceRef.current?.level() ?? 0,
+    bands: () => voiceRef.current?.bands() ?? [0, 0, 0] as [number, number, number],
+    clock: () => voiceRef.current?.clock() ?? -1,
+    words: () => voiceRef.current?.caption?.words ?? [],
+  }), []);
+  const avatarLabel = { speaking: 'Speaking', hearing: 'Hearing you', thinking: running ? `Working: ${doing}` : 'Thinking', listening: 'Listening. Just talk.',
+    idle: liveOn ? 'Listening' : 'Tap me to talk' }[feedState.current];
+
   // On the 3D map the live panel sits on the map itself (InsightsView), not over the toolbar.
   const panel: ReactNode = <>{settings}{d.route === 'insights' ? null : livePanel}</>;
 
-  return { voice, orb, above, headerExtra, panel, livePanel, liveOn };
+  return { voice, orb, above, headerExtra, panel, livePanel, liveOn, avatarFeed, avatarLabel, toggleLive };
 }

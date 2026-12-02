@@ -13,6 +13,7 @@ import { insightReply, parseInsight } from '../../shared/insightsVoice';
 import { insightsSpeaker, setInsightsAskListener, setInsightsHandler } from './voiceLink';
 
 const Stage = lazy(() => import('./Stage'));
+const Avatar = lazy(() => import('./Avatar'));
 /** Lower-case the first letter only, so 'Serviceable (SAM)' reads 'serviceable (SAM)'. */
 const lower = (s: string) => s.charAt(0).toLowerCase() + s.slice(1);
 type ViewMode = '3d' | 'top' | 'table';
@@ -66,10 +67,12 @@ function setParams(next: Record<string, string | null>) {
   history.replaceState(null, '', `${location.pathname}${s ? `?${s}` : ''}`);
 }
 
-export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, voiceOn }: {
+export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, voiceOn, avatar }: {
   theme: string; ask: (text: string) => void; live: boolean; canAsk: boolean;
   /** Voice on the map: the orb and GO LIVE, and the live conversation panel (what you said, what Mama says). */
   voiceDock?: ReactNode; livePanel?: ReactNode; voiceOn?: boolean;
+  /** The 3D Sales Mama who fronts the voice (lip-sync, moods). */
+  avatar?: { feed: import('./Avatar').AvatarFeed; label: string; onTalk: () => void };
 }) {
   const resolved = useResolvedTheme(theme);
   const reduced = useMemo(() => !!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches, []);
@@ -85,6 +88,8 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
   const [selected, setSelected] = useState<string | null>(param('area'));
   const [showPins, setShowPins] = useState(true);
   const [showHexes, setShowHexes] = useState(false);
+  const [showAvatar, setShowAvatar] = useState(() => { try { return localStorage.getItem('mama.avatar') !== 'off'; } catch { return true; } });
+  useEffect(() => { try { localStorage.setItem('mama.avatar', showAvatar ? 'on' : 'off'); } catch { /* private mode */ } }, [showAvatar]);
   const [asked, setAsked] = useState(false);
   const stage = useRef<StageHandle>(null);
   const [orbit, setOrbit] = useState(false);
@@ -195,6 +200,7 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
       else if (k === '0') { setView(v => (v === 'table' ? v : '3d')); stage.current?.home(); }
       else if (k === 't') setView(v => (v === 'top' ? '3d' : 'top'));
       else if (k === 'a') setShowPins(v => !v);
+      else if (k === 'm') setShowAvatar(v => !v);
       else if (k === 'h') { if (voiceState.current.scene?.hexes?.cells.length) { setView(v => (v === '3d' || !gl ? v : '3d')); setShowHexes(v => !v); } }
       else if (k === 'p') toggleOrbit();
       else if (k === 'g') { if (tour) endTour(); else beginTour(false); }
@@ -334,6 +340,11 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
           )}
           <div className="sr-only" aria-live="polite">{announce}</div>
           {voiceOn && livePanel ? <div className="in-live">{livePanel}</div> : null}
+          {avatar && gl && showAvatar && view !== 'table' && (
+            <Suspense fallback={null}>
+              <Avatar feed={avatar.feed} label={avatar.label} onTalk={avatar.onTalk} reduced={reduced} lookLeft={!!beam} />
+            </Suspense>
+          )}
           {voiceOn && !live && !tour && <div className="in-voice-hint">Say: “fly to Tampines”, “compare the East and the West”, “size the IT Care market”, “start the tour”</div>}
           {notice && <div className="in-notice" role="status">{notice}</div>}
         </div>
