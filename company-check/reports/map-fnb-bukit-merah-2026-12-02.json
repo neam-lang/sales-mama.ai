@@ -1,0 +1,5464 @@
+{
+  "title": "Bukit Merah: F&B companies",
+  "summary": [
+    "Bukit Merah has about 1,249 F&B companies, rank 6 of 55.",
+    "New registrations vs the year before: 19.2%; whitespace 811."
+  ],
+  "order": [
+    "overview",
+    "map",
+    "trend",
+    "rank"
+  ],
+  "sections": {
+    "overview": {
+      "kind": "metrics",
+      "title": "Bukit Merah: F&B companies",
+      "subtitle": "ACRA data as of 2026-10-14 · 63.1% of placements estimated (≈)",
+      "items": [
+        {
+          "key": "base",
+          "label": "Live companies",
+          "value": 1249,
+          "status": "neutral"
+        },
+        {
+          "key": "addressable",
+          "label": "Addressable",
+          "value": 811,
+          "status": "neutral",
+          "note": "not home-based, 1 yr+, filing on time"
+        },
+        {
+          "key": "growth",
+          "label": "New registrations vs prior year",
+          "value": 19.2,
+          "unit": "%",
+          "status": "good"
+        },
+        {
+          "key": "age",
+          "label": "Median age",
+          "value": 6.0,
+          "unit": "yrs",
+          "status": "neutral"
+        },
+        {
+          "key": "accounts",
+          "label": "Our accounts (team accounts)",
+          "value": 0,
+          "status": "neutral"
+        },
+        {
+          "key": "penetration",
+          "label": "Penetration",
+          "value": 0.0,
+          "unit": "%",
+          "status": "neutral",
+          "note": "customers ÷ addressable; not market share"
+        },
+        {
+          "key": "whitespace",
+          "label": "Whitespace",
+          "value": 811,
+          "status": "neutral"
+        }
+      ],
+      "refs": [
+        "company-check/README.md"
+      ]
+    },
+    "map": {
+      "kind": "map3d",
+      "title": "Singapore market: F&B companies",
+      "segment": "fnb",
+      "height": {
+        "key": "base",
+        "label": "Live companies",
+        "unit": "companies"
+      },
+      "colour": {
+        "key": "growth",
+        "label": "New registrations vs prior year",
+        "unit": "%",
+        "breaks": [
+          9.7,
+          19,
+          32,
+          44
+        ],
+        "scheme": "mama-div"
+      },
+      "areas": [
+        {
+          "id": "ang-mo-kio",
+          "name": "Ang Mo Kio",
+          "region": "north-east",
+          "area_km2": 13.94,
+          "values": {
+            "base": 726,
+            "addressable": 399,
+            "density": 52.1,
+            "growth": 43.8,
+            "age": 4.1,
+            "ontime": 79.8,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 399,
+            "hubs": 17.7
+          },
+          "approx": true
+        },
+        {
+          "id": "bedok",
+          "name": "Bedok",
+          "region": "east",
+          "area_km2": 21.73,
+          "values": {
+            "base": 1430,
+            "addressable": 936,
+            "density": 65.8,
+            "growth": 31.8,
+            "age": 5.0,
+            "ontime": 80.7,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 936,
+            "hubs": 14.3
+          },
+          "approx": true
+        },
+        {
+          "id": "bishan",
+          "name": "Bishan",
+          "region": "central",
+          "area_km2": 7.61,
+          "values": {
+            "base": 631,
+            "addressable": 440,
+            "density": 82.9,
+            "growth": -22.9,
+            "age": 6.2,
+            "ontime": 79.3,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 440,
+            "hubs": 26.7
+          },
+          "approx": true
+        },
+        {
+          "id": "boon-lay",
+          "name": "Boon Lay",
+          "region": "west",
+          "area_km2": 8.28,
+          "values": {
+            "base": 34,
+            "addressable": 26,
+            "density": 4.1,
+            "growth": null,
+            "age": 3.9,
+            "ontime": 86.5,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 26,
+            "hubs": 38.8
+          },
+          "approx": true
+        },
+        {
+          "id": "bukit-batok",
+          "name": "Bukit Batok",
+          "region": "west",
+          "area_km2": 11.14,
+          "values": {
+            "base": 605,
+            "addressable": 306,
+            "density": 54.3,
+            "growth": 43.8,
+            "age": 4.0,
+            "ontime": 78.3,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 306,
+            "hubs": 16.3
+          },
+          "approx": true
+        },
+        {
+          "id": "bukit-merah",
+          "name": "Bukit Merah",
+          "region": "central",
+          "area_km2": 14.46,
+          "values": {
+            "base": 1249,
+            "addressable": 811,
+            "density": 86.4,
+            "growth": 19.2,
+            "age": 6.0,
+            "ontime": 74.1,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 811,
+            "hubs": 9.6
+          },
+          "approx": true
+        },
+        {
+          "id": "bukit-panjang",
+          "name": "Bukit Panjang",
+          "region": "west",
+          "area_km2": 9.01,
+          "values": {
+            "base": 328,
+            "addressable": 126,
+            "density": 36.4,
+            "growth": 111.8,
+            "age": 3.6,
+            "ontime": 83.0,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 126,
+            "hubs": 6.6
+          },
+          "approx": true
+        },
+        {
+          "id": "bukit-timah",
+          "name": "Bukit Timah",
+          "region": "central",
+          "area_km2": 17.52,
+          "values": {
+            "base": 371,
+            "addressable": 272,
+            "density": 21.2,
+            "growth": -15.7,
+            "age": 6.2,
+            "ontime": 72.6,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 272,
+            "hubs": 4.1
+          },
+          "approx": true
+        },
+        {
+          "id": "central-water-catchment",
+          "name": "Central Water Catchment",
+          "region": "north",
+          "area_km2": 37.16,
+          "values": {
+            "base": 0,
+            "addressable": 0,
+            "density": 0.0,
+            "growth": null,
+            "age": null,
+            "ontime": null,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": null,
+            "coverage": null,
+            "whitespace": 0,
+            "hubs": null
+          },
+          "approx": false
+        },
+        {
+          "id": "changi",
+          "name": "Changi",
+          "region": "east",
+          "area_km2": 43.36,
+          "values": {
+            "base": 151,
+            "addressable": 118,
+            "density": 3.5,
+            "growth": null,
+            "age": 6.6,
+            "ontime": 72.2,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 118,
+            "hubs": 0.0
+          },
+          "approx": true
+        },
+        {
+          "id": "changi-bay",
+          "name": "Changi Bay",
+          "region": "east",
+          "area_km2": 11.63,
+          "values": {
+            "base": 0,
+            "addressable": 0,
+            "density": 0.0,
+            "growth": null,
+            "age": null,
+            "ontime": null,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": null,
+            "coverage": null,
+            "whitespace": 0,
+            "hubs": null
+          },
+          "approx": false
+        },
+        {
+          "id": "choa-chu-kang",
+          "name": "Choa Chu Kang",
+          "region": "west",
+          "area_km2": 6.12,
+          "values": {
+            "base": 412,
+            "addressable": 126,
+            "density": 67.3,
+            "growth": 95.0,
+            "age": 2.8,
+            "ontime": 74.8,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 126,
+            "hubs": 0.0
+          },
+          "approx": true
+        },
+        {
+          "id": "clementi",
+          "name": "Clementi",
+          "region": "west",
+          "area_km2": 9.52,
+          "values": {
+            "base": 449,
+            "addressable": 288,
+            "density": 47.2,
+            "growth": 31.6,
+            "age": 5.1,
+            "ontime": 79.9,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 288,
+            "hubs": 4.2
+          },
+          "approx": true
+        },
+        {
+          "id": "downtown-core",
+          "name": "Downtown Core",
+          "region": "central",
+          "area_km2": 5.09,
+          "values": {
+            "base": 1819,
+            "addressable": 1314,
+            "density": 357.4,
+            "growth": 14.3,
+            "age": 5.5,
+            "ontime": 76.1,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 1314,
+            "hubs": 52.6
+          },
+          "approx": true
+        },
+        {
+          "id": "geylang",
+          "name": "Geylang",
+          "region": "central",
+          "area_km2": 9.64,
+          "values": {
+            "base": 1970,
+            "addressable": 1315,
+            "density": 204.4,
+            "growth": 13.2,
+            "age": 4.4,
+            "ontime": 76.3,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 1315,
+            "hubs": 37.3
+          },
+          "approx": true
+        },
+        {
+          "id": "hougang",
+          "name": "Hougang",
+          "region": "north-east",
+          "area_km2": 13.93,
+          "values": {
+            "base": 1099,
+            "addressable": 707,
+            "density": 78.9,
+            "growth": 22.8,
+            "age": 5.5,
+            "ontime": 84.4,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 707,
+            "hubs": 5.6
+          },
+          "approx": true
+        },
+        {
+          "id": "jurong-east",
+          "name": "Jurong East",
+          "region": "west",
+          "area_km2": 17.87,
+          "values": {
+            "base": 486,
+            "addressable": 272,
+            "density": 27.2,
+            "growth": 11.3,
+            "age": 4.3,
+            "ontime": 73.0,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 272,
+            "hubs": 36.7
+          },
+          "approx": true
+        },
+        {
+          "id": "jurong-west",
+          "name": "Jurong West",
+          "region": "west",
+          "area_km2": 14.68,
+          "values": {
+            "base": 857,
+            "addressable": 392,
+            "density": 58.4,
+            "growth": 71.4,
+            "age": 3.3,
+            "ontime": 82.1,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 392,
+            "hubs": 3.3
+          },
+          "approx": true
+        },
+        {
+          "id": "kallang",
+          "name": "Kallang",
+          "region": "central",
+          "area_km2": 8.58,
+          "values": {
+            "base": 1945,
+            "addressable": 1214,
+            "density": 226.7,
+            "growth": 9.7,
+            "age": 4.8,
+            "ontime": 67.5,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 1214,
+            "hubs": 23.5
+          },
+          "approx": true
+        },
+        {
+          "id": "lim-chu-kang",
+          "name": "Lim Chu Kang",
+          "region": "north",
+          "area_km2": 17.58,
+          "values": {
+            "base": 39,
+            "addressable": 31,
+            "density": 2.2,
+            "growth": null,
+            "age": 5.1,
+            "ontime": 88.6,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 31,
+            "hubs": 9.6
+          },
+          "approx": true
+        },
+        {
+          "id": "mandai",
+          "name": "Mandai",
+          "region": "north",
+          "area_km2": 11.77,
+          "values": {
+            "base": 28,
+            "addressable": 21,
+            "density": 2.4,
+            "growth": null,
+            "age": 4.1,
+            "ontime": 81.6,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 21,
+            "hubs": 20.9
+          },
+          "approx": true
+        },
+        {
+          "id": "marina-east",
+          "name": "Marina East",
+          "region": "central",
+          "area_km2": 1.84,
+          "values": {
+            "base": 0,
+            "addressable": 0,
+            "density": 0.0,
+            "growth": null,
+            "age": null,
+            "ontime": null,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": null,
+            "coverage": null,
+            "whitespace": 0,
+            "hubs": null
+          },
+          "approx": false
+        },
+        {
+          "id": "marina-south",
+          "name": "Marina South",
+          "region": "central",
+          "area_km2": 1.63,
+          "values": {
+            "base": 0,
+            "addressable": 0,
+            "density": 0.0,
+            "growth": null,
+            "age": null,
+            "ontime": null,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": null,
+            "coverage": null,
+            "whitespace": 0,
+            "hubs": null
+          },
+          "approx": false
+        },
+        {
+          "id": "marine-parade",
+          "name": "Marine Parade",
+          "region": "central",
+          "area_km2": 6.13,
+          "values": {
+            "base": 272,
+            "addressable": 184,
+            "density": 44.4,
+            "growth": -1.2,
+            "age": 5.9,
+            "ontime": 71.9,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 184,
+            "hubs": 11.9
+          },
+          "approx": true
+        },
+        {
+          "id": "museum",
+          "name": "Museum",
+          "region": "central",
+          "area_km2": 0.84,
+          "values": {
+            "base": 143,
+            "addressable": 103,
+            "density": 170.2,
+            "growth": null,
+            "age": 5.6,
+            "ontime": 76.6,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 103,
+            "hubs": 55.8
+          },
+          "approx": true
+        },
+        {
+          "id": "newton",
+          "name": "Newton",
+          "region": "central",
+          "area_km2": 2.06,
+          "values": {
+            "base": 101,
+            "addressable": 77,
+            "density": 49.0,
+            "growth": null,
+            "age": 5.9,
+            "ontime": 81.8,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 77,
+            "hubs": 11.0
+          },
+          "approx": true
+        },
+        {
+          "id": "north-eastern-islands",
+          "name": "North-Eastern Islands",
+          "region": "north-east",
+          "area_km2": 67.26,
+          "values": {
+            "base": 0,
+            "addressable": 0,
+            "density": 0.0,
+            "growth": null,
+            "age": null,
+            "ontime": null,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": null,
+            "coverage": null,
+            "whitespace": 0,
+            "hubs": null
+          },
+          "approx": false
+        },
+        {
+          "id": "novena",
+          "name": "Novena",
+          "region": "central",
+          "area_km2": 8.97,
+          "values": {
+            "base": 385,
+            "addressable": 250,
+            "density": 42.9,
+            "growth": 63.6,
+            "age": 6.5,
+            "ontime": 69.7,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 250,
+            "hubs": 16.4
+          },
+          "approx": true
+        },
+        {
+          "id": "orchard",
+          "name": "Orchard",
+          "region": "central",
+          "area_km2": 0.96,
+          "values": {
+            "base": 564,
+            "addressable": 414,
+            "density": 587.5,
+            "growth": 30.7,
+            "age": 5.9,
+            "ontime": 78.3,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 414,
+            "hubs": 39.7
+          },
+          "approx": true
+        },
+        {
+          "id": "outram",
+          "name": "Outram",
+          "region": "central",
+          "area_km2": 1.37,
+          "values": {
+            "base": 1124,
+            "addressable": 737,
+            "density": 820.4,
+            "growth": 2.3,
+            "age": 5.1,
+            "ontime": 67.4,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 737,
+            "hubs": 44.0
+          },
+          "approx": true
+        },
+        {
+          "id": "pasir-ris",
+          "name": "Pasir Ris",
+          "region": "east",
+          "area_km2": 15.97,
+          "values": {
+            "base": 356,
+            "addressable": 175,
+            "density": 22.3,
+            "growth": 21.0,
+            "age": 4.0,
+            "ontime": 74.5,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 175,
+            "hubs": 0.0
+          },
+          "approx": true
+        },
+        {
+          "id": "paya-lebar",
+          "name": "Paya Lebar",
+          "region": "east",
+          "area_km2": 11.69,
+          "values": {
+            "base": 2,
+            "addressable": 1,
+            "density": 0.2,
+            "growth": null,
+            "age": null,
+            "ontime": null,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 1,
+            "hubs": null
+          },
+          "approx": true
+        },
+        {
+          "id": "pioneer",
+          "name": "Pioneer",
+          "region": "west",
+          "area_km2": 12.22,
+          "values": {
+            "base": 94,
+            "addressable": 68,
+            "density": 7.7,
+            "growth": null,
+            "age": 3.4,
+            "ontime": 87.5,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 68,
+            "hubs": 35.1
+          },
+          "approx": true
+        },
+        {
+          "id": "punggol",
+          "name": "Punggol",
+          "region": "north-east",
+          "area_km2": 9.37,
+          "values": {
+            "base": 531,
+            "addressable": 118,
+            "density": 56.7,
+            "growth": 72.4,
+            "age": 2.8,
+            "ontime": 82.4,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 118,
+            "hubs": 0.0
+          },
+          "approx": true
+        },
+        {
+          "id": "queenstown",
+          "name": "Queenstown",
+          "region": "central",
+          "area_km2": 21.68,
+          "values": {
+            "base": 783,
+            "addressable": 516,
+            "density": 36.1,
+            "growth": 34.6,
+            "age": 5.3,
+            "ontime": 79.0,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 516,
+            "hubs": 3.6
+          },
+          "approx": true
+        },
+        {
+          "id": "river-valley",
+          "name": "River Valley",
+          "region": "central",
+          "area_km2": 1.48,
+          "values": {
+            "base": 153,
+            "addressable": 112,
+            "density": 103.4,
+            "growth": null,
+            "age": 5.6,
+            "ontime": 76.9,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 112,
+            "hubs": 23.6
+          },
+          "approx": true
+        },
+        {
+          "id": "rochor",
+          "name": "Rochor",
+          "region": "central",
+          "area_km2": 1.59,
+          "values": {
+            "base": 1060,
+            "addressable": 712,
+            "density": 666.7,
+            "growth": 19.0,
+            "age": 5.8,
+            "ontime": 68.8,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 712,
+            "hubs": 26.2
+          },
+          "approx": true
+        },
+        {
+          "id": "seletar",
+          "name": "Seletar",
+          "region": "north-east",
+          "area_km2": 10.85,
+          "values": {
+            "base": 23,
+            "addressable": 18,
+            "density": 2.1,
+            "growth": null,
+            "age": 4.6,
+            "ontime": 71.4,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 18,
+            "hubs": 0.0
+          },
+          "approx": true
+        },
+        {
+          "id": "sembawang",
+          "name": "Sembawang",
+          "region": "north",
+          "area_km2": 12.64,
+          "values": {
+            "base": 1024,
+            "addressable": 603,
+            "density": 81.0,
+            "growth": 38.4,
+            "age": 4.1,
+            "ontime": 81.5,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 603,
+            "hubs": 46.4
+          },
+          "approx": true
+        },
+        {
+          "id": "sengkang",
+          "name": "Sengkang",
+          "region": "north-east",
+          "area_km2": 10.6,
+          "values": {
+            "base": 759,
+            "addressable": 267,
+            "density": 71.6,
+            "growth": 50.3,
+            "age": 3.1,
+            "ontime": 76.7,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 267,
+            "hubs": 0.0
+          },
+          "approx": true
+        },
+        {
+          "id": "serangoon",
+          "name": "Serangoon",
+          "region": "north-east",
+          "area_km2": 10.1,
+          "values": {
+            "base": 413,
+            "addressable": 249,
+            "density": 40.9,
+            "growth": 14.4,
+            "age": 6.0,
+            "ontime": 79.2,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 249,
+            "hubs": 6.5
+          },
+          "approx": true
+        },
+        {
+          "id": "simpang",
+          "name": "Simpang",
+          "region": "north",
+          "area_km2": 8.28,
+          "values": {
+            "base": 0,
+            "addressable": 0,
+            "density": 0.0,
+            "growth": null,
+            "age": null,
+            "ontime": null,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": null,
+            "coverage": null,
+            "whitespace": 0,
+            "hubs": null
+          },
+          "approx": false
+        },
+        {
+          "id": "singapore-river",
+          "name": "Singapore River",
+          "region": "central",
+          "area_km2": 0.96,
+          "values": {
+            "base": 299,
+            "addressable": 211,
+            "density": 311.5,
+            "growth": -14.6,
+            "age": 5.4,
+            "ontime": 73.5,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 211,
+            "hubs": 47.2
+          },
+          "approx": true
+        },
+        {
+          "id": "southern-islands",
+          "name": "Southern Islands",
+          "region": "central",
+          "area_km2": 7.14,
+          "values": {
+            "base": 7,
+            "addressable": 6,
+            "density": 1.0,
+            "growth": null,
+            "age": 5.8,
+            "ontime": null,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 6,
+            "hubs": 0.0
+          },
+          "approx": true
+        },
+        {
+          "id": "straits-view",
+          "name": "Straits View",
+          "region": "central",
+          "area_km2": 1.13,
+          "values": {
+            "base": 0,
+            "addressable": 0,
+            "density": 0.0,
+            "growth": null,
+            "age": null,
+            "ontime": null,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": null,
+            "coverage": null,
+            "whitespace": 0,
+            "hubs": null
+          },
+          "approx": false
+        },
+        {
+          "id": "sungei-kadut",
+          "name": "Sungei Kadut",
+          "region": "north",
+          "area_km2": 17.51,
+          "values": {
+            "base": 112,
+            "addressable": 91,
+            "density": 6.4,
+            "growth": null,
+            "age": 5.1,
+            "ontime": 89.8,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 91,
+            "hubs": 10.2
+          },
+          "approx": true
+        },
+        {
+          "id": "tampines",
+          "name": "Tampines",
+          "region": "east",
+          "area_km2": 20.79,
+          "values": {
+            "base": 947,
+            "addressable": 468,
+            "density": 45.6,
+            "growth": 36.4,
+            "age": 4.3,
+            "ontime": 81.2,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 468,
+            "hubs": 8.8
+          },
+          "approx": true
+        },
+        {
+          "id": "tanglin",
+          "name": "Tanglin",
+          "region": "central",
+          "area_km2": 7.55,
+          "values": {
+            "base": 187,
+            "addressable": 146,
+            "density": 24.8,
+            "growth": null,
+            "age": 8.1,
+            "ontime": 73.8,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 146,
+            "hubs": 0.0
+          },
+          "approx": true
+        },
+        {
+          "id": "tengah",
+          "name": "Tengah",
+          "region": "west",
+          "area_km2": 7.36,
+          "values": {
+            "base": 76,
+            "addressable": 14,
+            "density": 10.3,
+            "growth": null,
+            "age": 1.4,
+            "ontime": 71.2,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 14,
+            "hubs": 0.0
+          },
+          "approx": true
+        },
+        {
+          "id": "toa-payoh",
+          "name": "Toa Payoh",
+          "region": "central",
+          "area_km2": 8.18,
+          "values": {
+            "base": 1061,
+            "addressable": 640,
+            "density": 129.7,
+            "growth": 5.9,
+            "age": 4.4,
+            "ontime": 77.8,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 640,
+            "hubs": 15.7
+          },
+          "approx": true
+        },
+        {
+          "id": "tuas",
+          "name": "Tuas",
+          "region": "west",
+          "area_km2": 47.7,
+          "values": {
+            "base": 134,
+            "addressable": 93,
+            "density": 2.8,
+            "growth": null,
+            "age": 4.9,
+            "ontime": 78.4,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 93,
+            "hubs": 7.4
+          },
+          "approx": true
+        },
+        {
+          "id": "western-islands",
+          "name": "Western Islands",
+          "region": "west",
+          "area_km2": 46.18,
+          "values": {
+            "base": 26,
+            "addressable": 19,
+            "density": 0.6,
+            "growth": null,
+            "age": 3.7,
+            "ontime": 86.5,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 19,
+            "hubs": 38.8
+          },
+          "approx": true
+        },
+        {
+          "id": "western-water-catchment",
+          "name": "Western Water Catchment",
+          "region": "west",
+          "area_km2": 69.75,
+          "values": {
+            "base": 0,
+            "addressable": 0,
+            "density": 0.0,
+            "growth": null,
+            "age": null,
+            "ontime": null,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": null,
+            "coverage": null,
+            "whitespace": 0,
+            "hubs": null
+          },
+          "approx": false
+        },
+        {
+          "id": "woodlands",
+          "name": "Woodlands",
+          "region": "north",
+          "area_km2": 13.61,
+          "values": {
+            "base": 1330,
+            "addressable": 684,
+            "density": 97.7,
+            "growth": 30.2,
+            "age": 4.2,
+            "ontime": 86.7,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 684,
+            "hubs": 33.8
+          },
+          "approx": true
+        },
+        {
+          "id": "yishun",
+          "name": "Yishun",
+          "region": "north",
+          "area_km2": 20.87,
+          "values": {
+            "base": 781,
+            "addressable": 372,
+            "density": 37.4,
+            "growth": 14.9,
+            "age": 3.4,
+            "ontime": 80.6,
+            "accounts": 0,
+            "customers": 0,
+            "penetration": 0.0,
+            "coverage": 0.0,
+            "whitespace": 372,
+            "hubs": 9.1
+          },
+          "approx": true
+        }
+      ],
+      "regions": [
+        {
+          "id": "north-east",
+          "name": "North-East"
+        },
+        {
+          "id": "east",
+          "name": "East"
+        },
+        {
+          "id": "central",
+          "name": "Central"
+        },
+        {
+          "id": "west",
+          "name": "West"
+        },
+        {
+          "id": "north",
+          "name": "North"
+        }
+      ],
+      "focus": [
+        "bukit-merah"
+      ],
+      "camera": "frame-focus",
+      "halos": [
+        "bukit-merah"
+      ],
+      "arcs": [],
+      "story": [],
+      "accounts": [
+        {
+          "account": "xunhuan",
+          "name": "XUNHUAN PTE. LTD.",
+          "stage": "new",
+          "area": "pasir-ris",
+          "approx": true
+        },
+        {
+          "account": "cafe-gyoen-matcha-bar",
+          "name": "CAFE GYOEN MATCHA BAR PTE. LTD.",
+          "stage": "new",
+          "area": "downtown-core",
+          "approx": true
+        },
+        {
+          "account": "jc-mega-f-and-b",
+          "name": "JC MEGA F&B PTE. LTD.",
+          "stage": "new",
+          "area": "tampines",
+          "approx": true
+        }
+      ],
+      "hexes": {
+        "radius_m": 175,
+        "min_n": 5,
+        "cells": [
+          [
+            103.67837,
+            1.32626,
+            9
+          ],
+          [
+            103.68654,
+            1.3405,
+            5
+          ],
+          [
+            103.6879,
+            1.34288,
+            6
+          ],
+          [
+            103.68927,
+            1.3405,
+            7
+          ],
+          [
+            103.69063,
+            1.34288,
+            11
+          ],
+          [
+            103.69199,
+            1.34525,
+            5
+          ],
+          [
+            103.69335,
+            1.34763,
+            8
+          ],
+          [
+            103.69199,
+            1.3405,
+            8
+          ],
+          [
+            103.69335,
+            1.34288,
+            13
+          ],
+          [
+            103.69471,
+            1.34525,
+            6
+          ],
+          [
+            103.69471,
+            1.3405,
+            8
+          ],
+          [
+            103.69608,
+            1.34288,
+            5
+          ],
+          [
+            103.6988,
+            1.34763,
+            8
+          ],
+          [
+            103.69471,
+            1.33576,
+            9
+          ],
+          [
+            103.69744,
+            1.3405,
+            15
+          ],
+          [
+            103.6988,
+            1.34288,
+            7
+          ],
+          [
+            103.70016,
+            1.34525,
+            8
+          ],
+          [
+            103.70425,
+            1.35237,
+            9
+          ],
+          [
+            103.69608,
+            1.33338,
+            28
+          ],
+          [
+            103.69744,
+            1.33576,
+            8
+          ],
+          [
+            103.70016,
+            1.3405,
+            5
+          ],
+          [
+            103.70152,
+            1.34288,
+            6
+          ],
+          [
+            103.70288,
+            1.34525,
+            8
+          ],
+          [
+            103.70016,
+            1.33576,
+            8
+          ],
+          [
+            103.70152,
+            1.33813,
+            5
+          ],
+          [
+            103.70561,
+            1.34525,
+            16
+          ],
+          [
+            103.70697,
+            1.34288,
+            7
+          ],
+          [
+            103.70969,
+            1.34763,
+            10
+          ],
+          [
+            103.71106,
+            1.35,
+            8
+          ],
+          [
+            103.71106,
+            1.34525,
+            10
+          ],
+          [
+            103.71242,
+            1.34763,
+            5
+          ],
+          [
+            103.71242,
+            1.34288,
+            7
+          ],
+          [
+            103.71378,
+            1.34525,
+            13
+          ],
+          [
+            103.71514,
+            1.34763,
+            10
+          ],
+          [
+            103.7165,
+            1.35,
+            6
+          ],
+          [
+            103.71786,
+            1.35237,
+            12
+          ],
+          [
+            103.71923,
+            1.35475,
+            8
+          ],
+          [
+            103.74102,
+            1.39273,
+            7
+          ],
+          [
+            103.7451,
+            1.39985,
+            7
+          ],
+          [
+            103.74646,
+            1.40223,
+            7
+          ],
+          [
+            103.77234,
+            1.44733,
+            8
+          ],
+          [
+            103.71923,
+            1.35,
+            53
+          ],
+          [
+            103.72059,
+            1.35237,
+            6
+          ],
+          [
+            103.72195,
+            1.35475,
+            14
+          ],
+          [
+            103.73693,
+            1.38086,
+            6
+          ],
+          [
+            103.74238,
+            1.39036,
+            8
+          ],
+          [
+            103.74374,
+            1.39273,
+            11
+          ],
+          [
+            103.74646,
+            1.39748,
+            11
+          ],
+          [
+            103.74919,
+            1.40223,
+            9
+          ],
+          [
+            103.75055,
+            1.4046,
+            10
+          ],
+          [
+            103.77234,
+            1.44259,
+            12
+          ],
+          [
+            103.7737,
+            1.44496,
+            5
+          ],
+          [
+            103.72059,
+            1.34763,
+            6
+          ],
+          [
+            103.72195,
+            1.35,
+            9
+          ],
+          [
+            103.72331,
+            1.35237,
+            6
+          ],
+          [
+            103.73693,
+            1.37611,
+            5
+          ],
+          [
+            103.73829,
+            1.37849,
+            8
+          ],
+          [
+            103.74919,
+            1.39748,
+            8
+          ],
+          [
+            103.75191,
+            1.40223,
+            7
+          ],
+          [
+            103.72467,
+            1.35,
+            22
+          ],
+          [
+            103.72604,
+            1.35237,
+            7
+          ],
+          [
+            103.73965,
+            1.37611,
+            11
+          ],
+          [
+            103.74102,
+            1.37849,
+            13
+          ],
+          [
+            103.74238,
+            1.38086,
+            9
+          ],
+          [
+            103.7737,
+            1.43546,
+            11
+          ],
+          [
+            103.77778,
+            1.44259,
+            12
+          ],
+          [
+            103.72604,
+            1.34763,
+            9
+          ],
+          [
+            103.7274,
+            1.35,
+            6
+          ],
+          [
+            103.73148,
+            1.35712,
+            8
+          ],
+          [
+            103.73284,
+            1.3595,
+            6
+          ],
+          [
+            103.74238,
+            1.37611,
+            7
+          ],
+          [
+            103.74374,
+            1.37849,
+            9
+          ],
+          [
+            103.7451,
+            1.38086,
+            5
+          ],
+          [
+            103.77234,
+            1.42834,
+            5
+          ],
+          [
+            103.7737,
+            1.43072,
+            13
+          ],
+          [
+            103.77506,
+            1.43309,
+            15
+          ],
+          [
+            103.77642,
+            1.43546,
+            18
+          ],
+          [
+            103.77778,
+            1.43784,
+            8
+          ],
+          [
+            103.72195,
+            1.33576,
+            13
+          ],
+          [
+            103.72331,
+            1.33813,
+            5
+          ],
+          [
+            103.72876,
+            1.34763,
+            7
+          ],
+          [
+            103.73012,
+            1.35,
+            12
+          ],
+          [
+            103.73284,
+            1.35475,
+            6
+          ],
+          [
+            103.73421,
+            1.35712,
+            7
+          ],
+          [
+            103.73557,
+            1.3595,
+            10
+          ],
+          [
+            103.74374,
+            1.37374,
+            11
+          ],
+          [
+            103.7451,
+            1.37611,
+            7
+          ],
+          [
+            103.74782,
+            1.38086,
+            5
+          ],
+          [
+            103.7737,
+            1.42597,
+            6
+          ],
+          [
+            103.77642,
+            1.43072,
+            8
+          ],
+          [
+            103.78051,
+            1.43784,
+            6
+          ],
+          [
+            103.72059,
+            1.32863,
+            7
+          ],
+          [
+            103.72195,
+            1.33101,
+            6
+          ],
+          [
+            103.72331,
+            1.33338,
+            9
+          ],
+          [
+            103.73012,
+            1.34525,
+            13
+          ],
+          [
+            103.73148,
+            1.34763,
+            12
+          ],
+          [
+            103.73557,
+            1.35475,
+            8
+          ],
+          [
+            103.73829,
+            1.3595,
+            6
+          ],
+          [
+            103.74646,
+            1.37374,
+            16
+          ],
+          [
+            103.74782,
+            1.37611,
+            7
+          ],
+          [
+            103.74919,
+            1.37849,
+            7
+          ],
+          [
+            103.75191,
+            1.38324,
+            5
+          ],
+          [
+            103.77915,
+            1.43072,
+            28
+          ],
+          [
+            103.78051,
+            1.43309,
+            12
+          ],
+          [
+            103.72331,
+            1.32863,
+            6
+          ],
+          [
+            103.73284,
+            1.34525,
+            5
+          ],
+          [
+            103.73829,
+            1.35475,
+            10
+          ],
+          [
+            103.73965,
+            1.35712,
+            10
+          ],
+          [
+            103.75327,
+            1.38086,
+            14
+          ],
+          [
+            103.78051,
+            1.42834,
+            5
+          ],
+          [
+            103.78187,
+            1.43072,
+            15
+          ],
+          [
+            103.78323,
+            1.43309,
+            7
+          ],
+          [
+            103.78732,
+            1.44021,
+            8
+          ],
+          [
+            103.78868,
+            1.44259,
+            6
+          ],
+          [
+            103.79004,
+            1.44496,
+            5
+          ],
+          [
+            103.73557,
+            1.34525,
+            5
+          ],
+          [
+            103.73965,
+            1.35237,
+            11
+          ],
+          [
+            103.74102,
+            1.35475,
+            10
+          ],
+          [
+            103.74238,
+            1.35712,
+            6
+          ],
+          [
+            103.74646,
+            1.36424,
+            5
+          ],
+          [
+            103.75463,
+            1.37849,
+            15
+          ],
+          [
+            103.75599,
+            1.38086,
+            5
+          ],
+          [
+            103.75872,
+            1.38561,
+            7
+          ],
+          [
+            103.76008,
+            1.38798,
+            9
+          ],
+          [
+            103.78595,
+            1.43309,
+            9
+          ],
+          [
+            103.79004,
+            1.44021,
+            8
+          ],
+          [
+            103.7914,
+            1.44259,
+            9
+          ],
+          [
+            103.79276,
+            1.44496,
+            16
+          ],
+          [
+            103.73693,
+            1.34288,
+            15
+          ],
+          [
+            103.74238,
+            1.35237,
+            11
+          ],
+          [
+            103.74782,
+            1.36187,
+            6
+          ],
+          [
+            103.74919,
+            1.36424,
+            6
+          ],
+          [
+            103.76144,
+            1.38561,
+            10
+          ],
+          [
+            103.7628,
+            1.38798,
+            9
+          ],
+          [
+            103.78868,
+            1.43309,
+            6
+          ],
+          [
+            103.79004,
+            1.43546,
+            5
+          ],
+          [
+            103.79549,
+            1.44496,
+            7
+          ],
+          [
+            103.79685,
+            1.44733,
+            29
+          ],
+          [
+            103.73829,
+            1.3405,
+            7
+          ],
+          [
+            103.74102,
+            1.34525,
+            17
+          ],
+          [
+            103.74238,
+            1.34763,
+            11
+          ],
+          [
+            103.74374,
+            1.35,
+            16
+          ],
+          [
+            103.7451,
+            1.35237,
+            11
+          ],
+          [
+            103.74782,
+            1.35712,
+            5
+          ],
+          [
+            103.74919,
+            1.3595,
+            8
+          ],
+          [
+            103.75055,
+            1.36187,
+            14
+          ],
+          [
+            103.76417,
+            1.38561,
+            7
+          ],
+          [
+            103.76553,
+            1.38798,
+            8
+          ],
+          [
+            103.76689,
+            1.39036,
+            6
+          ],
+          [
+            103.78868,
+            1.42834,
+            5
+          ],
+          [
+            103.7914,
+            1.43309,
+            5
+          ],
+          [
+            103.79413,
+            1.43784,
+            14
+          ],
+          [
+            103.79685,
+            1.44259,
+            9
+          ],
+          [
+            103.79821,
+            1.44496,
+            5
+          ],
+          [
+            103.79957,
+            1.44733,
+            11
+          ],
+          [
+            103.73829,
+            1.33576,
+            12
+          ],
+          [
+            103.74102,
+            1.3405,
+            9
+          ],
+          [
+            103.74238,
+            1.34288,
+            10
+          ],
+          [
+            103.74374,
+            1.34525,
+            5
+          ],
+          [
+            103.7451,
+            1.34763,
+            20
+          ],
+          [
+            103.74646,
+            1.35,
+            7
+          ],
+          [
+            103.75055,
+            1.35712,
+            11
+          ],
+          [
+            103.7628,
+            1.37849,
+            7
+          ],
+          [
+            103.76417,
+            1.38086,
+            9
+          ],
+          [
+            103.76689,
+            1.38561,
+            7
+          ],
+          [
+            103.76825,
+            1.38798,
+            8
+          ],
+          [
+            103.79276,
+            1.43072,
+            6
+          ],
+          [
+            103.79413,
+            1.43309,
+            7
+          ],
+          [
+            103.79685,
+            1.43784,
+            12
+          ],
+          [
+            103.79821,
+            1.44021,
+            8
+          ],
+          [
+            103.80093,
+            1.44496,
+            13
+          ],
+          [
+            103.8023,
+            1.44733,
+            6
+          ],
+          [
+            103.73965,
+            1.33338,
+            9
+          ],
+          [
+            103.7451,
+            1.34288,
+            10
+          ],
+          [
+            103.74646,
+            1.34525,
+            5
+          ],
+          [
+            103.74919,
+            1.35,
+            6
+          ],
+          [
+            103.75191,
+            1.35475,
+            5
+          ],
+          [
+            103.76961,
+            1.38561,
+            8
+          ],
+          [
+            103.77097,
+            1.38798,
+            17
+          ],
+          [
+            103.79413,
+            1.42834,
+            8
+          ],
+          [
+            103.79549,
+            1.43072,
+            6
+          ],
+          [
+            103.79685,
+            1.43309,
+            7
+          ],
+          [
+            103.79821,
+            1.43546,
+            7
+          ],
+          [
+            103.79957,
+            1.43784,
+            17
+          ],
+          [
+            103.80093,
+            1.44021,
+            11
+          ],
+          [
+            103.8023,
+            1.44259,
+            8
+          ],
+          [
+            103.80502,
+            1.44733,
+            9
+          ],
+          [
+            103.74238,
+            1.33338,
+            13
+          ],
+          [
+            103.74646,
+            1.3405,
+            8
+          ],
+          [
+            103.75191,
+            1.35,
+            5
+          ],
+          [
+            103.77097,
+            1.38324,
+            13
+          ],
+          [
+            103.79821,
+            1.43072,
+            7
+          ],
+          [
+            103.80093,
+            1.43546,
+            9
+          ],
+          [
+            103.8023,
+            1.43784,
+            8
+          ],
+          [
+            103.80366,
+            1.44021,
+            5
+          ],
+          [
+            103.73829,
+            1.32151,
+            22
+          ],
+          [
+            103.73965,
+            1.32389,
+            8
+          ],
+          [
+            103.74374,
+            1.33101,
+            76
+          ],
+          [
+            103.75327,
+            1.34763,
+            11
+          ],
+          [
+            103.75463,
+            1.35,
+            6
+          ],
+          [
+            103.76961,
+            1.37611,
+            9
+          ],
+          [
+            103.77097,
+            1.37849,
+            8
+          ],
+          [
+            103.80502,
+            1.43784,
+            8
+          ],
+          [
+            103.80638,
+            1.44021,
+            7
+          ],
+          [
+            103.80774,
+            1.44259,
+            13
+          ],
+          [
+            103.81591,
+            1.45683,
+            6
+          ],
+          [
+            103.74102,
+            1.32151,
+            9
+          ],
+          [
+            103.75463,
+            1.34525,
+            9
+          ],
+          [
+            103.75599,
+            1.34763,
+            10
+          ],
+          [
+            103.76417,
+            1.36187,
+            7
+          ],
+          [
+            103.77234,
+            1.37611,
+            8
+          ],
+          [
+            103.81319,
+            1.44733,
+            5
+          ],
+          [
+            103.81455,
+            1.44971,
+            12
+          ],
+          [
+            103.81591,
+            1.45208,
+            11
+          ],
+          [
+            103.81728,
+            1.45445,
+            9
+          ],
+          [
+            103.74238,
+            1.31914,
+            7
+          ],
+          [
+            103.74374,
+            1.32151,
+            13
+          ],
+          [
+            103.75599,
+            1.34288,
+            5
+          ],
+          [
+            103.75872,
+            1.34763,
+            21
+          ],
+          [
+            103.76008,
+            1.35,
+            5
+          ],
+          [
+            103.7737,
+            1.37374,
+            6
+          ],
+          [
+            103.77506,
+            1.37611,
+            5
+          ],
+          [
+            103.81591,
+            1.44733,
+            5
+          ],
+          [
+            103.81728,
+            1.44971,
+            6
+          ],
+          [
+            103.81864,
+            1.45208,
+            7
+          ],
+          [
+            103.82,
+            1.45445,
+            6
+          ],
+          [
+            103.76008,
+            1.34525,
+            10
+          ],
+          [
+            103.81864,
+            1.44733,
+            9
+          ],
+          [
+            103.82,
+            1.44971,
+            16
+          ],
+          [
+            103.82136,
+            1.45208,
+            10
+          ],
+          [
+            103.82136,
+            1.44733,
+            7
+          ],
+          [
+            103.82272,
+            1.44971,
+            11
+          ],
+          [
+            103.82409,
+            1.45208,
+            6
+          ],
+          [
+            103.82545,
+            1.44971,
+            6
+          ],
+          [
+            103.76961,
+            1.34288,
+            5
+          ],
+          [
+            103.75736,
+            1.31676,
+            31
+          ],
+          [
+            103.83226,
+            1.44733,
+            6
+          ],
+          [
+            103.7628,
+            1.32151,
+            9
+          ],
+          [
+            103.7737,
+            1.3405,
+            8
+          ],
+          [
+            103.82817,
+            1.43546,
+            6
+          ],
+          [
+            103.83362,
+            1.44496,
+            6
+          ],
+          [
+            103.76008,
+            1.31202,
+            26
+          ],
+          [
+            103.77642,
+            1.3405,
+            6
+          ],
+          [
+            103.82817,
+            1.43072,
+            20
+          ],
+          [
+            103.82953,
+            1.43309,
+            6
+          ],
+          [
+            103.83089,
+            1.43546,
+            14
+          ],
+          [
+            103.83226,
+            1.43784,
+            10
+          ],
+          [
+            103.7628,
+            1.31202,
+            5
+          ],
+          [
+            103.76417,
+            1.31439,
+            12
+          ],
+          [
+            103.76825,
+            1.32151,
+            6
+          ],
+          [
+            103.77778,
+            1.33813,
+            13
+          ],
+          [
+            103.82817,
+            1.42597,
+            5
+          ],
+          [
+            103.83226,
+            1.43309,
+            6
+          ],
+          [
+            103.76144,
+            1.30489,
+            5
+          ],
+          [
+            103.76553,
+            1.31202,
+            10
+          ],
+          [
+            103.76689,
+            1.31439,
+            7
+          ],
+          [
+            103.76825,
+            1.31676,
+            6
+          ],
+          [
+            103.77097,
+            1.32151,
+            17
+          ],
+          [
+            103.77234,
+            1.32389,
+            6
+          ],
+          [
+            103.77915,
+            1.33576,
+            13
+          ],
+          [
+            103.83634,
+            1.43546,
+            13
+          ],
+          [
+            103.8377,
+            1.43784,
+            13
+          ],
+          [
+            103.83907,
+            1.44021,
+            9
+          ],
+          [
+            103.76417,
+            1.30489,
+            15
+          ],
+          [
+            103.76825,
+            1.31202,
+            9
+          ],
+          [
+            103.76961,
+            1.31439,
+            8
+          ],
+          [
+            103.83226,
+            1.42359,
+            11
+          ],
+          [
+            103.83362,
+            1.42597,
+            9
+          ],
+          [
+            103.83498,
+            1.42834,
+            13
+          ],
+          [
+            103.83634,
+            1.43072,
+            9
+          ],
+          [
+            103.8377,
+            1.43309,
+            11
+          ],
+          [
+            103.83907,
+            1.43546,
+            20
+          ],
+          [
+            103.76553,
+            1.30252,
+            12
+          ],
+          [
+            103.76689,
+            1.30489,
+            6
+          ],
+          [
+            103.76961,
+            1.30964,
+            16
+          ],
+          [
+            103.77234,
+            1.31439,
+            5
+          ],
+          [
+            103.83362,
+            1.42122,
+            6
+          ],
+          [
+            103.83634,
+            1.42597,
+            6
+          ],
+          [
+            103.8377,
+            1.42834,
+            7
+          ],
+          [
+            103.84043,
+            1.43309,
+            25
+          ],
+          [
+            103.84179,
+            1.43546,
+            5
+          ],
+          [
+            103.83362,
+            1.41647,
+            7
+          ],
+          [
+            103.83498,
+            1.41885,
+            9
+          ],
+          [
+            103.83634,
+            1.42122,
+            19
+          ],
+          [
+            103.84315,
+            1.43309,
+            6
+          ],
+          [
+            103.83498,
+            1.4141,
+            8
+          ],
+          [
+            103.83634,
+            1.41647,
+            16
+          ],
+          [
+            103.8377,
+            1.41885,
+            8
+          ],
+          [
+            103.84043,
+            1.42359,
+            7
+          ],
+          [
+            103.84315,
+            1.42834,
+            9
+          ],
+          [
+            103.84451,
+            1.43072,
+            5
+          ],
+          [
+            103.84587,
+            1.43309,
+            15
+          ],
+          [
+            103.84043,
+            1.41885,
+            14
+          ],
+          [
+            103.84451,
+            1.42597,
+            17
+          ],
+          [
+            103.84724,
+            1.43072,
+            9
+          ],
+          [
+            103.84315,
+            1.41885,
+            11
+          ],
+          [
+            103.84587,
+            1.42359,
+            8
+          ],
+          [
+            103.84724,
+            1.42597,
+            13
+          ],
+          [
+            103.8486,
+            1.42834,
+            8
+          ],
+          [
+            103.78051,
+            1.30489,
+            5
+          ],
+          [
+            103.84587,
+            1.41885,
+            6
+          ],
+          [
+            103.84724,
+            1.42122,
+            8
+          ],
+          [
+            103.84996,
+            1.42597,
+            8
+          ],
+          [
+            103.85132,
+            1.42834,
+            9
+          ],
+          [
+            103.78323,
+            1.30489,
+            7
+          ],
+          [
+            103.78459,
+            1.30727,
+            10
+          ],
+          [
+            103.78732,
+            1.31202,
+            14
+          ],
+          [
+            103.85268,
+            1.42597,
+            12
+          ],
+          [
+            103.78868,
+            1.30964,
+            6
+          ],
+          [
+            103.78459,
+            1.29302,
+            6
+          ],
+          [
+            103.78868,
+            1.30015,
+            14
+          ],
+          [
+            103.79276,
+            1.30727,
+            29
+          ],
+          [
+            103.79549,
+            1.31202,
+            5
+          ],
+          [
+            103.83498,
+            1.38086,
+            15
+          ],
+          [
+            103.79549,
+            1.30727,
+            10
+          ],
+          [
+            103.83362,
+            1.36899,
+            5
+          ],
+          [
+            103.83634,
+            1.37374,
+            6
+          ],
+          [
+            103.8377,
+            1.37611,
+            8
+          ],
+          [
+            103.84043,
+            1.38086,
+            10
+          ],
+          [
+            103.84179,
+            1.38324,
+            5
+          ],
+          [
+            103.78595,
+            1.28115,
+            7
+          ],
+          [
+            103.79685,
+            1.30015,
+            10
+          ],
+          [
+            103.79957,
+            1.30489,
+            9
+          ],
+          [
+            103.80093,
+            1.30727,
+            20
+          ],
+          [
+            103.80638,
+            1.31676,
+            7
+          ],
+          [
+            103.80774,
+            1.31914,
+            7
+          ],
+          [
+            103.8377,
+            1.37137,
+            15
+          ],
+          [
+            103.83907,
+            1.37374,
+            13
+          ],
+          [
+            103.84043,
+            1.37611,
+            8
+          ],
+          [
+            103.84179,
+            1.37849,
+            6
+          ],
+          [
+            103.84315,
+            1.38086,
+            9
+          ],
+          [
+            103.83907,
+            1.36899,
+            5
+          ],
+          [
+            103.80093,
+            1.29777,
+            5
+          ],
+          [
+            103.84043,
+            1.36662,
+            23
+          ],
+          [
+            103.84315,
+            1.37137,
+            12
+          ],
+          [
+            103.7914,
+            1.27641,
+            6
+          ],
+          [
+            103.80366,
+            1.29777,
+            11
+          ],
+          [
+            103.83498,
+            1.35237,
+            7
+          ],
+          [
+            103.83634,
+            1.35475,
+            9
+          ],
+          [
+            103.84315,
+            1.36662,
+            12
+          ],
+          [
+            103.84451,
+            1.36899,
+            10
+          ],
+          [
+            103.84587,
+            1.37137,
+            13
+          ],
+          [
+            103.8023,
+            1.29065,
+            16
+          ],
+          [
+            103.80366,
+            1.29302,
+            14
+          ],
+          [
+            103.8377,
+            1.35237,
+            9
+          ],
+          [
+            103.84043,
+            1.35712,
+            39
+          ],
+          [
+            103.84179,
+            1.3595,
+            7
+          ],
+          [
+            103.84451,
+            1.36424,
+            5
+          ],
+          [
+            103.84587,
+            1.36662,
+            5
+          ],
+          [
+            103.84724,
+            1.36899,
+            7
+          ],
+          [
+            103.8486,
+            1.37137,
+            5
+          ],
+          [
+            103.8023,
+            1.2859,
+            11
+          ],
+          [
+            103.84451,
+            1.3595,
+            6
+          ],
+          [
+            103.84724,
+            1.36424,
+            37
+          ],
+          [
+            103.8486,
+            1.36662,
+            6
+          ],
+          [
+            103.79957,
+            1.27641,
+            6
+          ],
+          [
+            103.80502,
+            1.2859,
+            21
+          ],
+          [
+            103.80911,
+            1.29302,
+            7
+          ],
+          [
+            103.81047,
+            1.2954,
+            8
+          ],
+          [
+            103.84587,
+            1.35712,
+            6
+          ],
+          [
+            103.84996,
+            1.36424,
+            11
+          ],
+          [
+            103.85405,
+            1.37137,
+            11
+          ],
+          [
+            103.85541,
+            1.37374,
+            26
+          ],
+          [
+            103.80093,
+            1.27403,
+            5
+          ],
+          [
+            103.80774,
+            1.2859,
+            12
+          ],
+          [
+            103.80911,
+            1.28828,
+            5
+          ],
+          [
+            103.85268,
+            1.36424,
+            13
+          ],
+          [
+            103.85541,
+            1.36899,
+            11
+          ],
+          [
+            103.85677,
+            1.37137,
+            11
+          ],
+          [
+            103.85813,
+            1.37374,
+            8
+          ],
+          [
+            103.86903,
+            1.39273,
+            5
+          ],
+          [
+            103.87039,
+            1.39511,
+            11
+          ],
+          [
+            103.85405,
+            1.36187,
+            5
+          ],
+          [
+            103.85677,
+            1.36662,
+            14
+          ],
+          [
+            103.87039,
+            1.39036,
+            14
+          ],
+          [
+            103.87175,
+            1.39273,
+            6
+          ],
+          [
+            103.80774,
+            1.27641,
+            16
+          ],
+          [
+            103.81047,
+            1.28115,
+            9
+          ],
+          [
+            103.81455,
+            1.28828,
+            26
+          ],
+          [
+            103.84315,
+            1.33813,
+            17
+          ],
+          [
+            103.84451,
+            1.3405,
+            5
+          ],
+          [
+            103.8486,
+            1.34763,
+            6
+          ],
+          [
+            103.84996,
+            1.35,
+            9
+          ],
+          [
+            103.85677,
+            1.36187,
+            5
+          ],
+          [
+            103.87311,
+            1.39036,
+            9
+          ],
+          [
+            103.8772,
+            1.39748,
+            11
+          ],
+          [
+            103.80911,
+            1.27403,
+            11
+          ],
+          [
+            103.84451,
+            1.33576,
+            7
+          ],
+          [
+            103.84587,
+            1.33813,
+            21
+          ],
+          [
+            103.84724,
+            1.3405,
+            9
+          ],
+          [
+            103.8486,
+            1.34288,
+            6
+          ],
+          [
+            103.85132,
+            1.34763,
+            8
+          ],
+          [
+            103.87447,
+            1.38798,
+            9
+          ],
+          [
+            103.87583,
+            1.39036,
+            9
+          ],
+          [
+            103.8772,
+            1.39273,
+            18
+          ],
+          [
+            103.87856,
+            1.39511,
+            12
+          ],
+          [
+            103.87992,
+            1.39748,
+            10
+          ],
+          [
+            103.81047,
+            1.27166,
+            9
+          ],
+          [
+            103.81728,
+            1.28353,
+            25
+          ],
+          [
+            103.81864,
+            1.2859,
+            11
+          ],
+          [
+            103.82,
+            1.28828,
+            5
+          ],
+          [
+            103.82953,
+            1.30489,
+            19
+          ],
+          [
+            103.83634,
+            1.31676,
+            11
+          ],
+          [
+            103.84179,
+            1.32626,
+            17
+          ],
+          [
+            103.84451,
+            1.33101,
+            12
+          ],
+          [
+            103.84724,
+            1.33576,
+            7
+          ],
+          [
+            103.8486,
+            1.33813,
+            22
+          ],
+          [
+            103.84996,
+            1.3405,
+            11
+          ],
+          [
+            103.82,
+            1.28353,
+            12
+          ],
+          [
+            103.82136,
+            1.2859,
+            13
+          ],
+          [
+            103.83226,
+            1.30489,
+            39
+          ],
+          [
+            103.84179,
+            1.32151,
+            8
+          ],
+          [
+            103.84724,
+            1.33101,
+            5
+          ],
+          [
+            103.8486,
+            1.33338,
+            28
+          ],
+          [
+            103.84996,
+            1.33576,
+            11
+          ],
+          [
+            103.85132,
+            1.33813,
+            6
+          ],
+          [
+            103.85268,
+            1.3405,
+            17
+          ],
+          [
+            103.85541,
+            1.34525,
+            19
+          ],
+          [
+            103.8663,
+            1.36424,
+            12
+          ],
+          [
+            103.87039,
+            1.37137,
+            10
+          ],
+          [
+            103.87175,
+            1.37374,
+            17
+          ],
+          [
+            103.81864,
+            1.27641,
+            7
+          ],
+          [
+            103.82681,
+            1.29065,
+            18
+          ],
+          [
+            103.83498,
+            1.30489,
+            64
+          ],
+          [
+            103.83907,
+            1.31202,
+            15
+          ],
+          [
+            103.84315,
+            1.31914,
+            8
+          ],
+          [
+            103.84451,
+            1.32151,
+            8
+          ],
+          [
+            103.84724,
+            1.32626,
+            6
+          ],
+          [
+            103.85132,
+            1.33338,
+            15
+          ],
+          [
+            103.85268,
+            1.33576,
+            8
+          ],
+          [
+            103.85541,
+            1.3405,
+            11
+          ],
+          [
+            103.87175,
+            1.36899,
+            41
+          ],
+          [
+            103.87311,
+            1.37137,
+            7
+          ],
+          [
+            103.8772,
+            1.37849,
+            7
+          ],
+          [
+            103.87856,
+            1.38086,
+            10
+          ],
+          [
+            103.88128,
+            1.38561,
+            6
+          ],
+          [
+            103.88537,
+            1.39273,
+            6
+          ],
+          [
+            103.88673,
+            1.39511,
+            6
+          ],
+          [
+            103.88809,
+            1.39748,
+            21
+          ],
+          [
+            103.89081,
+            1.40223,
+            11
+          ],
+          [
+            103.89626,
+            1.41172,
+            5
+          ],
+          [
+            103.90035,
+            1.41885,
+            7
+          ],
+          [
+            103.82136,
+            1.27641,
+            8
+          ],
+          [
+            103.82545,
+            1.28353,
+            6
+          ],
+          [
+            103.82817,
+            1.28828,
+            18
+          ],
+          [
+            103.82953,
+            1.29065,
+            7
+          ],
+          [
+            103.83089,
+            1.29302,
+            22
+          ],
+          [
+            103.84451,
+            1.31676,
+            24
+          ],
+          [
+            103.85541,
+            1.33576,
+            5
+          ],
+          [
+            103.85677,
+            1.33813,
+            5
+          ],
+          [
+            103.87447,
+            1.36899,
+            8
+          ],
+          [
+            103.87856,
+            1.37611,
+            5
+          ],
+          [
+            103.87992,
+            1.37849,
+            13
+          ],
+          [
+            103.88401,
+            1.38561,
+            5
+          ],
+          [
+            103.88673,
+            1.39036,
+            5
+          ],
+          [
+            103.88809,
+            1.39273,
+            8
+          ],
+          [
+            103.89354,
+            1.40223,
+            8
+          ],
+          [
+            103.8949,
+            1.4046,
+            5
+          ],
+          [
+            103.89626,
+            1.40698,
+            7
+          ],
+          [
+            103.89898,
+            1.41172,
+            5
+          ],
+          [
+            103.90171,
+            1.41647,
+            8
+          ],
+          [
+            103.90307,
+            1.41885,
+            8
+          ],
+          [
+            103.82272,
+            1.27403,
+            7
+          ],
+          [
+            103.82545,
+            1.27878,
+            8
+          ],
+          [
+            103.82681,
+            1.28115,
+            10
+          ],
+          [
+            103.85677,
+            1.33338,
+            10
+          ],
+          [
+            103.85813,
+            1.33576,
+            18
+          ],
+          [
+            103.85949,
+            1.33813,
+            10
+          ],
+          [
+            103.86903,
+            1.35475,
+            8
+          ],
+          [
+            103.87039,
+            1.35712,
+            5
+          ],
+          [
+            103.87583,
+            1.36662,
+            10
+          ],
+          [
+            103.87992,
+            1.37374,
+            6
+          ],
+          [
+            103.88128,
+            1.37611,
+            10
+          ],
+          [
+            103.88809,
+            1.38798,
+            6
+          ],
+          [
+            103.89626,
+            1.40223,
+            5
+          ],
+          [
+            103.89762,
+            1.4046,
+            15
+          ],
+          [
+            103.89898,
+            1.40698,
+            8
+          ],
+          [
+            103.90171,
+            1.41172,
+            9
+          ],
+          [
+            103.90579,
+            1.41885,
+            7
+          ],
+          [
+            103.82,
+            1.26454,
+            5
+          ],
+          [
+            103.82409,
+            1.27166,
+            7
+          ],
+          [
+            103.82545,
+            1.27403,
+            16
+          ],
+          [
+            103.82817,
+            1.27878,
+            9
+          ],
+          [
+            103.82953,
+            1.28115,
+            6
+          ],
+          [
+            103.83089,
+            1.28353,
+            5
+          ],
+          [
+            103.83226,
+            1.2859,
+            12
+          ],
+          [
+            103.84996,
+            1.31676,
+            13
+          ],
+          [
+            103.85405,
+            1.32389,
+            12
+          ],
+          [
+            103.85541,
+            1.32626,
+            5
+          ],
+          [
+            103.85813,
+            1.33101,
+            14
+          ],
+          [
+            103.85949,
+            1.33338,
+            6
+          ],
+          [
+            103.86903,
+            1.35,
+            9
+          ],
+          [
+            103.87039,
+            1.35237,
+            7
+          ],
+          [
+            103.87175,
+            1.35475,
+            12
+          ],
+          [
+            103.87311,
+            1.35712,
+            6
+          ],
+          [
+            103.88128,
+            1.37137,
+            7
+          ],
+          [
+            103.88401,
+            1.37611,
+            6
+          ],
+          [
+            103.89081,
+            1.38798,
+            10
+          ],
+          [
+            103.89218,
+            1.39036,
+            10
+          ],
+          [
+            103.89626,
+            1.39748,
+            9
+          ],
+          [
+            103.89762,
+            1.39985,
+            9
+          ],
+          [
+            103.89898,
+            1.40223,
+            5
+          ],
+          [
+            103.90035,
+            1.4046,
+            5
+          ],
+          [
+            103.83362,
+            1.28353,
+            15
+          ],
+          [
+            103.85677,
+            1.32389,
+            21
+          ],
+          [
+            103.85813,
+            1.32626,
+            10
+          ],
+          [
+            103.86358,
+            1.33576,
+            5
+          ],
+          [
+            103.87311,
+            1.35237,
+            5
+          ],
+          [
+            103.88264,
+            1.36899,
+            5
+          ],
+          [
+            103.88401,
+            1.37137,
+            6
+          ],
+          [
+            103.88537,
+            1.37374,
+            25
+          ],
+          [
+            103.88673,
+            1.37611,
+            8
+          ],
+          [
+            103.88809,
+            1.37849,
+            14
+          ],
+          [
+            103.88945,
+            1.38086,
+            5
+          ],
+          [
+            103.89218,
+            1.38561,
+            6
+          ],
+          [
+            103.89354,
+            1.38798,
+            8
+          ],
+          [
+            103.8949,
+            1.39036,
+            5
+          ],
+          [
+            103.89626,
+            1.39273,
+            6
+          ],
+          [
+            103.89898,
+            1.39748,
+            10
+          ],
+          [
+            103.90579,
+            1.40935,
+            16
+          ],
+          [
+            103.90852,
+            1.4141,
+            6
+          ],
+          [
+            103.91124,
+            1.41885,
+            16
+          ],
+          [
+            103.82136,
+            1.25741,
+            6
+          ],
+          [
+            103.83907,
+            1.28828,
+            7
+          ],
+          [
+            103.84451,
+            1.29777,
+            11
+          ],
+          [
+            103.84996,
+            1.30727,
+            24
+          ],
+          [
+            103.85268,
+            1.31202,
+            7
+          ],
+          [
+            103.85405,
+            1.31439,
+            5
+          ],
+          [
+            103.85949,
+            1.32389,
+            5
+          ],
+          [
+            103.86085,
+            1.32626,
+            11
+          ],
+          [
+            103.86494,
+            1.33338,
+            7
+          ],
+          [
+            103.8772,
+            1.35475,
+            8
+          ],
+          [
+            103.88809,
+            1.37374,
+            10
+          ],
+          [
+            103.89081,
+            1.37849,
+            11
+          ],
+          [
+            103.89354,
+            1.38324,
+            16
+          ],
+          [
+            103.89626,
+            1.38798,
+            8
+          ],
+          [
+            103.90035,
+            1.39511,
+            6
+          ],
+          [
+            103.90443,
+            1.40223,
+            6
+          ],
+          [
+            103.90579,
+            1.4046,
+            9
+          ],
+          [
+            103.9126,
+            1.41647,
+            5
+          ],
+          [
+            103.84043,
+            1.2859,
+            108
+          ],
+          [
+            103.84179,
+            1.28828,
+            6
+          ],
+          [
+            103.8486,
+            1.30015,
+            32
+          ],
+          [
+            103.85268,
+            1.30727,
+            7
+          ],
+          [
+            103.85541,
+            1.31202,
+            10
+          ],
+          [
+            103.85949,
+            1.31914,
+            8
+          ],
+          [
+            103.86085,
+            1.32151,
+            24
+          ],
+          [
+            103.8663,
+            1.33101,
+            5
+          ],
+          [
+            103.87175,
+            1.3405,
+            14
+          ],
+          [
+            103.89081,
+            1.37374,
+            6
+          ],
+          [
+            103.89354,
+            1.37849,
+            13
+          ],
+          [
+            103.89762,
+            1.38561,
+            13
+          ],
+          [
+            103.89898,
+            1.38798,
+            5
+          ],
+          [
+            103.90307,
+            1.39511,
+            13
+          ],
+          [
+            103.90579,
+            1.39985,
+            8
+          ],
+          [
+            103.90716,
+            1.40223,
+            6
+          ],
+          [
+            103.90852,
+            1.4046,
+            6
+          ],
+          [
+            103.84179,
+            1.28353,
+            8
+          ],
+          [
+            103.84315,
+            1.2859,
+            104
+          ],
+          [
+            103.85268,
+            1.30252,
+            14
+          ],
+          [
+            103.85541,
+            1.30727,
+            9
+          ],
+          [
+            103.86085,
+            1.31676,
+            11
+          ],
+          [
+            103.86222,
+            1.31914,
+            16
+          ],
+          [
+            103.86358,
+            1.32151,
+            11
+          ],
+          [
+            103.86903,
+            1.33101,
+            6
+          ],
+          [
+            103.87175,
+            1.33576,
+            8
+          ],
+          [
+            103.88401,
+            1.35712,
+            8
+          ],
+          [
+            103.88537,
+            1.3595,
+            9
+          ],
+          [
+            103.89354,
+            1.37374,
+            7
+          ],
+          [
+            103.8949,
+            1.37611,
+            6
+          ],
+          [
+            103.89626,
+            1.37849,
+            8
+          ],
+          [
+            103.90035,
+            1.38561,
+            9
+          ],
+          [
+            103.90171,
+            1.38798,
+            11
+          ],
+          [
+            103.90307,
+            1.39036,
+            14
+          ],
+          [
+            103.90579,
+            1.39511,
+            10
+          ],
+          [
+            103.90716,
+            1.39748,
+            11
+          ],
+          [
+            103.90988,
+            1.40223,
+            10
+          ],
+          [
+            103.91124,
+            1.4046,
+            5
+          ],
+          [
+            103.84043,
+            1.27641,
+            17
+          ],
+          [
+            103.84315,
+            1.28115,
+            57
+          ],
+          [
+            103.84451,
+            1.28353,
+            58
+          ],
+          [
+            103.84587,
+            1.2859,
+            52
+          ],
+          [
+            103.84724,
+            1.28828,
+            21
+          ],
+          [
+            103.85268,
+            1.29777,
+            20
+          ],
+          [
+            103.85405,
+            1.30015,
+            6
+          ],
+          [
+            103.85677,
+            1.30489,
+            6
+          ],
+          [
+            103.85813,
+            1.30727,
+            15
+          ],
+          [
+            103.86085,
+            1.31202,
+            8
+          ],
+          [
+            103.8663,
+            1.32151,
+            14
+          ],
+          [
+            103.8772,
+            1.3405,
+            5
+          ],
+          [
+            103.88401,
+            1.35237,
+            5
+          ],
+          [
+            103.88809,
+            1.3595,
+            15
+          ],
+          [
+            103.89081,
+            1.36424,
+            9
+          ],
+          [
+            103.89354,
+            1.36899,
+            5
+          ],
+          [
+            103.8949,
+            1.37137,
+            20
+          ],
+          [
+            103.89626,
+            1.37374,
+            8
+          ],
+          [
+            103.90171,
+            1.38324,
+            8
+          ],
+          [
+            103.90307,
+            1.38561,
+            8
+          ],
+          [
+            103.90443,
+            1.38798,
+            8
+          ],
+          [
+            103.90579,
+            1.39036,
+            6
+          ],
+          [
+            103.90716,
+            1.39273,
+            7
+          ],
+          [
+            103.90852,
+            1.39511,
+            19
+          ],
+          [
+            103.91124,
+            1.39985,
+            6
+          ],
+          [
+            103.9126,
+            1.40223,
+            13
+          ],
+          [
+            103.91396,
+            1.4046,
+            8
+          ],
+          [
+            103.84315,
+            1.27641,
+            43
+          ],
+          [
+            103.84587,
+            1.28115,
+            19
+          ],
+          [
+            103.84724,
+            1.28353,
+            8
+          ],
+          [
+            103.85132,
+            1.29065,
+            8
+          ],
+          [
+            103.86085,
+            1.30727,
+            16
+          ],
+          [
+            103.86222,
+            1.30964,
+            55
+          ],
+          [
+            103.86903,
+            1.32151,
+            26
+          ],
+          [
+            103.87039,
+            1.32389,
+            11
+          ],
+          [
+            103.88673,
+            1.35237,
+            15
+          ],
+          [
+            103.88945,
+            1.35712,
+            5
+          ],
+          [
+            103.8949,
+            1.36662,
+            6
+          ],
+          [
+            103.89626,
+            1.36899,
+            6
+          ],
+          [
+            103.90035,
+            1.37611,
+            6
+          ],
+          [
+            103.90716,
+            1.38798,
+            5
+          ],
+          [
+            103.90852,
+            1.39036,
+            11
+          ],
+          [
+            103.90988,
+            1.39273,
+            8
+          ],
+          [
+            103.91124,
+            1.39511,
+            24
+          ],
+          [
+            103.91396,
+            1.39985,
+            5
+          ],
+          [
+            103.84587,
+            1.27641,
+            213
+          ],
+          [
+            103.84724,
+            1.27878,
+            151
+          ],
+          [
+            103.84996,
+            1.28353,
+            22
+          ],
+          [
+            103.85949,
+            1.30015,
+            23
+          ],
+          [
+            103.86085,
+            1.30252,
+            69
+          ],
+          [
+            103.86222,
+            1.30489,
+            97
+          ],
+          [
+            103.86494,
+            1.30964,
+            25
+          ],
+          [
+            103.87856,
+            1.33338,
+            5
+          ],
+          [
+            103.88809,
+            1.35,
+            7
+          ],
+          [
+            103.88945,
+            1.35237,
+            9
+          ],
+          [
+            103.89081,
+            1.35475,
+            9
+          ],
+          [
+            103.89218,
+            1.35712,
+            5
+          ],
+          [
+            103.8949,
+            1.36187,
+            8
+          ],
+          [
+            103.89626,
+            1.36424,
+            5
+          ],
+          [
+            103.90443,
+            1.37849,
+            10
+          ],
+          [
+            103.90988,
+            1.38798,
+            6
+          ],
+          [
+            103.91396,
+            1.39511,
+            11
+          ],
+          [
+            103.91533,
+            1.39748,
+            7
+          ],
+          [
+            103.84996,
+            1.27878,
+            11
+          ],
+          [
+            103.85132,
+            1.28115,
+            17
+          ],
+          [
+            103.85268,
+            1.28353,
+            34
+          ],
+          [
+            103.85677,
+            1.29065,
+            27
+          ],
+          [
+            103.85949,
+            1.2954,
+            28
+          ],
+          [
+            103.86358,
+            1.30252,
+            47
+          ],
+          [
+            103.86494,
+            1.30489,
+            20
+          ],
+          [
+            103.86903,
+            1.31202,
+            6
+          ],
+          [
+            103.87039,
+            1.31439,
+            20
+          ],
+          [
+            103.91533,
+            1.39273,
+            10
+          ],
+          [
+            103.91941,
+            1.39985,
+            5
+          ],
+          [
+            103.85268,
+            1.27878,
+            34
+          ],
+          [
+            103.8663,
+            1.30252,
+            21
+          ],
+          [
+            103.87311,
+            1.31439,
+            8
+          ],
+          [
+            103.92077,
+            1.39748,
+            8
+          ],
+          [
+            103.92214,
+            1.39985,
+            6
+          ],
+          [
+            103.85541,
+            1.27878,
+            15
+          ],
+          [
+            103.8772,
+            1.31676,
+            8
+          ],
+          [
+            103.88537,
+            1.33101,
+            8
+          ],
+          [
+            103.88809,
+            1.33576,
+            22
+          ],
+          [
+            103.87992,
+            1.31676,
+            10
+          ],
+          [
+            103.88264,
+            1.32151,
+            5
+          ],
+          [
+            103.88401,
+            1.32389,
+            6
+          ],
+          [
+            103.88537,
+            1.32626,
+            28
+          ],
+          [
+            103.88673,
+            1.32863,
+            10
+          ],
+          [
+            103.88537,
+            1.32151,
+            6
+          ],
+          [
+            103.88673,
+            1.32389,
+            9
+          ],
+          [
+            103.88537,
+            1.31676,
+            14
+          ],
+          [
+            103.88673,
+            1.31914,
+            52
+          ],
+          [
+            103.88809,
+            1.32151,
+            14
+          ],
+          [
+            103.88264,
+            1.30727,
+            5
+          ],
+          [
+            103.88401,
+            1.30964,
+            5
+          ],
+          [
+            103.88264,
+            1.30252,
+            12
+          ],
+          [
+            103.88537,
+            1.30727,
+            29
+          ],
+          [
+            103.88673,
+            1.30964,
+            6
+          ],
+          [
+            103.89218,
+            1.31914,
+            315
+          ],
+          [
+            103.88945,
+            1.30964,
+            5
+          ],
+          [
+            103.89354,
+            1.31676,
+            10
+          ],
+          [
+            103.8949,
+            1.31914,
+            11
+          ],
+          [
+            103.90171,
+            1.33101,
+            26
+          ],
+          [
+            103.8949,
+            1.31439,
+            14
+          ],
+          [
+            103.90171,
+            1.32626,
+            15
+          ],
+          [
+            103.90307,
+            1.32863,
+            13
+          ],
+          [
+            103.90443,
+            1.33101,
+            5
+          ],
+          [
+            103.89898,
+            1.31676,
+            20
+          ],
+          [
+            103.90171,
+            1.32151,
+            6
+          ],
+          [
+            103.90307,
+            1.32389,
+            6
+          ],
+          [
+            103.90852,
+            1.33338,
+            6
+          ],
+          [
+            103.93303,
+            1.37611,
+            5
+          ],
+          [
+            103.93439,
+            1.37849,
+            5
+          ],
+          [
+            103.93575,
+            1.38086,
+            7
+          ],
+          [
+            103.93712,
+            1.38324,
+            6
+          ],
+          [
+            103.90443,
+            1.32151,
+            19
+          ],
+          [
+            103.90988,
+            1.33101,
+            8
+          ],
+          [
+            103.91124,
+            1.33338,
+            10
+          ],
+          [
+            103.9126,
+            1.33576,
+            6
+          ],
+          [
+            103.93848,
+            1.38086,
+            5
+          ],
+          [
+            103.9126,
+            1.33101,
+            5
+          ],
+          [
+            103.91396,
+            1.33338,
+            26
+          ],
+          [
+            103.93439,
+            1.36899,
+            7
+          ],
+          [
+            103.90035,
+            1.30489,
+            21
+          ],
+          [
+            103.90307,
+            1.30964,
+            9
+          ],
+          [
+            103.91669,
+            1.33338,
+            5
+          ],
+          [
+            103.94256,
+            1.37849,
+            6
+          ],
+          [
+            103.92214,
+            1.33813,
+            9
+          ],
+          [
+            103.93167,
+            1.35475,
+            15
+          ],
+          [
+            103.93439,
+            1.3595,
+            7
+          ],
+          [
+            103.93575,
+            1.36187,
+            14
+          ],
+          [
+            103.94392,
+            1.37611,
+            6
+          ],
+          [
+            103.91805,
+            1.32626,
+            11
+          ],
+          [
+            103.92214,
+            1.33338,
+            6
+          ],
+          [
+            103.93167,
+            1.35,
+            18
+          ],
+          [
+            103.93439,
+            1.35475,
+            15
+          ],
+          [
+            103.93575,
+            1.35712,
+            6
+          ],
+          [
+            103.93712,
+            1.3595,
+            8
+          ],
+          [
+            103.9412,
+            1.36662,
+            5
+          ],
+          [
+            103.94529,
+            1.37374,
+            10
+          ],
+          [
+            103.94665,
+            1.37611,
+            6
+          ],
+          [
+            103.90716,
+            1.30252,
+            11
+          ],
+          [
+            103.92214,
+            1.32863,
+            9
+          ],
+          [
+            103.9235,
+            1.33101,
+            12
+          ],
+          [
+            103.92486,
+            1.33338,
+            11
+          ],
+          [
+            103.93303,
+            1.34763,
+            7
+          ],
+          [
+            103.93439,
+            1.35,
+            19
+          ],
+          [
+            103.93575,
+            1.35237,
+            11
+          ],
+          [
+            103.93848,
+            1.35712,
+            6
+          ],
+          [
+            103.9412,
+            1.36187,
+            9
+          ],
+          [
+            103.94256,
+            1.36424,
+            9
+          ],
+          [
+            103.90988,
+            1.30252,
+            6
+          ],
+          [
+            103.9235,
+            1.32626,
+            6
+          ],
+          [
+            103.92622,
+            1.33101,
+            5
+          ],
+          [
+            103.92758,
+            1.33338,
+            9
+          ],
+          [
+            103.92894,
+            1.33576,
+            5
+          ],
+          [
+            103.93575,
+            1.34763,
+            9
+          ],
+          [
+            103.94937,
+            1.37137,
+            8
+          ],
+          [
+            103.95073,
+            1.37374,
+            10
+          ],
+          [
+            103.95346,
+            1.37849,
+            10
+          ],
+          [
+            103.9126,
+            1.30252,
+            6
+          ],
+          [
+            103.91396,
+            1.30489,
+            10
+          ],
+          [
+            103.92486,
+            1.32389,
+            7
+          ],
+          [
+            103.92622,
+            1.32626,
+            9
+          ],
+          [
+            103.92894,
+            1.33101,
+            5
+          ],
+          [
+            103.93031,
+            1.33338,
+            11
+          ],
+          [
+            103.93575,
+            1.34288,
+            7
+          ],
+          [
+            103.93712,
+            1.34525,
+            7
+          ],
+          [
+            103.9412,
+            1.35237,
+            10
+          ],
+          [
+            103.94392,
+            1.35712,
+            8
+          ],
+          [
+            103.91669,
+            1.30489,
+            10
+          ],
+          [
+            103.92758,
+            1.32389,
+            6
+          ],
+          [
+            103.92894,
+            1.32626,
+            8
+          ],
+          [
+            103.93031,
+            1.32863,
+            15
+          ],
+          [
+            103.94529,
+            1.35475,
+            10
+          ],
+          [
+            103.94665,
+            1.35712,
+            13
+          ],
+          [
+            103.94801,
+            1.3595,
+            5
+          ],
+          [
+            103.95618,
+            1.37374,
+            8
+          ],
+          [
+            103.93031,
+            1.32389,
+            19
+          ],
+          [
+            103.93303,
+            1.32863,
+            10
+          ],
+          [
+            103.93439,
+            1.33101,
+            7
+          ],
+          [
+            103.93712,
+            1.33576,
+            7
+          ],
+          [
+            103.94392,
+            1.34763,
+            13
+          ],
+          [
+            103.95073,
+            1.3595,
+            21
+          ],
+          [
+            103.9521,
+            1.36187,
+            10
+          ],
+          [
+            103.95618,
+            1.36899,
+            9
+          ],
+          [
+            103.95754,
+            1.37137,
+            7
+          ],
+          [
+            103.93303,
+            1.32389,
+            10
+          ],
+          [
+            103.93439,
+            1.32626,
+            17
+          ],
+          [
+            103.93575,
+            1.32863,
+            12
+          ],
+          [
+            103.93712,
+            1.33101,
+            7
+          ],
+          [
+            103.93848,
+            1.33338,
+            18
+          ],
+          [
+            103.94529,
+            1.34525,
+            6
+          ],
+          [
+            103.95073,
+            1.35475,
+            13
+          ],
+          [
+            103.95346,
+            1.3595,
+            11
+          ],
+          [
+            103.95482,
+            1.36187,
+            7
+          ],
+          [
+            103.9589,
+            1.36899,
+            6
+          ],
+          [
+            103.93439,
+            1.32151,
+            18
+          ],
+          [
+            103.93575,
+            1.32389,
+            6
+          ],
+          [
+            103.93848,
+            1.32863,
+            8
+          ],
+          [
+            103.93984,
+            1.33101,
+            9
+          ],
+          [
+            103.95346,
+            1.35475,
+            7
+          ],
+          [
+            103.95618,
+            1.3595,
+            6
+          ],
+          [
+            103.9589,
+            1.36424,
+            6
+          ],
+          [
+            103.96027,
+            1.36662,
+            7
+          ],
+          [
+            103.9412,
+            1.32863,
+            5
+          ],
+          [
+            103.95346,
+            1.35,
+            7
+          ],
+          [
+            103.95482,
+            1.35237,
+            13
+          ],
+          [
+            103.9589,
+            1.3595,
+            11
+          ],
+          [
+            103.96163,
+            1.36424,
+            5
+          ],
+          [
+            103.93984,
+            1.32151,
+            7
+          ],
+          [
+            103.9412,
+            1.32389,
+            22
+          ],
+          [
+            103.94256,
+            1.32626,
+            8
+          ],
+          [
+            103.9521,
+            1.34288,
+            13
+          ],
+          [
+            103.96571,
+            1.36662,
+            7
+          ],
+          [
+            103.93439,
+            1.30727,
+            13
+          ],
+          [
+            103.95618,
+            1.34525,
+            7
+          ],
+          [
+            103.96027,
+            1.35237,
+            6
+          ],
+          [
+            103.96163,
+            1.35475,
+            5
+          ],
+          [
+            103.94392,
+            1.31914,
+            13
+          ],
+          [
+            103.96299,
+            1.35237,
+            6
+          ],
+          [
+            103.94665,
+            1.31914,
+            5
+          ],
+          [
+            103.98614,
+            1.38798,
+            19
+          ],
+          [
+            103.9875,
+            1.39036,
+            6
+          ],
+          [
+            103.98886,
+            1.38798,
+            14
+          ],
+          [
+            103.95618,
+            1.32151,
+            5
+          ],
+          [
+            103.96299,
+            1.33338,
+            5
+          ],
+          [
+            103.96571,
+            1.33338,
+            7
+          ],
+          [
+            103.98614,
+            1.3405,
+            8
+          ]
+        ],
+        "coverage_pct": 41.1
+      },
+      "method": {
+        "placement": {
+          "exact": 11265,
+          "prefix": 311,
+          "sector": 15800,
+          "none": 0
+        },
+        "approx_pct": 58.9,
+        "excluded_hubs": 0,
+        "definitions": {
+          "addressable": "Base minus home-based (HDB residential), SSIC 70 head offices, companies under 1 year old and late annual-return filers. ACRA has no headcount, so the ICP's 10-200 employees is not applied.",
+          "penetration": "Customers divided by addressable. Not market share: there is no competitor data.",
+          "growth": "Registrations in the last 12 months (to the ACRA data date) over the 12 months before, minus 1, counting companies still live. Shown only when the prior 12 months have at least 20.",
+          "base": "Live companies whose primary SSIC matches the segment, placed by registered postal code."
+        },
+        "note": "Registered address, not where a company operates. ≈ marks area counts estimated from the postal sector; totals are exact."
+      },
+      "refs": [
+        "knowledge/geo/sg_geo.meta.yaml",
+        "docs/Sales-Mama-3D-Insights-design-spec.md"
+      ]
+    },
+    "trend": {
+      "kind": "series",
+      "title": "New registrations per year, Bukit Merah",
+      "dimension": "time",
+      "unit": "companies",
+      "items": [
+        {
+          "label": "2017",
+          "value": 58
+        },
+        {
+          "label": "2018",
+          "value": 54
+        },
+        {
+          "label": "2019",
+          "value": 59
+        },
+        {
+          "label": "2020",
+          "value": 51
+        },
+        {
+          "label": "2021",
+          "value": 73
+        },
+        {
+          "label": "2022",
+          "value": 84
+        },
+        {
+          "label": "2023",
+          "value": 91
+        },
+        {
+          "label": "2024",
+          "value": 121
+        },
+        {
+          "label": "2025",
+          "value": 130
+        },
+        {
+          "label": "2026",
+          "value": 109
+        }
+      ],
+      "refs": [
+        "company-check/README.md"
+      ]
+    },
+    "rank": {
+      "kind": "metrics",
+      "title": "Bukit Merah among 55 planning areas",
+      "items": [
+        {
+          "key": "rank",
+          "label": "Rank by size",
+          "value": 6,
+          "unit": "of 55",
+          "status": "neutral"
+        },
+        {
+          "key": "density",
+          "label": "Companies per km²",
+          "value": 86.4,
+          "status": "neutral"
+        },
+        {
+          "key": "hubs",
+          "label": "At registration hubs",
+          "value": 9.6,
+          "unit": "%",
+          "status": "neutral"
+        }
+      ],
+      "next": [
+        {
+          "label": "Compare Bukit Merah with its region",
+          "prompt": "Compare Bukit Merah with the rest of its region --segment fnb"
+        },
+        {
+          "label": "Where is the whitespace?",
+          "prompt": "Where is the whitespace for F&B companies on the map?"
+        },
+        {
+          "label": "Fastest growing areas",
+          "prompt": "Which areas are growing fastest for F&B companies?"
+        }
+      ],
+      "refs": [
+        "company-check/README.md"
+      ]
+    }
+  },
+  "as_of": "2026-10-14",
+  "licence": "Contains information from ACRA, BCA, GeBIZ and HDB datasets accessed on 2026-10-14 from data.gov.sg, made available under the terms of the Singapore Open Data Licence version 1.0 (https://data.gov.sg/open-data-licence). Contains information from URA Master Plan 2025 Planning Area Boundary, HDB Existing Building, CHAS Clinics and Hawker Centres accessed on 2026-11-28 from data.gov.sg, made available under the terms of the Singapore Open Data Licence version 1.0 (https://data.gov.sg/open-data-licence)."
+}
