@@ -13,7 +13,7 @@ import { insightReply, parseInsight } from '../../shared/insightsVoice';
 import { insightsSpeaker, setInsightsAskListener, setInsightsHandler } from './voiceLink';
 
 const Stage = lazy(() => import('./Stage'));
-const Avatar = lazy(() => import('./Avatar'));
+const Face = lazy(() => import('./Face'));
 /** Lower-case the first letter only, so 'Serviceable (SAM)' reads 'serviceable (SAM)'. */
 const lower = (s: string) => s.charAt(0).toLowerCase() + s.slice(1);
 type ViewMode = '3d' | 'top' | 'table';
@@ -342,7 +342,7 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
           {voiceOn && livePanel ? <div className="in-live">{livePanel}</div> : null}
           {avatar && gl && showAvatar && view !== 'table' && (
             <Suspense fallback={null}>
-              <Avatar feed={avatar.feed} label={avatar.label} onTalk={avatar.onTalk} reduced={reduced} lookLeft={!!beam} />
+              <Face feed={avatar.feed} label={avatar.label} onTalk={avatar.onTalk} reduced={reduced} lookLeft={!!beam} active={!!voiceOn} />
             </Suspense>
           )}
           {voiceOn && !live && !tour && <div className="in-voice-hint">Say: “fly to Tampines”, “compare the East and the West”, “size the IT Care market”, “start the tour”</div>}

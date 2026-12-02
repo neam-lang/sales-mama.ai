@@ -12,6 +12,7 @@ import { Run, skipPermissions } from './engine';
 import { findRepoRoot, listAccounts, listReports, listSkills, readData, readGeo, readRail, readSource } from './repo';
 import type { ClientMsg, ServerMsg } from '../shared/protocol';
 import { voiceSession } from './voice/bridge';
+import { faceStatus, faceToken } from './face';
 
 const HOST = '127.0.0.1';
 const PORT = Number(process.env.MAMA_CONSOLE_PORT ?? 4173);
@@ -49,6 +50,18 @@ const http = createServer((req, res) => {
     const d = readData(root, url.searchParams.get('path') ?? '');
     if (!d.ok) { res.writeHead(d.status, { 'content-type': 'text/plain' }).end(d.error); return; }
     res.writeHead(200, { 'content-type': 'application/json', 'cache-control': 'no-store' }).end(JSON.stringify(d.value));
+    return;
+  }
+  if (url.pathname === '/api/face' && req.method === 'GET') {
+    res.writeHead(200, { 'content-type': 'application/json', 'cache-control': 'no-store' }).end(JSON.stringify(faceStatus()));
+    return;
+  }
+  if (url.pathname === '/api/face/token' && req.method === 'POST') {
+    // Same-origin only (checked above); the API key never leaves this process.
+    faceToken().then(r => {
+      if (r.ok) res.writeHead(200, { 'content-type': 'application/json', 'cache-control': 'no-store' }).end(JSON.stringify({ session_token: r.token }));
+      else res.writeHead(r.status, { 'content-type': 'text/plain' }).end(r.error);
+    }, e => res.writeHead(502, { 'content-type': 'text/plain' }).end(`face token failed: ${(e as Error).message}`));
     return;
   }
   if (url.pathname === '/api/geo') {

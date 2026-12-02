@@ -87,6 +87,13 @@ export class Mic {
   }
 }
 
+/** An audio tap (the realistic face, 3D Insights): every chunk Sales Mama speaks is copied to it, and while it is
+ *  set the speakers stay silent, because the face plays its own lip-synced copy of the same voice. */
+export interface AudioTap { push: (pcm24k: Int16Array) => void; interrupt: () => void }
+let tap: AudioTap | null = null;
+const players = new Set<Player>();
+export function setAudioTap(t: AudioTap | null) { tap = t; for (const p of players) p.applyVolume(); }
+
 /** Gapless playback of streamed PCM16 chunks, with a clock for word-timed captions. */
 export class Player {
   private next = 0;
@@ -100,11 +107,14 @@ export class Player {
   playing = false;
   onIdle: () => void = () => {};
 
+  constructor() { players.add(this); }
+  applyVolume() { if (this.gain) this.gain.gain.value = tap ? 0 : this.volume; }
+
   private out() {
     const ac = audioContext();
     if (!this.gain) {
       this.gain = ac.createGain();
-      this.gain.gain.value = this.volume;
+      this.gain.gain.value = tap ? 0 : this.volume;
       this.analyser = ac.createAnalyser();
       this.analyser.fftSize = 512;
       // A gentle limiter after the gain: louder speech without clipping.
@@ -118,12 +128,13 @@ export class Player {
   begin() { this.stop(); this.serverDone = false; }
 
   /** Playback volume, 0.5 to 2 (1 = as synthesised). */
-  setVolume(v: number) { this.volume = Math.min(2, Math.max(0.5, v)); if (this.gain) this.gain.gain.value = this.volume; }
+  setVolume(v: number) { this.volume = Math.min(2, Math.max(0.5, v)); this.applyVolume(); }
 
   push(pcm: ArrayBuffer) {
     const { ac, gain } = this.out();
     const i16 = new Int16Array(pcm, 0, Math.floor(pcm.byteLength / 2));
     if (!i16.length) return;
+    tap?.push(i16);
     const buf = ac.createBuffer(1, i16.length, SPEAKER_RATE);
     const ch = buf.getChannelData(0);
     for (let i = 0; i < i16.length; i++) ch[i] = i16[i] / 32768;
@@ -148,6 +159,7 @@ export class Player {
 
   /** Stop at once (barge-in, Esc): within one audio frame. */
   stop() {
+    if (this.sources.size) tap?.interrupt();
     for (const s of this.sources) { s.onended = null; try { s.stop(); } catch { /* not started */ } }
     this.sources.clear();
     this.playing = false;
