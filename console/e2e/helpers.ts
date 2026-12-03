@@ -12,6 +12,8 @@ const SCENE = `/insights?scene=${encodeURIComponent('company-check/reports/map-e
 /** Safety: nothing typed or clicked in a test may reach Claude Code. Prompt frames are dropped and counted. */
 export async function guard(page: Page): Promise<string[]> {
   const dropped: string[] = [];
+  // Streets (OpenFreeMap tiles) off in tests: no dependency on the internet, and stable snapshots.
+  await page.addInitScript(() => { try { localStorage.setItem('mama.streets', 'off'); } catch { /* ignore */ } });
   // The fixture map is served to the browser only: the tests never write into company-check/reports, where
   // Sales Mama's own sync would pick it up. The report list holds just this map.
   await page.route('**/api/reports', route => route.fulfill({ json: [{ path: FILE, kind: 'map', title: 'E2E fixture: clinic companies',

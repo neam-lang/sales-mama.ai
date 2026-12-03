@@ -28,6 +28,17 @@ interface Deps {
   edit: (t: string) => void; openRecent: () => boolean; openPalette: () => void; showHelp: () => void;
 }
 
+/** On the map in live mode: is this utterance meant for Mama? Her name, or a follow-up within 6 s of her speaking,
+ *  in mostly Latin script (the console speaks English), with at least three words. Room chatter is ignored. */
+export function meantForMama(text: string, msSinceMamaSpoke: number): boolean {
+  const t = text.trim();
+  const letters = t.replace(/[\s\d\p{P}]/gu, '');
+  const latin = (t.match(/[A-Za-z]/g)?.length ?? 0) / Math.max(1, letters.length);
+  if (latin < 0.6) return false;
+  if (/^(?:hey |hi |ok |okay |so )?(?:sales )?mama\b/i.test(t)) return true;
+  return msSinceMamaSpoke < 6_000 && t.split(/\s+/).length >= 3;
+}
+
 /** Live mode speaks a short summary only: about 5 to 10 seconds (spec §18). The rest stays on screen. */
 const LIVE_MAX_WORDS = 22;
 
@@ -145,6 +156,9 @@ export function useVoiceController(d: Deps) {
       if (cmd) { runCommand(cmd); return; }
       if (isApproval(text)) { voiceRef.current?.say(APPROVAL_REPLY, 'notice'); return; }
       if (dep.current.route === 'insights') {
+        // Live on the map, people talk around the laptop: only speech meant for Mama starts a Sales Mama run
+        // (map commands and the map's own market questions were already handled above, without a wake word).
+        if (mode === 'conversation' && !meantForMama(text, Date.now() - lastMamaSpoke.current)) { setLastHeard(`(not for Mama) ${text}`); return; }
         // On the 3D map: the question goes to Sales Mama from the map, and the answer's scene opens on the map.
         const prompt = withMentions(text, findMentions(text, dep.current.accounts).filter(m => m.conf >= SURE));
         notifyInsightsAsked();
@@ -182,6 +196,9 @@ export function useVoiceController(d: Deps) {
   });
   const voiceRef = useRef(voice);
   voiceRef.current = voice;
+  // When Mama last finished speaking: a reply within a few seconds is a follow-up, even without her name.
+  const lastMamaSpoke = useRef(0);
+  useEffect(() => { if (!voice.speaking) lastMamaSpoke.current = Date.now(); }, [voice.speaking]);
   // The map narrates its tour in Sales Mama's voice when spoken answers or a live conversation are on.
   useEffect(() => {
     setInsightsSpeaker({

@@ -79,3 +79,24 @@ describe('building level', () => {
     expect(p('hide hexagons')).toEqual({ kind: 'hexes', on: false });
   });
 });
+
+describe('market questions the map answers itself', async () => {
+  const { parseMarketQuestion } = await import('../shared/insightsVoice');
+  const q = (t: string, seg = 'clinics') => parseMarketQuestion(t, places, seg);
+  it.each([
+    ['How big is the clinic market?', { cmd: 'overview', segment: 'clinics' }],
+    ['Where is the whitespace for F&B companies on the map?', { cmd: 'rank', segment: 'fnb', by: 'whitespace' }],
+    ['Which areas are growing fastest?', { cmd: 'rank', segment: 'clinics', by: 'growth' }],
+    ['Which planning areas have the most clinic companies?', { cmd: 'rank', by: 'base' }],
+    ['Compare the East and the West', { cmd: 'compare', areas: 'east,west' }],
+    ['Mama, compare Tampines with Jurong East for retail', { cmd: 'compare', segment: 'retail', areas: 'tampines,jurong-east' }],
+    ['Size the IT Care market for clinics in Bedok', { cmd: 'size', product: 'it-care', area: 'bedok' }],
+    ['What is the market size for cloud phone?', { cmd: 'size', product: 'cloud-phone' }],
+    ['Any hot spots for F&B?', { cmd: 'stats', test: 'hotspots', segment: 'fnb' }],
+    ['F&B in Bukit Merah', { cmd: 'area', segment: 'fnb', area: 'bukit-merah' }],
+    ['Tell me about Tampines', { cmd: 'area', area: 'tampines' }],
+    ['Is the market concentrated?', { cmd: 'stats', test: 'concentration' }],
+  ])('%s', (text, want) => { expect(q(text)).toMatchObject(want); });
+  it.each(['Hey.', 'What is the best thing to do in the world?', 'Draft a first email to Tidewater Supplies', 'Brief me on Kestrel Physio'])(
+    '"%s" is not a market question', text => { expect(q(text)).toBeNull(); });
+});

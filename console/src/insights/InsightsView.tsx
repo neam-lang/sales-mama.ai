@@ -9,7 +9,7 @@ import type { StageArea, StageHandle } from './types';
 import { TopView } from './TopView';
 import { TableView } from './TableView';
 import { dwellFor, useTour, type TourStop } from './tour';
-import { insightReply, parseInsight } from '../../shared/insightsVoice';
+import { insightReply, parseInsight, parseMarketQuestion, type MarketAsk } from '../../shared/insightsVoice';
 import { insightsSpeaker, setInsightsAskListener, setInsightsHandler } from './voiceLink';
 
 const Stage = lazy(() => import('./Stage'));
@@ -80,6 +80,10 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
   const [files, setFiles] = useState<MapFile[] | null>(null);
   const [path, setPath] = useState<string | null>(param('scene'));
   const [spec, setSpec] = useState<MarketSpec | null>(null);
+  // The fast lane's answer: a scene computed on the spot (not a saved file), shown as "Live" in the picker.
+  const [liveSpec, setLiveSpec] = useState<MarketSpec | null>(null);
+  const liveSeq = useRef(0);
+  const [fastBusy, setFastBusy] = useState<string | null>(null);
   const [geo, setGeo] = useState<GeoCollection | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [view, setView] = useState<ViewMode>(() => (param('view') as ViewMode) || (gl ? '3d' : 'top'));
@@ -88,6 +92,10 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
   const [selected, setSelected] = useState<string | null>(param('area'));
   const [showPins, setShowPins] = useState(true);
   const [showHexes, setShowHexes] = useState(false);
+  // Streets: the real map underneath (OpenFreeMap), on by default; remembered per browser.
+  const [streets, setStreets] = useState(() => { try { return localStorage.getItem('mama.streets') !== 'off'; } catch { return true; } });
+  const [streetsStatus, setStreetsStatus] = useState('');
+  useEffect(() => { try { localStorage.setItem('mama.streets', streets ? 'on' : 'off'); } catch { /* private mode */ } }, [streets]);
   const [showAvatar, setShowAvatar] = useState(() => { try { return localStorage.getItem('mama.avatar') !== 'off'; } catch { return true; } });
   useEffect(() => { try { localStorage.setItem('mama.avatar', showAvatar ? 'on' : 'off'); } catch { /* private mode */ } }, [showAvatar]);
   const [asked, setAsked] = useState(false);
@@ -123,10 +131,11 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
   useEffect(() => { loadGeo().then(setGeo).catch(e => setError(String(e))); }, []);
   useEffect(() => {
     if (!path) { setSpec(null); return; }
+    if (path === 'live') { if (liveSpec) setSpec(liveSpec); return; }
     setParams({ scene: path });
     fetch(`/api/data?path=${encodeURIComponent(path)}`).then(async r => (r.ok ? r.json() : Promise.reject(new Error(await r.text()))))
       .then(d => { setSpec(d); setError(null); }).catch(e => setError(String(e)));
-  }, [path]);
+  }, [path, liveSpec]);
   // A question spoken on the map: open the scene that comes back.
   useEffect(() => { setInsightsAskListener(() => setAsked(true)); return () => setInsightsAskListener(null); }, []);
   // A map Sales Mama was asked to build appears as soon as the run ends.
@@ -150,6 +159,33 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
   const rank = useMemo(() => rankBy(areas, height).map(a => a.id), [areas, height]);
 
   const doAsk = useCallback((text: string) => { if (!canAsk) return; setAsked(true); ask(text); }, [ask, canAsk]);
+
+  // The fast lane: a market question the map understands is answered by market_map.py in about a second; the
+  // scene opens as "Live" and Mama speaks the script's first summary line. Anything else goes to Sales Mama.
+  const fastAsk = useCallback(async (q: MarketAsk, fallbackText?: string) => {
+    setFastBusy(q.say);
+    try {
+      const res = await fetch('/api/market', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(q) });
+      if (!res.ok) throw new Error(await res.text());
+      const d = await res.json() as MarketSpec;
+      liveSeq.current++;
+      setLiveSpec(d); setPath('live'); setSelected(null); setHeightKey(null); setColourKey(null);
+      const sp = insightsSpeaker(), line = d.summary?.[0];
+      if (sp?.enabled() && line) sp.say(line, `fast-${liveSeq.current}`);
+      if (q.cmd === 'tour') { before.current = null; setAutoTour(true); }
+    } catch (e) {
+      if (fallbackText) doAsk(fallbackText);
+      else setNotice(`The map couldn't answer that: ${String((e as Error).message ?? e).slice(0, 120)}`);
+    } finally { setFastBusy(null); }
+  }, [doAsk]);   // eslint-disable-line react-hooks/exhaustive-deps
+  const fastRef = useRef(fastAsk);
+  fastRef.current = fastAsk;
+  /** Buttons and spoken questions: the fast lane when the map understands it, Sales Mama otherwise. */
+  const askOrFast = useCallback((text: string) => {
+    const sc = voiceState.current.scene, ar = voiceState.current.areas;
+    const m = sc && ar.length ? parseMarketQuestion(text, { areas: ar, regions: sc.regions }, sc.segment) : null;
+    if (m) void fastRef.current(m, text); else doAsk(text);
+  }, [doAsk]);
 
   // The Market Tour: each stop sets the measures, the focus and the camera; the end puts the view back.
   const onStop = useCallback((st: TourStop, i: number) => {
@@ -201,6 +237,7 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
       else if (k === 't') setView(v => (v === 'top' ? '3d' : 'top'));
       else if (k === 'a') setShowPins(v => !v);
       else if (k === 'm') setShowAvatar(v => !v);
+      else if (k === 'b') setStreets(v => !v);
       else if (k === 'h') { if (voiceState.current.scene?.hexes?.cells.length) { setView(v => (v === '3d' || !gl ? v : '3d')); setShowHexes(v => !v); } }
       else if (k === 'p') toggleOrbit();
       else if (k === 'g') { if (tour) endTour(); else beginTour(false); }
@@ -231,7 +268,12 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
       const { scene: sc, areas: ar, height: h, tour: tr, view: vw } = voiceState.current;
       if (!sc || !ar.length) return null;
       const a = parseInsight(text, { areas: ar, regions: sc.regions }, { tour: !!tr });
-      if (!a) return null;
+      if (!a) {
+        const m = parseMarketQuestion(text, { areas: ar, regions: sc.regions }, sc.segment);
+        if (!m) return null;                                   // a real question: Sales Mama answers it
+        void fastRef.current(m, text);
+        return { reply: '' };                                  // Mama speaks the script's own summary when it lands
+      }
       const to3d = () => setView(v => (v === 'table' ? (gl ? '3d' : 'top') : v));
       switch (a.kind) {
         case 'island': to3d(); setSelected(null); stage.current?.home(); break;
@@ -266,7 +308,7 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
   }, [gl, beginTour, nextStop, prevStop, endTour, pauseTour, pointAt]);
   const announce = sel ? `${sel.name}, ${fmt(height, sel.values[height] as number | null, { approx: sel.approx, unit: true })}, rank ${rank.indexOf(sel.id) + 1} of ${rank.length}` : '';
 
-  if (files && !files.length) return <Empty canAsk={canAsk} live={live && asked} onAsk={doAsk} error={error} />;
+  if (files && !files.length && !liveSpec) return <Empty canAsk={canAsk} live={(live && asked) || !!fastBusy} onAsk={askOrFast} error={error} />;
   return (
     <section className="insights" aria-label="3D Insights">
       <div className="in-main">
@@ -275,6 +317,7 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
           <div className="in-title">
             <span className="in-eyebrow">3D Insights · Singapore</span>
             <select className="in-scene" value={path ?? ''} onChange={e => { setPath(e.target.value); setSelected(null); }} aria-label="Market map">
+              {liveSpec && <option value="live">● Live: {liveSpec.title}</option>}
               {(files ?? []).map(f => <option key={f.path} value={f.path}>{f.title}</option>)}
             </select>
           </div>
@@ -295,6 +338,8 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
               <button type="button" className={showHexes ? 'on' : ''} aria-pressed={showHexes} disabled={view !== '3d' || !gl}
                 onClick={() => setShowHexes(v => !v)} title={`Building level (H): ${scene.hexes.coverage_pct}% of companies have a building position`}>Buildings</button>
             ) : null}
+            <button type="button" className={streets ? 'on' : ''} aria-pressed={streets} disabled={view !== '3d' || !gl}
+              onClick={() => setStreets(v => !v)} title={`Real map underneath (B)${streetsStatus.startsWith('offline') ? `: ${streetsStatus}` : ''}`}>Streets</button>
             <button type="button" disabled={!scene || !spec} title="Download a page with the 3D view, the flat map, the table and how it was computed"
               onClick={async () => {
                 if (!scene || !spec) return;
@@ -320,10 +365,10 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
             : view === 'top' || !gl ? <TopView areas={areas} height={height} colour={colour} breaks={breaks} scheme={scheme} theme={resolved} selected={selected} onSelect={selectArea} halos={tourHalos ?? scene.halos} />
             : (
               <Suspense fallback={<div className="in-loading">Loading 3D…</div>}>
-                <Stage ref={stage} sceneKey={path ?? ''} areas={areas} height={height} colour={colour} breaks={breaks} scheme={scheme} theme={resolved}
+                <Stage ref={stage} sceneKey={path === 'live' ? `live:${liveSeq.current}` : path ?? ''} areas={areas} height={height} colour={colour} breaks={breaks} scheme={scheme} theme={resolved}
                   selected={selected} onSelect={selectArea} focus={tourFocus ?? scene.focus} camera={scene.camera} halos={tourHalos ?? scene.halos} pins={scene.accounts}
                   arcs={tour ? [] : scene.arcs ?? []} showPins={showPins} reduced={reduced} onOrbit={setOrbit} beam={beam}
-                  hexes={scene.hexes ?? null} showHexes={showHexes} />
+                  hexes={scene.hexes ?? null} showHexes={showHexes} streets={streets} onStreets={setStreetsStatus} />
               </Suspense>
             )}
           {tour && <TourCaption tour={tour} reduced={reduced} onPrev={prevStop} onNext={nextStop} onPause={pauseTour} onEnd={endTour} />}
@@ -339,6 +384,7 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
             </div>
           )}
           <div className="sr-only" aria-live="polite">{announce}</div>
+          {streets && view === '3d' && gl && <div className="in-attrib">© OpenFreeMap © OpenMapTiles © OpenStreetMap contributors</div>}
           {voiceOn && livePanel ? <div className="in-live">{livePanel}</div> : null}
           {avatar && gl && showAvatar && view !== 'table' && (
             <Suspense fallback={null}>
@@ -349,7 +395,7 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
           {notice && <div className="in-notice" role="status">{notice}</div>}
         </div>
       </div>
-      {spec && scene && <Stack spec={spec} scene={scene} sel={sel} height={height} rank={rank} canAsk={canAsk} onAsk={doAsk} working={live && asked}
+      {spec && scene && <Stack spec={spec} scene={scene} sel={sel} height={height} rank={rank} canAsk={canAsk} onAsk={askOrFast} working={(live && asked) || !!fastBusy}
         onClear={() => setSelected(null)} onFocus={id => { setSelected(id); stage.current?.frame([id]); }} areas={areas} />}
     </section>
   );

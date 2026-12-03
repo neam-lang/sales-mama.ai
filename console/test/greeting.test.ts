@@ -35,3 +35,18 @@ describe('greeting with the face', () => {
     expect(say).not.toHaveBeenCalled();
   });
 });
+
+describe('room chatter on the map', async () => {
+  const { meantForMama } = await import('../src/voice/useVoiceController');
+  it('answers when addressed, or right after Mama spoke', () => {
+    expect(meantForMama('Mama, who should I call first today?', 60_000)).toBe(true);
+    expect(meantForMama('Hey Mama what changed', 60_000)).toBe(true);
+    expect(meantForMama('and what about the renewals', 4_000)).toBe(true);
+  });
+  it('ignores people talking nearby', () => {
+    expect(meantForMama('What is the best thing to do in the world?', 60_000)).toBe(false);
+    expect(meantForMama('Hey.', 2_000)).toBe(false);
+    expect(meantForMama('ये प्रीड पण ना? ले जी इतना उरु उरु रहकता ना', 2_000)).toBe(false);
+    expect(meantForMama('Yeah, I think it is like an interactive thing.', 60_000)).toBe(false);
+  });
+});

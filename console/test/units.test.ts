@@ -200,7 +200,8 @@ describe('questions asked on the 3D map', () => {
     const sys = (a: string[]) => a[a.indexOf('--append-system-prompt') + 1];
     expect(sys(buildArgs('compare the east and the west', undefined, true, false, 'insights'))).toBe(`MAMA_CARDS=on\n${VOICE_NOTE}\n${INSIGHTS_NOTE}`);
     expect(sys(buildArgs('hi', undefined, false, false))).toBe('MAMA_CARDS=on');
-    expect(INSIGHTS_NOTE).toContain('mama-market');
+    expect(INSIGHTS_NOTE).toContain('scripts/market_map.py');
+    expect(INSIGHTS_NOTE).toMatch(/exactly ONE command/);
   });
 });
 

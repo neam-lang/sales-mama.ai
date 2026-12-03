@@ -41,10 +41,16 @@ function fit(box: BBox, w: number, h: number, pad: number, lean = 0.45): Pick<VS
 const towerScale = (zoom: number) => Math.round(Math.min(1, Math.max(0.22, 2 ** ((10.7 - zoom) * 0.9))) * 20) / 20;
 
 export const Stage = forwardRef<StageHandle, StageProps>(function Stage(p, ref) {
-  const { areas, height, colour, breaks, scheme, theme, selected, onSelect, focus, halos, pins, showPins, reduced, arcs, beam, hexes, showHexes } = p;
+  const { areas, height, colour, breaks, scheme, theme, selected, onSelect, focus, halos, pins, showPins, reduced, arcs, beam, hexes, showHexes, streets } = p;
   const hexOn = !!(showHexes && hexes?.cells.length);
   const box = useRef<HTMLDivElement>(null);
   const deckRef = useRef<any>(null);
+  // The real map underneath (streets, water, parks, 3D buildings), following the camera. Lazy; optional.
+  const mapBox = useRef<HTMLDivElement>(null);
+  const base = useRef<import('./BaseMap').BaseMap | null>(null);
+  const [baseReady, setBaseReady] = useState(false);
+  const streetsRef = useRef(false);
+  streetsRef.current = !!streets && baseReady;
   const [size, setSize] = useState({ w: 900, h: 600 });
   const [vs, setVs] = useState<VS | null>(null);
   const [pulse, setPulse] = useState(0);
@@ -70,7 +76,8 @@ export const Stage = forwardRef<StageHandle, StageProps>(function Stage(p, ref) 
     if (!boxes.length) return;
     const one = boxes.length === 1;
     const f = fit(unionBox(boxes), size.w, size.h, one ? 170 : 110, one ? 0.1 : boxes.length > 4 ? 0.35 : -0.2);
-    fly({ ...f, zoom: Math.min(f.zoom, one ? 11.9 : 12), pitch: 50, bearing: BEARING }, ms);   // keep the neighbours in view
+    // keep the neighbours in view; with streets on, a single town flies in close enough to see its 3D buildings
+    fly({ ...f, zoom: Math.min(f.zoom + (one && streetsRef.current ? 2 : 0), one ? (streetsRef.current ? 14.6 : 11.9) : 12), pitch: one && streetsRef.current ? 60 : 50, bearing: BEARING }, ms);
   }, [areas, fly, size]);
   const home = useCallback((ms?: number) => fly({ ...fit(islandBox, size.w, size.h, 30, 0.7), pitch: PITCH, bearing: BEARING }, ms), [fly, islandBox, size]);
 
@@ -91,6 +98,17 @@ export const Stage = forwardRef<StageHandle, StageProps>(function Stage(p, ref) 
     zoom: (d: number) => setVs(v => v && { ...v, zoom: v.zoom + d, transitionDuration: reduced ? 0 : 300, transitionInterpolator: undefined }),
     orbit: (on: boolean) => setOrbiting(on && !reduced),
     snapshot: () => {
+      const d0 = deckRef.current?.deck;
+      const under = base.current?.canvas();
+      if (d0 && under) {                                    // Share: the real map and the data in one picture
+        try {
+          d0.redraw('share');
+          const top: HTMLCanvasElement = d0.getCanvas?.() ?? d0.canvas;
+          const c = document.createElement('canvas'); c.width = top.width; c.height = top.height;
+          const g = c.getContext('2d')!; g.drawImage(under, 0, 0, c.width, c.height); g.drawImage(top, 0, 0);
+          return c.toDataURL('image/png');
+        } catch { /* fall back to the data alone */ }
+      }
       const d = deckRef.current?.deck;
       if (!d) return null;
       try { d.redraw('share'); const c: HTMLCanvasElement | null = d.getCanvas?.() ?? d.canvas; return c ? c.toDataURL('image/png') : null; } catch { return null; }
@@ -116,6 +134,19 @@ export const Stage = forwardRef<StageHandle, StageProps>(function Stage(p, ref) 
     return () => { cancelAnimationFrame(raf); el?.removeEventListener('pointerdown', stop); el?.removeEventListener('wheel', stop); window.removeEventListener('keydown', stop); };
   }, [orbiting]);   // eslint-disable-line react-hooks/exhaustive-deps
 
+  useEffect(() => {
+    if (!streets || !mapBox.current) return;
+    let gone = false;
+    import('./BaseMap').then(m => {
+      if (gone || !mapBox.current) return;
+      base.current = m.createBaseMap(mapBox.current, theme, e => p.onStreets?.(`offline: ${e}`));
+      setBaseReady(true); p.onStreets?.('on');
+    }).catch(e => p.onStreets?.(`offline: ${String(e)}`));
+    return () => { gone = true; base.current?.destroy(); base.current = null; setBaseReady(false); };
+  }, [streets]);   // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { base.current?.setTheme(theme); }, [theme, baseReady]);
+  useEffect(() => { if (vs && base.current) base.current.sync(vs); }, [vs, baseReady]);
+
   // Whitespace halos breathe slowly (off with reduced motion).
   useEffect(() => {
     if ((!halos.length && !beam) || reduced) return;
@@ -128,8 +159,16 @@ export const Stage = forwardRef<StageHandle, StageProps>(function Stage(p, ref) 
   const max = useMemo(() => Math.max(1, ...areas.map(a => Number(a.values[height] ?? 0))), [areas, height]);
   const rows = useMemo<PolyRow[]>(() => areas.flatMap(a => a.polys.map(poly => ({ area: a, poly }))), [areas]);
   const scale = towerScale(vs?.zoom ?? 10.5);
+  // With streets on, the towers turn translucent, and more so as you fly in, so the city shows through.
+  const onStreets = streets && baseReady;
+  // With streets on, the data steps aside as you fly in: towers over the island, then low tinted footprints over a
+  // town (zoom 11.5 → 13), so the real streets and 3D buildings carry the scene. Labels and outlines stay.
+  const z = vs?.zoom ?? 10;
+  const sink = onStreets ? Math.max(0, Math.min(1, (z - 11.5) / 1.5)) : 0;      // 0 = full towers, 1 = footprints
+  const towerAlpha = onStreets ? Math.round(255 * (0.82 - 0.6 * sink)) : 255;
+  const elevFactor = 1 - 0.97 * sink;
   const elev = useCallback((a: StageArea) => heightOf(a.values[height] as number | null, max) * (a.id === selected ? 1.08 : 1), [height, max, selected]);
-  const top = useCallback((a: StageArea) => (hexOn ? 0 : elev(a) * scale), [elev, scale, hexOn]);
+  const top = useCallback((a: StageArea) => (hexOn ? 0 : elev(a) * scale * elevFactor), [elev, scale, hexOn, elevFactor]);
   const dimmed = focus.length > 1 ? new Set(focus) : null;
 
   const labels = useMemo<LabelRow[]>(() => {
@@ -163,21 +202,21 @@ export const Stage = forwardRef<StageHandle, StageProps>(function Stage(p, ref) 
   const layers = [
     new PolygonLayer<PolyRow>({
       id: 'land', data: rows, getPolygon: d => d.poly as any, filled: true, stroked: true, extruded: false,
-      getFillColor: t.land, getLineColor: t.edge, lineWidthMinPixels: 1, pickable: false,
-      updateTriggers: { getFillColor: theme, getLineColor: theme },
+      getFillColor: onStreets ? [0, 0, 0, 0] : t.land, getLineColor: onStreets ? [...t.pin, 90] as any : t.edge, lineWidthMinPixels: 1, pickable: false,
+      updateTriggers: { getFillColor: [theme, onStreets], getLineColor: [theme, onStreets] },
     }),
     new PolygonLayer<PolyRow>({
       id: 'towers', data: rows, getPolygon: d => d.poly as any, extruded: true, wireframe: false, pickable: true, autoHighlight: true,
       highlightColor: [200, 240, 49, 90],
-      getElevation: d => (hexOn ? 0 : elev(d.area)), elevationScale: scale,
+      getElevation: d => (hexOn ? 0 : elev(d.area)), elevationScale: scale * elevFactor,
       getFillColor: d => {
         const c = colourOf(d.area.values[colour] as number | null, breaks, scheme, theme);
         if (hexOn) return [...c, 70] as any;
-        return dimmed && !dimmed.has(d.area.id) ? [...c, Math.round(255 * t.dim)] as any : [...c, 255] as any;
+        return dimmed && !dimmed.has(d.area.id) ? [...c, Math.round(towerAlpha * t.dim)] as any : [...c, towerAlpha] as any;
       },
       material: { ambient: 0.55, diffuse: 0.6, shininess: 8, specularColor: [40, 40, 40] },
       transitions: reduced ? undefined : { getElevation: { duration: 650 }, getFillColor: { duration: 400 } },
-      updateTriggers: { getElevation: [height, max, selected, hexOn], getFillColor: [colour, breaks.join(','), scheme, theme, focus.join(','), hexOn] },
+      updateTriggers: { getElevation: [height, max, selected, hexOn], getFillColor: [colour, breaks.join(','), scheme, theme, focus.join(','), hexOn, towerAlpha] },
     }),
     hexOn && new ColumnLayer<[number, number, number]>({
       id: 'hexes', data: hexes!.cells, diskResolution: 6, radius: hexes!.radius_m * 0.92, angle: 90, extruded: true, pickable: true,
@@ -248,6 +287,7 @@ export const Stage = forwardRef<StageHandle, StageProps>(function Stage(p, ref) 
 
   return (
     <div className="in-deck" ref={box}>
+      {streets && <div className="in-basemap" ref={mapBox} aria-hidden="true" />}
       {vs && (
         <DeckGL
           ref={deckRef}

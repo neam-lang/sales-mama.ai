@@ -136,7 +136,7 @@
 @media (max-width: 700px) { .m3d { grid-template-columns: 1fr; } }
 
 /* Motion buttons and the Market Tour caption (spec §6.4) */
-.in-motion { display: inline-flex; gap: 6px; }
+.in-motion { display: inline-flex; flex-wrap: wrap; gap: 6px; max-width: 100%; }
 .in-motion button { font: 600 13px var(--ui); min-height: 34px; padding: 0 14px; border-radius: var(--r-pill); border: 1px solid var(--line-2); background: var(--surface);
   color: var(--ink); cursor: pointer; }
 .in-motion button.on { background: var(--mama); border-color: var(--mama); color: #fff; }
@@ -199,3 +199,11 @@
 .in-face .in-avatar-tag { position: relative; left: auto; bottom: auto; transform: none; margin: 8px auto 0; display: flex; width: max-content; max-width: 228px; }
 .in-face:focus-visible { outline: 2px solid var(--lime); outline-offset: 4px; border-radius: 28px; }
 @media (max-width: 1100px) { .in-face, .in-face-frame { width: 160px; } .in-face-frame { height: 160px; } }
+
+/* Streets: the real map under the data (OpenFreeMap), following the 3D camera */
+/* MapLibre's stylesheet loads later and sets .maplibregl-map { position: relative }: win on specificity */
+.in-deck .in-basemap, .in-deck .in-basemap.maplibregl-map { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; }
+.in-basemap .maplibregl-canvas { outline: none; }
+.in-deck > div:not(.in-basemap), .in-deck canvas#deckgl-overlay { z-index: 1; }
+.in-attrib { position: absolute; right: 70px; top: 8px; z-index: 3; font: 10px var(--ui); color: var(--muted); background: color-mix(in srgb, var(--surface) 80%, transparent);
+  padding: 2px 6px; border-radius: 6px; pointer-events: none; }

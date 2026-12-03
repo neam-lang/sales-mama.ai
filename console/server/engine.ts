@@ -24,8 +24,12 @@ export const skipPermissions = () => process.env.MAMA_SKIP_PERMISSIONS === '1';
 
 /** Added when a question is asked on the 3D Insights map (docs/Sales-Mama-3D-Insights-design-spec.md §7.2). */
 export const INSIGHTS_NOTE = 'MAMA_VIEW=insights. This request was asked on the 3D Insights map. If it is a market question, '
-  + 'answer with the mama-market skill and save the scene with --out company-check/reports/map-<slug>-<YYYY-MM-DD>.json: '
-  + 'the map opens the newest scene by itself. If it is not about the market, answer normally.';
+  + 'run exactly ONE command and nothing else first (no --help, no reading code or the skill): python3 scripts/market_map.py '
+  + '<overview | area --area "<place>" | rank --by base|growth|whitespace|density|penetration | compare --areas "<a>,<b>" | '
+  + 'size --product it-care|cloud-phone|managed-wifi|bundle [--area "<place>"] | stats --test outliers|concentration|hotspots|trend | tour> '
+  + '[--segment clinics|fnb|retail|logistics|professional_services|education] --out company-check/reports/map-<slug>-<YYYY-MM-DD>.json. '
+  + 'Then answer with its first summary line in one sentence: the map opens the newest scene by itself. '
+  + 'Our share is "penetration", never "market share". If it is not about the market, answer normally.';
 
 export function buildArgs(prompt: string, sessionId?: string, voice = false, skip = skipPermissions(), view?: 'insights'): string[] {
   const notes = ['MAMA_CARDS=on', ...(voice ? [VOICE_NOTE] : []), ...(view === 'insights' ? [INSIGHTS_NOTE] : [])];

@@ -34,6 +34,9 @@ export interface StageProps {
   /** Building-level hexagons; when shown the towers lie flat and pale underneath. */
   hexes: HexBins | null;
   showHexes: boolean;
+  /** The real map underneath (OpenStreetMap via OpenFreeMap, 3D buildings), following the camera. */
+  streets: boolean;
+  onStreets?: (status: string) => void;
 }
 
 export interface StageHandle {

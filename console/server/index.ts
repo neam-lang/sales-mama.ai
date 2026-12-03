@@ -13,6 +13,7 @@ import { findRepoRoot, listAccounts, listReports, listSkills, readData, readGeo,
 import type { ClientMsg, ServerMsg } from '../shared/protocol';
 import { voiceSession } from './voice/bridge';
 import { faceStatus, faceToken } from './face';
+import { runMarket, type MarketRequest } from './market';
 
 const HOST = '127.0.0.1';
 const PORT = Number(process.env.MAMA_CONSOLE_PORT ?? 4173);
@@ -50,6 +51,20 @@ const http = createServer((req, res) => {
     const d = readData(root, url.searchParams.get('path') ?? '');
     if (!d.ok) { res.writeHead(d.status, { 'content-type': 'text/plain' }).end(d.error); return; }
     res.writeHead(200, { 'content-type': 'application/json', 'cache-control': 'no-store' }).end(JSON.stringify(d.value));
+    return;
+  }
+  if (url.pathname === '/api/market' && req.method === 'POST') {
+    // The map's fast lane: a read-only market_map.py question, answered in about a second (no Claude run, no writes).
+    let raw = '';
+    req.on('data', c => { raw += c; if (raw.length > 4000) req.destroy(); });
+    req.on('end', () => {
+      let body: MarketRequest;
+      try { body = JSON.parse(raw); } catch { res.writeHead(400, { 'content-type': 'text/plain' }).end('bad json'); return; }
+      runMarket(root, body).then(r => {
+        if (r.ok) res.writeHead(200, { 'content-type': 'application/json', 'cache-control': 'no-store', 'x-market-ms': String(r.ms), 'x-market-cached': String(r.cached) }).end(r.body);
+        else res.writeHead(r.status, { 'content-type': 'text/plain' }).end(r.error);
+      });
+    });
     return;
   }
   if (url.pathname === '/api/face' && req.method === 'GET') {

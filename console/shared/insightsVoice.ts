@@ -136,3 +136,71 @@ export function insightReply(a: InsightAction, scene: { noun: string; height: Me
     case 'help': return INSIGHTS_HELP;
   }
 }
+
+// ---------------------------------------------------------------------------------------------
+// Market questions the map answers itself (the fast lane: scripts/market_map.py, ~1 s, no Claude run)
+// ---------------------------------------------------------------------------------------------
+export interface MarketAsk { cmd: 'overview' | 'area' | 'rank' | 'compare' | 'size' | 'stats' | 'tour'; segment?: string; area?: string;
+  areas?: string; by?: string; product?: string; test?: string; say: string }
+
+const SEGMENT_WORDS: [RegExp, string][] = [
+  [/\bclinics?\b|\bmedical\b|\bdoctors?\b|\bgps?\b/, 'clinics'],
+  [/\bf ?(?:&|and|n) ?b\b|\bfood\b|\brestaurants?\b|\bcaf[eé]s?\b|\bfnb\b/, 'fnb'],
+  [/\bretail(?:ers)?\b|\bshops?\b|\bstores?\b/, 'retail'],
+  [/\blogistics\b|\bdelivery\b|\bwarehous/, 'logistics'],
+  [/\bprofessional services\b|\baccount(?:ing|ants)\b|\blaw firms?\b|\bconsult/, 'professional_services'],
+  [/\beducation\b|\bschools?\b|\btuition\b|\btraining\b/, 'education'],
+  [/\ball (?:live )?companies\b|\bevery company\b|\bwhole market\b/, 'all'],
+];
+const PRODUCT_WORDS: [RegExp, string][] = [
+  [/\bit ?care\b|\bit support\b/, 'it-care'], [/\bcloud ?phone\b|\bphones?\b/, 'cloud-phone'],
+  [/\bmanaged ?wi-?fi\b|\bwi-?fi\b/, 'managed-wifi'], [/\bbundle\b|\ball products\b|\beverything\b/, 'bundle'],
+];
+const clean2 = (t: string) => t.toLowerCase().replace(/[’']/g, "'").replace(/[^a-z0-9&' -]+/g, ' ').replace(/\s+/g, ' ').trim()
+  .replace(/^(?:(?:hey |ok |okay )?(?:sales )?mama|please|can you|could you|tell me|show me)\s+/, '');
+
+/** A market question in plain words → a market_map.py request, or null (then it goes to Sales Mama). */
+export function parseMarketQuestion(text: string, places: PlaceList, currentSegment = ''): MarketAsk | null {
+  const t = clean2(text);
+  if (!t || t.split(' ').length < 2) return null;
+  const segment = SEGMENT_WORDS.find(([rx]) => rx.test(t))?.[1] ?? (currentSegment || undefined);
+  const segNoun = segment && segment !== 'all' ? ({ clinics: 'clinics', fnb: 'F&B', retail: 'retail', logistics: 'logistics',
+    professional_services: 'professional services', education: 'education' } as Record<string, string>)[segment] : 'the market';
+  const placeIn = (s: string): { kind: 'area' | 'region'; id: string; name: string } | null => {
+    // Planning areas first, longest names first, so "Jurong East" is the town, not the East region.
+    const a = [...places.areas].sort((x, y) => y.name.length - x.name.length).find(x => new RegExp(`\\b${x.name.toLowerCase()}\\b`).test(s));
+    if (a) return { kind: 'area', id: a.id, name: a.name };
+    const r = places.regions.find(x => new RegExp(`\\b${x.name.toLowerCase().replace('-', '[- ]?')}\\b`).test(s));
+    return r ? { kind: 'region', id: r.id, name: `the ${r.name}` } : null;
+  };
+  // compare A and B
+  const cmp = /\bcompare (.+?) (?:and|with|vs|versus|to) (.+?)(?: for .*)?$/.exec(t);
+  if (cmp) {
+    const a = placeIn(cmp[1]), b = placeIn(cmp[2]);
+    if (a && b && a.id !== b.id) return { cmd: 'compare', segment, areas: `${a.id},${b.id}`, say: `Comparing ${a.name} and ${b.name}.` };
+  }
+  // size the market
+  if (/\bsize\b|\bmarket size\b|\bhow much (?:revenue|money)\b|\btam\b|\bsam\b/.test(t)) {
+    const product = PRODUCT_WORDS.find(([rx]) => rx.test(t))?.[1] ?? 'it-care';
+    const p = placeIn(t);
+    return { cmd: 'size', segment, product, area: p?.id, say: `Sizing the market${p ? ` in ${p.name}` : ''}.` };
+  }
+  if (/\b(?:market )?tour\b/.test(t)) return { cmd: 'tour', segment, say: 'Here is the market tour.' };
+  if (/\bhot ?spots?\b|\bclusters?\b/.test(t)) return { cmd: 'stats', segment, test: 'hotspots', say: 'Looking for hot spots.' };
+  if (/\bstand out\b|\boutliers?\b|\bunusual\b/.test(t)) return { cmd: 'stats', segment, test: 'outliers', say: 'Looking for the areas that stand out.' };
+  if (/\bconcentrat/.test(t)) return { cmd: 'stats', segment, test: 'concentration', say: 'Checking how concentrated it is.' };
+  if (/\btrend\b|\bover (?:the )?years\b|\bover time\b/.test(t)) { const p = placeIn(t); return { cmd: 'stats', segment, test: 'trend', area: p?.id, say: 'Looking at the trend.' }; }
+  if (/\bwhite ?space\b|\bwhere are we (?:absent|missing|not)\b|\buntapped\b|\bnot contacted\b/.test(t)) return { cmd: 'rank', segment, by: 'whitespace', say: 'Here is the whitespace.' };
+  if (/\bfastest\b|\bgrowing\b|\bgrowth\b/.test(t)) return { cmd: 'rank', segment, by: 'growth', say: 'Here is where it is growing fastest.' };
+  if (/\bdensest\b|\bdensity\b|\bmost concentrated area/.test(t)) return { cmd: 'rank', segment, by: 'density', say: 'Here are the densest areas.' };
+  if (/\bpenetration\b|\bwhere are we strong\b/.test(t)) return { cmd: 'rank', segment, by: 'penetration', say: 'Here is our penetration.' };
+  if (/\b(?:biggest|largest|top|most)\b.*\b(?:areas?|towns?|places|planning)\b|\bwhich (?:planning )?(?:areas?|towns?)\b|\bwhere (?:is|are) (?:the )?(?:most|biggest)\b/.test(t)) return { cmd: 'rank', segment, by: 'base', say: 'Here are the biggest areas.' };
+  // a place: "clinics in Bedok", "how about Tampines", "tell me about the East"
+  const p = placeIn(t);
+  if (p && (/\b(?:in|about|for|at|around)\b/.test(t) || SEGMENT_WORDS.some(([rx]) => rx.test(t)))) {
+    return { cmd: 'area', segment, area: p.id, say: `Here is ${p.name}${segment && segment !== 'all' ? ` for ${segNoun}` : ''}.` };
+  }
+  // the whole market for a segment
+  if (/\bhow big\b|\bmarket\b|\boverview\b|\bhow many\b/.test(t) && SEGMENT_WORDS.some(([rx]) => rx.test(t))) return { cmd: 'overview', segment, say: `Here is the ${segNoun} market.` };
+  return null;
+}
