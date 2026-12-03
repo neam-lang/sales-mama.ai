@@ -78,3 +78,18 @@
 - [2026-11-19 18:59] assign | praveen | accounts/cafe-gyoen-matcha-bar | assigned to praveen (allocation 2026-11-19 row 15)
 - [2026-11-19 18:59] assign | praveen | log/allocation/2026-11-19 | 15 assigned (A 7, B 2, C 6), 0 rejected
 - [2026-11-20 19:14] allocate | praveen | log/allocation/2026-11-20 | proposal: 15 leads, 1 reps, spread 0%
+- [2026-12-03 19:59] assign | praveen | accounts/cashflow-legacy | assigned to praveen (allocation 2026-11-20 row 1)
+- [2026-12-03 19:59] assign | praveen | accounts/cheznoemie | assigned to praveen (allocation 2026-11-20 row 2)
+- [2026-12-03 19:59] assign | praveen | accounts/harboria | assigned to praveen (allocation 2026-11-20 row 3)
+- [2026-12-03 19:59] assign | praveen | accounts/hidden-global | assigned to praveen (allocation 2026-11-20 row 4)
+- [2026-12-03 19:59] assign | praveen | accounts/jc-mega-f-and-b | assigned to praveen (allocation 2026-11-20 row 5)
+- [2026-12-03 19:59] assign | praveen | accounts/jk-vertex | assigned to praveen (allocation 2026-11-20 row 6)
+- [2026-12-03 19:59] assign | praveen | accounts/juhe-nura-shipmanagement | assigned to praveen (allocation 2026-11-20 row 7)
+- [2026-12-03 19:59] assign | praveen | accounts/jvm26-logistics | assigned to praveen (allocation 2026-11-20 row 8)
+- [2026-12-03 19:59] assign | praveen | accounts/lumina-vision-media | assigned to praveen (allocation 2026-11-20 row 9)
+- [2026-12-03 19:59] assign | praveen | accounts/nexus-computer-global | assigned to praveen (allocation 2026-11-20 row 10)
+- [2026-12-03 19:59] assign | praveen | accounts/palm-valley | assigned to praveen (allocation 2026-11-20 row 11)
+- [2026-12-03 19:59] assign | praveen | accounts/pdg-global | assigned to praveen (allocation 2026-11-20 row 12)
+- [2026-12-03 19:59] assign | praveen | accounts/petros | assigned to praveen (allocation 2026-11-20 row 13)
+- [2026-12-03 19:59] assign | praveen | accounts/plg-pacific-logistics-group | assigned to praveen (allocation 2026-11-20 row 14)
+- [2026-12-03 19:59] assign | praveen | accounts/jadeport-freight | assigned to praveen (allocation 2026-11-20 row 15)
