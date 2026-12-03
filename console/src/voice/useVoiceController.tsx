@@ -140,6 +140,16 @@ export function useVoiceController(d: Deps) {
     if (x.canAsk) x.ask(prompt); else x.queue(prompt);
   }, []);
 
+  /** A spoken question on the 3D map goes to Sales Mama from the map; its scene opens there and its short answer is
+   *  spoken (live or push-to-talk). */
+  const askOnMap = useCallback((text: string) => {
+    const prompt = withMentions(text, findMentions(text, dep.current.accounts).filter(m => m.conf >= SURE));
+    notifyInsightsAsked();
+    liveMapTurn.current = true;
+    if (dep.current.canAsk) dep.current.ask(prompt, true, 'insights');
+    else { livePending.current = prompt; livePendingView.current = 'insights'; voiceRef.current?.say(LIVE_QUEUED, 'notice'); }
+  }, []);
+
   const showReadback = useCallback((heard: string, mode: VoiceMode | 'tool', callId?: string) => {
     const mentions = findMentions(heard, dep.current.accounts);
     dep.current.go('chat');
@@ -150,8 +160,19 @@ export function useVoiceController(d: Deps) {
   const voice = useVoice({
     onFinal: (text, mode) => {
       setLastHeard(text);
-      // On the 3D map, map phrases ("fly to Tampines", "rotate left") run there first (3D Insights spec §7.1).
-      if (dep.current.route === 'insights') { const r = tryInsights(text); if (r) { if (r.reply) voiceRef.current?.say(r.reply, 'notice'); return; } }
+      // On the 3D map, map phrases ("fly to Tampines", "rotate left") run there first (3D Insights spec §7.1). A market
+      // question the map answers itself (fast lane) is spoken when its answer lands: asked by voice, answered by voice.
+      if (dep.current.route === 'insights') {
+        const r = tryInsights(text);
+        if (r?.pending) {
+          void r.pending.then(a => {
+            if ('fallback' in a) askOnMap(text);
+            else if (a.say) voiceRef.current?.say(a.say, 'answer', `map-${Date.now()}`, 'mama');
+          });
+          return;
+        }
+        if (r) { if (r.reply) voiceRef.current?.say(r.reply, 'notice'); return; }
+      }
       const cmd = parseCommand(text);
       if (cmd) { runCommand(cmd); return; }
       if (isApproval(text)) { voiceRef.current?.say(APPROVAL_REPLY, 'notice'); return; }
@@ -159,12 +180,7 @@ export function useVoiceController(d: Deps) {
         // Live on the map, people talk around the laptop: only speech meant for Mama starts a Sales Mama run
         // (map commands and the map's own market questions were already handled above, without a wake word).
         if (mode === 'conversation' && !meantForMama(text, Date.now() - lastMamaSpoke.current)) { setLastHeard(`(not for Mama) ${text}`); return; }
-        // On the 3D map: the question goes to Sales Mama from the map, and the answer's scene opens on the map.
-        const prompt = withMentions(text, findMentions(text, dep.current.accounts).filter(m => m.conf >= SURE));
-        notifyInsightsAsked();
-        liveMapTurn.current = true;                          // its short answer is spoken, live or push-to-talk
-        if (dep.current.canAsk) dep.current.ask(prompt, true, 'insights');
-        else { livePending.current = prompt; livePendingView.current = 'insights'; voiceRef.current?.say(LIVE_QUEUED, 'notice'); }
+        askOnMap(text);
         return;
       }
       if (mode === 'conversation') {
@@ -187,7 +203,12 @@ export function useVoiceController(d: Deps) {
     },
     onToolPrompt: (callId, prompt) => {
       if (isApproval(prompt)) { voiceRef.current?.toolResult(callId, APPROVAL_REPLY); return; }
-      if (dep.current.route === 'insights') { const r = tryInsights(prompt); if (r) { voiceRef.current?.toolResult(callId, r.reply || 'Done.'); return; } }
+      if (dep.current.route === 'insights') {
+        const r = tryInsights(prompt);
+        // GPT live: hand it the map's own sentence to say (not just "Done."), or, if the map can't answer, ask Sales Mama.
+        if (r?.pending) { void r.pending.then(a => { if ('fallback' in a) { askOnMap(prompt); voiceRef.current?.toolResult(callId, 'Asking Sales Mama; the answer will appear on the map.'); } else voiceRef.current?.toolResult(callId, a.say || 'It is on the map.'); }); return; }
+        if (r) { voiceRef.current?.toolResult(callId, r.reply || 'Done.'); return; }
+      }
       const cmd = parseCommand(prompt);
       if (cmd) { runCommand(cmd); voiceRef.current?.toolResult(callId, 'Done.'); return; }
       showReadback(prompt, 'tool', callId);

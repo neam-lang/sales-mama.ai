@@ -10,13 +10,17 @@ export interface InsightsSpeaker {
   enabled: () => boolean;
 }
 
-type Handler = (text: string) => { reply: string } | null;
+/** What the map did with a phrase. pending: a market question answered by the fast lane; it resolves to the
+ *  sentence to speak, or to fallback when the map could not answer (then it is a question for Sales Mama). */
+export type MapAnswer = { say: string } | { fallback: true };
+export type InsightsResult = { reply: string; pending?: Promise<MapAnswer> };
+type Handler = (text: string) => InsightsResult | null;
 let handler: Handler | null = null;
 let speaker: InsightsSpeaker | null = null;
 
 export function setInsightsHandler(h: Handler | null) { handler = h; }
 /** The map's answer to a spoken phrase, or null to treat it as a question. */
-export function tryInsights(text: string): { reply: string } | null { return handler ? handler(text) : null; }
+export function tryInsights(text: string): InsightsResult | null { return handler ? handler(text) : null; }
 
 // The live greeting waits for the realistic face (so the first words come with lips), at most GREET_WAIT_MS.
 export const GREET_WAIT_MS = 9000;

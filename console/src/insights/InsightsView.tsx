@@ -10,7 +10,7 @@ import { TopView } from './TopView';
 import { TableView } from './TableView';
 import { dwellFor, useTour, type TourStop } from './tour';
 import { insightReply, parseInsight, parseMarketQuestion, type MarketAsk } from '../../shared/insightsVoice';
-import { insightsSpeaker, setInsightsAskListener, setInsightsHandler } from './voiceLink';
+import { insightsSpeaker, setInsightsAskListener, setInsightsHandler, type MapAnswer } from './voiceLink';
 
 const Stage = lazy(() => import('./Stage'));
 const Face = lazy(() => import('./Face'));
@@ -228,11 +228,13 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
 
   // The fast lane: a market question the map understands is answered by market_map.py in about a second; the
   // scene opens as "Live" and Mama speaks the script's first summary line. Anything else goes to Sales Mama.
-  const fastAsk = useCallback(async (q0: MarketAsk, fallbackText?: string) => {
+  // byVoice: the question was spoken, so the answer must be heard whatever the speaker setting; the voice controller
+  // speaks the line this returns (or hands it to GPT live). Otherwise it is spoken only when spoken answers are on.
+  const fastAsk = useCallback(async (q0: MarketAsk, fallbackText?: string, byVoice = false): Promise<MapAnswer> => {
     let q = q0;
     if (q.cmd === 'leads' && !q.area) {
       const a = leadArea();
-      if (!a) { setNotice('Pick an area first, then ask for its leads.'); return; }
+      if (!a) { setNotice('Pick an area first, then ask for its leads.'); return { say: 'Pick an area on the map first, then ask for its leads.' }; }
       q = { ...q, area: a, say: `Narrowing ${a} down to leads.` };
     }
     if (q.cmd === 'leads' && path !== 'live' && !leadsOf) backPath.current = path;
@@ -243,12 +245,17 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
       const d = await res.json() as MarketSpec;
       liveSeq.current++;
       setLiveSpec(d); setPath('live'); setSelected(null); setHeightKey(null); setColourKey(null); setLensState('size'); setHoverLead(null);
-      const sp = insightsSpeaker(), line = d.summary?.[0];
-      if (sp?.enabled() && line) sp.say(line, `fast-${liveSeq.current}`);
+      const line = d.summary?.[0] ?? 'It is on the map.';
       if (q.cmd === 'tour') { before.current = null; setAutoTour(true); }
+      // The tour narrates its own chapters; anything else says its first summary line.
+      if (q.cmd === 'tour') return { say: '' };
+      if (!byVoice) { const sp = insightsSpeaker(); if (sp?.enabled()) sp.say(line, `fast-${liveSeq.current}`); }
+      return { say: line };
     } catch (e) {
+      if (byVoice) return { fallback: true };              // the controller asks Sales Mama, as a spoken map question
       if (fallbackText) doAsk(fallbackText);
       else setNotice(`The map couldn't answer that: ${String((e as Error).message ?? e).slice(0, 120)}`);
+      return { fallback: true };
     } finally { setFastBusy(null); }
   }, [doAsk, leadArea, path, leadsOf]);   // eslint-disable-line react-hooks/exhaustive-deps
   const fastRef = useRef(fastAsk);
@@ -352,13 +359,12 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
       const { scene: sc, areas: ar, height: h, tour: tr, view: vw } = voiceState.current;
       if (!sc || !ar.length) return null;
       const ml = parseMarketQuestion(text, { areas: ar, regions: sc.regions }, sc.segment);
-      if (ml?.cmd === 'leads') { void fastRef.current(ml, text); return { reply: '' }; }
+      if (ml?.cmd === 'leads') return { reply: '', pending: fastRef.current(ml, undefined, true) };
       const a = parseInsight(text, { areas: ar, regions: sc.regions }, { tour: !!tr });
       if (!a) {
         const m = parseMarketQuestion(text, { areas: ar, regions: sc.regions }, sc.segment);
         if (!m) return null;                                   // a real question: Sales Mama answers it
-        void fastRef.current(m, text);
-        return { reply: '' };                                  // Mama speaks the script's own summary when it lands
+        return { reply: '', pending: fastRef.current(m, undefined, true) };   // Mama speaks the script's summary when it lands
       }
       const to3d = () => setView(v => (v === 'table' ? (gl ? '3d' : 'top') : v));
       switch (a.kind) {
