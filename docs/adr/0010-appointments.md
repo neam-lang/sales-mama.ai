@@ -34,3 +34,4 @@
   - `build_books.py` shows the blocks as anonymous "Busy" items in the rep's and the team calendar.
   - `appointments.py` warns when a booking overlaps one.
   - Nothing ever creates, changes or deletes a Google Calendar event: invites to prospects are outward contact and go through drafts and approval (ADR-0007).
+- **Amended by ADR-0011 (2026-12-03):** invites may now be created, updated and cancelled in the rep's Google Calendar, each one previewed, approved by the rep and logged.

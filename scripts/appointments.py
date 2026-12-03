@@ -8,6 +8,14 @@ row per id is the appointment's current state, so reschedules and cancellations 
     python3 scripts/appointments.py confirm|cancel|held|no-show <id> [--json]
     python3 scripts/appointments.py reschedule <id> --start "2026-11-19 15:00" [--minutes 30] [--json]
     python3 scripts/appointments.py list [--rep me|<id>|all] [--from YYYY-MM-DD] [--to YYYY-MM-DD] --json
+    python3 scripts/appointments.py invite <id> --preview --json          # Google Calendar invite, read-only
+    python3 scripts/appointments.py invite --record <preview-id> --event-file <tool result .json> --json
+
+Invites (ADR-0011): a calendar invite emails the contact, so it is outward contact and follows approve-then-send.
+`invite --preview` re-checks everything and writes log/outbox/<preview-id>.json with the exact event (create, update
+after a reschedule, or cancel); the agent then calls the Google Calendar connector with exactly those arguments,
+which Claude Code asks the rep to approve; `invite --record` checks the result against the preview and logs
+log/approvals.csv (channel calendar, ref gcal:<event id>). Off unless knowledge/sending.yaml `calendar_invites: true`.
 
 Times are read in the account's market time zone (knowledge/markets.yaml) and stored as ISO with that
 offset. Refused (exit 1): unknown user, someone else's account (rules 6, 16), an inactive account, a
@@ -224,6 +232,187 @@ def listing(root: Path, user: dict, a: argparse.Namespace) -> dict:
     return {"rep": want, "items": items}
 
 
+# ----------------------------------------------------------------------------
+# Google Calendar invites (ADR-0011): approve-then-send, through the rep's Google Calendar connector
+# ----------------------------------------------------------------------------
+INVITE_TTL_MIN = 30
+CONNECTOR = "mcp__claude_ai_Google_Calendar__"
+
+
+def _invites_off(root: Path) -> str:
+    """'' when invites may go out; else why not."""
+    import os
+    import send as sd
+    if os.environ.get("MAMA_RUNNER"):
+        return "the nightly runner never sends invites (ADR-0007, ADR-0011)"
+    if not sd.sending_cfg(root).get("calendar_invites"):
+        return "calendar invites are off (knowledge/sending.yaml `calendar_invites: false`); the manager turns them on"
+    return ""
+
+
+def _approvals(root: Path) -> list[dict]:
+    path = root / "log" / "approvals.csv"
+    return mc.read_csv(path) if path.is_file() else []
+
+
+def _last_invite(root: Path, apt_id: str) -> dict | None:
+    """The latest invite sent for this appointment (log/approvals.csv), with the event it created."""
+    last = None
+    for row in _approvals(root):
+        if row.get("channel") == "calendar" and row.get("item") == apt_id and row.get("decision") == "sent" \
+                and str(row.get("ref", "")).startswith("gcal:"):
+            last = None if row.get("step") == "cancel" else row
+    return last
+
+
+def _sha(text: str) -> str:
+    import hashlib
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
+def _event_args(row: dict, email: str, rep_name: str, company: str) -> dict:
+    """The exact Google Calendar connector arguments for this appointment (local time + IANA zone)."""
+    start, end = dt.datetime.fromisoformat(row["starts"]), dt.datetime.fromisoformat(row["ends"])
+    kind = (row.get("kind") or "meeting").replace("_", " ")
+    args = {"summary": row["title"], "startTime": start.strftime("%Y-%m-%dT%H:%M:%S"),
+            "endTime": end.strftime("%Y-%m-%dT%H:%M:%S"), "timeZone": row.get("tz") or "Asia/Singapore",
+            "attendees": [{"email": email}], "notificationLevel": "ALL",
+            "description": f"{kind.capitalize()} with {rep_name}{f' ({company})' if company else ''}.",
+            "guestPermissions": {"guestsCanInviteOthers": False, "guestsCanModify": False}}
+    if row.get("location"):
+        args["location"] = row["location"]
+    elif kind in ("meeting", "call", "demo"):
+        args["addGoogleMeetUrl"] = True
+    return args
+
+
+def invite_preview(root: Path, user: dict, a: argparse.Namespace) -> dict:
+    why = _invites_off(root)
+    if why:
+        raise Refused(why)
+    cur = mc.load_appointments(root).get(mc.norm(a.id))
+    if not cur:
+        raise Refused(f"no appointment {a.id}")
+    page = account(root, cur["account"])
+    rep = check_owner(user, page.meta, cur["account"])
+    contact = mc.norm(cur.get("contact"))
+    if not contact:
+        raise Refused(f"{cur['id']} has no contact to invite; book it with --contact")
+    check_contact(root, contact, cur["account"], page.meta)            # rule 5 and suppression, re-checked now
+    cpage = mc.read_page(root / "wiki" / "contacts" / f"{contact}.md", root)
+    email = mc.norm(cpage.meta.get("email")) if cpage and cpage.meta else ""
+    if "@" not in email:
+        raise Refused(f"contact {contact} has no email on their page")
+    status = mc.norm(cur.get("status"))
+    sent = _last_invite(root, cur["id"])
+    event_id = str(sent["ref"])[5:] if sent else ""
+    if status == "cancelled":
+        if not sent:
+            raise Refused(f"{cur['id']} is cancelled and no invite is out: nothing to do")
+        action = "cancel"
+    elif status not in mc.LIVE_APPOINTMENT:
+        raise Refused(f"{cur['id']} is {status}: no invite")
+    else:
+        if dt.datetime.fromisoformat(cur["starts"]).date() < mc.today():
+            raise Refused(f"{cur['id']} is in the past")
+        action = "update" if sent else "create"
+    rep_page = mc.read_page(root / "reps" / f"{rep}.md", root) if (root / "reps" / f"{rep}.md").is_file() else None
+    rep_name = mc.norm(rep_page.meta.get("name")) if rep_page and rep_page.meta else rep
+    args = _event_args(cur, email, rep_name, mc.norm(page.meta.get("name")))
+    if action == "update":
+        try:
+            prev = json.loads(sent.get("detail") or "{}").get("args") or {}
+        except ValueError:
+            prev = {}
+        if all(prev.get(k) == args.get(k) for k in ("summary", "startTime", "endTime", "location", "attendees")):
+            raise Refused(f"the invite for {cur['id']} is already up to date")
+    tool = {"create": "create_event", "update": "update_event", "cancel": "delete_event"}[action]
+    call = args if action == "create" else {**args, "eventId": event_id} if action == "update" \
+        else {"eventId": event_id, "notificationLevel": "ALL"}
+    import secrets
+    pid = f"inv-{dt.datetime.now():%Y%m%d%H%M%S}-{secrets.token_hex(2)}-{cur['id']}"   # unique even within a second
+    market = mc.norm(page.meta.get("market")).upper() or "SG"
+    warns = [] if action == "cancel" else warnings_for(root, rep, market, dt.datetime.fromisoformat(cur["starts"]),
+                                                       dt.datetime.fromisoformat(cur["ends"]), skip=cur["id"])
+    out = {"preview": pid, "action": action, "appointment": cur["id"], "account": cur["account"], "contact": contact,
+           "to": email, "tool": CONNECTOR + tool, "arguments": call, "sha256": _sha(json.dumps(call, sort_keys=True)),
+           "warnings": warns, "expires_min": INVITE_TTL_MIN, "rep": rep, "created": mc.now_stamp(),
+           "record": f"python3 scripts/appointments.py invite --record {pid} --event-file <the tool's JSON result, saved "
+                     f"outside the repo> --json"}
+    folder = root / "log" / "outbox"
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / f"{pid}.json").write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    return out
+
+
+def _same_instant(a: str, b: str, tz: str) -> bool:
+    def parse(x: str) -> dt.datetime:
+        t = dt.datetime.fromisoformat(str(x).replace("Z", "+00:00"))
+        if t.tzinfo:
+            return t
+        from zoneinfo import ZoneInfo
+        return t.replace(tzinfo=ZoneInfo(tz))
+    try:
+        return parse(a) == parse(b)
+    except Exception:  # noqa: BLE001
+        return str(a)[:16] == str(b)[:16]
+
+
+def invite_record(root: Path, user: dict, a: argparse.Namespace) -> dict:
+    """Log what the connector did, after checking it is what the rep approved in the preview."""
+    import send as sd
+    pid = mc.norm(a.record)
+    path = root / "log" / "outbox" / f"{pid}.json"
+    if not pid.startswith("inv-") or not path.is_file():
+        raise Refused(f"no invite preview {a.record}")
+    pv = json.loads(path.read_text(encoding="utf-8"))
+    if pv.get("rep") != user["id"] and mc.norm(user.get("role")) != "manager":
+        raise Refused("this preview belongs to someone else")
+    if any(r.get("preview") == pid for r in _approvals(root)):
+        raise Refused(f"{pid} is already recorded")
+    ev: dict = {}
+    if a.event_file:
+        try:
+            raw = json.loads(Path(a.event_file).expanduser().read_text(encoding="utf-8") or "{}")
+        except (OSError, ValueError) as exc:
+            raise Refused(f"can't read the event file: {exc}") from None
+        ev = (raw.get("event") or raw) if isinstance(raw, dict) else {}
+    call, problems = pv["arguments"], []
+    event_id = str(ev.get("id") or ev.get("eventId") or call.get("eventId") or "")
+    if pv["action"] in ("create", "update"):
+        def when(k: str) -> str:
+            v = ev.get(k)
+            return (v.get("dateTime") or v.get("date") or "") if isinstance(v, dict) else str(v or "")
+        tz = call.get("timeZone", "Asia/Singapore")
+        if ev.get("summary") != call["summary"]:
+            problems.append("title differs from the preview")
+        if not _same_instant(when("start") or ev.get("startTime", ""), call["startTime"], tz):
+            problems.append("start differs from the preview")
+        if not _same_instant(when("end") or ev.get("endTime", ""), call["endTime"], tz):
+            problems.append("end differs from the preview")
+        guests = {str(x.get("email", "")).lower() for x in ev.get("attendees", []) if isinstance(x, dict)}
+        want = {x["email"].lower() for x in call.get("attendees", [])}
+        if not want <= guests:
+            problems.append("the contact is not a guest")
+        if {g for g in guests - want if g != mc.norm(user.get("email")).lower() and not g.endswith("calendar.google.com")}:
+            problems.append("guests not in the preview")
+        if not event_id:
+            problems.append("no event id in the result")
+    decision = "error" if problems else "sent"
+    sd.log_approval(root, {
+        "ts": mc.now_stamp(), "rep": pv["rep"], "preview": pid, "item": pv["appointment"], "draft": "",
+        "account": pv["account"], "contact": pv["contact"], "channel": "calendar", "step": pv["action"], "to": pv["to"],
+        "body_sha256": pv["sha256"], "decision": decision,
+        "detail": json.dumps({"args": call, "problems": problems}, ensure_ascii=False, sort_keys=True),
+        "ref": f"gcal:{event_id}" if event_id else ""})
+    verb = {"create": "invite sent", "update": "invite updated", "cancel": "invite cancelled"}[pv["action"]]
+    mc.append_log("send", user["id"], f"accounts/{pv['account']}",
+                  f"{verb} for {pv['appointment']} to {pv['contact']} (calendar)"
+                  f"{'; CHECK: ' + ', '.join(problems) if problems else ''}", root)
+    return {"recorded": decision, "action": pv["action"], "appointment": pv["appointment"], "event": event_id,
+            "problems": problems}
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="Book, move and close appointments in log/appointments.csv (ADR-0010).")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -249,6 +438,12 @@ def main(argv: list[str] | None = None) -> int:
     r.add_argument("id")
     r.add_argument("--start", required=True)
     r.add_argument("--minutes", type=int, default=0)
+    iv = sub.add_parser("invite", help="Google Calendar invite for an appointment: --preview, then --record (ADR-0011)")
+    iv.add_argument("id", nargs="?", default="")
+    iv.add_argument("--preview", action="store_true", help="read-only: re-check and write the exact invite to log/outbox/")
+    iv.add_argument("--record", default="", metavar="PREVIEW_ID", help="log the connector's result for that preview")
+    iv.add_argument("--event-file", default="", help="with --record: the connector's JSON result (saved outside the repo)")
+    iv.add_argument("--json", action="store_true", help="print JSON (the default for this tool)")
     ls = sub.add_parser("list", help="current appointments (yours; the manager may use --rep all)")
     ls.add_argument("--rep", default="me")
     ls.add_argument("--from", dest="date_from")
@@ -267,7 +462,16 @@ def main(argv: list[str] | None = None) -> int:
         print("Refused: unknown user; run mama-setup first.")
         return 1
     try:
-        res = add(root, user, args) if args.cmd == "add" else listing(root, user, args) if args.cmd == "list" else change(root, user, args)
+        if args.cmd == "invite":
+            if args.record:
+                res = invite_record(root, user, args)
+            elif args.preview and args.id:
+                res = invite_preview(root, user, args)
+            else:
+                raise Refused("use: invite <id> --preview, or invite --record <preview-id> --event-file <file>")
+        else:
+            res = add(root, user, args) if args.cmd == "add" else listing(root, user, args) if args.cmd == "list" \
+                else change(root, user, args)
     except Refused as exc:
         print(f"Refused: {exc}")
         return 1

@@ -25,7 +25,11 @@
       "mcp__apollo__apollo_people_match",
       "mcp__apollo__apollo_mixed_people_api_search",
       "mcp__apollo__apollo_contacts_create",
-      "Bash(python3 scripts/connect.py companydata *)"
+      "Bash(python3 scripts/connect.py companydata *)",
+      "mcp__claude_ai_Google_Calendar__create_event",
+      "mcp__claude_ai_Google_Calendar__update_event",
+      "mcp__claude_ai_Google_Calendar__delete_event",
+      "mcp__claude_ai_Google_Calendar__respond_to_event"
     ]
   },
   "hooks": {

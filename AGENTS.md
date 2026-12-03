@@ -107,6 +107,7 @@ vam, allocate, assign, claim, release, lint, nightly, weekly, check, appointment
 - `log/review.csv`: `ts,signal_row,company_text,candidates,decision,decided_by,decided_on`
 - `log/approvals.csv`: `ts,rep,preview,item,draft,account,contact,channel,step,to,body_sha256,decision,detail,ref`
   - decision: sent | refused | error; a `sent` touch's `ref` is `gmail:<id>` or `wa:<wamid>`
+  - channel `calendar` (ADR-0011): a Google Calendar invite; `item` is the appointment id, `step` create | update | cancel, `ref` `gcal:<event id>`
 - `log/appointments.csv`: `ts,id,rep,account,contact,kind,title,starts,ends,tz,location,status,source,ref,by`
   - append-only and event-sourced: the latest row per `id` is the current state (ADR-0010)
   - kind: meeting | call | demo | site_visit; source: reply | rep | handover | calendar

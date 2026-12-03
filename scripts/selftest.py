@@ -1504,6 +1504,101 @@ def t_market_map(r: Runner) -> None:
              and sum(mm.largest_remainder([0.33] * 3, 1)) == 1, str(mm.largest_remainder([1.4, 2.4, 3.2], 7)))
 
 
+def t_calendar_invites(r: Runner) -> None:
+    """appointments.py invite (ADR-0011): preview -> one approved connector call -> record, for create, update, cancel."""
+    import tempfile
+    root = r.root
+    sending = root / "knowledge" / "sending.yaml"
+    approvals = root / "log" / "approvals.csv"
+    orig = {pth: (mc.read_text(pth) if pth.is_file() else None) for pth in (sending, approvals, root / "log" / "appointments.csv",
+                                                                         root / "log" / "touches.csv", root / "wiki" / "log.md")}
+    tmp = Path(tempfile.mkdtemp(prefix="mama-gcal-"))
+
+    def apt(*args: str, email: str = MEI) -> tuple[int, dict, str]:
+        code, out, err = r.py("appointments.py", *args, "--json", email=email)
+        return code, _json(out), out + err
+
+    def event(name: str, data: dict) -> str:
+        f = tmp / name
+        f.write_text(json.dumps(data))
+        return str(f)
+
+    def cal_rows() -> list[dict]:
+        return [x for x in mc.read_csv(approvals) if x.get("channel") == "calendar"] if approvals.is_file() else []
+
+    try:
+        _, b, _ = apt("add", "--account", "harbourlight-foods", "--start", "2026-11-20 10:00", "--minutes", "45",
+                      "--contact", "rachel-goh-harbourlight-foods", "--title", "Pilot scoping")
+        aid = b.get("id", "")
+        mc.write_text(sending, (orig[sending] or "").replace("calendar_invites: true", "calendar_invites: false"))
+        code, _, out = apt("invite", aid, "--preview")
+        r.record("invites: off unless knowledge/sending.yaml calendar_invites: true", code == 1 and "calendar invites are off" in out, out[-200:])
+        mc.write_text(sending, orig[sending] or "calendar_invites: true\n")
+
+        n0 = len(cal_rows())
+        code, pv, out = apt("invite", aid, "--preview")
+        a = pv.get("arguments") or {}
+        ok = code == 0 and pv.get("action") == "create" and pv.get("tool", "").endswith("create_event") \
+            and a.get("attendees") == [{"email": "rachel@harbourlightfoods.example"}] and a.get("startTime") == "2026-11-20T10:00:00" \
+            and a.get("endTime") == "2026-11-20T10:45:00" and a.get("timeZone") == "Asia/Singapore" and a.get("notificationLevel") == "ALL" \
+            and (root / "log" / "outbox" / f"{pv.get('preview')}.json").is_file() and len(cal_rows()) == n0
+        r.record("invites: preview is read-only and holds the exact connector call (local time + zone, the contact only)", ok, out[-300:])
+
+        code, _, out = apt("invite", aid, "--preview", email=ARUN)
+        r.record("invites: another rep's appointment refused (rules 6, 16)", code == 1 and "Refused" in out, out[-200:])
+        _, nb, _ = apt("add", "--account", "harbourlight-foods", "--start", "2026-11-21 10:00")
+        code, _, out = apt("invite", nb.get("id", ""), "--preview")
+        r.record("invites: an appointment without a contact refused", code == 1 and "no contact" in out, out[-200:])
+
+        ev = {"id": "evt123", "summary": "Pilot scoping", "start": {"dateTime": "2026-11-20T10:00:00+08:00"},
+              "end": {"dateTime": "2026-11-20T10:45:00+08:00"},
+              "attendees": [{"email": "rachel@harbourlightfoods.example"}, {"email": MEI, "organizer": True}]}
+        code, rec, out = apt("invite", "--record", pv.get("preview", ""), "--event-file", event("create.json", ev))
+        row = (cal_rows() or [{}])[-1]
+        r.record("invites: record checks the event and logs approvals.csv (calendar, create, gcal:<id>)",
+                 code == 0 and rec.get("recorded") == "sent" and row.get("ref") == "gcal:evt123" and row.get("step") == "create"
+                 and row.get("item") == aid and "invite sent" in mc.read_text(root / "wiki" / "log.md"), out[-300:])
+        code, _, out = apt("invite", "--record", pv.get("preview", ""), "--event-file", event("create.json", ev))
+        r.record("invites: a preview is recorded once", code == 1 and "already recorded" in out, out[-200:])
+        code, _, out = apt("invite", aid, "--preview")
+        r.record("invites: nothing to send when the invite is up to date", code == 1 and "up to date" in out, out[-200:])
+
+        apt("reschedule", aid, "--start", "2026-11-20 15:00")
+        code, up, out = apt("invite", aid, "--preview")
+        r.record("invites: after a reschedule the preview updates the same event",
+                 code == 0 and up.get("action") == "update" and (up.get("arguments") or {}).get("eventId") == "evt123"
+                 and (up.get("arguments") or {}).get("startTime") == "2026-11-20T15:00:00", out[-300:])
+        bad = {**ev, "start": {"dateTime": "2026-11-20T16:00:00+08:00"}, "end": {"dateTime": "2026-11-20T16:45:00+08:00"}}
+        code, rec, out = apt("invite", "--record", up.get("preview", ""), "--event-file", event("update.json", bad))
+        r.record("invites: an event that differs from the approved preview is logged as an error, with the difference",
+                 code == 0 and rec.get("recorded") == "error" and any("start" in x for x in rec.get("problems", []))
+                 and (cal_rows() or [{}])[-1].get("decision") == "error", out[-300:])
+
+        apt("cancel", aid, "--reason", "client asked")
+        code, cx, out = apt("invite", aid, "--preview")
+        r.record("invites: after a cancellation the preview cancels the event (delete_event, guests notified)",
+                 code == 0 and cx.get("action") == "cancel" and cx.get("tool", "").endswith("delete_event")
+                 and cx.get("arguments") == {"eventId": "evt123", "notificationLevel": "ALL"}, out[-300:])
+        code, rec, out = apt("invite", "--record", cx.get("preview", ""))
+        code2, _, out2 = apt("invite", aid, "--preview")
+        r.record("invites: a recorded cancellation closes it; nothing more to send",
+                 code == 0 and rec.get("recorded") == "sent" and (cal_rows() or [{}])[-1].get("step") == "cancel"
+                 and code2 == 1 and "nothing to do" in out2, out[-200:] + out2[-200:])
+        settings = json.loads(mc.read_text(root / ".claude" / "settings.json"))
+        ask = settings.get("permissions", {}).get("ask", [])
+        r.record("invites: Claude Code asks the rep before every calendar write (settings.json ask)",
+                 all(f"mcp__claude_ai_Google_Calendar__{t}" in ask for t in ("create_event", "update_event", "delete_event", "respond_to_event")),
+                 str([x for x in ask if "Calendar" in x]))
+    finally:
+        for pth, text in orig.items():
+            if text is None:
+                pth.unlink(missing_ok=True)
+            else:
+                mc.write_text(pth, text)
+        for f in (root / "log" / "outbox").glob("inv-*.json") if (root / "log" / "outbox").is_dir() else []:
+            f.unlink()
+
+
 def t_classify(r: Runner) -> None:
     cases = {"Please remove me from your mailing list.": "unsubscribe",
              "Delivery Status Notification (Failure): address not found": "bounce",
@@ -2062,7 +2157,7 @@ def main(argv: list[str] | None = None) -> int:
         for test in (t_help, t_no_presentation, t_frontmatter, t_guard, t_lint, t_lint_secrets, t_find, t_index, t_books, t_session,
                      t_sync, t_skills, t_ingest, t_fetch, t_resolve, t_score, t_recommend, t_eval,
                      t_draft_check, t_send, t_company_check, t_company_analytics, t_market_map, t_classify, t_suppress, t_claim, t_claim_race, t_allocate,
-                     t_weekly, t_crm_update, t_appointments, t_busy):
+                     t_weekly, t_crm_update, t_appointments, t_calendar_invites, t_busy):
             try:
                 test(runner)
             except Exception as exc:  # noqa: BLE001

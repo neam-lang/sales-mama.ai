@@ -26,12 +26,20 @@ description: 'Book, move, confirm or cancel appointments (meetings, calls, demos
    - Use the claude.ai **Google Calendar connector's read tools only** on the rep's own primary calendar, from yesterday to +30 days, preferring a free/busy query over listing events. If the connector isn't authenticated, run its `authenticate` tool, give the rep the link, and stop until they're done.
    - Save the tool's raw JSON to a temporary file **outside the repo** (the session scratch folder), then run `python3 scripts/busy_import.py --file <that file> --approved --json`. Report the block count and the `dropped_fields` (names only, never values), then delete the temp file and run `python3 scripts/build_books.py --rep <me>`.
    - Never quote event titles, attendees or descriptions, even in chat; never import a teammate's calendar.
-7. Offer the obvious next step: **mama-brief** for an appointment in the next 24 hours; a confirmation note through **mama-draft** (never sent from here; the rep approves sending in **mama-send**).
+7. **Send the calendar invite** (ADR-0011; only when the rep asks, e.g. "send the invite", "invite Mei to it"):
+   - Only in the rep's own Claude Code session: never from the console, the runner or a VAM. If env `MAMA_RUNNER` is set, stop.
+   - Preview (read-only): `python3 scripts/appointments.py invite <apt-id> --preview --json`. It re-checks owner, contact, suppression and the date, works out the action (create; update after a reschedule; cancel after a cancellation) and writes the exact connector call to `log/outbox/<preview>.json`. If it refuses (invites off, no email, already up to date), say why and stop.
+   - Show the rep exactly what goes out: action, guest email, title, date and time in the market zone, Meet link or location, the description, and any warnings. Ask: "Send this invite to <email>?" Wait for yes.
+   - On yes, call the tool named in `tool` with **exactly** the `arguments` from the preview (no edits). Claude Code asks the rep to approve this call; that click is the approval. If it is refused, stop and say nothing was sent.
+     - Codex (no ask rule): don't make the call; show the rep the preview and let them create the invite in Google Calendar themselves.
+   - Save the tool's JSON result to a temporary file **outside the repo** (session scratch), run the `record` command from the preview with `--event-file <that file>`, then delete the temp file. Report `recorded` (sent or error) and any `problems` in plain words; an `error` means the event differs from what was approved: tell the rep and offer to fix it in Google Calendar.
+   - If the connector isn't authenticated or lacks calendar permission, run its `authenticate` tool, give the rep the link, and stop until they're done.
+8. Offer the obvious next step: **mama-brief** for an appointment in the next 24 hours; a confirmation note through **mama-draft** (never sent from here; the rep approves sending in **mama-send**).
 
 ## Never
 - Book, move or cancel without the rep's explicit yes for that change.
 - Book for an account you don't own unless you are the manager (rules 6, 16), or with a contact who isn't on the account page (rule 5) or is suppressed (rule 2).
-- Send invites or messages from here, or use any calendar connector tool that creates, changes or deletes events: that is outward contact and goes through drafts and **mama-send** (ADR-0007). Google Calendar is read-only busy blocks only (step 6).
+- Create, change or delete a Google Calendar event except through step 7 (a preview, the rep's yes, the approved connector call with the preview's exact arguments, then `--record`). Never add guests the preview doesn't list, never RSVP for the rep, never touch a teammate's calendar. Messages still go through drafts and **mama-send** (ADR-0007).
 - Change `stage` or `owner`; edit `log/appointments.csv` or `log/touches.csv` by hand.
 
 ## Finish

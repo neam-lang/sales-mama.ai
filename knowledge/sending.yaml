@@ -4,4 +4,8 @@ enabled: false
 channels:            # switch one channel off without touching the other
   email: true
   whatsapp: true
+# Google Calendar invites (ADR-0011): a meeting invite emails the contact, so each one is previewed and approved
+# by the rep (appointments.py invite), through the rep's own claude.ai Google Calendar connector. Independent of
+# `enabled` above: invites can be on while email/WhatsApp sending stays off.
+calendar_invites: true
 max_per_run: 25      # most items one approval may send; each rep's daily_quota also applies
