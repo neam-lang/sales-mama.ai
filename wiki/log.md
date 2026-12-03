@@ -93,3 +93,4 @@
 - [2026-12-03 19:59] assign | praveen | accounts/petros | assigned to praveen (allocation 2026-11-20 row 13)
 - [2026-12-03 19:59] assign | praveen | accounts/plg-pacific-logistics-group | assigned to praveen (allocation 2026-11-20 row 14)
 - [2026-12-03 19:59] assign | praveen | accounts/jadeport-freight | assigned to praveen (allocation 2026-11-20 row 15)
+- [2026-12-03 19:59] assign | praveen | log/allocation/2026-11-20 | 15 assigned (C 15), 0 rejected

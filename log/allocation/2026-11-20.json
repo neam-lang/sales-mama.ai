@@ -619,5 +619,10 @@
       "slots": 15
     }
   ],
-  "status": "proposed"
+  "status": "applied",
+  "decided_by": "praveen",
+  "decided_on": "2026-12-03",
+  "decisions": [
+    "2026-12-03 19:59 praveen: approved 15 of 15 rows"
+  ]
 }
