@@ -37,6 +37,12 @@ export interface StageProps {
   /** The real map underneath (OpenStreetMap via OpenFreeMap, 3D buildings), following the camera. */
   streets: boolean;
   onStreets?: (status: string) => void;
+  /** Analytics lens: size (towers), heat (where companies cluster), opportunity (whitespace beams), momentum (growth arrows). */
+  lens?: import('../../shared/geo').Lens;
+  /** A lead shortlist on the map: one beacon per company, height = fit. */
+  leads?: import('../../shared/geo').LeadRow[] | null;
+  hoverLead?: string | null;
+  onLead?: (uen: string) => void;
 }
 
 export interface StageHandle {
@@ -47,6 +53,10 @@ export interface StageHandle {
   zoom: (d: number) => void;
   /** Slow panorama orbit (spec §6.4); any pointer, wheel or key input stops it. */
   orbit: (on: boolean) => void;
+  /** The story's slow turn while a chapter is read; any input stops it. */
+  drift: (on: boolean) => void;
+  /** Fly to one building (a lead). */
+  flyTo: (lon: number, lat: number, zoom?: number) => void;
   /** The current 3D frame as a PNG data URL (for Share), or null. */
   snapshot: () => string | null;
 }

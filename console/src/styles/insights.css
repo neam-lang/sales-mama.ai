@@ -207,3 +207,65 @@
 .in-deck > div:not(.in-basemap), .in-deck canvas#deckgl-overlay { z-index: 1; }
 .in-attrib { position: absolute; right: 70px; top: 8px; z-index: 3; font: 10px var(--ui); color: var(--muted); background: color-mix(in srgb, var(--surface) 80%, transparent);
   padding: 2px 6px; border-radius: 6px; pointer-events: none; }
+
+/* Analytics over the map: lens switcher and live figures (top left) */
+.in-hud { position: absolute; left: 16px; top: 16px; z-index: 3; display: flex; flex-direction: column; gap: 8px; max-width: calc(100% - 110px);
+  padding: 10px 12px; border-radius: var(--r-tile); background: color-mix(in srgb, var(--surface) 88%, transparent); border: 1px solid var(--line);
+  box-shadow: 0 10px 30px rgba(22,19,31,.12); backdrop-filter: blur(10px); }
+.in-hud-lens { display: inline-flex; gap: 4px; padding: 3px; border-radius: var(--r-pill); background: var(--ground); width: max-content; max-width: 100%; flex-wrap: wrap; }
+.in-hud-lens button { border: 0; background: transparent; color: var(--muted); font: 600 12px var(--ui); padding: 6px 12px; border-radius: var(--r-pill); cursor: pointer;
+  transition: background var(--t-fast) var(--ease-out), color var(--t-fast) var(--ease-out); }
+.in-hud-lens button.on { background: var(--ink); color: var(--lime); }
+.in-hud-lens button:disabled { opacity: .4; cursor: not-allowed; }
+.in-hud-scope { font: 600 11px var(--ui); letter-spacing: .06em; text-transform: uppercase; color: var(--mama); }
+.in-hud-figs { display: grid; grid-template-columns: repeat(4, minmax(78px, auto)); gap: 4px 16px; }
+.in-fig { display: flex; flex-direction: column; }
+.in-fig b { font: 700 20px/1.1 var(--display); font-variant-numeric: tabular-nums; color: var(--ink); }
+.in-fig span { font: 500 11px var(--ui); color: var(--muted); }
+.in-fig.t-lime b { color: var(--mama); }
+.in-fig.t-up b { color: #16a34a; } .in-fig.t-down b { color: #dc2626; }
+@media (max-width: 720px) { .in-hud-figs { grid-template-columns: repeat(2, minmax(70px, auto)); } .in-hud { max-width: calc(100% - 70px); } }
+
+/* Story chapters: a cinematic caption with a headline figure */
+.in-chapter { padding: 14px 20px 14px; }
+.in-chap-prog { display: flex; gap: 4px; margin-bottom: 10px; }
+.in-chap-prog i { flex: 1; height: 3px; border-radius: 2px; background: var(--track-on-ink); overflow: hidden; position: relative; }
+.in-chap-prog i.done { background: var(--lime); }
+.in-chap-prog i em { position: absolute; inset: 0; background: var(--lime); transform-origin: left; animation: chap-fill linear forwards; }
+@keyframes chap-fill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.in-chapter h3, .in-chapter p, .in-chap-fig { animation: chap-in .6s var(--ease-out) both; }
+.in-chap-fig { animation-delay: .12s; } .in-chapter p { animation-delay: .22s; }
+@keyframes chap-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.in-chap-fig { display: flex; align-items: baseline; gap: 10px; margin: 2px 0 6px; }
+.in-chap-fig b { font: 800 38px/1 var(--display); color: var(--lime); font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
+.in-chap-fig span { font: 500 13px var(--ui); color: var(--dim-on-ink); }
+.in-chap-cta { margin-top: 10px; min-height: 38px; padding: 0 16px; border-radius: var(--r-pill); border: 0; background: var(--lime); color: var(--ink);
+  font: 700 13px var(--ui); cursor: pointer; }
+@media (prefers-reduced-motion: reduce) { .in-chapter h3, .in-chapter p, .in-chap-fig { animation: none; } }
+
+/* From the map to leads */
+.in-ask-leads { background: var(--mama); color: #fff; }
+.in-ask.ghost { background: var(--surface); color: var(--ink); border-color: var(--line-2); }
+.in-back { border: 1px solid var(--line-2); background: var(--surface); border-radius: var(--r-pill); padding: 4px 10px; font: 600 12px var(--ui); cursor: pointer; color: var(--ink); }
+.in-funnel { list-style: none; margin: 4px 0 12px; padding: 0; display: flex; flex-direction: column; gap: 5px; }
+.in-funnel li { position: relative; display: flex; justify-content: space-between; gap: 8px; padding: 6px 10px; font: 500 12.5px var(--ui); border-radius: 8px; overflow: hidden; }
+.in-funnel li i { position: absolute; left: 0; top: 0; bottom: 0; width: var(--w); background: var(--mama-t); border-radius: 8px; z-index: 0;
+  animation: funnel-grow .8s var(--ease-out) both; animation-delay: var(--d); transform-origin: left; }
+.in-funnel li.last i { background: color-mix(in srgb, var(--lime) 55%, transparent); }
+.in-funnel li span, .in-funnel li b { position: relative; z-index: 1; }
+.in-funnel li b { font-variant-numeric: tabular-nums; }
+@keyframes funnel-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.in-leadlist { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+.in-leadlist button { width: 100%; display: grid; grid-template-columns: 22px 1fr 58px; gap: 8px; align-items: center; text-align: left; padding: 7px 6px;
+  border: 0; border-radius: 10px; background: transparent; color: var(--ink); cursor: pointer; }
+.in-leadlist li.on button, .in-leadlist button:hover { background: var(--mama-t); }
+.lr-rank { font: 700 12px var(--ui); color: var(--mama); text-align: center; }
+.lr-main { display: flex; flex-direction: column; min-width: 0; }
+.lr-main b { font: 600 13px var(--ui); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lr-main small { font: 400 11px var(--ui); color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lr-fit { position: relative; font: 700 12px var(--ui); text-align: right; font-variant-numeric: tabular-nums; padding-bottom: 5px; }
+.lr-fit i { position: absolute; left: 0; bottom: 0; height: 3px; border-radius: 2px; background: var(--mama); }
+.in-more { margin-top: 6px; border: 0; background: none; color: var(--mama); font: 600 12px var(--ui); cursor: pointer; }
+.in-leads-act { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.in-leads .in-src { margin-top: 10px; font-size: 11px; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { .in-funnel li i { animation: none; } }

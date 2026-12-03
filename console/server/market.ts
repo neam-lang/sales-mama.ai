@@ -6,7 +6,7 @@ import { spawn } from 'node:child_process';
 import { join } from 'node:path';
 
 export interface MarketRequest {
-  cmd: 'overview' | 'area' | 'rank' | 'compare' | 'size' | 'stats' | 'tour';
+  cmd: 'overview' | 'area' | 'rank' | 'compare' | 'size' | 'stats' | 'tour' | 'leads';
   segment?: string; area?: string; areas?: string; by?: string; top?: number; product?: string; test?: string; x?: string; y?: string;
 }
 
@@ -21,9 +21,14 @@ const PLACE = /^[a-z][a-z -]{1,39}$/i;
 export function marketArgs(r: MarketRequest): string[] | { error: string } {
   const args: string[] = [r.cmd];
   const bad = (m: string) => ({ error: m });
-  if (!['overview', 'area', 'rank', 'compare', 'size', 'stats', 'tour'].includes(r.cmd)) return bad('unknown command');
+  if (!['overview', 'area', 'rank', 'compare', 'size', 'stats', 'tour', 'leads'].includes(r.cmd)) return bad('unknown command');
   if (r.segment && r.segment !== 'all') { if (!SEGMENTS.has(r.segment)) return bad('unknown segment'); args.push('--segment', r.segment); }
   if (r.cmd === 'area') { if (!r.area || !PLACE.test(r.area)) return bad('area?'); args.push('--area', r.area); }
+  // Leads: read-only here (never --save; saving a lead list is a prompt to Sales Mama, ADR-0006).
+  if (r.cmd === 'leads') {
+    if (!r.area || !PLACE.test(r.area)) return bad('area?');
+    args.push('--area', r.area, '--top', String(Math.min(50, Math.max(1, Math.round(r.top ?? 25)))));
+  }
   if (r.cmd === 'rank') {
     if (r.by && !BY.has(r.by)) return bad('unknown measure');
     args.push('--by', r.by ?? 'base', '--top', String(Math.min(20, Math.max(1, Math.round(r.top ?? 10)))));

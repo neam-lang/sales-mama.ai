@@ -1433,9 +1433,37 @@ def t_market_map(r: Runner) -> None:
     r.record("market_map: trend uses Theil-Sen over complete years", c == 0 and "Theil-Sen" in st.get("method", ""), raw[-300:])
     c, sp, raw = spec("tour")
     story = (sp.get("sections") or {}).get("map", {}).get("story", [])
-    r.record("market_map: the Market Tour has up to five short stops, each with a camera and the script's own words",
-             c == 0 and 3 <= len(story) <= 5 and story[0]["camera"] == "island" and all(len(s["text"].split()) <= 25 for s in story)
-             and sp.get("summary") == [s["text"] for s in story], raw[-300:])
+    r.record("market_map: the Market Tour has up to seven short chapters, each with a camera, a lens, a figure and the script's own words",
+             c == 0 and 3 <= len(story) <= 7 and story[0]["camera"] == "island" and all(len(s["text"].split()) <= 25 for s in story)
+             and all(s.get("lens") in ("size", "heat", "opportunity", "momentum") and isinstance(s.get("figure", {}).get("value"), (int, float))
+                     for s in story)
+             and sp.get("summary") == [s["text"] for s in story]
+             and (not any("leads" in s for s in story) or "leads" in story[-1]), raw[-300:])
+    # From the map to leads: a funnel that only narrows, a ranked shortlist, read-only unless --save
+    leads_dir = r.root / "company-check" / "leads"
+    before = set(leads_dir.glob("*.csv")) if leads_dir.is_dir() else set()
+    c, sp, raw = spec("leads", "--area", "downtown core", "--top", "5")
+    L = sp.get("leads") or {}
+    ns = [f["n"] for f in L.get("funnel", [])]
+    rows = L.get("rows", [])
+    r.record("market_map: leads narrows an area step by step (in area >= addressable >= own premises >= not yet ours >= shortlist)",
+             c == 0 and len(ns) == 5 and all(ns[i] >= ns[i + 1] for i in range(4)) and len(rows) == ns[4] <= 5
+             and [x["rank"] for x in rows] == list(range(1, len(rows) + 1))
+             and all(rows[i]["score"] >= rows[i + 1]["score"] for i in range(len(rows) - 1))
+             and all(0 <= x["score"] <= 100 and x["signals"] for x in rows), raw[-300:])
+    import market_map as mm_l
+    acc = set(mm_l.our_accounts(r.root, "*"))
+    r.record("market_map: leads never lists a company that is already an account", c == 0
+             and not any(str(x["uen"]).upper() in acc for x in rows), str([x["uen"] for x in rows]))
+    after = set(leads_dir.glob("*.csv")) if leads_dir.is_dir() else set()
+    r.record("market_map: leads without --save writes nothing", after == before, str(after - before))
+    c, sp, raw = spec("leads", "--area", "downtown core", "--top", "5", "--save")
+    saved = (sp.get("leads") or {}).get("saved")
+    head = (r.root / saved).read_text().splitlines()[0] if saved and (r.root / saved).is_file() else ""
+    r.record("market_map: leads --save writes the /mama-ingest lead CSV (same columns as /company-check leads)",
+             c == 0 and (not (sp.get("leads") or {}).get("rows") or head.startswith("name,reg_id,reg_type,market,industry")), f"{saved} {head}")
+    c, sp, raw = spec("leads", "--area", "atlantis")
+    r.record("market_map: leads refuses an unknown area", c != 0 and "no planning area" in raw, raw[-200:])
     # Phase 3D-6: building-level cache (no network: a tiny open-data fixture and a fake OneMap)
     import geo_cache as gc
     raw = r.root / "company-check" / "data" / "geo-fixture"

@@ -108,3 +108,35 @@ test.describe('snapshots', () => {
     await expect(page.locator('.in-stage')).toHaveScreenshot('3d.png', { maxDiffPixelRatio: 0.08 });
   });
 });
+
+test('from an area to leads: funnel, shortlist, and saving goes through Sales Mama', async ({ page }) => {
+  const dropped = await guard(page);
+  const fx = JSON.parse(FIXTURE);
+  const map = Object.values(fx.sections).find((s: any) => s?.kind === 'map3d') as any;
+  const area = map.areas[0];
+  const leads = {
+    title: `Leads in ${area.name}: clinic companies`, summary: [`${area.name}: 2 best-fit leads from 40 clinic companies.`], order: ['map'],
+    sections: { map: { ...map, focus: [area.id], camera: 'frame-focus' } },
+    leads: { area: area.name, area_ids: [area.id], segment: 'clinics', noun: 'clinic companies', score_rule: 'fit 0-100 from the registry',
+      funnel: [{ key: 'area', label: 'Clinic companies', n: 40, note: '' }, { key: 'addressable', label: 'Addressable', n: 30, note: '' },
+        { key: 'premises', label: 'Own premises', n: 12, note: '' }, { key: 'new', label: 'Not yet ours', n: 10, note: '' }, { key: 'shortlist', label: 'Shortlist', n: 2, note: '' }],
+      rows: [1, 2].map(i => ({ rank: i, uen: `20200000${i}K`, name: `CLINIC ${i} PTE. LTD.`, ssic: '86201', ssic_desc: 'Clinics', registered: '2015-01-01',
+        annual_return: '2026-05-01', officers: 3, postal: '', area: area.id, area_name: area.name, score: 80 - i, signals: ['11 yrs', 'own unit'], approx: true })) },
+  };
+  const asked: any[] = [];
+  await page.route('**/api/market', route => { asked.push(route.request().postDataJSON()); return route.fulfill({ json: leads }); });
+  await open(page, '&view=table');
+  await page.locator('.in-table tbody tr').first().click();
+  await page.getByRole('button', { name: /^Find leads in / }).click();
+  await expect(page.locator('.in-leads')).toBeVisible();
+  expect(asked[0]).toMatchObject({ cmd: 'leads', segment: expect.any(String) });
+  expect(asked[0].area).toBeTruthy();
+  await expect(page.locator('.in-funnel li')).toHaveCount(5);
+  await expect(page.locator('.in-leadlist li')).toHaveCount(2);
+  await expect(page.locator('.in-leadlist li').first()).toContainText('Clinic 1 Pte');
+  await expect(page.getByRole('button', { name: 'Download CSV' })).toBeEnabled();
+  const before = dropped.length;
+  await page.getByRole('button', { name: /^Save 2 to my leads/ }).click();
+  await expect.poll(() => dropped.length).toBe(before + 1);                 // a prompt, caught by the guard
+  expect(dropped.at(-1)).toContain('scripts/market_map.py leads');
+});

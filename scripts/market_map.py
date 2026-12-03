@@ -192,7 +192,7 @@ def our_accounts(root: Path, who: str) -> dict[str, dict]:
 
 class Market:
     def __init__(self, ctx: ca.Ctx, geo: Geo, rows: list[dict], accounts: dict[str, dict], exclude_hubs: bool):
-        self.ctx, self.geo = ctx, geo
+        self.ctx, self.geo, self.rows = ctx, geo, rows
         n = len(geo.areas)
         z = lambda: [0.0] * n  # noqa: E731
         self.base, self.addr, self.new12, self.prev12, self.est = z(), z(), z(), z(), z()
@@ -900,10 +900,24 @@ def q_tour(mk: Market, seg: dict, who: str, args) -> dict:
     big = regions[0]
     big_n = sum(mk.int_base[mk.geo.index[a]] for a in big["areas"])
     stops.append({"title": "The whole island", "camera": "island", "focus": [], "height": "base", "colour": colour, "halos": [],
+                  "lens": "size", "figure": {"value": t["base"], "label": seg["noun"]},
                   "text": f"Singapore has {t['base']:,} {seg['noun']}; the {big['name']} region holds the most, {big_n:,}."})
+    dense = sorted((i for i in range(len(ids)) if vals[i]["density"] is not None and mk.int_base[i] >= 30),
+                   key=lambda i: (-vals[i]["density"], ids[i]))[:3]
+    if dense:
+        nm = [mk.geo.areas[i]["name"] for i in dense]
+        share = round(100 * sum(mk.int_base[i] for i in dense) / max(1, t["base"]))
+        land_all = sum(x["area_km2"] or 0 for x in mk.geo.areas)
+        land = 100 * sum(mk.geo.areas[i]["area_km2"] or 0 for i in dense) / max(1e-9, land_all)
+        land_txt = f"{land:.0f}%" if land >= 1 else "under 1%"
+        stops.append({"title": "Where they cluster", "camera": "frame-focus", "focus": [ids[i] for i in dense], "height": "base",
+                      "colour": "density", "halos": [], "lens": "heat",
+                      "figure": {"value": round(vals[dense[0]]["density"]), "label": f"per km² in {nm[0]}"},
+                      "text": f"They cluster in {', '.join(nm[:-1])} and {nm[-1]}: {share}% of all {seg['noun']} "
+                              f"on {land_txt} of the land."})
     lead = max(big["areas"], key=lambda a: mk.int_base[mk.geo.index[a]])
     stops.append({"title": f"The {big['name']} region", "camera": "frame-focus", "focus": list(big["areas"]), "height": "base",
-                  "colour": colour, "halos": [],
+                  "colour": colour, "halos": [], "lens": "size", "figure": {"value": big_n, "label": f"in the {big['name']} region"},
                   "text": f"The {big['name']} region: {big_n:,} {seg['noun']} across {len(big['areas'])} planning areas; "
                           f"the biggest is {mk.geo.areas[mk.geo.index[lead]]['name']} with {mk.int_base[mk.geo.index[lead]]:,}."})
     grow = [i for i in range(len(ids)) if vals[i]["growth"] is not None and mk.int_base[i] >= 30]
@@ -911,17 +925,20 @@ def q_tour(mk: Market, seg: dict, who: str, args) -> dict:
         g = max(grow, key=lambda i: (vals[i]["growth"], ids[i]))
         word = "up" if vals[g]["growth"] >= 0 else "down"
         stops.append({"title": "Fastest growing", "camera": "frame-focus", "focus": [ids[g]], "height": "base", "colour": "growth",
-                      "halos": [], "text": f"Fastest growing: {mk.geo.areas[g]['name']}, new registrations {word} "
+                      "halos": [], "lens": "momentum", "figure": {"value": vals[g]["growth"], "unit": "%", "label": f"new registrations, {mk.geo.areas[g]['name']}"},
+                      "text": f"Fastest growing: {mk.geo.areas[g]['name']}, new registrations {word} "
                                            f"{abs(vals[g]['growth']):g}% on the year before, from {mk.int_base[g]:,} {seg['noun']}."})
     else:
         d = max((i for i in range(len(ids)) if vals[i]["density"] is not None), key=lambda i: (vals[i]["density"], ids[i]))
-        stops.append({"title": "Densest", "camera": "frame-focus", "focus": [ids[d]], "height": "base", "colour": "density", "halos": [],
+        stops.append({"title": "Densest", "camera": "frame-focus", "focus": [ids[d]], "height": "base", "colour": "density", "halos": [], "lens": "heat",
+                      "figure": {"value": round(vals[d]["density"]), "label": f"per km² in {mk.geo.areas[d]['name']}"},
                       "text": f"Densest: {mk.geo.areas[d]['name']}, {vals[d]['density']:,.0f} {seg['noun']} per square kilometre."})
     ws = ranked(mk, "whitespace")
     if ws:
         w = ws[0]
         stops.append({"title": "Biggest whitespace", "camera": "frame-focus", "focus": [ids[w]], "height": "whitespace",
-                      "colour": colour, "halos": [ids[i] for i in ws[:3]],
+                      "colour": colour, "halos": [ids[i] for i in ws[:3]], "lens": "opportunity",
+                      "figure": {"value": vals[w]["whitespace"], "label": f"not yet contacted in {mk.geo.areas[w]['name']}"},
                       "text": f"Biggest whitespace: {mk.geo.areas[w]['name']}, about {vals[w]['whitespace']:,} addressable "
                               f"{seg['noun']} we have not contacted."})
     def score(i: int) -> float:
@@ -932,16 +949,148 @@ def q_tour(mk: Market, seg: dict, who: str, args) -> dict:
         names = [mk.geo.areas[i]["name"] for i in pick]
         listed = ", ".join(names[:-1]) + (" and " if len(names) > 1 else "") + names[-1]
         stops.append({"title": "Where to look next", "camera": "frame-focus", "focus": [ids[i] for i in pick], "height": "whitespace",
-                      "colour": colour, "halos": [ids[i] for i in pick],
+                      "colour": colour, "halos": [ids[i] for i in pick], "lens": "opportunity",
+                      "figure": {"value": sum(vals[i]["whitespace"] for i in pick), "label": "whitespace across the three"},
                       "text": f"Where to look next: {listed}. Large addressable bases"
                               f"{', still growing' if any((vals[i]['growth'] or 0) > 0 for i in pick) else ''}, and few of our accounts.",
                       "rule": "ranked by whitespace x (1 + growth, when positive); areas with 30+ companies"})
+        lead_area = mk.geo.areas[pick[0]]["name"]
+        lspec = q_leads(mk, seg, who, SimpleNamespace(area=lead_area, top=25, height=None, colour=None, save=False), mk.rows)
+        lf = {f["key"]: f["n"] for f in lspec["leads"]["funnel"]}
+        stops.append({"title": "From map to leads", "camera": "frame-focus", "focus": [ids[pick[0]]], "height": "whitespace",
+                      "colour": colour, "halos": [ids[pick[0]]], "lens": "opportunity", "leads": {"area": lead_area},
+                      "figure": {"value": lf["shortlist"], "label": f"best-fit leads in {lead_area}"},
+                      "text": f"Start with {lead_area}: {lf['new']:,} of its {lf['area']:,} {seg['noun']} are addressable, "
+                              f"on their own premises and new to us. Here are the best {lf['shortlist']}."})
     parts = [("map", scene(mk, seg, "base", colour, [], "island", [], story=stops)),
              ("stops", ca.rows_section("Tour stops", [("stop", "Stop"), ("text", "What Sales Mama says")],
                                        [{"stop": s["title"], "text": s["text"]} for s in stops],
                                        next=[{"label": "Where is the whitespace?", "prompt": f"Where is the whitespace for {seg['noun']} on the map?"},
                                              {"label": "Size the IT Care market", "prompt": f"Size the IT Care market for {seg['noun']}"}]))]
     return ca.spec_of(f"Market tour: {seg['noun']}", [s["text"] for s in stops], parts)
+
+
+# ----------------------------------------------------------------------------
+# From the map to leads: narrow one area down to a shortlist (spec §2, insight -> action)
+# ----------------------------------------------------------------------------
+LEAD_FIELDS = ("name", "reg_id", "reg_type", "market", "industry", "city", "employees", "domain", "ssic",
+               "ssic_desc", "registered", "annual_return", "officers", "rank", "why", "source")
+
+
+def lead_score(ctx: ca.Ctx, r: dict, exact: bool) -> tuple[int, list[str]]:
+    """0-100 from registry facts only (no vendor data): track record (25), team (20), own unit (10), filings (10),
+    a recent annual return (5), audited (10), GeBIZ supplier (10), BCA contractor (5), building located (5).
+    Years and officers grow on a log scale, so a 20-year firm beats a 10-year one without swamping the rest."""
+    years = ca.age_years(ctx, r) or 0.0
+    officers = int(r.get("officers") or 0)
+    sig, pts = [f"{years:.0f} yrs", f"{officers} officer{'s' if officers != 1 else ''}"], 0.0
+    pts += 25 * min(1.0, math.log1p(years) / math.log1p(25))
+    pts += 20 * min(1.0, math.log1p(officers) / math.log1p(10))
+    if r.get("level") or r.get("unit"):
+        pts += 10; sig.append("own unit")
+    if ca.files_on_time(ctx, r):
+        pts += 10; sig.append("files on time")
+        ar = mc.to_date(r.get("ar_date"))
+        if ar and (ctx.as_of - ar).days <= 183:
+            pts += 5; sig.append("annual return < 6 months")
+    if r.get("auditors"):
+        pts += 10; sig.append("audited")
+    if r.get("name_norm") in ctx.gebiz:
+        pts += 10; sig.append("GeBIZ supplier")
+    if str(r.get("uen")) in ctx.bca:
+        pts += 5; sig.append("BCA contractor")
+    if exact:
+        pts += 5; sig.append("building located")
+    return round(min(100.0, pts)), sig
+
+
+def q_leads(mk: Market, seg: dict, who: str, args, rows: list[dict]) -> dict:
+    """Narrow one planning area or region to a ranked shortlist: in the area -> addressable -> own premises ->
+    not yet ours -> the top N by a registry-only fit score. Read-only unless --save."""
+    hit = mk.geo.find(args.area or "")
+    if not hit:
+        raise SystemExit(f"no planning area or region matches “{args.area}”")
+    kind, ids = hit
+    idset = {mk.geo.index[a] for a in ids}
+    name = (mk.geo.regions[mk.geo.areas[next(iter(idset))]["region"]]["name"] + " region") if kind == "region" \
+        else mk.geo.areas[next(iter(idset))]["name"]
+    ctx, shared = mk.ctx, int(mk.ctx.f.get("shared_address_warn", 20))
+    accounts = our_accounts(mk.ctx.root, "*")
+    top_n = max(1, min(50, int(args.top or 25)))
+    steps = {"area": 0, "addressable": 0, "premises": 0, "new": 0}
+    cands = []
+    for r in rows:
+        weights, how = mk.geo.place(r.get("postal"))
+        if not weights:
+            continue
+        i, w = max(weights, key=lambda iw: iw[1])
+        if i not in idset or (how != "exact" and w < 0.5):
+            continue
+        steps["area"] += 1
+        age = ca.age_years(ctx, r)
+        if ca.is_home(ctx, r) or str(r.get("ssic") or "").startswith("70") or age is None or age < 1 \
+                or ca.files_on_time(ctx, r) is False:
+            continue
+        steps["addressable"] += 1
+        if r.get("postal") in mk.hub_codes or int(r.get("same_addr") or 0) >= shared:
+            continue
+        steps["premises"] += 1
+        if str(r["uen"]).upper() in accounts:
+            continue
+        steps["new"] += 1
+        xy = mk.geo.coord(r.get("postal")) if how == "exact" else None
+        score, sig = lead_score(ctx, r, xy is not None)
+        cands.append({"uen": r["uen"], "name": r["name"], "ssic": r.get("ssic") or "", "ssic_desc": (r.get("ssic_desc") or "").title(),
+                      "registered": r.get("reg_date") or "", "annual_return": r.get("ar_date") or "", "officers": int(r.get("officers") or 0),
+                      "postal": str(r.get("postal") or ""), "area": mk.geo.areas[i]["id"], "area_name": mk.geo.areas[i]["name"],
+                      "score": score, "signals": sig, "approx": how != "exact",
+                      **({"lon": round(xy[0], 6), "lat": round(xy[1], 6)} if xy else {})})
+    cands.sort(key=lambda c: (-c["score"], c["name"]))
+    short = cands[:top_n]
+    for k, c in enumerate(short):
+        c["rank"] = k + 1
+    funnel = [
+        {"key": "area", "label": f"{seg['noun'][:1].upper()}{seg['noun'][1:]} in {name}", "n": steps["area"],
+         "note": "live, registered address in the area"},
+        {"key": "addressable", "label": "Addressable", "n": steps["addressable"],
+         "note": "not home-based or a holding company, 1+ year old, filing on time"},
+        {"key": "premises", "label": "Own premises", "n": steps["premises"],
+         "note": f"not at a registration hub ({HUB}+ companies) or a {shared}+ shared address"},
+        {"key": "new", "label": "Not yet ours", "n": steps["new"], "note": "no account page for this UEN"},
+        {"key": "shortlist", "label": "Shortlist", "n": len(short), "note": "best fit score first"},
+    ]
+    avg = round(sum(c["score"] for c in short) / len(short)) if short else 0
+    summary = [f"{name}: {len(short)} best-fit leads from {steps['area']:,} {seg['noun']}"
+               f" ({steps['new']:,} addressable with their own premises and not yet ours)."]
+    if short:
+        summary.append(f"Top: {short[0]['name'].title()} (fit {short[0]['score']}); average fit of the shortlist {avg}.")
+    sc = scene(mk, seg, args.height or "whitespace", args.colour or colour_for(mk, "growth"), ids, "frame-focus", ids[:5])
+    parts = [("map", sc),
+             ("shortlist", ca.rows_section(f"Leads in {name}", [("rank", "#"), ("name", "Company"), ("ssic_desc", "Activity"),
+                                                              ("score", "Fit", True), ("why", "Why")],
+                                           [{"rank": c["rank"], "name": c["name"], "ssic_desc": c["ssic_desc"], "score": c["score"],
+                                             "why": "; ".join(c["signals"])} for c in short]))]
+    spec = ca.spec_of(f"Leads in {name}: {seg['noun']}", summary, parts)
+    spec["leads"] = {"area": name, "area_ids": ids, "segment": seg["id"], "noun": seg["noun"], "funnel": funnel, "rows": short,
+                     "score_rule": "fit 0-100 from the registry: years (25) and officers (20) on a log scale, own unit (10), "
+                                   "files on time (10), annual return < 6 months (5), audited (10), GeBIZ supplier (10), "
+                                   "BCA contractor (5), building located (5)"}
+    if getattr(args, "save", False) and short:
+        import csv
+        slug = re.sub(r"[^a-z0-9]+", "-", f"{name}-{seg['id']}".lower()).strip("-")
+        path = mk.ctx.root / "company-check" / "leads" / f"{mc.today().isoformat()}-{slug}-leads.csv"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with open(path, "w", encoding="utf-8", newline="") as fh:
+            wr = csv.DictWriter(fh, fieldnames=list(LEAD_FIELDS))
+            wr.writeheader()
+            for c in short:
+                wr.writerow({"name": c["name"], "reg_id": c["uen"], "reg_type": "uen", "market": "SG", "industry": seg["id"],
+                             "city": "Singapore", "employees": "", "domain": "", "ssic": c["ssic"], "ssic_desc": c["ssic_desc"],
+                             "registered": c["registered"], "annual_return": c["annual_return"], "officers": c["officers"],
+                             "rank": c["score"], "why": "; ".join(c["signals"]) + f"; {c['area_name']}", "source": "map-leads"})
+        spec["leads"]["saved"] = mc.rel_posix(path, mk.ctx.root)
+        summary.append(f"Saved to {spec['leads']['saved']}: copy it to raw/lists/ and run /mama-ingest.")
+    return spec
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -963,13 +1112,17 @@ def main(argv: list[str] | None = None) -> int:
     t.add_argument("--area", help="trend: a planning area or region")
     t.add_argument("--x", default="density", choices=["base", "addressable", "density", "growth", "age", "ontime", "hubs", "whitespace"])
     t.add_argument("--y", default="growth", choices=["base", "addressable", "density", "growth", "age", "ontime", "hubs", "whitespace"])
-    tour = sub.add_parser("tour", help="the five-stop Market Tour")
+    tour = sub.add_parser("tour", help="the Market Tour: chapters from the island to the leads")
+    ld = sub.add_parser("leads", help="narrow one planning area or region down to a ranked lead shortlist")
+    ld.add_argument("--area", required=True, help="planning area or region")
+    ld.add_argument("--top", type=int, default=25, help="shortlist size (max 50)")
+    ld.add_argument("--save", action="store_true", help="write company-check/leads/<date>-<area>-<segment>-leads.csv")
     gq = sub.add_parser("geocode", help="building-level positions: --seed from open data, or OneMap for a segment (opt-in)")
     gq.add_argument("--seed", action="store_true", help="cache the open-data points (no network)")
     gq.add_argument("--limit", type=int, default=2000, help="OneMap look-ups in this run (resumable)")
     gq.add_argument("--dry-run", action="store_true", help="only count what would be looked up")
     gq.add_argument("--segment"); gq.add_argument("--ssic")
-    for p in (o, a, r, c, z, t, tour):
+    for p in (o, a, r, c, z, t, tour, ld):
         p.add_argument("--segment", help="ICP industry (knowledge/icp.md), e.g. clinics")
         p.add_argument("--ssic", help="SSIC code prefix, e.g. 86")
         p.add_argument("--owner", default="me", help="me (default) | team (manager only) | <rep id>")
@@ -1002,8 +1155,11 @@ def main(argv: list[str] | None = None) -> int:
     who, owner = scope(root, args.owner)
     seg, rows = segment_of(ctx, args)
     mk = Market(ctx, geo, rows, our_accounts(root, owner) if owner else {}, args.exclude_hubs)
-    spec = {"overview": q_overview, "area": q_area, "rank": q_rank, "compare": q_compare, "size": q_size,
-            "stats": q_stats, "tour": q_tour}[args.cmd](mk, seg, who, args)
+    if args.cmd == "leads":
+        spec = q_leads(mk, seg, who, args, rows)
+    else:
+        spec = {"overview": q_overview, "area": q_area, "rank": q_rank, "compare": q_compare, "size": q_size,
+                "stats": q_stats, "tour": q_tour}[args.cmd](mk, seg, who, args)
     spec["as_of"] = ctx.as_of.isoformat()
     spec["licence"] = ctx.licence() + " " + geo.licence(geo.geo.get("data_date", ""))
     if args.out:

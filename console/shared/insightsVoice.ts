@@ -140,8 +140,8 @@ export function insightReply(a: InsightAction, scene: { noun: string; height: Me
 // ---------------------------------------------------------------------------------------------
 // Market questions the map answers itself (the fast lane: scripts/market_map.py, ~1 s, no Claude run)
 // ---------------------------------------------------------------------------------------------
-export interface MarketAsk { cmd: 'overview' | 'area' | 'rank' | 'compare' | 'size' | 'stats' | 'tour'; segment?: string; area?: string;
-  areas?: string; by?: string; product?: string; test?: string; say: string }
+export interface MarketAsk { cmd: 'overview' | 'area' | 'rank' | 'compare' | 'size' | 'stats' | 'tour' | 'leads'; segment?: string; area?: string;
+  areas?: string; by?: string; product?: string; test?: string; top?: number; say: string }
 
 const SEGMENT_WORDS: [RegExp, string][] = [
   [/\bclinics?\b|\bmedical\b|\bdoctors?\b|\bgps?\b/, 'clinics'],
@@ -178,6 +178,12 @@ export function parseMarketQuestion(text: string, places: PlaceList, currentSegm
   if (cmp) {
     const a = placeIn(cmp[1]), b = placeIn(cmp[2]);
     if (a && b && a.id !== b.id) return { cmd: 'compare', segment, areas: `${a.id},${b.id}`, say: `Comparing ${a.name} and ${b.name}.` };
+  }
+  // narrow down to leads: "find leads in Geylang", "who should we call in Tampines", "leads here". No place: the caller
+  // fills in the selected area (or the biggest whitespace), so area is '' here.
+  if (/\bleads?\b|\bprospects?\b|\bshortlist\b|\bwho (?:should|do|can) (?:we|i) (?:call|visit|contact|target)\b|\bnarrow (?:it )?down\b/.test(t)) {
+    const p = placeIn(t);
+    return { cmd: 'leads', segment, area: p?.id ?? '', say: p ? `Narrowing ${p.name} down to leads.` : 'Narrowing it down to leads.' };
   }
   // size the market
   if (/\bsize\b|\bmarket size\b|\bhow much (?:revenue|money)\b|\btam\b|\bsam\b/.test(t)) {

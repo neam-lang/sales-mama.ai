@@ -39,12 +39,33 @@ export interface MapScene {
   focus: string[]; camera: 'island' | 'frame-focus' | 'top'; halos: string[]; accounts: MapPin[];
   arcs?: { from: string; to: string; label: string; verdict: string }[];
   hexes?: HexBins | null;
-  story?: { title: string; text: string; camera: 'island' | 'frame-focus'; focus: string[]; height: Measure; colour: Measure; halos: string[]; rule?: string }[];
+  story?: StoryStop[];
   method: { placement: Record<string, number>; approx_pct: number; excluded_hubs: number; definitions: Record<string, string>; note: string };
+}
+/** An analytics lens: a way of looking at the same areas (spec §6, lenses). */
+export type Lens = 'size' | 'heat' | 'opportunity' | 'momentum';
+/** One chapter of the Market Tour story: the script's sentence, its headline figure, a lens and a camera. */
+export interface StoryStop {
+  title: string; text: string; camera: 'island' | 'frame-focus'; focus: string[]; height: Measure; colour: Measure; halos: string[]; rule?: string;
+  lens?: Lens; figure?: { value: number; label: string; unit?: string };
+  /** The closing chapter: narrow this area down to leads. */
+  leads?: { area: string };
+}
+/** One company on a lead shortlist (market_map.py leads): registry facts and a 0-100 fit score. */
+export interface LeadRow {
+  rank: number; uen: string; name: string; ssic: string; ssic_desc: string; registered: string; annual_return: string; officers: number;
+  postal: string; area: string; area_name: string; score: number; signals: string[]; approx: boolean; lon?: number; lat?: number;
+}
+export interface LeadsResult {
+  area: string; area_ids: string[]; segment: string; noun: string; score_rule: string; saved?: string;
+  funnel: { key: string; label: string; n: number; note: string }[];
+  rows: LeadRow[];
 }
 export interface MarketSpec {
   title: string; summary: string[]; as_of?: string; licence?: string; order: string[];
   sections: Record<string, any>;
+  /** market_map.py leads: the funnel and the shortlist. */
+  leads?: LeadsResult;
 }
 
 /** The map3d section of a market_map.py file, or null when the file is something else. */

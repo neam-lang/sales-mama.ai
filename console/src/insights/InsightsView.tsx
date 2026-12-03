@@ -3,7 +3,7 @@
 // (company-check/reports/map-*.json); the console never computes a market number, it only draws and asks.
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { breaksOf, classLabels, colourOf, COLOUR_MEASURES, DIVERGING, fmt, HEIGHT_MEASURES, MEASURES, money, rankBy,
-  sceneOf, type GeoCollection, type MapScene, type MarketSpec, type Measure } from '../../shared/geo';
+  sceneOf, type GeoCollection, type LeadRow, type LeadsResult, type Lens, type MapScene, type MarketSpec, type Measure } from '../../shared/geo';
 import { loadGeo, stageAreas } from './build';
 import type { StageArea, StageHandle } from './types';
 import { TopView } from './TopView';
@@ -30,6 +30,49 @@ const SEGMENTS: { id: string; label: string; flag: string }[] = [
 ];
 
 const REGION_KEYS = ['central', 'east', 'north', 'north-east', 'west'];
+
+/** The analytics lenses: the same areas seen four ways. Each sets the measures; the stage adds its own overlay. */
+export const LENSES: { id: Lens; label: string; hint: string; height: Measure | null; colour: Measure | null }[] = [
+  { id: 'size', label: 'Size', hint: 'Height is the number of companies', height: null, colour: null },
+  { id: 'heat', label: 'Heat', hint: 'Where companies cluster, street by street', height: 'base', colour: 'density' },
+  { id: 'opportunity', label: 'Opportunity', hint: 'Whitespace: addressable and not yet ours; beams on the top five', height: 'whitespace', colour: 'growth' },
+  { id: 'momentum', label: 'Momentum', hint: 'New registrations vs the year before; arrows on the biggest moves', height: 'base', colour: 'growth' },
+];
+
+/** The prompt that saves a shortlist into the lead pipeline (a write, so it goes through Sales Mama: ADR-0006). */
+export function saveLeadsPrompt(l: LeadsResult, top: number): string {
+  const seg = l.segment && l.segment !== 'all' && !l.segment.startsWith('ssic-') ? ` --segment ${l.segment}` : '';
+  return `Save the ${top} best-fit leads in ${l.area} to my leads: run \`python3 scripts/market_map.py leads --area "${l.area.replace(/ region$/, '')}"${seg} --top ${top} --save\`. `
+    + 'Then tell me the file it wrote and the next step to bring them in (/mama-ingest), in one sentence.';
+}
+
+const CSV_FIELDS = ['name', 'reg_id', 'reg_type', 'market', 'industry', 'city', 'employees', 'domain', 'ssic', 'ssic_desc', 'registered', 'annual_return', 'officers', 'rank', 'why', 'source'];
+/** The shortlist as the same CSV /company-check leads writes, so it drops straight into raw/lists/ and /mama-ingest. */
+export function leadsCsv(l: LeadsResult): string {
+  const q = (v: unknown) => { const x = String(v ?? ''); return /[",\n]/.test(x) ? `"${x.replace(/"/g, '""')}"` : x; };
+  const rows = l.rows.map(r => [r.name, r.uen, 'uen', 'SG', l.segment, 'Singapore', '', '', r.ssic, r.ssic_desc, r.registered, r.annual_return,
+    r.officers, r.score, `${r.signals.join('; ')}; ${r.area_name}`, 'map-leads'].map(q).join(','));
+  return [CSV_FIELDS.join(','), ...rows].join('\n') + '\n';
+}
+
+/** A number that counts up to its value (off with reduced motion). */
+function useCountUp(value: number | null, reduced: boolean, ms = 700): number | null {
+  const [v, setV] = useState(value);
+  const from = useRef(value ?? 0);
+  useEffect(() => {
+    if (value == null || reduced) { setV(value); from.current = value ?? 0; return; }
+    const a = from.current, t0 = performance.now();
+    let raf = 0;
+    const tick = (now: number) => {
+      const k = Math.min(1, (now - t0) / ms), e = 1 - (1 - k) ** 3;
+      setV(a + (value - a) * e);
+      if (k < 1) raf = requestAnimationFrame(tick); else from.current = value;
+    };
+    raf = requestAnimationFrame(tick);
+    return () => { cancelAnimationFrame(raf); from.current = value; };
+  }, [value, reduced, ms]);
+  return v;
+}
 
 export function tourPrompt(segment: string, noun: string): string {
   const flag = segment && segment !== 'all' && !segment.startsWith('ssic-') ? ` --segment ${segment}` : '';
@@ -99,6 +142,10 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
   const [showAvatar, setShowAvatar] = useState(() => { try { return localStorage.getItem('mama.avatar') !== 'off'; } catch { return true; } });
   useEffect(() => { try { localStorage.setItem('mama.avatar', showAvatar ? 'on' : 'off'); } catch { /* private mode */ } }, [showAvatar]);
   const [asked, setAsked] = useState(false);
+  const [lens, setLensState] = useState<Lens>('size');
+  const [hoverLead, setHoverLead] = useState<string | null>(null);
+  const backPath = useRef<string | null>(null);
+  const driftTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const stage = useRef<StageHandle>(null);
   const [orbit, setOrbit] = useState(false);
   const [tourFocus, setTourFocus] = useState<string[] | null>(null);
@@ -146,6 +193,10 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
   }, [live, asked, loadFiles]);
 
   const scene: MapScene | null = useMemo(() => sceneOf(spec), [spec]);
+  // The stage reframes when the scene data changes, so its key follows the data itself (not the path, which can
+  // change a render before the new data arrives).
+  const specSeq = useRef(0);
+  const sceneKey = useMemo(() => `${path ?? ''}#${++specSeq.current}`, [spec]);   // eslint-disable-line react-hooks/exhaustive-deps
   const height: Measure = heightKey ?? scene?.height.key ?? 'base';
   const colour: Measure = colourKey ?? scene?.colour.key ?? 'growth';
   useEffect(() => { setParams({ h: heightKey, c: colourKey, view, area: selected }); }, [heightKey, colourKey, view, selected]);
@@ -156,20 +207,42 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
     [scene, colour, areas]);
   const scheme = DIVERGING.has(colour) ? 'mama-div' : 'mama-seq';
   const sel = areas.find(a => a.id === selected) ?? null;
+  const selectedRef = useRef(selected);
+  selectedRef.current = selected;
   const rank = useMemo(() => rankBy(areas, height).map(a => a.id), [areas, height]);
 
   const doAsk = useCallback((text: string) => { if (!canAsk) return; setAsked(true); ask(text); }, [ask, canAsk]);
+  const setLens = useCallback((l: Lens) => {
+    const def = LENSES.find(x => x.id === l)!;
+    setLensState(l); setHeightKey(def.height); setColourKey(def.colour);
+  }, []);
+  const leadsOf: LeadsResult | null = spec?.leads ?? null;
+  /** The area to narrow down when none was named: the selection, else the biggest whitespace on the map. */
+  const leadArea = useCallback((): string | null => {
+    const { areas: ar } = voiceState.current;
+    const s0 = ar.find(a => a.id === selectedRef.current);
+    if (s0) return s0.name;
+    const top = rankBy(ar, 'whitespace' as Measure)[0];
+    return top ? top.name : null;
+  }, []);
 
   // The fast lane: a market question the map understands is answered by market_map.py in about a second; the
   // scene opens as "Live" and Mama speaks the script's first summary line. Anything else goes to Sales Mama.
-  const fastAsk = useCallback(async (q: MarketAsk, fallbackText?: string) => {
+  const fastAsk = useCallback(async (q0: MarketAsk, fallbackText?: string) => {
+    let q = q0;
+    if (q.cmd === 'leads' && !q.area) {
+      const a = leadArea();
+      if (!a) { setNotice('Pick an area first, then ask for its leads.'); return; }
+      q = { ...q, area: a, say: `Narrowing ${a} down to leads.` };
+    }
+    if (q.cmd === 'leads' && path !== 'live' && !leadsOf) backPath.current = path;
     setFastBusy(q.say);
     try {
       const res = await fetch('/api/market', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(q) });
       if (!res.ok) throw new Error(await res.text());
       const d = await res.json() as MarketSpec;
       liveSeq.current++;
-      setLiveSpec(d); setPath('live'); setSelected(null); setHeightKey(null); setColourKey(null);
+      setLiveSpec(d); setPath('live'); setSelected(null); setHeightKey(null); setColourKey(null); setLensState('size'); setHoverLead(null);
       const sp = insightsSpeaker(), line = d.summary?.[0];
       if (sp?.enabled() && line) sp.say(line, `fast-${liveSeq.current}`);
       if (q.cmd === 'tour') { before.current = null; setAutoTour(true); }
@@ -177,7 +250,7 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
       if (fallbackText) doAsk(fallbackText);
       else setNotice(`The map couldn't answer that: ${String((e as Error).message ?? e).slice(0, 120)}`);
     } finally { setFastBusy(null); }
-  }, [doAsk]);   // eslint-disable-line react-hooks/exhaustive-deps
+  }, [doAsk, leadArea, path, leadsOf]);   // eslint-disable-line react-hooks/exhaustive-deps
   const fastRef = useRef(fastAsk);
   fastRef.current = fastAsk;
   /** Buttons and spoken questions: the fast lane when the map understands it, Sales Mama otherwise. */
@@ -189,7 +262,11 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
 
   // The Market Tour: each stop sets the measures, the focus and the camera; the end puts the view back.
   const onStop = useCallback((st: TourStop, i: number) => {
+    setLensState(st.lens ?? 'size');
     setHeightKey(st.height); setColourKey(st.colour); setTourFocus(st.focus); setTourHalos(st.halos);
+    stage.current?.drift(false);
+    if (driftTimer.current) clearTimeout(driftTimer.current);
+    driftTimer.current = setTimeout(() => stage.current?.drift(true), 2700);   // after the flight lands, a slow turn
     setSelected(st.focus.length === 1 ? st.focus[0] : null);
     stage.current?.orbit(false);
     // The camera starts its flight as Sales Mama starts the sentence (spec §7.3), and the beam marks the place.
@@ -198,9 +275,14 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
     if (st.camera === 'island' || !st.focus.length) stage.current?.home(); else stage.current?.frame(st.focus);
     pointAt(st.focus.length ? st.focus[0] : null);
   }, [pointAt]);
-  const onEnd = useCallback(() => {
-    setTourFocus(null); setTourHalos(null); setSelected(null); setBeam(null);
+  const onEnd = useCallback((finished: boolean) => {
+    if (driftTimer.current) clearTimeout(driftTimer.current);
+    stage.current?.drift(false);
+    setTourFocus(null); setTourHalos(null); setSelected(null); setBeam(null); setLensState('size');
     if (before.current) { setHeightKey(before.current.h); setColourKey(before.current.c); before.current = null; }
+    // The story's last chapter hands over to the leads: insight, then action.
+    const last = voiceState.current.scene?.story?.at(-1);
+    if (finished && last?.leads) { void fastRef.current({ cmd: 'leads', segment: voiceState.current.scene?.segment, area: last.leads.area, say: '' }); return; }
     stage.current?.home();
   }, []);
   const { tour, start: startTour, end: endTour, next: nextStop, prev: prevStop, toggle: pauseTour } = useTour(scene?.story, reduced, onStop, onEnd,
@@ -238,6 +320,8 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
       else if (k === 'a') setShowPins(v => !v);
       else if (k === 'm') setShowAvatar(v => !v);
       else if (k === 'b') setStreets(v => !v);
+      else if (k === 'l') void fastRef.current({ cmd: 'leads', segment: voiceState.current.scene?.segment, area: '', say: '' });
+      else if (k === 'v') setLens(LENSES[(LENSES.findIndex(x => x.id === lens) + 1) % LENSES.length].id);
       else if (k === 'h') { if (voiceState.current.scene?.hexes?.cells.length) { setView(v => (v === '3d' || !gl ? v : '3d')); setShowHexes(v => !v); } }
       else if (k === 'p') toggleOrbit();
       else if (k === 'g') { if (tour) endTour(); else beginTour(false); }
@@ -256,7 +340,7 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
     };
     window.addEventListener('keydown', on);
     return () => window.removeEventListener('keydown', on);
-  }, [selected, rank, tour, toggleOrbit, beginTour, endTour, flyRegion, nextStop, prevStop, pauseTour]);
+  }, [selected, rank, tour, toggleOrbit, beginTour, endTour, flyRegion, nextStop, prevStop, pauseTour, lens, setLens]);
 
   const selectArea = useCallback((id: string | null) => setSelected(id), []);
 
@@ -267,6 +351,8 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
     setInsightsHandler(text => {
       const { scene: sc, areas: ar, height: h, tour: tr, view: vw } = voiceState.current;
       if (!sc || !ar.length) return null;
+      const ml = parseMarketQuestion(text, { areas: ar, regions: sc.regions }, sc.segment);
+      if (ml?.cmd === 'leads') { void fastRef.current(ml, text); return { reply: '' }; }
       const a = parseInsight(text, { areas: ar, regions: sc.regions }, { tour: !!tr });
       if (!a) {
         const m = parseMarketQuestion(text, { areas: ar, regions: sc.regions }, sc.segment);
@@ -365,14 +451,26 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
             : view === 'top' || !gl ? <TopView areas={areas} height={height} colour={colour} breaks={breaks} scheme={scheme} theme={resolved} selected={selected} onSelect={selectArea} halos={tourHalos ?? scene.halos} />
             : (
               <Suspense fallback={<div className="in-loading">Loading 3D…</div>}>
-                <Stage ref={stage} sceneKey={path === 'live' ? `live:${liveSeq.current}` : path ?? ''} areas={areas} height={height} colour={colour} breaks={breaks} scheme={scheme} theme={resolved}
+                <Stage ref={stage} sceneKey={sceneKey} areas={areas} height={height} colour={colour} breaks={breaks} scheme={scheme} theme={resolved}
                   selected={selected} onSelect={selectArea} focus={tourFocus ?? scene.focus} camera={scene.camera} halos={tourHalos ?? scene.halos} pins={scene.accounts}
                   arcs={tour ? [] : scene.arcs ?? []} showPins={showPins} reduced={reduced} onOrbit={setOrbit} beam={beam}
-                  hexes={scene.hexes ?? null} showHexes={showHexes} streets={streets} onStreets={setStreetsStatus} />
+                  hexes={scene.hexes ?? null} showHexes={showHexes} streets={streets} onStreets={setStreetsStatus}
+                  lens={lens} leads={leadsOf?.rows ?? null} hoverLead={hoverLead} onLead={setHoverLead} />
               </Suspense>
             )}
-          {tour && <TourCaption tour={tour} reduced={reduced} onPrev={prevStop} onNext={nextStop} onPause={pauseTour} onEnd={endTour} />}
-          {scene && view !== 'table' && !tour && <Legend height={height} colour={colour} breaks={breaks} scheme={scheme} theme={resolved} approxPct={scene.method.approx_pct}
+          {scene && view !== 'table' && areas.length > 0 && !tour && (
+            <AnalyticsBar areas={areas} sel={sel} lens={lens} onLens={setLens} reduced={reduced} leads={leadsOf} lensOk={view === '3d' && gl} />
+          )}
+          {tour && <TourCaption tour={tour} reduced={reduced} onPrev={prevStop} onNext={nextStop} onPause={pauseTour} onEnd={endTour}
+            onLeads={a => { endTour(); void fastRef.current({ cmd: 'leads', segment: scene?.segment, area: a, say: '' }); }} />}
+          {scene && view !== 'table' && !tour && !leadsOf && lens === 'heat' && view === '3d' && (
+            <div className="in-legend" aria-label="Legend">
+              <div className="lg-row"><b>Heat</b> where {scene.title.replace(/^.*?: /, '')} cluster, street by street</div>
+              <div className="lg-sw"><span><i style={{ background: 'rgb(196,181,253)' }} />fewer</span><span><i style={{ background: 'rgb(109,40,217)' }} />more</span><span><i style={{ background: 'rgb(200,240,49)' }} />hottest</span></div>
+              <div className="lg-row lg-dim"><span>{scene.hexes?.cells.length ? `One glow per ~300 m cell with ${scene.hexes.min_n}+ companies; ${scene.hexes.coverage_pct}% have a building position.` : 'One glow per planning area (no building positions yet).'}</span></div>
+            </div>
+          )}
+          {scene && view !== 'table' && !tour && !leadsOf && !(lens === 'heat' && view === '3d') && <Legend height={height} colour={colour} breaks={breaks} scheme={scheme} theme={resolved} approxPct={scene.method.approx_pct}
             halos={scene.halos.length > 0} pins={showPins && scene.accounts.length > 0} hexes={showHexes && view === '3d' ? scene.hexes ?? null : null} />}
           {view === '3d' && gl && scene && (
             <div className="in-cam" role="group" aria-label="Camera">
@@ -396,7 +494,12 @@ export function InsightsView({ theme, ask, live, canAsk, voiceDock, livePanel, v
         </div>
       </div>
       {spec && scene && <Stack spec={spec} scene={scene} sel={sel} height={height} rank={rank} canAsk={canAsk} onAsk={askOrFast} working={(live && asked) || !!fastBusy}
-        onClear={() => setSelected(null)} onFocus={id => { setSelected(id); stage.current?.frame([id]); }} areas={areas} />}
+        onClear={() => setSelected(null)} onFocus={id => { setSelected(id); stage.current?.frame([id]); }} areas={areas}
+        onLeads={name => void fastRef.current({ cmd: 'leads', segment: scene.segment, area: name, say: '' })}
+        leads={leadsOf} hoverLead={hoverLead} onHoverLead={setHoverLead}
+        onFlyLead={r => { setHoverLead(r.uen); if (r.lon != null && r.lat != null) stage.current?.flyTo(r.lon, r.lat); else { setSelected(r.area); stage.current?.frame([r.area]); } }}
+        onSaveLeads={n => leadsOf && doAsk(saveLeadsPrompt(leadsOf, n))}
+        onBack={backPath.current ? () => { const b = backPath.current; backPath.current = null; setLiveSpec(null); setPath(b); } : undefined} reduced={reduced} />}
     </section>
   );
 }
@@ -433,9 +536,11 @@ function Legend({ height, colour, breaks, scheme, theme, approxPct, halos, pins,
   );
 }
 
-function Stack({ spec, scene, sel, height, rank, canAsk, onAsk, working, onClear, onFocus, areas }: {
+function Stack({ spec, scene, sel, height, rank, canAsk, onAsk, working, onClear, onFocus, areas, onLeads, leads, hoverLead, onHoverLead, onFlyLead, onSaveLeads, onBack, reduced }: {
   spec: MarketSpec; scene: MapScene; sel: StageArea | null; height: Measure; rank: string[]; canAsk: boolean; onAsk: (t: string) => void;
   working: boolean; onClear: () => void; onFocus: (id: string) => void; areas: StageArea[];
+  onLeads: (areaName: string) => void; leads: LeadsResult | null; hoverLead: string | null; onHoverLead: (uen: string | null) => void;
+  onFlyLead: (r: LeadRow) => void; onSaveLeads: (n: number) => void; onBack?: () => void; reduced: boolean;
 }) {
   const head = spec.sections?.overview?.kind === 'metrics' ? (spec.sections.overview.items as any[]) : null;
   const next = Object.values(spec.sections ?? {}).flatMap((s: any) => (Array.isArray(s?.next) ? s.next : [])) as { label: string; prompt: string }[];
@@ -458,7 +563,8 @@ function Stack({ spec, scene, sel, height, rank, canAsk, onAsk, working, onClear
         </div>
       )}
       {stats.map(([k, st]) => <StatCard key={k} st={st} />)}
-      {sel ? (
+      {leads ? <LeadsCard l={leads} hover={hoverLead} onHover={onHoverLead} onFly={onFlyLead} onSave={onSaveLeads} canAsk={canAsk} onBack={onBack} reduced={reduced} />
+      : sel ? (
         <div className="in-card in-area">
           <div className="in-area-h">
             <h3>{sel.name}{sel.approx && <span className="in-approx" title="Some of this count is estimated from the postal sector">≈</span>}</h3>
@@ -470,6 +576,8 @@ function Stack({ spec, scene, sel, height, rank, canAsk, onAsk, working, onClear
               <div key={k}><dt>{MEASURES[k].label}</dt><dd>{fmt(k, sel.values[k] as number | null, { approx: sel.approx && (k === 'base' || k === 'addressable'), unit: true })}</dd></div>
             ))}
           </dl>
+          <button type="button" className="in-ask in-ask-leads" onClick={() => onLeads(sel.name)} title="Narrow this area down to a ranked lead shortlist (L)">
+            Find leads in {sel.name} →</button>
           <button type="button" className="in-ask" disabled={!canAsk} onClick={() => onAsk(`Tell me about ${sel.name} on the market map for ${noun}: what stands out and where should we focus?`)}>
             Ask Sales Mama about {sel.name}</button>
         </div>
@@ -500,21 +608,122 @@ function Stack({ spec, scene, sel, height, rank, canAsk, onAsk, working, onClear
   );
 }
 
+/** Over the map: the lens switcher and the figures for what you are looking at (the selection, or the whole map). */
+function AnalyticsBar({ areas, sel, lens, onLens, reduced, leads, lensOk }: {
+  areas: StageArea[]; sel: StageArea | null; lens: Lens; onLens: (l: Lens) => void; reduced: boolean; leads: LeadsResult | null; lensOk: boolean;
+}) {
+  const sum = (k: Measure) => areas.reduce((n, a) => n + Number(a.values[k] ?? 0), 0);
+  const scope = sel ? sel.name : leads ? leads.area : 'All Singapore';
+  const v = (k: Measure) => (sel ? Number(sel.values[k] ?? 0) : sum(k));
+  const growth = sel ? (sel.values.growth as number | null) ?? null : null;
+  const figs: { label: string; value: number | null; unit?: string; tone?: string }[] = leads ? [
+    { label: 'In the area', value: leads.funnel[0]?.n ?? 0 },
+    { label: 'Addressable', value: leads.funnel[1]?.n ?? 0 },
+    { label: 'Not yet ours', value: leads.funnel[3]?.n ?? 0 },
+    { label: 'Shortlist', value: leads.rows.length, tone: 'lime' },
+  ] : [
+    { label: 'Companies', value: v('base') },
+    { label: 'Addressable', value: v('addressable') },
+    { label: 'Whitespace', value: v('whitespace'), tone: 'lime' },
+    sel ? { label: 'Growth', value: growth, unit: '%', tone: growth == null ? '' : growth >= 0 ? 'up' : 'down' } : { label: 'Our accounts', value: v('accounts') },
+  ];
+  return (
+    <div className="in-hud" role="region" aria-label="Analytics">
+      <div className="in-hud-lens" role="group" aria-label="Lens (V)">
+        {LENSES.map(l => (
+          <button key={l.id} type="button" className={lens === l.id ? 'on' : ''} aria-pressed={lens === l.id} disabled={!lensOk && l.id === 'heat'}
+            title={l.hint} onClick={() => onLens(l.id)}>{l.label}</button>
+        ))}
+      </div>
+      <div className="in-hud-scope">{scope}</div>
+      <div className="in-hud-figs">{figs.map(f => <Fig key={f.label + scope} {...f} reduced={reduced} />)}</div>
+    </div>
+  );
+}
+
+function Fig({ label, value, unit, tone, reduced }: { label: string; value: number | null; unit?: string; tone?: string; reduced: boolean }) {
+  const n = useCountUp(value, reduced);
+  const txt = n == null ? '—' : unit === '%' ? `${n >= 0 ? '+' : ''}${n.toFixed(1)}%` : Math.round(n).toLocaleString('en-SG');
+  return <div className={`in-fig ${tone ? `t-${tone}` : ''}`}><b>{txt}</b><span>{label}</span></div>;
+}
+
+/** From the map to leads: the funnel that narrows the area, then the shortlist (spec §2: insight, then action). */
+function LeadsCard({ l, hover, onHover, onFly, onSave, canAsk, onBack, reduced }: {
+  l: LeadsResult; hover: string | null; onHover: (u: string | null) => void; onFly: (r: LeadRow) => void; onSave: (n: number) => void;
+  canAsk: boolean; onBack?: () => void; reduced: boolean;
+}) {
+  const [shown, setShown] = useState(10);
+  const first = Math.max(1, l.funnel[0]?.n ?? 1);
+  const download = () => {
+    const blob = new Blob([leadsCsv(l)], { type: 'text/csv' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `leads-${l.area.toLowerCase().replace(/[^a-z0-9]+/g, '-')}-${l.segment}.csv`;
+    a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  };
+  return (
+    <div className="in-card in-leads" aria-label={`Leads in ${l.area}`}>
+      <div className="in-area-h">
+        <h3>Leads in {l.area}</h3>
+        {onBack && <button type="button" className="in-back" onClick={onBack}>← Map</button>}
+      </div>
+      <ol className="in-funnel" aria-label="How the area narrows down">
+        {l.funnel.map((f, i) => (
+          <li key={f.key} title={f.note} style={{ ['--w' as string]: `${Math.max(6, (100 * f.n) / first)}%`, ['--d' as string]: `${reduced ? 0 : i * 120}ms` }}
+            className={f.key === 'shortlist' ? 'last' : ''}>
+            <i aria-hidden="true" /><span>{f.label}</span><b>{f.n.toLocaleString('en-SG')}</b>
+          </li>
+        ))}
+      </ol>
+      <ul className="in-leadlist">
+        {l.rows.slice(0, shown).map(r => (
+          <li key={r.uen} className={hover === r.uen ? 'on' : ''} onMouseEnter={() => onHover(r.uen)} onMouseLeave={() => onHover(null)}>
+            <button type="button" onClick={() => onFly(r)} title={`${r.name} · UEN ${r.uen} · ${r.area_name}${r.approx ? ' (position estimated)' : ''}`}>
+              <span className="lr-rank">{r.rank}</span>
+              <span className="lr-main"><b>{titleCase(r.name)}</b><small>{r.ssic_desc || r.ssic} · {r.signals.slice(0, 3).join(' · ')}</small></span>
+              <span className="lr-fit" aria-label={`Fit ${r.score} of 100`}><i style={{ width: `${r.score}%` }} />{r.score}</span>
+            </button>
+          </li>
+        ))}
+      </ul>
+      {l.rows.length > shown && <button type="button" className="in-more" onClick={() => setShown(n => n + 15)}>Show {Math.min(15, l.rows.length - shown)} more</button>}
+      {!l.rows.length && <p className="in-hint">No company here passes every step. Try a neighbouring area or another segment.</p>}
+      <div className="in-leads-act">
+        <button type="button" className="in-ask" disabled={!canAsk || !l.rows.length} onClick={() => onSave(l.rows.length)}
+          title="Sales Mama writes company-check/leads/…csv; then /mama-ingest brings them in">Save {l.rows.length} to my leads</button>
+        <button type="button" className="in-ask ghost" disabled={!l.rows.length} onClick={download}>Download CSV</button>
+      </div>
+      <p className="in-src">{l.score_rule}. Registered addresses from ACRA; check before you call.</p>
+    </div>
+  );
+}
+
+const titleCase = (s: string) => s.toLowerCase().replace(/\b([a-z])/g, m => m.toUpperCase()).replace(/\bPte\b/g, 'Pte').replace(/\bLtd\b/g, 'Ltd');
+
 /** The tour caption: the stop's sentence, where we are, and the controls (spec §2 Market Tour). */
-function TourCaption({ tour, reduced, onPrev, onNext, onPause, onEnd }: {
+function TourCaption({ tour, reduced, onPrev, onNext, onPause, onEnd, onLeads }: {
   tour: { stops: TourStop[]; index: number; playing: boolean }; reduced: boolean; onPrev: () => void; onNext: () => void; onPause: () => void; onEnd: () => void;
+  onLeads: (area: string) => void;
 }) {
   const st = tour.stops[tour.index];
+  const fig = useCountUp(st.figure?.value ?? null, reduced, 1100);
+  const figTxt = fig == null ? '' : st.figure?.unit === '%' ? `${fig >= 0 ? '+' : ''}${fig.toFixed(1)}%` : Math.round(fig).toLocaleString('en-SG');
   return (
-    <div className="in-tour" role="region" aria-label="Market tour" aria-live="polite">
-      <div className="in-tour-h">
-        <span className="in-eyebrow">Market tour · {tour.index + 1} of {tour.stops.length}</span>
-        <span className="in-tour-dots" aria-hidden="true">{tour.stops.map((_, i) => <i key={i} className={i < tour.index ? 'done' : i === tour.index ? 'on' : ''} />)}</span>
+    <div className="in-tour in-chapter" role="region" aria-label="Market story" aria-live="polite" key={tour.index}>
+      {/* Story progress: one segment per chapter, the current one filling as it is read */}
+      <div className="in-chap-prog" aria-hidden="true">
+        {tour.stops.map((_, i) => (
+          <i key={i} className={i < tour.index ? 'done' : i === tour.index ? 'on' : ''}>
+            {i === tour.index && tour.playing && <em style={{ animationDuration: `${dwellFor(st, reduced)}s` }} />}
+          </i>
+        ))}
       </div>
+      <span className="in-eyebrow">Chapter {tour.index + 1} of {tour.stops.length}{st.lens && st.lens !== 'size' ? ` · ${LENSES.find(l => l.id === st.lens)?.label} lens` : ''}</span>
       <h3>{st.title}</h3>
+      {st.figure && <div className="in-chap-fig"><b>{figTxt}</b><span>{st.figure.label}</span></div>}
       <p>{st.text}</p>
       {st.rule && <p className="in-tour-rule">Rule: {st.rule}.</p>}
-      {tour.playing && <div className="in-tour-bar" key={tour.index} style={{ animationDuration: `${dwellFor(st, reduced)}s` }} />}
+      {st.leads && <button type="button" className="in-chap-cta" onClick={() => onLeads(st.leads!.area)}>Show the leads in {st.leads.area} →</button>}
       <div className="in-tour-c">
         <button type="button" onClick={onPrev} disabled={tour.index === 0} aria-label="Previous stop">Back</button>
         <button type="button" onClick={onPause} aria-label={tour.playing ? 'Pause' : 'Play'}>{tour.playing ? 'Pause' : 'Play'}</button>

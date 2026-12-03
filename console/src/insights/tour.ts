@@ -1,9 +1,10 @@
 // The Market Tour (3D Insights spec §2, §6.4): five stops from market_map.py `tour`, each one sentence and
 // one camera move. The script wrote every word and number; this only steps through them on a clock.
 import { useCallback, useEffect, useRef, useState } from 'react';
-import type { Measure } from '../../shared/geo';
+import type { StoryStop } from '../../shared/geo';
 
-export interface TourStop { title: string; text: string; camera: 'island' | 'frame-focus'; focus: string[]; height: Measure; colour: Measure; halos: string[]; rule?: string }
+/** A story chapter (market_map.py tour): sentence, figure, lens and camera all come from the script. */
+export type TourStop = StoryStop;
 
 /** Seconds a stop stays on screen: the flight, then time to read the sentence (about 2.6 words a second). */
 export function dwellFor(stop: TourStop, reduced: boolean): number {
@@ -13,19 +14,21 @@ export function dwellFor(stop: TourStop, reduced: boolean): number {
 
 export interface Tour { stops: TourStop[]; index: number; playing: boolean }
 
-export function useTour(stops: TourStop[] | undefined, reduced: boolean, onStop: (s: TourStop, i: number) => void, onEnd: () => void,
+export function useTour(stops: TourStop[] | undefined, reduced: boolean, onStop: (s: TourStop, i: number) => void,
+  /** finished: the story ran to its last chapter (not ended early). */
+  onEnd: (finished: boolean) => void,
   busy: () => boolean = () => false) {
   const [tour, setTour] = useState<Tour | null>(null);
   const cb = useRef({ onStop, onEnd });
   cb.current = { onStop, onEnd };
 
   const start = useCallback(() => { if (stops?.length) setTour({ stops, index: 0, playing: true }); }, [stops]);
-  const end = useCallback(() => { setTour(null); cb.current.onEnd(); }, []);
+  const end = useCallback(() => { setTour(null); cb.current.onEnd(false); }, []);
   const go = useCallback((d: number) => setTour(t => {
     if (!t) return t;
     const index = t.index + d;
     if (index < 0) return t;
-    if (index >= t.stops.length) { queueMicrotask(() => cb.current.onEnd()); return null; }
+    if (index >= t.stops.length) { queueMicrotask(() => cb.current.onEnd(true)); return null; }
     return { ...t, index };
   }), []);
   const toggle = useCallback(() => setTour(t => (t ? { ...t, playing: !t.playing } : t)), []);

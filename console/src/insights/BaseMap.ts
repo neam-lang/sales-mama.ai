@@ -33,7 +33,14 @@ export function createBaseMap(container: HTMLElement, theme: 'light' | 'dark', o
     center: [103.82, 1.35], zoom: 10, canvasContextAttributes: { preserveDrawingBuffer: true, antialias: true },
     fadeDuration: 0,
   });
-  map.on('style.load', () => { try { addBuildings(map, current); } catch (e) { onError(String(e)); } });
+  // A sky and a soft haze at the horizon: what you see when the camera tilts up, instead of a hard edge.
+  const sky = (t: 'light' | 'dark') => (t === 'dark'
+    ? { 'sky-color': '#1b1730', 'horizon-color': '#3a3352', 'fog-color': '#15121f', 'sky-horizon-blend': 0.6, 'horizon-fog-blend': 0.7, 'fog-ground-blend': 0.55, 'atmosphere-blend': 0.6 }
+    : { 'sky-color': '#bcd7f5', 'horizon-color': '#f2eefc', 'fog-color': '#f7f5fb', 'sky-horizon-blend': 0.6, 'horizon-fog-blend': 0.7, 'fog-ground-blend': 0.55, 'atmosphere-blend': 0.6 });
+  map.on('style.load', () => {
+    try { addBuildings(map, current); } catch (e) { onError(String(e)); }
+    try { map.setSky(sky(current) as any); } catch { /* older styles: no sky */ }
+  });
   map.on('error', e => onError(String((e as { error?: Error }).error?.message ?? 'tiles unavailable')));
   return {
     sync: v => map.jumpTo({ center: [v.longitude, v.latitude], zoom: v.zoom, pitch: Math.min(85, v.pitch), bearing: v.bearing }),
