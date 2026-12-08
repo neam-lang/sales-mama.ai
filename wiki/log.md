@@ -95,3 +95,4 @@
 - [2026-12-03 19:59] assign | praveen | accounts/jadeport-freight | assigned to praveen (allocation 2026-11-20 row 15)
 - [2026-12-03 19:59] assign | praveen | log/allocation/2026-11-20 | 15 assigned (C 15), 0 rejected
 - [2026-12-08 18:47] appointment | praveen | accounts/copperleaf-retail | booked Wed 09 Dec 15:00 SGT (tentative) apt-20261209-copperleaf-retail-1
+- [2026-12-08 18:47] appointment | praveen | accounts/copperleaf-retail | confirmed Wed 09 Dec 15:00 SGT (confirmed) apt-20261209-copperleaf-retail-1
