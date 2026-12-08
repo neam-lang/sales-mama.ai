@@ -2,3 +2,4 @@ ts,id,rep,account,contact,kind,title,starts,ends,tz,location,status,source,ref,b
 2026-11-16 12:11,apt-20261119-kestrel-physio-1,praveen,kestrel-physio,marcus-teo-kestrel-physio,call,IT Care discovery call,2026-11-19T14:00:00+08:00,2026-11-19T14:45:00+08:00,Asia/Singapore,,tentative,rep,,praveen
 2026-12-08 18:47,apt-20261209-copperleaf-retail-1,praveen,copperleaf-retail,,meeting,Cloud Phone intro for new outlets,2026-12-09T15:00:00+08:00,2026-12-09T15:45:00+08:00,Asia/Singapore,,tentative,rep,,praveen
 2026-12-08 18:47,apt-20261209-copperleaf-retail-1,praveen,copperleaf-retail,,meeting,Cloud Phone intro for new outlets,2026-12-09T15:00:00+08:00,2026-12-09T15:45:00+08:00,Asia/Singapore,,confirmed,rep,,praveen
+2026-12-08 18:51,apt-20261209-northwind-kopitiam-1,praveen,northwind-kopitiam,daniel-lim-northwind-kopitiam,meeting,IT Care renewal check-in,2026-12-09T16:30:00+08:00,2026-12-09T17:15:00+08:00,Asia/Singapore,,confirmed,rep,,praveen
