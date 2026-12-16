@@ -11,11 +11,10 @@
   "registered": "2016-10-22",
   "ssic": "78103 MAID AGENCIES",
   "address": "170 UPPER BUKIT TIMAH ROAD #02-20 BUKIT TIMAH SHOPPING CENTRE Singapore 588179",
-  "verdict": "Caution",
-  "score": 70,
+  "verdict": "Likely legitimate",
+  "score": 75,
   "reasons": [
-    "Premises seen: only a third-party directory (RecordOwl) repeating the registered mall unit at Bukit Timah Shopping Centre; no own site or map listing confirmed",
-    "Recent activity: nothing found in 12 months"
+    "Premises seen: only a third-party directory (RecordOwl) repeating the registered mall unit at Bukit Timah Shopping Centre; no own site or map listing confirmed"
   ],
   "checks": [
     {
@@ -85,8 +84,8 @@
       "id": "E1",
       "check": "Employees > 3",
       "result": "unknown",
-      "detail": "no headcount found on the web or in the CRM",
-      "source": "web"
+      "detail": "inconclusive: 1 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A1",
@@ -112,9 +111,9 @@
     {
       "id": "A4",
       "check": "Recent activity",
-      "result": "warn",
-      "detail": "nothing found in 12 months",
-      "source": "web"
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. 1 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "R1",
@@ -153,15 +152,42 @@
     }
   ],
   "size": {
-    "headcount": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "1 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings"
+      }
+    ],
     "revenue": [],
     "sites": {}
   },
   "evidence": {
-    "activity": [],
+    "activity": [
+      {
+        "date": "2026-11-12",
+        "what": "1 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+      }
+    ],
     "adverse": [],
     "vendor": [],
-    "headcount": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+      }
+    ],
     "revenue": [],
     "sites": [],
     "uen": "T16LL2007E",
@@ -177,6 +203,7 @@
     "searched": [
       "activity",
       "adverse",
+      "headcount",
       "mas_alert",
       "premises"
     ]

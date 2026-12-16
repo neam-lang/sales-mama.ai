@@ -105,14 +105,14 @@
       "id": "A3",
       "check": "Website identity",
       "result": "pass",
-      "detail": "https://www.courts.com.sg shows the legal name",
-      "source": "company-check/evidence/197301411C/2026-12-17-all-website-stores.md"
+      "detail": "https://courts.com.sg shows the legal name",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A4",
       "check": "Recent activity",
       "result": "pass",
-      "detail": "2 item(s) in 12 months, e.g. reopened refreshed Jurong Point store (company press release)",
+      "detail": "3 item(s) in 12 months, e.g. reopened refreshed Jurong Point store (company press release)",
       "source": "company-check/evidence/197301411C/2026-12-17-all-jurong-point.md"
     },
     {
@@ -153,6 +153,16 @@
   ],
   "size": {
     "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "1 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings"
+      },
       {
         "kind": "size_band",
         "min": 101,
@@ -289,6 +299,11 @@
         "date": "2026-01-06",
         "what": "CEO interview on Toa Payoh refresh and Heeren flagship upgrade (news)",
         "snapshot": "company-check/evidence/197301411C/2026-12-17-all-insideretail-ceo.md"
+      },
+      {
+        "date": "2026-11-12",
+        "what": "1 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "adverse": [
@@ -310,6 +325,15 @@
         "date": "2026-12",
         "estimate": true,
         "snapshot": "company-check/evidence/197301411C/2026-12-17-all-careers.md"
+      },
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "revenue": [],
@@ -422,10 +446,10 @@
     "uen": "197301411C",
     "focus": "all",
     "website": {
-      "url": "https://www.courts.com.sg",
+      "url": "https://courts.com.sg",
       "shows_name": true,
       "shows_uen": false,
-      "snapshot": "company-check/evidence/197301411C/2026-12-17-all-website-stores.md"
+      "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     "premises": {
       "seen": true,

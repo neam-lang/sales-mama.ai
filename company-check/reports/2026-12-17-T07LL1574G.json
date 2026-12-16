@@ -103,14 +103,14 @@
       "id": "A3",
       "check": "Website identity",
       "result": "pass",
-      "detail": "https://www.ashurstperkinscoie.com/en/legal-notices/singapore/ shows the legal name",
-      "source": "company-check/evidence/T07LL1574G/2026-12-17-all-website.md"
+      "detail": "https://ashurstperkinscoie.com shows the legal name",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A4",
       "check": "Recent activity",
       "result": "pass",
-      "detail": "2 item(s) in 12 months, e.g. Ashurst and Perkins Coie merger went live (legal press)",
+      "detail": "3 item(s) in 12 months, e.g. Ashurst and Perkins Coie merger went live (legal press)",
       "source": "company-check/evidence/T07LL1574G/2026-12-17-all-merger-news.md"
     },
     {
@@ -161,6 +161,16 @@
         "estimate": false,
         "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-jobs-risk.md",
         "text": "2 Singapore openings on Indeed company page (snippet, over 30 days old); none found on MyCareersFuture · Indeed"
+      },
+      {
+        "kind": "job_postings",
+        "min": 2,
+        "max": null,
+        "detail": "2 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "2 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings"
       }
     ],
     "revenue": [],
@@ -191,6 +201,11 @@
         "date": "2026-12-04",
         "what": "Singapore office page lists deal news (PrimeMovers on Willowglen deal)",
         "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-website.md"
+      },
+      {
+        "date": "2026-11-12",
+        "what": "1 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "adverse": [],
@@ -205,6 +220,15 @@
         "date": "undated",
         "estimate": false,
         "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-jobs-risk.md"
+      },
+      {
+        "kind": "job_postings",
+        "min": 2,
+        "max": null,
+        "detail": "2 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "revenue": [],
@@ -221,10 +245,10 @@
     "uen": "T07LL1574G",
     "focus": "all",
     "website": {
-      "url": "https://www.ashurstperkinscoie.com/en/legal-notices/singapore/",
+      "url": "https://ashurstperkinscoie.com",
       "shows_name": true,
       "shows_uen": false,
-      "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-website.md"
+      "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     "premises": {
       "seen": true,

@@ -11,8 +11,8 @@
   "registered": "1970-05-26",
   "ssic": "68102 ",
   "address": "81A CLEMENCEAU AVENUE #05-18 PARK AVENUE CLEMENCEAU SUITES Singapore 239918",
-  "verdict": "Likely legitimate",
-  "score": 80,
+  "verdict": "Verified",
+  "score": 90,
   "reasons": [],
   "checks": [
     {
@@ -81,9 +81,9 @@
     {
       "id": "E1",
       "check": "Employees > 3",
-      "result": "unknown",
-      "detail": "no headcount found on the web or in the CRM",
-      "source": "web"
+      "result": "pass",
+      "detail": "5 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A1",
@@ -110,7 +110,7 @@
       "id": "A4",
       "check": "Recent activity",
       "result": "pass",
-      "detail": "1 item(s) in 12 months, e.g. former Park Avenue Changi hotel sold by ESR-REIT to Coliwoo for S$101m (completed 2026-03); link to this company not confirmed",
+      "detail": "2 item(s) in 12 months, e.g. former Park Avenue Changi hotel sold by ESR-REIT to Coliwoo for S$101m (completed 2026-03); link to this company not confirmed",
       "source": "company-check/evidence/197000400K/2026-12-16-all-changi-sale.md"
     },
     {
@@ -150,7 +150,18 @@
     }
   ],
   "size": {
-    "headcount": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 5,
+        "max": null,
+        "detail": "5 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "5 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings"
+      }
+    ],
     "revenue": [],
     "sites": {
       "count": 3,
@@ -190,11 +201,26 @@
         "date": "2026-01",
         "what": "former Park Avenue Changi hotel sold by ESR-REIT to Coliwoo for S$101m (completed 2026-03); link to this company not confirmed",
         "snapshot": "company-check/evidence/197000400K/2026-12-16-all-changi-sale.md"
+      },
+      {
+        "date": "2026-11-12",
+        "what": "5 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "adverse": [],
     "vendor": [],
-    "headcount": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 5,
+        "max": null,
+        "detail": "5 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+      }
+    ],
     "revenue": [],
     "sites": [
       {
@@ -241,6 +267,7 @@
     "searched": [
       "activity",
       "adverse",
+      "headcount",
       "mas_alert",
       "premises",
       "sites",

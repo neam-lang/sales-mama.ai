@@ -110,7 +110,7 @@
       "id": "A4",
       "check": "Recent activity",
       "result": "pass",
-      "detail": "1 item(s) in 12 months, e.g. Senior Underwriter job posted (aggregator)",
+      "detail": "2 item(s) in 12 months, e.g. Senior Underwriter job posted (aggregator)",
       "source": "company-check/evidence/197501746E/2026-12-16-all-recordowl-profile.md"
     },
     {
@@ -161,6 +161,16 @@
         "estimate": false,
         "snapshot": "company-check/evidence/197501746E/2026-12-16-all-recordowl-profile.md",
         "text": "1 Senior Underwriter posting dated 2026-12-06, seen via aggregator, not on MyCareersFuture directly · RecordOwl job listing"
+      },
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "1 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings"
       }
     ],
     "revenue": [],
@@ -191,6 +201,11 @@
         "date": "2025-11-20",
         "what": "Munich Re article on 50 years of the Singapore hub names the company's 1975 founding",
         "snapshot": "company-check/evidence/197501746E/2026-12-16-all-munichre-50-years.md"
+      },
+      {
+        "date": "2026-11-12",
+        "what": "1 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "adverse": [],
@@ -205,6 +220,15 @@
         "date": "2026-12",
         "estimate": false,
         "snapshot": "company-check/evidence/197501746E/2026-12-16-all-recordowl-profile.md"
+      },
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "revenue": [],

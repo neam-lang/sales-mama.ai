@@ -1,0 +1,11 @@
+{"uen": "202106150H", "focus": "all",
+ "website": {"url": "https://accss.asia", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202106150H/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office at 51 Tai Seng Ave #02-04 (registered address) with office hours on contact page", "snapshot": "company-check/evidence/202106150H/2026-12-17-all-website.md"},
+ "headcount": [{"kind": "size_band", "min": 10, "max": 50, "detail": "aggregator overview band 10-50 employees, source unstated", "source": "RecordOwl", "date": "2026-11", "estimate": true, "snapshot": "company-check/evidence/202106150H/2026-12-17-all-profile.md"}],
+ "revenue": [{"min": 10000000, "max": 50000000, "currency": "SGD", "year": null, "detail": "aggregator estimated annual revenue band, source and year unstated", "source": "RecordOwl", "estimate": true, "snapshot": "company-check/evidence/202106150H/2026-12-17-all-profile.md"}],
+ "sites": [{"kind": "office", "name": "ACCSS Digital Tai Seng office", "area": "Tai Seng (53)", "count": null, "source": "company site", "snapshot": "company-check/evidence/202106150H/2026-12-17-all-website.md"},
+           {"kind": "office", "name": "ACCSS Malaysia office", "area": "Malaysia (location not stated)", "count": null, "source": "company site", "snapshot": "company-check/evidence/202106150H/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2025-04-30", "what": "GeBIZ award from digital development ministry (aggregator; nominal value)", "snapshot": "company-check/evidence/202106150H/2026-12-17-all-profile.md"},
+              {"date": "2026-07-15", "what": "annual return filed (aggregator)", "snapshot": "company-check/evidence/202106150H/2026-12-17-all-profile.md"}],
+ "notes": "Malaysia office may belong to a separate entity; size and revenue bands are unsourced aggregator estimates; web search budget ran out, so MCF postings, recent news and risk/MAS checks were not done (adverse and mas_alert left out).",
+ "suspicious": []}

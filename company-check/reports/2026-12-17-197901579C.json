@@ -110,7 +110,7 @@
       "id": "A4",
       "check": "Recent activity",
       "result": "pass",
-      "detail": "1 item(s) in 12 months, e.g. formed an Egypt blood-bag joint venture (18% stake) per parent JMS Co. disclosure",
+      "detail": "2 item(s) in 12 months, e.g. formed an Egypt blood-bag joint venture (18% stake) per parent JMS Co. disclosure",
       "source": "company-check/evidence/197901579C/2026-12-16-all-egypt-jv.md"
     },
     {
@@ -163,6 +163,16 @@
         "text": "JobStreet employer profile states a workforce of about 730 (snippet; page 403) · JobStreet company profile"
       },
       {
+        "kind": "job_postings",
+        "min": 8,
+        "max": null,
+        "detail": "8 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "8 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings"
+      },
+      {
         "kind": "news",
         "min": 600,
         "max": null,
@@ -197,6 +207,11 @@
         "date": "2026-04",
         "what": "formed an Egypt blood-bag joint venture (18% stake) per parent JMS Co. disclosure",
         "snapshot": "company-check/evidence/197901579C/2026-12-16-all-egypt-jv.md"
+      },
+      {
+        "date": "2026-11-12",
+        "what": "8 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "adverse": [],
@@ -221,6 +236,15 @@
         "date": "2018-06",
         "estimate": false,
         "snapshot": "company-check/evidence/197901579C/2026-12-16-all-apac-outlook-2018.md"
+      },
+      {
+        "kind": "job_postings",
+        "min": 8,
+        "max": null,
+        "detail": "8 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "revenue": [],

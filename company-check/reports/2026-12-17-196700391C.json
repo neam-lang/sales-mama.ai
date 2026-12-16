@@ -11,8 +11,8 @@
   "registered": "1967-11-07",
   "ssic": "46302 GENERAL IMPORTERS & EXPORTERS, WAREHOUSING ACTIVITIES",
   "address": "31 FISHERY PORT ROAD Singapore 619741",
-  "verdict": "Caution",
-  "score": 70,
+  "verdict": "Likely legitimate",
+  "score": 75,
   "reasons": [
     "Website identity: https://www.leonghupsingapore.com.sg/: name/UEN not shown"
   ],
@@ -84,8 +84,8 @@
       "id": "E1",
       "check": "Employees > 3",
       "result": "unknown",
-      "detail": "no headcount found on the web or in the CRM",
-      "source": "web"
+      "detail": "inconclusive: 1 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A1",
@@ -111,9 +111,9 @@
     {
       "id": "A4",
       "check": "Recent activity",
-      "result": "unknown",
-      "detail": "not searched yet",
-      "source": "web"
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. 1 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "R1",
@@ -152,15 +152,42 @@
     }
   ],
   "size": {
-    "headcount": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "1 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings"
+      }
+    ],
     "revenue": [],
     "sites": {}
   },
   "evidence": {
-    "activity": [],
+    "activity": [
+      {
+        "date": "2026-11-12",
+        "what": "1 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+      }
+    ],
     "adverse": [],
     "vendor": [],
-    "headcount": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+      }
+    ],
     "revenue": [],
     "sites": [],
     "uen": "196700391C",
@@ -180,7 +207,9 @@
     "notes": "No own website found; possible sister site leonghupsingapore.com.sg does not name this company, so group link is unconfirmed; JobStreet 1,001-5,000 band is for Leong Hup Singapore Pte Ltd, not counted; job listings for this name are undated.",
     "suspicious": [],
     "searched": [
+      "activity",
       "adverse",
+      "headcount",
       "mas_alert",
       "premises",
       "website"

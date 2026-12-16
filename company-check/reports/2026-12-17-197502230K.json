@@ -82,8 +82,8 @@
       "id": "E1",
       "check": "Employees > 3",
       "result": "pass",
-      "detail": "TAFEP (gov) case study states 450 employees, data for 2022-2023 · TAFEP case study",
-      "source": "company-check/evidence/197502230K/2026-12-16-all-tafep-case-study.md"
+      "detail": "6 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A1",
@@ -103,14 +103,14 @@
       "id": "A3",
       "check": "Website identity",
       "result": "pass",
-      "detail": "https://www.kimly.com.sg shows the legal name",
-      "source": "company-check/evidence/197502230K/2026-12-16-all-website.md"
+      "detail": "https://kimly.com.sg shows the legal name",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A4",
       "check": "Recent activity",
       "result": "pass",
-      "detail": "1 item(s) in 12 months, e.g. listed as MOE SGIS scholarship sponsoring organisation (page updated)",
+      "detail": "2 item(s) in 12 months, e.g. listed as MOE SGIS scholarship sponsoring organisation (page updated)",
       "source": "company-check/evidence/197502230K/2026-12-16-all-moe-sgis.md"
     },
     {
@@ -152,6 +152,16 @@
   "size": {
     "headcount": [
       {
+        "kind": "job_postings",
+        "min": 6,
+        "max": null,
+        "detail": "6 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "6 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings"
+      },
+      {
         "kind": "news",
         "min": 450,
         "max": 450,
@@ -191,6 +201,11 @@
         "date": "2025-09-03",
         "what": "won IBEW Company of the Year 2025, small and mid-sized firms (trade news; just outside 12 months)",
         "snapshot": "company-check/evidence/197502230K/2026-12-16-all-ibew-award-2025.md"
+      },
+      {
+        "date": "2026-11-12",
+        "what": "5 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "adverse": [],
@@ -205,6 +220,15 @@
         "date": "2024",
         "estimate": false,
         "snapshot": "company-check/evidence/197502230K/2026-12-16-all-tafep-case-study.md"
+      },
+      {
+        "kind": "job_postings",
+        "min": 6,
+        "max": null,
+        "detail": "6 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "revenue": [],
@@ -221,10 +245,10 @@
     "uen": "197502230K",
     "focus": "all",
     "website": {
-      "url": "https://www.kimly.com.sg",
+      "url": "https://kimly.com.sg",
       "shows_name": true,
       "shows_uen": false,
-      "snapshot": "company-check/evidence/197502230K/2026-12-16-all-website.md"
+      "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     "premises": {
       "seen": true,

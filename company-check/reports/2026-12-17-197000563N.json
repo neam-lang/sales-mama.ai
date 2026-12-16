@@ -12,10 +12,8 @@
   "ssic": "41009 ",
   "address": "32 PENJURU ROAD Singapore 609136",
   "verdict": "Verified",
-  "score": 90,
-  "reasons": [
-    "Recent activity: nothing found in 12 months"
-  ],
+  "score": 95,
+  "reasons": [],
   "checks": [
     {
       "id": "G1",
@@ -84,8 +82,8 @@
       "id": "E1",
       "check": "Employees > 3",
       "result": "pass",
-      "detail": "company profile in Asia Business Outlook: over 450 employees, 9 nationalities (likely group-wide incl. overseas) · Asia Business Outlook",
-      "source": "company-check/evidence/197000563N/2026-12-16-all-asiabusinessoutlook-profile.md"
+      "detail": "515 employees declared on MyCareersFuture (2026-11-12) · MyCareersFuture (employer-declared)",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A1",
@@ -106,14 +104,14 @@
       "check": "Website identity",
       "result": "pass",
       "detail": "https://apeco.com.sg shows the legal name",
-      "source": "company-check/evidence/197000563N/2026-12-16-all-apeco-website.md"
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A4",
       "check": "Recent activity",
-      "result": "warn",
-      "detail": "nothing found in 12 months",
-      "source": "web"
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. 6 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "R1",
@@ -155,14 +153,23 @@
     "headcount": [
       {
         "kind": "stated",
-        "min": 450,
+        "min": 515,
+        "max": 515,
+        "detail": "515 employees declared on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture (employer-declared)",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "515 employees declared on MyCareersFuture (2026-11-12) · MyCareersFuture (employer-declared)"
+      },
+      {
+        "kind": "job_postings",
+        "min": 7,
         "max": null,
-        "detail": "company profile in Asia Business Outlook: over 450 employees, 9 nationalities (likely group-wide incl. overseas)",
-        "source": "Asia Business Outlook",
-        "date": "2022-10",
-        "estimate": false,
-        "snapshot": "company-check/evidence/197000563N/2026-12-16-all-asiabusinessoutlook-profile.md",
-        "text": "company profile in Asia Business Outlook: over 450 employees, 9 nationalities (likely group-wide incl. overseas) · Asia Business Outlook"
+        "detail": "7 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "7 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings"
       },
       {
         "kind": "news",
@@ -233,21 +240,16 @@
         "date": "2025",
         "what": "named a WSH Awards 2025 CARE award recipient (WSH Council list); possibly outside 12-month window",
         "snapshot": "company-check/evidence/197000563N/2026-12-16-all-wsh-award-2025.md"
+      },
+      {
+        "date": "2026-11-12",
+        "what": "6 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "adverse": [],
     "vendor": [],
     "headcount": [
-      {
-        "kind": "stated",
-        "min": 450,
-        "max": null,
-        "detail": "company profile in Asia Business Outlook: over 450 employees, 9 nationalities (likely group-wide incl. overseas)",
-        "source": "Asia Business Outlook",
-        "date": "2022-10",
-        "estimate": false,
-        "snapshot": "company-check/evidence/197000563N/2026-12-16-all-asiabusinessoutlook-profile.md"
-      },
       {
         "kind": "size_band",
         "min": 51,
@@ -267,6 +269,24 @@
         "date": "2013-07",
         "estimate": false,
         "snapshot": "company-check/evidence/197000563N/2026-12-16-all-apacoutlook-2013.md"
+      },
+      {
+        "kind": "stated",
+        "min": 515,
+        "max": 515,
+        "detail": "515 employees declared on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture (employer-declared)",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+      },
+      {
+        "kind": "job_postings",
+        "min": 7,
+        "max": null,
+        "detail": "7 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "revenue": [
@@ -307,7 +327,7 @@
       "url": "https://apeco.com.sg",
       "shows_name": true,
       "shows_uen": false,
-      "snapshot": "company-check/evidence/197000563N/2026-12-16-all-apeco-website.md"
+      "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     "premises": {
       "seen": true,
@@ -317,6 +337,19 @@
     "mas_alert": false,
     "notes": "No MyCareersFuture postings or news found in last 12 months; Indonesia/Bangladesh pages are overseas branches, not counted as SG sites; group listed as KRAFTIA on site vs Kyudenko in older sources; headcount sources conflict.",
     "suspicious": [],
+    "excluded_group_figures": [
+      {
+        "kind": "stated",
+        "min": 450,
+        "max": null,
+        "detail": "company profile in Asia Business Outlook: over 450 employees, 9 nationalities (likely group-wide incl. overseas)",
+        "source": "Asia Business Outlook",
+        "date": "2022-10",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197000563N/2026-12-16-all-asiabusinessoutlook-profile.md",
+        "field": "headcount"
+      }
+    ],
     "searched": [
       "activity",
       "adverse",

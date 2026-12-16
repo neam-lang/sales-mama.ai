@@ -1,0 +1,199 @@
+{
+  "query": "202106650C",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202106650C",
+  "name": "PROLOGUE STUDIO PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2021-02-24",
+  "ssic": "74191 ",
+  "address": "637 VEERASAMY ROAD #02-117 Singapore 200637",
+  "verdict": "Registry OK - needs web check",
+  "score": 80,
+  "reasons": [
+    "Premises seen: no showroom or office address on the website; registered address is an HDB block unit, not checked",
+    "Website identity: https://prologuestudio.sg: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202106650C by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-07 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2021-02-24 (5.8 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 20",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "4 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "no showroom or office address on the website; registered address is an HDB block unit, not checked",
+      "source": "company-check/evidence/202106650C/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "pass",
+      "detail": "CR06 grade L1, valid to 2028-09-01",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://prologuestudio.sg: name/UEN not shown",
+      "source": "company-check/evidence/202106650C/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. registered address changed (aggregator profile)",
+      "source": "company-check/evidence/202106650C/2026-12-17-all-profile.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-11-19",
+        "what": "registered address changed (aggregator profile)",
+        "snapshot": "company-check/evidence/202106650C/2026-12-17-all-profile.md"
+      },
+      {
+        "date": "2026-07-19",
+        "what": "officer count rose from 3 to 4 (aggregator profile)",
+        "snapshot": "company-check/evidence/202106650C/2026-12-17-all-profile.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "202106650C",
+    "focus": "all",
+    "website": {
+      "url": "https://prologuestudio.sg",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202106650C/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": false,
+      "detail": "no showroom or office address on the website; registered address is an HDB block unit, not checked",
+      "snapshot": "company-check/evidence/202106650C/2026-12-17-all-website.md"
+    },
+    "notes": "Website shows brand only, linked via aggregator; licences (BCA CR06, HDB, CaseTrust) per aggregator, unverified; web search budget ran out, so MCF postings, reviews/news and risk/MAS checks were not done (adverse and mas_alert left out).",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "premises",
+      "website"
+    ]
+  }
+}

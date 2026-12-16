@@ -82,8 +82,8 @@
       "id": "E1",
       "check": "Employees > 3",
       "result": "unknown",
-      "detail": "inconclusive: 1 aggregator posting (IT & technology projects specialist), around Nov 2026; none found on MyCareersFuture via search · JobLeads (aggregator)",
-      "source": "company-check/evidence/202408793D/2026-12-17-all-jobs-risk.md"
+      "detail": "inconclusive: 3 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A1",
@@ -110,7 +110,7 @@
       "id": "A4",
       "check": "Recent activity",
       "result": "pass",
-      "detail": "1 item(s) in 12 months, e.g. hiring an IT & technology projects specialist (aggregator posting)",
+      "detail": "2 item(s) in 12 months, e.g. hiring an IT & technology projects specialist (aggregator posting)",
       "source": "company-check/evidence/202408793D/2026-12-17-all-jobs-risk.md"
     },
     {
@@ -153,6 +153,16 @@
     "headcount": [
       {
         "kind": "job_postings",
+        "min": 3,
+        "max": null,
+        "detail": "3 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "3 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings"
+      },
+      {
+        "kind": "job_postings",
         "min": 1,
         "max": null,
         "detail": "1 aggregator posting (IT & technology projects specialist), around Nov 2026; none found on MyCareersFuture via search",
@@ -191,6 +201,11 @@
         "date": "2026-11",
         "what": "hiring an IT & technology projects specialist (aggregator posting)",
         "snapshot": "company-check/evidence/202408793D/2026-12-17-all-jobs-risk.md"
+      },
+      {
+        "date": "2026-11-12",
+        "what": "1 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "adverse": [],
@@ -205,6 +220,15 @@
         "date": "2026-11",
         "estimate": false,
         "snapshot": "company-check/evidence/202408793D/2026-12-17-all-jobs-risk.md"
+      },
+      {
+        "kind": "job_postings",
+        "min": 3,
+        "max": null,
+        "detail": "3 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "revenue": [],

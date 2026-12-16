@@ -12,9 +12,8 @@
   "ssic": "69101 ",
   "address": "491B RIVER VALLEY ROAD #10-03/04 VALLEY POINT Singapore 248373",
   "verdict": "Likely legitimate",
-  "score": 75,
+  "score": 80,
   "reasons": [
-    "Recent activity: nothing found in 12 months",
     "Adverse media / MAS alert: historic, subsidiary or undated: Law Society disciplinary tribunal matter (DT 11/2020) against an individual lawyer then practising at the firm, over a c"
   ],
   "checks": [
@@ -85,8 +84,8 @@
       "id": "E1",
       "check": "Employees > 3",
       "result": "unknown",
-      "detail": "no headcount found on the web or in the CRM",
-      "source": "web"
+      "detail": "inconclusive: 2 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A1",
@@ -106,15 +105,15 @@
       "id": "A3",
       "check": "Website identity",
       "result": "pass",
-      "detail": "https://www.wst.com.sg shows the legal name",
-      "source": "company-check/evidence/T17LL0017L/2026-12-17-all-website.md"
+      "detail": "https://wst.com.sg shows the legal name",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A4",
       "check": "Recent activity",
-      "result": "warn",
-      "detail": "nothing found in 12 months",
-      "source": "web"
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. 1 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "R1",
@@ -153,7 +152,18 @@
     }
   ],
   "size": {
-    "headcount": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 2,
+        "max": null,
+        "detail": "2 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "2 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings"
+      }
+    ],
     "revenue": [],
     "sites": {
       "count": 1,
@@ -172,7 +182,13 @@
     }
   },
   "evidence": {
-    "activity": [],
+    "activity": [
+      {
+        "date": "2026-11-12",
+        "what": "1 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+      }
+    ],
     "adverse": [
       {
         "what": "Law Society disciplinary tribunal matter (DT 11/2020) against an individual lawyer then practising at the firm, over a client probate matter",
@@ -181,7 +197,17 @@
       }
     ],
     "vendor": [],
-    "headcount": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 2,
+        "max": null,
+        "detail": "2 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+      }
+    ],
     "revenue": [],
     "sites": [
       {
@@ -196,10 +222,10 @@
     "uen": "T17LL0017L",
     "focus": "all",
     "website": {
-      "url": "https://www.wst.com.sg",
+      "url": "https://wst.com.sg",
       "shows_name": true,
       "shows_uen": false,
-      "snapshot": "company-check/evidence/T17LL0017L/2026-12-17-all-website.md"
+      "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     "premises": {
       "seen": true,
@@ -212,6 +238,7 @@
     "searched": [
       "activity",
       "adverse",
+      "headcount",
       "mas_alert",
       "premises",
       "sites",

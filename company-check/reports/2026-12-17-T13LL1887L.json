@@ -12,7 +12,7 @@
   "ssic": "25939 ",
   "address": "1 TAMPINES NORTH DRIVE 1 #06-10 T-SPACE Singapore 528559",
   "verdict": "Likely legitimate",
-  "score": 75,
+  "score": 85,
   "reasons": [
     "Website identity: https://myco3.sg: name/UEN not shown"
   ],
@@ -83,9 +83,9 @@
     {
       "id": "E1",
       "check": "Employees > 3",
-      "result": "unknown",
-      "detail": "no headcount found on the web or in the CRM",
-      "source": "web"
+      "result": "pass",
+      "detail": "4 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A1",
@@ -112,7 +112,7 @@
       "id": "A4",
       "check": "Recent activity",
       "result": "pass",
-      "detail": "2 item(s) in 12 months, e.g. Manufacturing Operations Manager job posting (per aggregator)",
+      "detail": "3 item(s) in 12 months, e.g. Manufacturing Operations Manager job posting (per aggregator)",
       "source": "company-check/evidence/T13LL1887L/2026-12-16-all-recordowl-profile.md"
     },
     {
@@ -152,7 +152,18 @@
     }
   ],
   "size": {
-    "headcount": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 4,
+        "max": null,
+        "detail": "4 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "4 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings"
+      }
+    ],
     "revenue": [],
     "sites": {}
   },
@@ -167,11 +178,26 @@
         "date": "unknown",
         "what": "aircon installation and site survey services labelled MYCO3 sold via Courts (match unconfirmed)",
         "snapshot": "company-check/evidence/T13LL1887L/2026-12-16-all-courts-myco3-services.md"
+      },
+      {
+        "date": "2026-11-12",
+        "what": "4 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "adverse": [],
     "vendor": [],
-    "headcount": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 4,
+        "max": null,
+        "detail": "4 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+      }
+    ],
     "revenue": [],
     "sites": [],
     "uen": "T13LL1887L",

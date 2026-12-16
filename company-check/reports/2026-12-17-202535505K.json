@@ -1,0 +1,244 @@
+{
+  "query": "202535505K",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202535505K",
+  "name": "THE COLLAR CLUB (BT) PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2025-08-13",
+  "ssic": "96095 ",
+  "address": "262 UPPER BUKIT TIMAH ROAD #01-24 Singapore 588207",
+  "verdict": "Registry OK - needs web check",
+  "score": 75,
+  "reasons": [
+    "Website identity: https://www.thecollarclub.sg: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202535505K by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-08-18 (2 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-04-30",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2025-08-13 (1.3 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 58",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "brand site and a June 2026 venue guide list 'The Collar Club BT (Old Fire Station)' at the registered address, 262 Upper Bukit Timah Road #01-24/25",
+      "source": "company-check/evidence/202535505K/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "inconclusive: 1 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.thecollarclub.sg: name/UEN not shown",
+      "source": "company-check/evidence/202535505K/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. listed as an operating pet boutique tenant at the Old Bukit Timah Fire Station (venue guide)",
+      "source": "company-check/evidence/202535505K/2026-12-17-all-firestation.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Upper Bukit Timah (postal sector 58) (company site)",
+      "source": "company-check/evidence/202535505K/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "1 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Upper Bukit Timah (postal sector 58) (company site)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "The Collar Club BT (Old Fire Station)",
+          "area": "Upper Bukit Timah (postal sector 58)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202535505K/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-06",
+        "what": "listed as an operating pet boutique tenant at the Old Bukit Timah Fire Station (venue guide)",
+        "snapshot": "company-check/evidence/202535505K/2026-12-17-all-firestation.md"
+      },
+      {
+        "date": "2026-11-12",
+        "what": "1 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "The Collar Club BT (Old Fire Station)",
+        "area": "Upper Bukit Timah (postal sector 58)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202535505K/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "202535505K",
+    "focus": "all",
+    "website": {
+      "url": "https://www.thecollarclub.sg",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202535505K/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "brand site and a June 2026 venue guide list 'The Collar Club BT (Old Fire Station)' at the registered address, 262 Upper Bukit Timah Road #01-24/25",
+      "snapshot": "company-check/evidence/202535505K/2026-12-17-all-website.md"
+    },
+    "notes": "Brand site is shared with sister companies (The Collar Club Pte Ltd at River Valley, The Collar Club (Punggol) Pte Ltd); only the BT outlet is counted for this entity. Web search budget ran out before the adverse-media, MAS Investor Alert List and MyCareersFuture checks, so risk and headcount are not checked (not 'none found').",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "headcount",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

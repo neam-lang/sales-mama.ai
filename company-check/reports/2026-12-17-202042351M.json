@@ -1,0 +1,239 @@
+{
+  "query": "202042351M",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202042351M",
+  "name": "FI WOODFIRE THAI PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2020-12-31",
+  "ssic": "56111 ",
+  "address": "1557 KEPPEL ROAD #01-02 Singapore 089066",
+  "verdict": "Registry OK - needs web check",
+  "score": 75,
+  "reasons": [
+    "Website identity: https://fi-woodfire.com: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202042351M by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-28 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2020-12-31 (6.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 08",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "7 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "operating restaurant at 1 Scotts Road #03-14/15 Shaw Centre per brand site (not the registered Keppel Road address)",
+      "source": "company-check/evidence/202042351M/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "inconclusive: 2 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://fi-woodfire.com: name/UEN not shown",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. 2 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "2 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Orchard (22) (company site)",
+      "source": "company-check/evidence/202042351M/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 2,
+        "max": null,
+        "detail": "2 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "2 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Orchard (22) (company site)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "Fi Woodfire Thai Shaw Centre",
+          "area": "Orchard (22)",
+          "count": 1,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202042351M/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-11-12",
+        "what": "2 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 2,
+        "max": null,
+        "detail": "2 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "Fi Woodfire Thai Shaw Centre",
+        "area": "Orchard (22)",
+        "count": 1,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202042351M/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "202042351M",
+    "focus": "all",
+    "website": {
+      "url": "https://fi-woodfire.com",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "operating restaurant at 1 Scotts Road #03-14/15 Shaw Centre per brand site (not the registered Keppel Road address)",
+      "snapshot": "company-check/evidence/202042351M/2026-12-17-all-website.md"
+    },
+    "notes": "Domain hint from MCF; site shows brand and 'Fi Thai Dining' only, so the link to this UEN rests on the MCF hint; web search budget ran out, so people, headcount and risk/MAS checks were not done (adverse and mas_alert left out).",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "headcount",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

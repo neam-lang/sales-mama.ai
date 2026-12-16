@@ -12,7 +12,7 @@
   "ssic": "69201 ",
   "address": "6 SHENTON WAY #33-00 OUE DOWNTOWN Singapore 068809",
   "verdict": "Likely legitimate",
-  "score": 70,
+  "score": 80,
   "reasons": [
     "Physical or virtual: 50 live entities share this address: likely a registered-address service"
   ],
@@ -83,9 +83,9 @@
     {
       "id": "E1",
       "check": "Employees > 3",
-      "result": "unknown",
-      "detail": "no headcount found on the web or in the CRM",
-      "source": "web"
+      "result": "pass",
+      "detail": "11 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A1",
@@ -112,7 +112,7 @@
       "id": "A4",
       "check": "Recent activity",
       "result": "pass",
-      "detail": "2 item(s) in 12 months, e.g. named Singapore Tax Advisory Firm of the Year at ITR Asia-Pacific Tax Awards (press release)",
+      "detail": "3 item(s) in 12 months, e.g. named Singapore Tax Advisory Firm of the Year at ITR Asia-Pacific Tax Awards (press release)",
       "source": "company-check/evidence/T08LL0721A/2026-12-17-all-awards-revenue.md"
     },
     {
@@ -152,7 +152,18 @@
     }
   ],
   "size": {
-    "headcount": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 11,
+        "max": null,
+        "detail": "11 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "11 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings"
+      }
+    ],
     "revenue": [],
     "sites": {
       "count": 2,
@@ -189,11 +200,26 @@
         "date": "2026-07",
         "what": "moving part of staff to JustCo Orchard Point from September 2026 (news)",
         "snapshot": "company-check/evidence/T08LL0721A/2026-12-17-all-office-move.md"
+      },
+      {
+        "date": "2026-11-12",
+        "what": "11 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "adverse": [],
     "vendor": [],
-    "headcount": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 11,
+        "max": null,
+        "detail": "11 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+      }
+    ],
     "revenue": [],
     "sites": [
       {

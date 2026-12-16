@@ -84,8 +84,8 @@
       "id": "E1",
       "check": "Employees > 3",
       "result": "pass",
-      "detail": "JobStreet Singapore company profile band (search snippet; page 403); same band shown for Malaysia, may be generic · JobStreet, estimate",
-      "source": "company-check/evidence/197501452K/2026-12-16-all-jobs-size.md"
+      "detail": "400 employees declared on MyCareersFuture (2026-11-12) · MyCareersFuture (employer-declared)",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A1",
@@ -105,14 +105,14 @@
       "id": "A3",
       "check": "Website identity",
       "result": "pass",
-      "detail": "https://www.kwe.com/local/singapore/en/about/ shows the legal name",
-      "source": "company-check/evidence/197501452K/2026-12-16-all-website.md"
+      "detail": "https://kwe.com shows the legal name",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A4",
       "check": "Recent activity",
       "result": "pass",
-      "detail": "1 item(s) in 12 months, e.g. multiple job openings on aggregators under the legal name (undated, not counted)",
+      "detail": "2 item(s) in 12 months, e.g. multiple job openings on aggregators under the legal name (undated, not counted)",
       "source": "company-check/evidence/197501452K/2026-12-16-all-jobs-size.md"
     },
     {
@@ -153,6 +153,26 @@
   ],
   "size": {
     "headcount": [
+      {
+        "kind": "stated",
+        "min": 400,
+        "max": 400,
+        "detail": "400 employees declared on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture (employer-declared)",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "400 employees declared on MyCareersFuture (2026-11-12) · MyCareersFuture (employer-declared)"
+      },
+      {
+        "kind": "job_postings",
+        "min": 5,
+        "max": null,
+        "detail": "5 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "5 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings"
+      },
       {
         "kind": "size_band",
         "min": 101,
@@ -217,6 +237,11 @@
         "date": "2026-12",
         "what": "multiple job openings on aggregators under the legal name (undated, not counted)",
         "snapshot": "company-check/evidence/197501452K/2026-12-16-all-jobs-size.md"
+      },
+      {
+        "date": "2026-11-12",
+        "what": "5 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "adverse": [
@@ -238,6 +263,24 @@
         "date": "2026-12",
         "estimate": true,
         "snapshot": "company-check/evidence/197501452K/2026-12-16-all-jobs-size.md"
+      },
+      {
+        "kind": "stated",
+        "min": 400,
+        "max": 400,
+        "detail": "400 employees declared on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture (employer-declared)",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+      },
+      {
+        "kind": "job_postings",
+        "min": 5,
+        "max": null,
+        "detail": "5 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "revenue": [],
@@ -278,10 +321,10 @@
     "uen": "197501452K",
     "focus": "all",
     "website": {
-      "url": "https://www.kwe.com/local/singapore/en/about/",
+      "url": "https://kwe.com",
       "shows_name": true,
       "shows_uen": false,
-      "snapshot": "company-check/evidence/197501452K/2026-12-16-all-website.md"
+      "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     "premises": {
       "seen": true,

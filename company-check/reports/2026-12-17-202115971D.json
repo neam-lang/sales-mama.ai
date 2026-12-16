@@ -84,8 +84,8 @@
       "id": "E1",
       "check": "Employees > 3",
       "result": "pass",
-      "detail": "8 TCMPB-registered physicians listed on the brand site (support staff not listed) · yitcm.com.sg",
-      "source": "company-check/evidence/202115971D/2026-12-16-all-website-yitcm.md"
+      "detail": "8 employees declared on MyCareersFuture (2026-11-12) · MyCareersFuture (employer-declared)",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A1",
@@ -106,13 +106,13 @@
       "check": "Website identity",
       "result": "warn",
       "detail": "https://yitcm.com.sg: name/UEN not shown",
-      "source": "company-check/evidence/202115971D/2026-12-16-all-website-yitcm.md"
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A4",
       "check": "Recent activity",
       "result": "pass",
-      "detail": "3 item(s) in 12 months, e.g. new blog posts on the brand site",
+      "detail": "4 item(s) in 12 months, e.g. new blog posts on the brand site",
       "source": "company-check/evidence/202115971D/2026-12-16-all-website-yitcm.md"
     },
     {
@@ -154,6 +154,16 @@
   "size": {
     "headcount": [
       {
+        "kind": "stated",
+        "min": 8,
+        "max": 8,
+        "detail": "8 employees declared on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture (employer-declared)",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "8 employees declared on MyCareersFuture (2026-11-12) · MyCareersFuture (employer-declared)"
+      },
+      {
         "kind": "team_page",
         "min": 8,
         "max": null,
@@ -163,6 +173,16 @@
         "estimate": false,
         "snapshot": "company-check/evidence/202115971D/2026-12-16-all-website-yitcm.md",
         "text": "8 TCMPB-registered physicians listed on the brand site (support staff not listed) · yitcm.com.sg"
+      },
+      {
+        "kind": "job_postings",
+        "min": 2,
+        "max": null,
+        "detail": "2 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "2 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings"
       }
     ],
     "revenue": [],
@@ -214,6 +234,11 @@
         "date": "2026-11",
         "what": "hiring TCM physicians and clinic assistants (job aggregators)",
         "snapshot": "company-check/evidence/202115971D/2026-12-16-all-job-postings.md"
+      },
+      {
+        "date": "2026-11-12",
+        "what": "1 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "adverse": [],
@@ -228,6 +253,24 @@
         "date": "2026-12",
         "estimate": false,
         "snapshot": "company-check/evidence/202115971D/2026-12-16-all-website-yitcm.md"
+      },
+      {
+        "kind": "stated",
+        "min": 8,
+        "max": 8,
+        "detail": "8 employees declared on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture (employer-declared)",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+      },
+      {
+        "kind": "job_postings",
+        "min": 2,
+        "max": null,
+        "detail": "2 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "revenue": [],
@@ -263,7 +306,7 @@
       "url": "https://yitcm.com.sg",
       "shows_name": false,
       "shows_uen": false,
-      "snapshot": "company-check/evidence/202115971D/2026-12-16-all-website-yitcm.md"
+      "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     "premises": {
       "seen": true,

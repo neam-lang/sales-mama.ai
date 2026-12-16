@@ -15,7 +15,7 @@
   "score": 75,
   "reasons": [
     "Accounts due: accounts were due 2026-07-31",
-    "Website identity: https://alliance.sg/: name/UEN not shown"
+    "Website identity: https://alliance.sg: name/UEN not shown"
   ],
   "checks": [
     {
@@ -85,8 +85,8 @@
       "id": "E1",
       "check": "Employees > 3",
       "result": "unknown",
-      "detail": "no headcount found on the web or in the CRM",
-      "source": "web"
+      "detail": "inconclusive: 3 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A1",
@@ -106,14 +106,14 @@
       "id": "A3",
       "check": "Website identity",
       "result": "warn",
-      "detail": "https://alliance.sg/: name/UEN not shown",
-      "source": "company-check/evidence/196800047D/2026-12-16-identity-alliance-website.md"
+      "detail": "https://alliance.sg: name/UEN not shown",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A4",
       "check": "Recent activity",
       "result": "pass",
-      "detail": "2 item(s) in 12 months, e.g. marketing intern posting on InternSG; IT executive and warehouse roles on other boards",
+      "detail": "3 item(s) in 12 months, e.g. marketing intern posting on InternSG; IT executive and warehouse roles on other boards",
       "source": "company-check/evidence/196800047D/2026-12-16-people-job-postings.md"
     },
     {
@@ -153,7 +153,18 @@
     }
   ],
   "size": {
-    "headcount": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 3,
+        "max": null,
+        "detail": "3 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "3 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings"
+      }
+    ],
     "revenue": [],
     "sites": {
       "count": 1,
@@ -182,20 +193,24 @@
         "date": "2026-07-21",
         "what": "named on Singapore Customs licensed liquor premises list (Mar and Jul 2026 editions)",
         "snapshot": "company-check/evidence/196800047D/2026-12-16-people-liquor-licence.md"
+      },
+      {
+        "date": "2026-11-12",
+        "what": "3 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "adverse": [],
     "vendor": [],
     "headcount": [
       {
-        "kind": "stated",
-        "min": null,
+        "kind": "job_postings",
+        "min": 3,
         "max": null,
-        "detail": "JobStreet profile says over 5,000 staff across 18 Asian countries, group-wide; Singapore entity share not stated, not counted",
-        "source": "JobStreet (snippet)",
-        "date": "2026-12",
-        "estimate": true,
-        "snapshot": "company-check/evidence/196800047D/2026-12-16-size-jobstreet-profile.md"
+        "detail": "3 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "revenue": [],
@@ -212,10 +227,10 @@
     "uen": "196800047D",
     "focus": "all",
     "website": {
-      "url": "https://alliance.sg/",
+      "url": "https://alliance.sg",
       "shows_name": false,
       "shows_uen": false,
-      "snapshot": "company-check/evidence/196800047D/2026-12-16-identity-alliance-website.md"
+      "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     "premises": {
       "seen": true,
@@ -225,6 +240,19 @@
     "mas_alert": false,
     "notes": "alliance.sg is the SUTL/Alliance group site and does not show the legal name or UEN; link rests on JobStreet 'formerly SUTL Corporation' and postings; overseas offices are separate entities; no MCF postings found via search.",
     "suspicious": [],
+    "excluded_group_figures": [
+      {
+        "kind": "stated",
+        "min": null,
+        "max": null,
+        "detail": "JobStreet profile says over 5,000 staff across 18 Asian countries, group-wide; Singapore entity share not stated, not counted",
+        "source": "JobStreet (snippet)",
+        "date": "2026-12",
+        "estimate": true,
+        "snapshot": "company-check/evidence/196800047D/2026-12-16-size-jobstreet-profile.md",
+        "field": "headcount"
+      }
+    ],
     "searched": [
       "activity",
       "adverse",

@@ -84,8 +84,8 @@
       "id": "E1",
       "check": "Employees > 3",
       "result": "unknown",
-      "detail": "no headcount found on the web or in the CRM",
-      "source": "web"
+      "detail": "inconclusive: 1 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A1",
@@ -112,7 +112,7 @@
       "id": "A4",
       "check": "Recent activity",
       "result": "pass",
-      "detail": "1 item(s) in 12 months, e.g. Hen Tick brand e-shop running Christmas promotion to 31 Dec 2026 (site branded to related Hen Tick Foods)",
+      "detail": "2 item(s) in 12 months, e.g. Hen Tick brand e-shop running Christmas promotion to 31 Dec 2026 (site branded to related Hen Tick Foods)",
       "source": "company-check/evidence/197702047W/2026-12-17-all-website.md"
     },
     {
@@ -152,7 +152,18 @@
     }
   ],
   "size": {
-    "headcount": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "1 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings"
+      }
+    ],
     "revenue": [],
     "sites": {
       "count": 1,
@@ -176,11 +187,26 @@
         "date": "2026-12",
         "what": "Hen Tick brand e-shop running Christmas promotion to 31 Dec 2026 (site branded to related Hen Tick Foods)",
         "snapshot": "company-check/evidence/197702047W/2026-12-17-all-website.md"
+      },
+      {
+        "date": "2026-11-12",
+        "what": "1 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "adverse": [],
     "vendor": [],
-    "headcount": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+      }
+    ],
     "revenue": [],
     "sites": [
       {
@@ -211,6 +237,7 @@
     "searched": [
       "activity",
       "adverse",
+      "headcount",
       "mas_alert",
       "premises",
       "sites",

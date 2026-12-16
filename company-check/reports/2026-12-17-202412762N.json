@@ -12,9 +12,9 @@
   "ssic": "30110 ",
   "address": "8 JURONG TOWN HALL ROAD #24-06 THE JTC SUMMIT Singapore 609434",
   "verdict": "Likely legitimate",
-  "score": 75,
+  "score": 85,
   "reasons": [
-    "Website identity: https://www.nacosmarine.com: name/UEN not shown"
+    "Website identity: https://nacosmarine.com: name/UEN not shown"
   ],
   "checks": [
     {
@@ -83,9 +83,9 @@
     {
       "id": "E1",
       "check": "Employees > 3",
-      "result": "unknown",
-      "detail": "no headcount found on the web or in the CRM",
-      "source": "web"
+      "result": "pass",
+      "detail": "800 employees declared on MyCareersFuture (2026-11-12) · MyCareersFuture (employer-declared)",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A1",
@@ -105,8 +105,8 @@
       "id": "A3",
       "check": "Website identity",
       "result": "warn",
-      "detail": "https://www.nacosmarine.com: name/UEN not shown",
-      "source": "company-check/evidence/202412762N/2026-12-16-all-website.md"
+      "detail": "https://nacosmarine.com: name/UEN not shown",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A4",
@@ -152,7 +152,28 @@
     }
   ],
   "size": {
-    "headcount": [],
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 800,
+        "max": 800,
+        "detail": "800 employees declared on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture (employer-declared)",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "800 employees declared on MyCareersFuture (2026-11-12) · MyCareersFuture (employer-declared)"
+      },
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "1 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings"
+      }
+    ],
     "revenue": [],
     "sites": {
       "count": 1,
@@ -185,7 +206,26 @@
     ],
     "adverse": [],
     "vendor": [],
-    "headcount": [],
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 800,
+        "max": 800,
+        "detail": "800 employees declared on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture (employer-declared)",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+      },
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+      }
+    ],
     "revenue": [],
     "sites": [
       {
@@ -200,10 +240,10 @@
     "uen": "202412762N",
     "focus": "all",
     "website": {
-      "url": "https://www.nacosmarine.com",
+      "url": "https://nacosmarine.com",
       "shows_name": false,
       "shows_uen": false,
-      "snapshot": "company-check/evidence/202412762N/2026-12-16-all-website.md"
+      "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     "premises": {
       "seen": true,
@@ -216,6 +256,7 @@
     "searched": [
       "activity",
       "adverse",
+      "headcount",
       "mas_alert",
       "premises",
       "sites",

@@ -1,0 +1,284 @@
+{
+  "query": "202106150H",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202106150H",
+  "name": "ACCSS DIGITAL PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2021-02-19",
+  "ssic": "74192 ",
+  "address": "51 TAI SENG AVENUE #02-04 PIXEL RED Singapore 533941",
+  "verdict": "Registry OK - needs web check",
+  "score": 95,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202106150H by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-15 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2021-02-19 (5.8 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 53",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "3 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at 51 Tai Seng Ave #02-04 (registered address) with office hours on contact page",
+      "source": "company-check/evidence/202106150H/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "aggregator overview band 10-50 employees, source unstated · RecordOwl, estimate",
+      "source": "company-check/evidence/202106150H/2026-12-17-all-profile.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "pass",
+      "detail": "1 award(s), last 2025-04-30, S$2",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://accss.asia shows the legal name",
+      "source": "company-check/evidence/202106150H/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. annual return filed (aggregator)",
+      "source": "company-check/evidence/202106150H/2026-12-17-all-profile.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "info",
+      "detail": "S$10M-50M (RecordOwl, estimate)",
+      "source": "company-check/evidence/202106150H/2026-12-17-all-profile.md"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "2 offices: Tai Seng (53), Malaysia (location not stated) (company site)",
+      "source": "company-check/evidence/202106150H/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 10,
+        "max": 50,
+        "detail": "aggregator overview band 10-50 employees, source unstated",
+        "source": "RecordOwl",
+        "date": "2026-11",
+        "estimate": true,
+        "snapshot": "company-check/evidence/202106150H/2026-12-17-all-profile.md",
+        "text": "aggregator overview band 10-50 employees, source unstated · RecordOwl, estimate"
+      }
+    ],
+    "revenue": [
+      {
+        "min": 10000000,
+        "max": 50000000,
+        "currency": "SGD",
+        "year": null,
+        "detail": "aggregator estimated annual revenue band, source and year unstated",
+        "source": "RecordOwl",
+        "estimate": true,
+        "snapshot": "company-check/evidence/202106150H/2026-12-17-all-profile.md",
+        "text": "S$10M-50M (RecordOwl, estimate)"
+      }
+    ],
+    "sites": {
+      "count": 2,
+      "multi": true,
+      "text": "2 offices: Tai Seng (53), Malaysia (location not stated) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "ACCSS Digital Tai Seng office",
+          "area": "Tai Seng (53)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202106150H/2026-12-17-all-website.md"
+        },
+        {
+          "kind": "office",
+          "name": "ACCSS Malaysia office",
+          "area": "Malaysia (location not stated)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202106150H/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2025-04-30",
+        "what": "GeBIZ award from digital development ministry (aggregator; nominal value)",
+        "snapshot": "company-check/evidence/202106150H/2026-12-17-all-profile.md"
+      },
+      {
+        "date": "2026-07-15",
+        "what": "annual return filed (aggregator)",
+        "snapshot": "company-check/evidence/202106150H/2026-12-17-all-profile.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 10,
+        "max": 50,
+        "detail": "aggregator overview band 10-50 employees, source unstated",
+        "source": "RecordOwl",
+        "date": "2026-11",
+        "estimate": true,
+        "snapshot": "company-check/evidence/202106150H/2026-12-17-all-profile.md"
+      }
+    ],
+    "revenue": [
+      {
+        "min": 10000000,
+        "max": 50000000,
+        "currency": "SGD",
+        "year": null,
+        "detail": "aggregator estimated annual revenue band, source and year unstated",
+        "source": "RecordOwl",
+        "estimate": true,
+        "snapshot": "company-check/evidence/202106150H/2026-12-17-all-profile.md"
+      }
+    ],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "ACCSS Digital Tai Seng office",
+        "area": "Tai Seng (53)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202106150H/2026-12-17-all-website.md"
+      },
+      {
+        "kind": "office",
+        "name": "ACCSS Malaysia office",
+        "area": "Malaysia (location not stated)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202106150H/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "202106150H",
+    "focus": "all",
+    "website": {
+      "url": "https://accss.asia",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202106150H/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office at 51 Tai Seng Ave #02-04 (registered address) with office hours on contact page",
+      "snapshot": "company-check/evidence/202106150H/2026-12-17-all-website.md"
+    },
+    "notes": "Malaysia office may belong to a separate entity; size and revenue bands are unsourced aggregator estimates; web search budget ran out, so MCF postings, recent news and risk/MAS checks were not done (adverse and mas_alert left out).",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "headcount",
+      "premises",
+      "revenue",
+      "sites",
+      "website"
+    ]
+  }
+}

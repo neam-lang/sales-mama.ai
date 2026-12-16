@@ -11,8 +11,8 @@
   "registered": "1979-01-11",
   "ssic": "19201 ",
   "address": "1 MERLIMAU ROAD Singapore 628260",
-  "verdict": "Likely legitimate",
-  "score": 80,
+  "verdict": "Verified",
+  "score": 90,
   "reasons": [],
   "checks": [
     {
@@ -81,9 +81,9 @@
     {
       "id": "E1",
       "check": "Employees > 3",
-      "result": "unknown",
-      "detail": "inconclusive: 3 distinct roles listed in e2i jobs booklet as of April 2026; no MyCareersFuture pages surfaced · e2i (search snippet)",
-      "source": "company-check/evidence/197900084K/2026-12-16-all-hiring.md"
+      "result": "pass",
+      "detail": "8 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A1",
@@ -103,14 +103,14 @@
       "id": "A3",
       "check": "Website identity",
       "result": "pass",
-      "detail": "https://www.src.com.sg shows the legal name",
-      "source": "company-check/evidence/197900084K/2026-12-16-all-website.md"
+      "detail": "https://src.com.sg shows the legal name",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A4",
       "check": "Recent activity",
       "result": "pass",
-      "detail": "2 item(s) in 12 months, e.g. ENEOS agreed to buy Chevron's 50% stake in SRC (news), closing expected 2027",
+      "detail": "3 item(s) in 12 months, e.g. ENEOS agreed to buy Chevron's 50% stake in SRC (news), closing expected 2027",
       "source": "company-check/evidence/197900084K/2026-12-16-all-eneos-stake.md"
     },
     {
@@ -153,6 +153,16 @@
     "headcount": [
       {
         "kind": "job_postings",
+        "min": 8,
+        "max": null,
+        "detail": "8 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "8 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings"
+      },
+      {
+        "kind": "job_postings",
         "min": 3,
         "max": null,
         "detail": "3 distinct roles listed in e2i jobs booklet as of April 2026; no MyCareersFuture pages surfaced",
@@ -191,6 +201,11 @@
         "date": "2026-04-14",
         "what": "hiring engineers and process technicians (e2i jobs booklet)",
         "snapshot": "company-check/evidence/197900084K/2026-12-16-all-hiring.md"
+      },
+      {
+        "date": "2026-11-12",
+        "what": "8 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "adverse": [],
@@ -205,6 +220,15 @@
         "date": "2026-04",
         "estimate": false,
         "snapshot": "company-check/evidence/197900084K/2026-12-16-all-hiring.md"
+      },
+      {
+        "kind": "job_postings",
+        "min": 8,
+        "max": null,
+        "detail": "8 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "revenue": [],
@@ -221,10 +245,10 @@
     "uen": "197900084K",
     "focus": "all",
     "website": {
-      "url": "https://www.src.com.sg",
+      "url": "https://src.com.sg",
       "shows_name": true,
       "shows_uen": false,
-      "snapshot": "company-check/evidence/197900084K/2026-12-16-all-website.md"
+      "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     "premises": {
       "seen": true,

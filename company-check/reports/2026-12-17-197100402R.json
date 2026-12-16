@@ -82,8 +82,8 @@
       "id": "E1",
       "check": "Employees > 3",
       "result": "unknown",
-      "detail": "no headcount found on the web or in the CRM",
-      "source": "web"
+      "detail": "inconclusive: 1 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A1",
@@ -110,7 +110,7 @@
       "id": "A4",
       "check": "Recent activity",
       "result": "pass",
-      "detail": "2 item(s) in 12 months, e.g. own site live with 55th-anniversary banner (image paths dated 2026-05 and 2026-12)",
+      "detail": "3 item(s) in 12 months, e.g. own site live with 55th-anniversary banner (image paths dated 2026-05 and 2026-12)",
       "source": "company-check/evidence/197100402R/2026-12-16-identity-klenco-asia-website.md"
     },
     {
@@ -150,7 +150,18 @@
     }
   ],
   "size": {
-    "headcount": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "1 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings"
+      }
+    ],
     "revenue": [],
     "sites": {
       "count": 1,
@@ -179,20 +190,24 @@
         "date": "2028-03-17",
         "what": "current SEC Green Label certificate for ProGreen floor cleaner (valid to this date; issue date unpublished)",
         "snapshot": "company-check/evidence/197100402R/2026-12-16-people-green-label.md"
+      },
+      {
+        "date": "2026-11-12",
+        "what": "1 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "adverse": [],
     "vendor": [],
     "headcount": [
       {
-        "kind": "stated",
-        "min": null,
+        "kind": "job_postings",
+        "min": 1,
         "max": null,
-        "detail": "own site states over 100 staff group-wide across Singapore, Malaysia and China; Singapore share not stated, so not counted for this company",
-        "source": "company site (our-people)",
-        "date": "2026-12",
-        "estimate": false,
-        "snapshot": "company-check/evidence/197100402R/2026-12-16-size-our-people.md"
+        "detail": "1 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "revenue": [],
@@ -222,6 +237,19 @@
     "mas_alert": false,
     "notes": "Website footer uses 'Klenco Singapore Pte. Ltd.' but contact page shows exact legal name; 100+ staff is group-wide; Malaysia and China sites belong to sister entities; no MCF postings or news found.",
     "suspicious": [],
+    "excluded_group_figures": [
+      {
+        "kind": "stated",
+        "min": null,
+        "max": null,
+        "detail": "own site states over 100 staff group-wide across Singapore, Malaysia and China; Singapore share not stated, so not counted for this company",
+        "source": "company site (our-people)",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197100402R/2026-12-16-size-our-people.md",
+        "field": "headcount"
+      }
+    ],
     "searched": [
       "activity",
       "adverse",

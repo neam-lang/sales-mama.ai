@@ -11,8 +11,8 @@
   "registered": "1970-12-07",
   "ssic": "41009 ",
   "address": "50 CHANGI SOUTH STREET 1 BBR BUILDING Singapore 486126",
-  "verdict": "Likely legitimate",
-  "score": 80,
+  "verdict": "Verified",
+  "score": 90,
   "reasons": [
     "Website identity: https://www.bbr.com.sg: name/UEN not shown"
   ],
@@ -83,9 +83,9 @@
     {
       "id": "E1",
       "check": "Employees > 3",
-      "result": "unknown",
-      "detail": "no headcount found on the web or in the CRM",
-      "source": "web"
+      "result": "pass",
+      "detail": "16 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A1",
@@ -112,7 +112,7 @@
       "id": "A4",
       "check": "Recent activity",
       "result": "pass",
-      "detail": "2 item(s) in 12 months, e.g. listed by exact name and UEN on MOM approved scaffold contractors list",
+      "detail": "3 item(s) in 12 months, e.g. listed by exact name and UEN on MOM approved scaffold contractors list",
       "source": "company-check/evidence/197001116C/2026-12-16-all-mom-scaffold-list.md"
     },
     {
@@ -152,7 +152,18 @@
     }
   ],
   "size": {
-    "headcount": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 16,
+        "max": null,
+        "detail": "16 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "16 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings"
+      }
+    ],
     "revenue": [],
     "sites": {
       "count": 1,
@@ -181,11 +192,26 @@
         "date": "2026-07-06",
         "what": "parent BBR Holdings secured >S$100m general construction works, 2026-2029 (subsidiary not named)",
         "snapshot": "company-check/evidence/197001116C/2026-12-16-all-bbr-award-jul-2026.md"
+      },
+      {
+        "date": "2026-11-12",
+        "what": "16 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "adverse": [],
     "vendor": [],
-    "headcount": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 16,
+        "max": null,
+        "detail": "16 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+      }
+    ],
     "revenue": [],
     "sites": [
       {
@@ -216,6 +242,7 @@
     "searched": [
       "activity",
       "adverse",
+      "headcount",
       "mas_alert",
       "premises",
       "sites",

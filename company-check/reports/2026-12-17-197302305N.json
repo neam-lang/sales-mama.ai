@@ -14,7 +14,7 @@
   "verdict": "Verified",
   "score": 90,
   "reasons": [
-    "Website identity: https://www.cyclect.com: name/UEN not shown"
+    "Website identity: https://cyclect.com: name/UEN not shown"
   ],
   "checks": [
     {
@@ -84,8 +84,8 @@
       "id": "E1",
       "check": "Employees > 3",
       "result": "pass",
-      "detail": "JobStreet company page band for The Cyclect Group (group level, search snippet; page 403) · JobStreet, estimate",
-      "source": "company-check/evidence/197302305N/2026-12-16-all-job-boards.md"
+      "detail": "1000 employees declared on MyCareersFuture (2026-11-12) · MyCareersFuture (employer-declared)",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A1",
@@ -105,14 +105,14 @@
       "id": "A3",
       "check": "Website identity",
       "result": "warn",
-      "detail": "https://www.cyclect.com: name/UEN not shown",
-      "source": "company-check/evidence/197302305N/2026-12-16-all-website-cyclect-com.md"
+      "detail": "https://cyclect.com: name/UEN not shown",
+      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     {
       "id": "A4",
       "check": "Recent activity",
       "result": "pass",
-      "detail": "2 item(s) in 12 months, e.g. group FM arm (Cyclect Facilities Management) won FMES 2026 FM Team of the Year (company news)",
+      "detail": "3 item(s) in 12 months, e.g. group FM arm (Cyclect Facilities Management) won FMES 2026 FM Team of the Year (company news)",
       "source": "company-check/evidence/197302305N/2026-12-16-all-fmes-2026-award.md"
     },
     {
@@ -153,6 +153,26 @@
   ],
   "size": {
     "headcount": [
+      {
+        "kind": "stated",
+        "min": 1000,
+        "max": 1000,
+        "detail": "1000 employees declared on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture (employer-declared)",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "1000 employees declared on MyCareersFuture (2026-11-12) · MyCareersFuture (employer-declared)"
+      },
+      {
+        "kind": "job_postings",
+        "min": 6,
+        "max": null,
+        "detail": "6 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+        "text": "6 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings"
+      },
       {
         "kind": "size_band",
         "min": 101,
@@ -204,6 +224,11 @@
         "date": "2026-12",
         "what": "7 open Singapore roles on careers page naming Cyclect Engineering as employer (undated)",
         "snapshot": "company-check/evidence/197302305N/2026-12-16-all-careers-page.md"
+      },
+      {
+        "date": "2026-11-12",
+        "what": "6 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "adverse": [],
@@ -228,6 +253,24 @@
         "date": "2026-12",
         "estimate": true,
         "snapshot": "company-check/evidence/197302305N/2026-12-16-all-job-boards.md"
+      },
+      {
+        "kind": "stated",
+        "min": 1000,
+        "max": 1000,
+        "detail": "1000 employees declared on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture (employer-declared)",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+      },
+      {
+        "kind": "job_postings",
+        "min": 6,
+        "max": null,
+        "detail": "6 live job posting(s) on MyCareersFuture (2026-11-12)",
+        "source": "MyCareersFuture job postings",
+        "date": "2026-11-12",
+        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "revenue": [],
@@ -244,10 +287,10 @@
     "uen": "197302305N",
     "focus": "all",
     "website": {
-      "url": "https://www.cyclect.com",
+      "url": "https://cyclect.com",
       "shows_name": false,
       "shows_uen": false,
-      "snapshot": "company-check/evidence/197302305N/2026-12-16-all-website-cyclect-com.md"
+      "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
     },
     "premises": {
       "seen": true,
