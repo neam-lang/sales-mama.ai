@@ -1,0 +1,12 @@
+{"uen": "196700192D", "focus": "all",
+ "website": {"url": "https://www.markono.com", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/196700192D/2026-12-16-all-website-markono-com.md"},
+ "premises": {"seen": true, "detail": "Group site and Enterprise Singapore story show ~275,000 sq ft print/warehouse facility at M-Cube, 18 Pioneer Crescent, matching registered address", "snapshot": "company-check/evidence/196700192D/2026-12-16-all-website-markono-com.md"},
+ "headcount": [{"kind": "size_band", "min": 51, "max": 200, "detail": "sgpgrid directory band; EMIS separately estimates ~250", "source": "sgpgrid / EMIS", "date": "2026-06", "estimate": true, "snapshot": "company-check/evidence/196700192D/2026-12-16-all-directory-estimates.md"}],
+ "revenue": [{"min": 33000000, "max": 33000000, "currency": null, "year": null, "detail": "Infobel modelled revenue ~33M, currency and year unstated", "source": "Infobel", "estimate": true, "snapshot": "company-check/evidence/196700192D/2026-12-16-all-directory-estimates.md"}],
+ "sites": [{"kind": "factory", "name": "M-Cube print and warehouse facility", "area": "Pioneer / Jurong (sector 62)", "count": null, "source": "company site; Enterprise Singapore", "snapshot": "company-check/evidence/196700192D/2026-12-16-all-esg-story.md"}],
+ "activity": [{"date": "2026-04-06", "what": "registry address record updated to 18 Pioneer Crescent M-Cube (RecordOwl)", "snapshot": "company-check/evidence/196700192D/2026-12-16-all-directory-estimates.md"},
+              {"date": "2026", "what": "job postings under legal name on e2i and Foundit (dates not visible)", "snapshot": "company-check/evidence/196700192D/2026-12-16-all-job-listings.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "markono.com names Markono Group Pte Ltd (sister/parent), not this UEN; job posting dates unknown so not counted; size and revenue are third-party estimates only",
+ "suspicious": []}

@@ -64,3 +64,9 @@ Servers go into your own Claude Code config, never the repo. Paid lookups and pe
 
 ## Licence and privacy
 Contains information from ACRA, BCA, MOF (GeBIZ) and HDB datasets accessed from data.gov.sg, made available under the terms of the [Singapore Open Data Licence v1.0](https://data.gov.sg/open-data-licence). Results are indicative, not legal or credit advice. Reports never show the address of a home-based business (AGENTS.md rule 8).
+
+## Searched vs unknown
+
+A check reads "none found" (adverse media), "nothing found" (activity) or "not shown" (website identity)
+only when a verifier actually searched that topic. Bulk data (MyCareersFuture, web presence via
+`--extra`) adds facts but never clears a topic, so those rows keep a registry-level verdict.

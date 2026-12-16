@@ -1,0 +1,20 @@
+[
+  {
+    "source": "acra_analysis_universe: ACRA live universe (ACRA, BCA, GeBIZ via data.gov.sg)",
+    "as_of": "2026-11-16",
+    "path": "/Users/praveengovindaraj/Public/offp/acra_analysis/acra_analysis_universe/data/processed/acra_live_universe.parquet sha256:6161bd6886311d6f",
+    "licence": "Singapore Open Data Licence v1.0"
+  },
+  {
+    "source": "acra_analysis_universe: MyCareersFuture public job postings + web presence (DNS, homepage)",
+    "as_of": "2026-11-12",
+    "path": "/Users/praveengovindaraj/Public/offp/acra_analysis/acra_analysis_universe/data/processed/external/uen_external_features.parquet sha256:1f772b2eaef93d85",
+    "licence": "public MyCareersFuture listings; robots-checked homepage fetch"
+  },
+  {
+    "source": "Extract used for this report",
+    "as_of": "2026-12-16",
+    "path": "raw/company-data/2026-12-16-acra-universe-1000.csv",
+    "licence": "derived"
+  }
+]

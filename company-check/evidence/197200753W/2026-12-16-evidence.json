@@ -1,0 +1,15 @@
+{"uen": "197200753W", "focus": "all",
+ "website": {"url": "https://www.pathlabs.com.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197200753W/2026-12-16-all-website.md"},
+ "premises": {"seen": true, "detail": "main laboratory at the registered address (45 Kallang Pudding Rd, Alpha Building) per site footer", "snapshot": "company-check/evidence/197200753W/2026-12-16-all-premises-sites.md"},
+ "sites": [
+  {"kind": "site", "name": "Pathlab Main Laboratory", "area": "Kallang Pudding (34)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197200753W/2026-12-16-all-premises-sites.md"},
+  {"kind": "outlet", "name": "Pathlab Phlebotomy Centre, Lucky Plaza", "area": "Orchard (23)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197200753W/2026-12-16-all-premises-sites.md"}
+ ],
+ "activity": [
+  {"date": "2026-06-23", "what": "company news post announcing new tests", "snapshot": "company-check/evidence/197200753W/2026-12-16-all-activity-news.md"},
+  {"date": "2025-10-01", "what": "company news post summarising Q4 2025 service enhancements", "snapshot": "company-check/evidence/197200753W/2026-12-16-all-activity-news.md"}
+ ],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site footer shows 'Pathology & Clinical Laboratory Pte. Ltd.' (no UEN). No headcount or revenue stated anywhere public; MyCareersFuture postings not indexed; one undated foundit pathologist posting not counted. Group-level '70+ operations' claim not counted as SG sites. Pathology & Clinical Laboratory (M) Sdn Bhd is a Malaysian sister, not this company. ZoomInfo revenue estimate ignored.",
+ "suspicious": ["Directory (recordowl) lists Pathology Life Pte Ltd (inc. 2021) describing itself as PATHLAB Singapore since 1952; possible look-alike or related entity, unverified", "One pathlabs.com.sg news link points to a URL titled '5 most promising fintech startups' (likely template leftover)"]}
