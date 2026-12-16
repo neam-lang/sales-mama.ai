@@ -1,0 +1,11 @@
+{"uen": "197001116C", "focus": "all",
+ "website": {"url": "https://www.bbr.com.sg", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/197001116C/2026-12-16-all-bbr-group-website.md"},
+ "premises": {"seen": true, "detail": "parent BBR Holdings site footer lists BBR Building, 50 Changi South Street 1, matching the registered address (group HQ)", "snapshot": "company-check/evidence/197001116C/2026-12-16-all-bbr-group-website.md"},
+ "sites": [{"kind": "office", "name": "BBR Building (group HQ)", "area": "Changi South (48)", "count": null, "source": "parent group website", "snapshot": "company-check/evidence/197001116C/2026-12-16-all-bbr-group-website.md"}],
+ "activity": [
+  {"date": "2026-10-09", "what": "listed by exact name and UEN on MOM approved scaffold contractors list", "snapshot": "company-check/evidence/197001116C/2026-12-16-all-mom-scaffold-list.md"},
+  {"date": "2026-07-06", "what": "parent BBR Holdings secured >S$100m general construction works, 2026-2029 (subsidiary not named)", "snapshot": "company-check/evidence/197001116C/2026-12-16-all-bbr-award-jul-2026.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Wholly owned general-construction subsidiary of SGX-listed BBR Holdings (formerly Singapore Piling & Civil Engineering); no own website; no entity-level headcount or revenue found (group figures not attributed); no MCF postings found by name.",
+ "suspicious": []}
