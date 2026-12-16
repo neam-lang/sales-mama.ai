@@ -1,0 +1,6 @@
+{"uen": "202042351M", "focus": "all",
+ "website": {"url": "https://www.fi-woodfire.com", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202042351M/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "operating restaurant at 1 Scotts Road #03-14/15 Shaw Centre per brand site (not the registered Keppel Road address)", "snapshot": "company-check/evidence/202042351M/2026-12-17-all-website.md"},
+ "sites": [{"kind": "outlet", "name": "Fi Woodfire Thai Shaw Centre", "area": "Orchard (22)", "count": 1, "source": "company site", "snapshot": "company-check/evidence/202042351M/2026-12-17-all-website.md"}],
+ "notes": "Domain hint from MCF; site shows brand and 'Fi Thai Dining' only, so the link to this UEN rests on the MCF hint; web search budget ran out, so people, headcount and risk/MAS checks were not done (adverse and mas_alert left out).",
+ "suspicious": []}
