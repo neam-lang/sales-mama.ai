@@ -1,0 +1,10 @@
+{"uen": "202306958Z", "focus": "all",
+ "website": {"url": "https://seawaymos.com", "shows_name": null, "shows_uen": null, "snapshot": "company-check/evidence/202306958Z/2026-12-16-all-website-seawaymos.md"},
+ "premises": {"seen": false, "detail": "no contact page or map listing found; only the registered ACE@Buroh address via aggregator, and job postings located in the Jurong area", "snapshot": "company-check/evidence/202306958Z/2026-12-16-all-recordowl-profile.md"},
+ "headcount": [{"kind": "job_postings", "min": 4, "max": null, "detail": "4 distinct full-time openings posted 2026-12-11 (admin, purchaser, warehouse packer, operations assistant), seen via aggregator, not on MyCareersFuture directly", "source": "RecordOwl job listing", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/202306958Z/2026-12-16-all-recordowl-profile.md"}],
+ "activity": [{"date": "2026-12-11", "what": "four new job openings posted (admin, purchaser, warehouse packer, operations assistant)", "snapshot": "company-check/evidence/202306958Z/2026-12-16-all-recordowl-profile.md"},
+              {"date": "2025-10-06", "what": "moved registered office to ACE@Buroh", "snapshot": "company-check/evidence/202306958Z/2026-12-16-all-recordowl-profile.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "seawaymos.com unreachable and shared with a closed earlier entity SEAWAY PTE. LTD.; job count comes from an aggregator, not MyCareersFuture; no revenue or sites found",
+ "suspicious": []}
