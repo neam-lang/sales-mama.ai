@@ -1,0 +1,20 @@
+{"uen": "195800125E", "focus": "all",
+ "website": {"url": null, "shows_name": false, "shows_uen": false, "detail": "no own website found; parent Exide Industries subsidiaries page names the company and its address", "snapshot": "company-check/evidence/195800125E/2026-12-16-all-exide-subsidiary-page.md"},
+ "premises": {"seen": true, "detail": "company holds leasehold land and building at 106 Neythal Road (registered address), per FY2026 audited accounts and parent page", "snapshot": "company-check/evidence/195800125E/2026-12-16-all-annual-report-fy2026.md"},
+ "headcount": [
+  {"kind": "size_band", "min": 51, "max": 100, "detail": "JobStreet company profile band (search snippet; page blocked)", "source": "JobStreet", "date": "2026-12", "estimate": true, "snapshot": "company-check/evidence/195800125E/2026-12-16-all-jobs-and-size-band.md"}
+ ],
+ "revenue": [
+  {"min": 16466000, "max": 16466000, "currency": "SGD", "year": 2026, "detail": "audited revenue FY ended 31 Mar 2026 (FY2025: S$19.77m)", "source": "Company annual report published by Exide Industries", "estimate": false, "snapshot": "company-check/evidence/195800125E/2026-12-16-all-annual-report-fy2026.md"}
+ ],
+ "sites": [
+  {"kind": "factory", "name": "Neythal Road plant and office", "area": "Jurong (postal sector 62)", "count": null, "source": "annual report / Exide subsidiaries page", "snapshot": "company-check/evidence/195800125E/2026-12-16-all-annual-report-fy2026.md"}
+ ],
+ "activity": [
+  {"date": "2026", "what": "FY2026 audited annual report published by parent (year to 31 Mar 2026)", "snapshot": "company-check/evidence/195800125E/2026-12-16-all-annual-report-fy2026.md"},
+  {"date": "unknown", "what": "technician job postings on Glints/Epicareer (undated in snippets)", "snapshot": "company-check/evidence/195800125E/2026-12-16-all-jobs-and-size-band.md"}
+ ],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No standalone website found; no MyCareersFuture postings surfaced; job posting dates unknown; revenue declining ~17% year on year.",
+ "suspicious": []}
