@@ -1,0 +1,22 @@
+{"uen": "197000563N", "focus": "all",
+ "website": {"url": "https://apeco.com.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197000563N/2026-12-16-all-apeco-website.md"},
+ "premises": {"seen": true, "detail": "office at registered address 32 Penjuru Road per company contact page (phone, fax, email)", "snapshot": "company-check/evidence/197000563N/2026-12-16-all-apeco-website.md"},
+ "headcount": [
+  {"kind": "stated", "min": 450, "max": null, "detail": "company profile in Asia Business Outlook: over 450 employees, 9 nationalities (likely group-wide incl. overseas)", "source": "Asia Business Outlook", "date": "2022-10", "estimate": false, "snapshot": "company-check/evidence/197000563N/2026-12-16-all-asiabusinessoutlook-profile.md"},
+  {"kind": "size_band", "min": 51, "max": 200, "detail": "Clodura band; RocketReach separately lists 187 (search snippets)", "source": "Clodura / RocketReach", "date": "2026-12", "estimate": true, "snapshot": "company-check/evidence/197000563N/2026-12-16-all-third-party-size.md"},
+  {"kind": "news", "min": 100, "max": 100, "detail": "about 100 employees in 2013 interview (historical)", "source": "APAC Outlook", "date": "2013-07", "estimate": false, "snapshot": "company-check/evidence/197000563N/2026-12-16-all-apacoutlook-2013.md"}
+ ],
+ "revenue": [
+  {"min": 68000000, "max": 68000000, "currency": "SGD", "year": 2012, "detail": "self-reported ~S$68m in 2012 (S$83m 2009); historical", "source": "APAC Outlook interview", "estimate": false, "snapshot": "company-check/evidence/197000563N/2026-12-16-all-apacoutlook-2013.md"},
+  {"min": 31800000, "max": 31800000, "currency": "USD", "year": 2025, "detail": "RocketReach modelled figure; Clodura says ~US$5.5m (conflicting)", "source": "RocketReach", "estimate": true, "snapshot": "company-check/evidence/197000563N/2026-12-16-all-third-party-size.md"}
+ ],
+ "sites": [
+  {"kind": "office", "name": "APECO head office", "area": "Penjuru Road (Jurong, postal sector 60)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197000563N/2026-12-16-all-apeco-website.md"}
+ ],
+ "activity": [
+  {"date": "2025", "what": "named a WSH Awards 2025 CARE award recipient (WSH Council list); possibly outside 12-month window", "snapshot": "company-check/evidence/197000563N/2026-12-16-all-wsh-award-2025.md"}
+ ],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No MyCareersFuture postings or news found in last 12 months; Indonesia/Bangladesh pages are overseas branches, not counted as SG sites; group listed as KRAFTIA on site vs Kyudenko in older sources; headcount sources conflict.",
+ "suspicious": []}

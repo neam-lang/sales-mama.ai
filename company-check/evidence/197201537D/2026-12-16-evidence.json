@@ -1,0 +1,12 @@
+{"uen": "197201537D", "focus": "all",
+ "website": {"url": "https://chubbfs.com/sg-en/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/197201537D/2026-12-16-all-website-chubbfs-sg.md"},
+ "premises": {"seen": true, "detail": "Chubb Singapore Head Office at 60 Macpherson Road #05-01/07 (registered address) per chubbfs.com locations page", "snapshot": "company-check/evidence/197201537D/2026-12-16-all-premises-locations-page.md"},
+ "sites": [{"kind": "office", "name": "Chubb Singapore Head Office", "area": "MacPherson (348615)", "count": null, "source": "chubbfs.com locations page", "snapshot": "company-check/evidence/197201537D/2026-12-16-all-premises-locations-page.md"}],
+ "activity": [
+  {"date": "2026-02-26", "what": "remote perimeter security and monitoring project for Berger Paints Singapore (company news)", "snapshot": "company-check/evidence/197201537D/2026-12-16-all-activity-berger-paints.md"},
+  {"date": "2026-06", "what": "hiring in Singapore on careers.chubbfs.com (service engineer, technicians, sales); postings name Chubb Singapore Pte Ltd", "snapshot": "company-check/evidence/197201537D/2026-12-16-all-jobs-careers-site.md"}
+ ],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site is Chubb Fire & Security (APi Group) and shows neither legal name nor UEN; link rests on matching address and careers postings naming Chubb Singapore Pte Ltd. 12,000 staff figure is group-wide, so no headcount given; no MyCareersFuture postings found; JobStreet 403. 2023 false-claims case is Chubb insurance, a different company.",
+ "suspicious": []}
