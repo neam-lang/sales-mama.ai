@@ -1,0 +1,8 @@
+{"uen": "202120110R", "focus": "all",
+ "website": {"url": "https://tbsengineering.sg", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202120110R/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "website contact lists 421 Tagore Industrial Ave, Tagore 8 #01-13 (same building as registered address, different unit #04-18)", "snapshot": "company-check/evidence/202120110R/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "TBS Engineering Tagore 8", "area": "Tagore / Yio Chu Kang (postal sector 78)", "count": null, "source": "company site", "snapshot": "company-check/evidence/202120110R/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site shows the brand 'TBS Engineering' and a map link naming TBS Engineering Pte Ltd but not the full legal name in text or the UEN; a recordowl claim that it belongs to a battery-equipment 'TBS Engineering group' looks like confusion with an overseas firm and was not used; no headcount, revenue or dated activity found.",
+ "suspicious": []}
