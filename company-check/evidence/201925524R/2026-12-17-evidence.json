@@ -1,0 +1,11 @@
+{"uen": "201925524R", "focus": "all",
+ "website": {"url": "https://tribex.co", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/201925524R/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office at 21 Collyer Quay #19-111 (registered address) stated on brand website", "snapshot": "company-check/evidence/201925524R/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "Tribe Collyer Quay office", "area": "Raffles Place (04)", "count": null, "source": "company site", "snapshot": "company-check/evidence/201925524R/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-01-15", "what": "Operations Associate job ad on InternSG", "snapshot": "company-check/evidence/201925524R/2026-12-17-all-hiring.md"},
+              {"date": "2026-03-24", "what": "DSTA GeBIZ award (per aggregator; 3 awards ~S$894k total)", "snapshot": "company-check/evidence/201925524R/2026-12-17-all-tenders.md"},
+              {"date": "2026-06-16", "what": "press coverage of AngelHack hackathons and MedTech programme linked from brand site (business unit, entity unconfirmed)", "snapshot": "company-check/evidence/201925524R/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Brand site says only 'Tribe' (no legal name/UEN); linked via matching address and a StackTribe job ad; AngelHack/StackUp may be separate group entities; no MCF postings or headcount found.",
+ "suspicious": []}

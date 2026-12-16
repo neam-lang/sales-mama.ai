@@ -1,0 +1,9 @@
+{"uen": "197901321C", "focus": "all",
+ "website": {"url": "http://www.evermarkint.com.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197901321C/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office/workshop at the registered 20 Woodlands Link #05-19 per website contact details", "snapshot": "company-check/evidence/197901321C/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "Evermark International, Woodlands Link", "area": "Woodlands East Industrial Estate (738733)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197901321C/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2025-12-31", "what": "annual return filed; BCA ME05 L1 registration valid to Feb 2027 (aggregator)", "snapshot": "company-check/evidence/197901321C/2026-12-17-all-profile.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website footer says 'Evermark International Pte Ltd' (short form), last updated 2023, and shows PHP errors plus unrelated gambling-style links (possible compromise); no MCF postings, headcount or revenue found; registered SSIC is wholesale but actual business is electrical works.",
+ "suspicious": ["evermarkint.com.sg shows unrelated gambling-style links, likely injected spam; not followed"]}

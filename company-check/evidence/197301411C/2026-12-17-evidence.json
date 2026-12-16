@@ -1,0 +1,27 @@
+{"uen": "197301411C", "focus": "all",
+ "website": {"url": "https://www.courts.com.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197301411C/2026-12-17-all-website-stores.md"},
+ "premises": {"seen": true, "detail": "11 retail stores on the official store locator; registered address is the Tampines Megastore, referenced in company interview", "snapshot": "company-check/evidence/197301411C/2026-12-17-all-website-stores.md"},
+ "headcount": [{"kind": "size_band", "min": 101, "max": 1000, "detail": "JobStreet COURTS Asia company page size band (search snippet; brand page may cover group)", "source": "JobStreet", "date": "2026-12", "estimate": true, "snapshot": "company-check/evidence/197301411C/2026-12-17-all-careers.md"}],
+ "sites": [
+  {"kind": "outlet", "name": "COURTS Toa Payoh", "area": "Toa Payoh (31)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197301411C/2026-12-17-all-website-stores.md"},
+  {"kind": "outlet", "name": "COURTS NEX", "area": "Serangoon (55)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197301411C/2026-12-17-all-website-stores.md"},
+  {"kind": "outlet", "name": "COURTS Nojima The Heeren", "area": "Orchard (23)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197301411C/2026-12-17-all-website-stores.md"},
+  {"kind": "outlet", "name": "COURTS Ang Mo Kio", "area": "Ang Mo Kio (56)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197301411C/2026-12-17-all-website-stores.md"},
+  {"kind": "outlet", "name": "COURTS Bukit Timah", "area": "Upper Bukit Timah (58)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197301411C/2026-12-17-all-website-stores.md"},
+  {"kind": "outlet", "name": "COURTS Funan", "area": "City Hall (17)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197301411C/2026-12-17-all-website-stores.md"},
+  {"kind": "outlet", "name": "COURTS Causeway Point", "area": "Woodlands (73)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197301411C/2026-12-17-all-website-stores.md"},
+  {"kind": "outlet", "name": "COURTS Clementi", "area": "Clementi (12)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197301411C/2026-12-17-all-website-stores.md"},
+  {"kind": "outlet", "name": "COURTS Parc Point", "area": "Tengah (69)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197301411C/2026-12-17-all-website-stores.md"},
+  {"kind": "outlet", "name": "COURTS JEM", "area": "Jurong East (60)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197301411C/2026-12-17-all-website-stores.md"},
+  {"kind": "outlet", "name": "COURTS Tampines Mall", "area": "Tampines (52)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197301411C/2026-12-17-all-website-stores.md"},
+  {"kind": "outlet", "name": "COURTS Jurong Point", "area": "Jurong West (64)", "count": null, "source": "company press release 2026-07", "snapshot": "company-check/evidence/197301411C/2026-12-17-all-jurong-point.md"},
+  {"kind": "outlet", "name": "COURTS Tampines Megastore", "area": "Tampines North (52)", "count": null, "source": "company CEO interview 2026-01 (also registered address)", "snapshot": "company-check/evidence/197301411C/2026-12-17-all-insideretail-ceo.md"}
+ ],
+ "activity": [
+  {"date": "2026-07-04", "what": "reopened refreshed Jurong Point store (company press release)", "snapshot": "company-check/evidence/197301411C/2026-12-17-all-jurong-point.md"},
+  {"date": "2026-01-06", "what": "CEO interview on Toa Payoh refresh and Heeren flagship upgrade (news)", "snapshot": "company-check/evidence/197301411C/2026-12-17-all-insideretail-ceo.md"}
+ ],
+ "adverse": [{"what": "CCS found website auto-added unsolicited cart items (unfair trade practice); company gave undertaking and refunded customers, no fine", "date": "2025-12-08", "about": "company", "snapshot": "company-check/evidence/197301411C/2026-12-17-all-ccs-undertaking.md"}],
+ "mas_alert": false,
+ "notes": "Store locator fetch returned 11 stores and omitted Jurong Point and Tampines Megastore, which other company sources confirm; no revenue for the Singapore entity found (parent Nojima APAC is not listed); JobStreet band is for the COURTS Asia brand page.",
+ "suspicious": []}

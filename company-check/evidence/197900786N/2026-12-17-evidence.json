@@ -1,0 +1,7 @@
+{"uen": "197900786N", "focus": "all",
+ "premises": {"seen": false, "detail": "registered at 16 Fan Yoong Road since Sep 2024 per aggregator; no contact page or map listing confirming operations there", "snapshot": "company-check/evidence/197900786N/2026-12-17-all-website.md"},
+ "activity": [{"date": "2026-06-19", "what": "annual return filed; BCA supplier registrations SY05/SY08 valid to Dec 2027 (aggregator)", "snapshot": "company-check/evidence/197900786N/2026-12-17-all-profile.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No official website confirmed (sac.com.sg unreadable, expired certificate); business description inconsistent across aggregators; scam.sg '23 officers' is not headcount; no headcount, revenue or sites found.",
+ "suspicious": []}

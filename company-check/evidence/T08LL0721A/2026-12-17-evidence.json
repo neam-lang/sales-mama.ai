@@ -1,0 +1,13 @@
+{"uen": "T08LL0721A", "focus": "all",
+ "website": {"url": "https://www.deloitte.com/southeast-asia/en/about/singapore.html", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T08LL0721A/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office at 6 Shenton Way OUE Downtown 2 #33-00 (registered address) per firm site; lease reported to end end-2026", "snapshot": "company-check/evidence/T08LL0721A/2026-12-17-all-website.md"},
+ "headcount": [{"kind": "stated", "min": 14000, "max": null, "detail": "about 14,000 Deloitte Southeast Asia headcount FY2025 (regional, not this LLP)", "source": "Deloitte SEA impact report 2025 (snippet)", "date": "2025-05", "estimate": false, "snapshot": "company-check/evidence/T08LL0721A/2026-12-17-all-awards-revenue.md"}],
+ "revenue": [{"min": 74500000000, "max": 74500000000, "currency": "USD", "year": 2026, "detail": "Deloitte global aggregate revenue FY ending May 2026 (global network, not this LLP)", "source": "CPA Practice Advisor", "estimate": false, "snapshot": "company-check/evidence/T08LL0721A/2026-12-17-all-awards-revenue.md"}],
+ "sites": [{"kind": "office", "name": "Deloitte OUE Downtown 2", "area": "Tanjong Pagar / Shenton Way (068809)", "count": null, "source": "company site", "snapshot": "company-check/evidence/T08LL0721A/2026-12-17-all-website.md"},
+           {"kind": "office", "name": "JustCo Orchard Point (leased co-working space)", "area": "Orchard (160 Orchard Road)", "count": null, "source": "news", "snapshot": "company-check/evidence/T08LL0721A/2026-12-17-all-office-move.md"}],
+ "activity": [{"date": "2026-11-16", "what": "named Singapore Tax Advisory Firm of the Year at ITR Asia-Pacific Tax Awards (press release)", "snapshot": "company-check/evidence/T08LL0721A/2026-12-17-all-awards-revenue.md"},
+              {"date": "2026-07", "what": "moving part of staff to JustCo Orchard Point from September 2026 (news)", "snapshot": "company-check/evidence/T08LL0721A/2026-12-17-all-office-move.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Headcount and revenue are regional/global network figures, not the Singapore LLP; Orchard Point office reported in news for 'Deloitte Singapore', entity not specified; Orchard Central 2027 plan from secondary sources only.",
+ "suspicious": []}

@@ -1,0 +1,9 @@
+{"uen": "T17LL0017L", "focus": "all",
+ "website": {"url": "https://www.wst.com.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T17LL0017L/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office at 491B River Valley Road #10-03/04 Valley Point (registered address) per website", "snapshot": "company-check/evidence/T17LL0017L/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "Wee Swee Teow LLP Valley Point office", "area": "River Valley (24)", "count": null, "source": "company site", "snapshot": "company-check/evidence/T17LL0017L/2026-12-17-all-website.md"}],
+ "activity": [],
+ "adverse": [{"what": "Law Society disciplinary tribunal matter (DT 11/2020) against an individual lawyer then practising at the firm, over a client probate matter", "about": "other", "snapshot": "company-check/evidence/T17LL0017L/2026-12-17-all-risk.md"}],
+ "mas_alert": false,
+ "notes": "Latest dated item is Oct 2025 (Thomson View collective sale), just outside 12 months; no MCF postings surfaced; no headcount or revenue stated; aggregator '20+ employees' not used.",
+ "suspicious": []}

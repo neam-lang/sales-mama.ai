@@ -1,0 +1,41 @@
+{
+ "uen": "197900329M",
+ "focus": "all",
+ "website": {
+  "url": "https://www.tradition.com/regions/asia-pacific/singapore.aspx",
+  "shows_name": false,
+  "shows_uen": false,
+  "snapshot": "company-check/evidence/197900329M/2026-12-17-all-website.md"
+ },
+ "premises": {
+  "seen": true,
+  "detail": "Singapore broking office per group site (older Market Street address shown) and directory listings at the registered IOI Central Boulevard Towers address",
+  "snapshot": "company-check/evidence/197900329M/2026-12-17-all-licence.md"
+ },
+ "sites": [
+  {
+   "kind": "office",
+   "name": "Tradition Singapore office",
+   "area": "Marina Bay / Downtown Core (018916)",
+   "count": null,
+   "source": "directory listings (ACRA-derived) and group site",
+   "snapshot": "company-check/evidence/197900329M/2026-12-17-all-licence.md"
+  }
+ ],
+ "activity": [
+  {
+   "date": "2026-04-27",
+   "what": "group data unit TraditionData appointed a Singapore-based regional sales lead (news; group level)",
+   "snapshot": "company-check/evidence/197900329M/2026-12-17-all-activity.md"
+  },
+  {
+   "date": "2026-08",
+   "what": "MAS CMS licence still listed per directory check against MAS FID",
+   "snapshot": "company-check/evidence/197900329M/2026-12-17-all-licence.md"
+  }
+ ],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Subsidiary of Swiss-listed Compagnie Financiere Tradition (group 2,300+ staff, not this entity); group site shows an outdated Singapore address; licence details from aggregators, MAS FID not fetched; no Singapore headcount found. Parent's ~CHF 1.2bn 2025 revenue is group-level and not counted.",
+ "suspicious": []
+}

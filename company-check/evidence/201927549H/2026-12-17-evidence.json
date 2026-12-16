@@ -1,0 +1,9 @@
+{"uen": "201927549H", "focus": "all",
+ "website": {"url": "https://instamedialabs.com", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/201927549H/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office at 114 Lavender Street, CT Hub 2 (registered address) stated in Apr 2026 job ad; website shows no address", "snapshot": "company-check/evidence/201927549H/2026-12-17-all-hiring.md"},
+ "sites": [{"kind": "office", "name": "Instamedia Labs CT Hub 2 office", "area": "Lavender (33)", "count": null, "source": "job ad", "snapshot": "company-check/evidence/201927549H/2026-12-17-all-hiring.md"}],
+ "activity": [{"date": "2026-04-20", "what": "Media Assistant job ad on InternSG", "snapshot": "company-check/evidence/201927549H/2026-12-17-all-hiring.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website shows brand only (no legal name/UEN); job ad does not use 'Pte Ltd' but address matches registered address; parent brand Blak Labs not assessed; no MCF postings or headcount found.",
+ "suspicious": []}

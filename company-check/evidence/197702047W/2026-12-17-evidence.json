@@ -1,0 +1,9 @@
+{"uen": "197702047W", "focus": "all",
+ "website": {"url": "https://www.hentick.com", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/197702047W/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "cold store and meat processing facility at 25 Chin Bee Road (registered address) per SFA licences listed on RecordOwl and Hen Tick Foods listings", "snapshot": "company-check/evidence/197702047W/2026-12-17-all-profile.md"},
+ "sites": [{"kind": "warehouse", "name": "Cold store and meat cutting facility, 25 Chin Bee Road", "area": "Jurong (619831)", "count": null, "source": "RecordOwl (SFA licences)", "snapshot": "company-check/evidence/197702047W/2026-12-17-all-profile.md"}],
+ "activity": [{"date": "2026-12", "what": "Hen Tick brand e-shop running Christmas promotion to 31 Dec 2026 (site branded to related Hen Tick Foods)", "snapshot": "company-check/evidence/197702047W/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "hentick.com is branded Hen Tick Foods Pte Ltd (200312283D), a related company sharing address and phone; not counted as this UEN's own site. No headcount (JobStreet page 403, no MCF postings found) and no revenue found.",
+ "suspicious": []}

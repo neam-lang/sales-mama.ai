@@ -1,0 +1,9 @@
+{"uen": "T12LL1249K", "focus": "all",
+ "website": {"url": "https://www.accassurance.com.sg", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/T12LL1249K/2026-12-17-all-website.md"},
+ "premises": {"seen": false, "detail": "site shows no address; associated firm AccVisory listed at 104 Prinsep Street, not this LLP's registered address", "snapshot": "company-check/evidence/T12LL1249K/2026-12-17-all-premises.md"},
+ "headcount": [{"kind": "team_page", "min": 2, "max": null, "detail": "team page lists 2 partners", "source": "company site", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/T12LL1249K/2026-12-17-all-website.md"}],
+ "activity": [],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site footer says 'AccAssurance Pte Ltd' not the LLP (brand matches, legal form differs); domain hint accassurace.com.sg is likely a typo; only job ad dated Oct 2025 (outside 12 months); no MCF postings found by search.",
+ "suspicious": []}

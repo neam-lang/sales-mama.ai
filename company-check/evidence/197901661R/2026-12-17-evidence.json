@@ -1,0 +1,7 @@
+{"uen": "197901661R", "focus": "all",
+ "premises": {"seen": false, "detail": "registered at 29 Sungei Kadut Street 6 per aggregator; no website, contact page or map listing found", "snapshot": "company-check/evidence/197901661R/2026-12-17-all-profile.md"},
+ "activity": [{"date": "2026-01-26", "what": "annual return filed; BCA GB1 and SB(SS) registrations current to 2027-2028 (aggregator)", "snapshot": "company-check/evidence/197901661R/2026-12-17-all-profile.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No official website found; similarly named firms (Aik Tai Lee Builders, Sin Sing Thye, Tai Lee Tong) are different companies; no headcount, revenue or sites found; BCA data via aggregator, BCA directory not fetched.",
+ "suspicious": []}

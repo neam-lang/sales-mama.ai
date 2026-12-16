@@ -1,0 +1,12 @@
+{"uen": "T08LL1267L", "focus": "all",
+ "website": {"url": "https://kpmg.com/sg/en/about/office/singapore.html", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/T08LL1267L/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office at Asia Square Tower 2, 12 Marina View #15-01 (registered address) per KPMG site", "snapshot": "company-check/evidence/T08LL1267L/2026-12-17-all-website.md"},
+ "headcount": [{"kind": "stated", "min": 3500, "max": 3500, "detail": "average about 3,500 partners and employees (144 partners) in KPMG in Singapore, year to 30 Sep 2025", "source": "KPMG Singapore Transparency Report 2025", "date": "2025-09", "estimate": false, "snapshot": "company-check/evidence/T08LL1267L/2026-12-17-all-transparency-report.md"}],
+ "revenue": [{"min": 42100000000, "max": 42100000000, "currency": "USD", "year": 2026, "detail": "KPMG global aggregated revenue FY to 30 Sep 2026 (global network, not this LLP)", "source": "KPMG International press release", "estimate": false, "snapshot": "company-check/evidence/T08LL1267L/2026-12-17-all-activity-risk.md"}],
+ "sites": [{"kind": "office", "name": "KPMG Asia Square Tower 2", "area": "Marina Bay (018961)", "count": 1, "source": "company site; transparency report states one office in Singapore", "snapshot": "company-check/evidence/T08LL1267L/2026-12-17-all-transparency-report.md"}],
+ "activity": [{"date": "2026-01", "what": "KPMG and SID Budget 2026 proposals press release (snippet)", "snapshot": "company-check/evidence/T08LL1267L/2026-12-17-all-activity-risk.md"},
+              {"date": "2026-01", "what": "published Transparency Report 2025", "snapshot": "company-check/evidence/T08LL1267L/2026-12-17-all-transparency-report.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Headcount covers 'KPMG in Singapore' (may include sister entities); website footer names KPMG Services Pte. Ltd., not the LLP; Hyflux audit coverage is older (2019-2020) with no confirmed sanction, not counted; revenue is global only.",
+ "suspicious": []}

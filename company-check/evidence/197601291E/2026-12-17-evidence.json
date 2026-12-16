@@ -1,0 +1,9 @@
+{"uen": "197601291E", "focus": "all",
+ "website": {"url": null, "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/197601291E/2026-12-17-all-mas-profile.md"},
+ "premises": {"seen": true, "detail": "MAS FID-derived profile lists a business address at Samsung Hub, 3 Church Street (differs from the given registered address at 26 Benoi Sector); not independently confirmed by a contact page", "snapshot": "company-check/evidence/197601291E/2026-12-17-all-mas-profile.md"},
+ "headcount": [],
+ "activity": [],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No own website found; MAS FID shows it as an exempt financial adviser (via aggregator, as of 2026-11-03); job postings seen only as undated aggregator copies; address mismatch with registered Benoi Sector address.",
+ "suspicious": []}

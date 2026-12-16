@@ -1,0 +1,9 @@
+{"uen": "196700378M", "focus": "all",
+ "website": {"url": "https://tathong.com/contact/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/196700378M/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "operating office at 33 Tuas Bay Drive per group contact page; registered address is the group HQ in Edward Boustead Centre, Ubi", "snapshot": "company-check/evidence/196700378M/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "Tat Hong Tuas Bay Drive office (shared with sister company)", "area": "Tuas (637310)", "count": null, "source": "group website", "snapshot": "company-check/evidence/196700378M/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-02", "what": "parent group's PE owner reportedly weighing stake sale (news, about parent not this company)", "snapshot": "company-check/evidence/196700378M/2026-12-17-all-news.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Group site states ~500 employees and 600+ cranes for the whole Tat Hong group, not counted as this company's headcount; no company-level headcount or revenue found; UEN appears to have earlier name Tat Hong Plant Leasing (directory URL).",
+ "suspicious": []}

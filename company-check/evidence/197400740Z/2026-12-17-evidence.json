@@ -1,0 +1,9 @@
+{"uen": "197400740Z", "focus": "all",
+ "website": {"url": "https://mainguardsecurity.yolasite.com", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/197400740Z/2026-12-17-all-website.md"},
+ "premises": {"seen": false, "detail": "JobStreet snippet gives a Golden Mile Complex address, not the registered Golden Mile Tower address; no current contact page or map listing verified", "snapshot": "company-check/evidence/197400740Z/2026-12-17-all-jobstreet.md"},
+ "headcount": [{"kind": "size_band", "min": 11, "max": 50, "detail": "JobStreet company page size band (search snippet; matched by name only)", "source": "JobStreet", "date": "2026-12", "estimate": true, "snapshot": "company-check/evidence/197400740Z/2026-12-17-all-jobstreet.md"}],
+ "activity": [],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website is a free yolasite page that returned 403, so name/UEN display unverified (shows_name false = not confirmed); JobStreet data may be stale; no MCF postings found.",
+ "suspicious": []}

@@ -1,0 +1,9 @@
+{"uen": "197902365M", "focus": "all",
+ "website": {"url": "https://www.mitsui-soko.com/en/company/office/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197902365M/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "logistics office/warehouse at the registered address 2 Pioneer Sector Lane per group offices list and JobStreet profile", "snapshot": "company-check/evidence/197902365M/2026-12-17-all-website.md"},
+ "headcount": [{"kind": "size_band", "min": 51, "max": 100, "detail": "JobStreet company profile size band (search snippet)", "source": "JobStreet", "date": "undated", "estimate": true, "snapshot": "company-check/evidence/197902365M/2026-12-17-all-jobs.md"}],
+ "sites": [{"kind": "warehouse", "name": "Mitsui-Soko (Singapore) Pioneer Sector Lane", "area": "Pioneer (628321)", "count": null, "source": "group website", "snapshot": "company-check/evidence/197902365M/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website is the Japanese parent group's site (lists exact legal name, no UEN); no revenue or dated activity in the last 12 months found; MOL (Mitsui O.S.K. Lines) news is a different company and excluded.",
+ "suspicious": []}

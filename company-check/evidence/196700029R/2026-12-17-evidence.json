@@ -1,0 +1,10 @@
+{"uen": "196700029R", "focus": "all",
+ "website": {"url": "https://www.unionbook.com.sg/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/196700029R/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "bookshop at the registered address #03-01 Bras Basah Complex per website and NLB feature", "snapshot": "company-check/evidence/196700029R/2026-12-17-all-website.md"},
+ "sites": [{"kind": "outlet", "name": "Union Book Bras Basah Complex", "area": "Bras Basah (180231)", "count": null, "source": "company site", "snapshot": "company-check/evidence/196700029R/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-05-24", "what": "in-store children's drama workshop and other events on 23-24 May 2026 (company site)", "snapshot": "company-check/evidence/196700029R/2026-12-17-all-website.md"},
+              {"date": "2026-03-01", "what": "listed among nine SG Culture Pass eligible bookstores (news)", "snapshot": "company-check/evidence/196700029R/2026-12-17-all-news.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website uses trade name 'Union Book Co Pte Ltd' rather than the exact legal name, matched by the Bras Basah address; no headcount or revenue found.",
+ "suspicious": []}

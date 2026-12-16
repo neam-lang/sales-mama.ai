@@ -1,0 +1,9 @@
+{"uen": "197200704E", "focus": "all",
+ "website": {"url": null, "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/197200704E/2026-12-17-all-profile.md"},
+ "premises": {"seen": false, "detail": "no contact page or map listing found; aggregator shows an older Harbour Link Complex address, not the registered Bryton House address", "snapshot": "company-check/evidence/197200704E/2026-12-17-all-profile.md"},
+ "headcount": [],
+ "activity": [{"date": "2026-03-24", "what": "annual return filed; BCA CW01 C3 registration valid to 2028-01 and GB1 licence valid to 2027-10 (aggregator)", "snapshot": "company-check/evidence/197200704E/2026-12-17-all-profile.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No own website found; BCA directory page returned 404 so licence details come from an aggregator only; no MCF postings found.",
+ "suspicious": []}
