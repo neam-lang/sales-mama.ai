@@ -1,0 +1,11 @@
+{"uen": "194000013C", "focus": "all",
+ "website": {"url": "https://www.singaporecasket.com.sg", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/194000013C/2026-12-16-all-website.md"},
+ "premises": {"seen": true, "detail": "funeral parlours at the registered address 131 Lavender Street per website contact details", "snapshot": "company-check/evidence/194000013C/2026-12-16-all-website.md"},
+ "headcount": [{"kind": "stated", "min": 60, "max": null, "detail": "aggregator profile says over 70 staff / more than 60 funeral advisors and directors (inconsistent)", "source": "RecordOwl profile", "date": "undated", "estimate": true, "snapshot": "company-check/evidence/194000013C/2026-12-16-all-profile-tenders.md"},
+               {"kind": "size_band", "min": 51, "max": 100, "detail": "JobStreet listing size band (snippet; page 403)", "source": "JobStreet", "date": "undated", "estimate": true, "snapshot": "company-check/evidence/194000013C/2026-12-16-all-jobs.md"}],
+ "sites": [{"kind": "site", "name": "Singapore Casket funeral parlours (12 named halls)", "area": "Lavender (338737)", "count": null, "source": "company site", "snapshot": "company-check/evidence/194000013C/2026-12-16-all-website.md"}],
+ "activity": [{"date": "2025-05-30", "what": "awarded MHA undertaker services for coroner's cases tender (~S$2.57m)", "snapshot": "company-check/evidence/194000013C/2026-12-16-all-profile-tenders.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website footer uses 'Singapore Casket Co Pte Ltd' short form; founding 1920 (site) vs 1940 registration; similarly named casket firms nearby not counted; no revenue found; latest activity is May 2025 (outside 12 months).",
+ "suspicious": []}

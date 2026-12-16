@@ -1,0 +1,9 @@
+{"uen": "197500270H", "focus": "all",
+ "website": {"url": "https://www.yewchoon.com.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197500270H/2026-12-16-all-website.md"},
+ "premises": {"seen": true, "detail": "main office and ~17,900 sq m yard with jetty at 8 Pioneer Sector 1, the registered address, per contact and profile pages", "snapshot": "company-check/evidence/197500270H/2026-12-16-all-website.md"},
+ "sites": [{"kind": "site", "name": "Yew Choon Pioneer Sector premises (office, yard, jetty)", "area": "Pioneer / Tuas (62)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197500270H/2026-12-16-all-website.md"}],
+ "activity": [],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Overseas offices listed on site belong to separately named related companies (Vietnam, Brunei, Indonesia, China) and are not counted; careers page says all positions filled; no headcount or revenue found.",
+ "suspicious": []}
