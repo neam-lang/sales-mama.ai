@@ -1,0 +1,10 @@
+{"uen": "197902674W", "focus": "all",
+ "website": {"url": "https://www.era.com.sg/about-us/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/197902674W/2026-12-17-all-group.md"},
+ "premises": {"seen": true, "detail": "ERA APAC Centre, 450 Lorong 6 Toa Payoh (registered address) is the group headquarters building shared with ERA entities", "snapshot": "company-check/evidence/197902674W/2026-12-17-all-profile.md"},
+ "sites": [{"kind": "office", "name": "ERA APAC Centre #03-01", "area": "Toa Payoh (319394)", "count": null, "source": "aggregator and group annual report", "snapshot": "company-check/evidence/197902674W/2026-12-17-all-profile.md"}],
+ "activity": [{"date": "2026-07-14", "what": "annual return filed (aggregator)", "snapshot": "company-check/evidence/197902674W/2026-12-17-all-profile.md"},
+              {"date": "2023", "what": "awarded LTA solar PV maintenance contract ~S$0.8m via GeBIZ (outside 12 months)", "snapshot": "company-check/evidence/197902674W/2026-12-17-all-profile.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Wholly-owned subsidiary of SGX-listed APAC Realty (ERA); training and valuation arm, not the brokerage. ERA agent counts and group revenue belong to sister/parent and are not counted. No own website, headcount or revenue found for RIA.",
+ "suspicious": []}

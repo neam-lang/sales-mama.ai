@@ -1,0 +1,7 @@
+{"uen": "T09LL0706J", "focus": "all",
+ "premises": {"seen": true, "detail": "clinic at Beauty World Centre level 1 (registered address) per a third-party business directory only; no own site or map listing confirmed", "snapshot": "company-check/evidence/T09LL0706J/2026-12-17-all-listing.md"},
+ "sites": [{"kind": "clinic", "name": "Holo TCM Clinic, Beauty World Centre", "area": "Bukit Timah (588177)", "count": null, "source": "business directory (RecordOwl)", "snapshot": "company-check/evidence/T09LL0706J/2026-12-17-all-listing.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No official website, social media, job postings, headcount, revenue or dated activity found; premises evidence is a single third-party directory; TCM clinics are not in the MOH/HealthHub directory so not checked there.",
+ "suspicious": []}

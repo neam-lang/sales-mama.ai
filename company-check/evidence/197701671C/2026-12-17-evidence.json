@@ -1,0 +1,11 @@
+{"uen": "197701671C", "focus": "all",
+ "website": {"url": "https://www.cwtlimited.com", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/197701671C/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "group site describes the Singapore Mega Logistics Hub; registered address is CWT Logistics Hub 1, Tanjong Penjuru (aggregator and property listings)", "snapshot": "company-check/evidence/197701671C/2026-12-17-all-website.md"},
+ "headcount": [{"kind": "job_postings", "min": 3, "max": null, "detail": "3 open postings dated 2026-12-08 shown on an aggregator profile matched by UEN", "source": "RecordOwl (job postings)", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/197701671C/2026-12-17-all-profile.md"}],
+ "sites": [{"kind": "warehouse", "name": "CWT Mega Logistics Hub", "area": "Tanjong Penjuru (60)", "count": null, "source": "group website (operating entity not stated)", "snapshot": "company-check/evidence/197701671C/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-12-08", "what": "3 job postings open (aggregator)", "snapshot": "company-check/evidence/197701671C/2026-12-17-all-profile.md"},
+              {"date": "2026-06-26", "what": "annual return filed (aggregator)", "snapshot": "company-check/evidence/197701671C/2026-12-17-all-profile.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website is the CWT group site (CWT Pte. Limited) listing 'CWT Integrated' as a member, not the entity's own branded site; hub may be operated by a sister company; no revenue for this entity (parent CWT International is HKEX-listed).",
+ "suspicious": []}
