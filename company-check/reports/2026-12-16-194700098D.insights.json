@@ -1,0 +1,362 @@
+{
+  "title": "VWR SINGAPORE PTE. LTD.",
+  "summary": [
+    "VWR SINGAPORE PTE. LTD. (194700098D): Verified, 95/100.",
+    "79.3 years old vs a peer median of 6.2 among 58,207 live peers.",
+    "Annual return: pass: filed 2026-09-29 (0 months before the 2026-10-14 data)."
+  ],
+  "order": [
+    "company",
+    "peers",
+    "vs_peers",
+    "evidence"
+  ],
+  "sections": {
+    "company": {
+      "kind": "company",
+      "title": "VWR SINGAPORE PTE. LTD.",
+      "uen": "194700098D",
+      "status": "Live Company",
+      "verdict": "Verified",
+      "score": 95,
+      "facts": {
+        "Entity type": "Local Company",
+        "Registered": "1947-06-26",
+        "Activity": "46900 ",
+        "Address": "18 GUL DRIVE Singapore 629468",
+        "Headcount": "above 50 (EMIS public profile) (EMIS, estimate)",
+        "Sites / outlets": "1 site (single site): Tuas (sector 62) (Avantor contact listing)"
+      },
+      "groups": [
+        {
+          "name": "Registry",
+          "checks": [
+            {
+              "id": "G1",
+              "check": "Found in ACRA",
+              "result": "pass",
+              "detail": "194700098D by UEN"
+            },
+            {
+              "id": "G2",
+              "check": "Live",
+              "result": "pass",
+              "detail": "Live Company"
+            },
+            {
+              "id": "C1",
+              "check": "Annual return",
+              "result": "pass",
+              "detail": "filed 2026-09-29 (0 months before the 2026-10-14 data)"
+            },
+            {
+              "id": "C2",
+              "check": "Accounts due",
+              "result": "pass",
+              "detail": "next due 2027-07-31"
+            },
+            {
+              "id": "C3",
+              "check": "Age",
+              "result": "pass",
+              "detail": "registered 1947-06-26 (79.5 years)"
+            }
+          ]
+        },
+        {
+          "name": "Address",
+          "checks": [
+            {
+              "id": "P1",
+              "check": "Address on record",
+              "result": "pass",
+              "detail": "postal sector 62"
+            },
+            {
+              "id": "P2",
+              "check": "Physical or virtual",
+              "result": "pass",
+              "detail": "6 live entities at this address"
+            },
+            {
+              "id": "P3",
+              "check": "Home-based",
+              "result": "n/a",
+              "detail": "not an HDB residential block"
+            },
+            {
+              "id": "P4",
+              "check": "Premises seen",
+              "result": "pass",
+              "detail": "Avantor SG local-contacts page, ISO 45001 certificate and JobStreet profile place it at its registered Tuas address (search snippets)"
+            }
+          ]
+        },
+        {
+          "name": "People",
+          "checks": [
+            {
+              "id": "E1",
+              "check": "Employees > 3",
+              "result": "pass",
+              "detail": "above 50 (EMIS public profile) (EMIS, estimate)"
+            }
+          ]
+        },
+        {
+          "name": "Size",
+          "checks": [
+            {
+              "id": "S1",
+              "check": "Revenue",
+              "result": "unknown",
+              "detail": "no revenue found on the web"
+            },
+            {
+              "id": "S2",
+              "check": "Sites / outlets",
+              "result": "info",
+              "detail": "1 site (single site): Tuas (sector 62) (Avantor contact listing)"
+            }
+          ]
+        },
+        {
+          "name": "Outside signals",
+          "checks": [
+            {
+              "id": "A1",
+              "check": "BCA contractor",
+              "result": "n/a",
+              "detail": "not a BCA registered contractor"
+            },
+            {
+              "id": "A2",
+              "check": "GeBIZ supplier",
+              "result": "pass",
+              "detail": "5 award(s), last 2026-02-24, S$253,951"
+            },
+            {
+              "id": "A3",
+              "check": "Website identity",
+              "result": "pass",
+              "detail": "https://www.vwr.com/sg/en/ shows the legal name"
+            },
+            {
+              "id": "A4",
+              "check": "Recent activity",
+              "result": "pass",
+              "detail": "1 item(s) in 12 months, e.g. HSA contract award for analytical reagents and lab chemicals (tender aggregator)"
+            }
+          ]
+        },
+        {
+          "name": "Red flags",
+          "checks": [
+            {
+              "id": "R1",
+              "check": "Adverse media / MAS alert",
+              "result": "warn",
+              "detail": "historic, subsidiary or undated: US parent Avantor, Inc. paid USD 5.325m to settle False Claims Act allegations about its US subsidiary VWR International"
+            },
+            {
+              "id": "R2",
+              "check": "Shell-like profile",
+              "result": "pass",
+              "detail": "no"
+            },
+            {
+              "id": "R3",
+              "check": "Name changes",
+              "result": "pass",
+              "detail": "1 former name(s)"
+            }
+          ]
+        }
+      ],
+      "subtitle": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+      "refs": [
+        "company-check/reports/2026-12-16-194700098D.md",
+        "company-check/README.md"
+      ]
+    },
+    "peers": {
+      "kind": "metrics",
+      "title": "Peers: SSIC 46900",
+      "subtitle": "58,207 live companies with the same primary activity, as of 2026-10-14",
+      "items": [
+        {
+          "key": "count",
+          "label": "Live companies",
+          "value": 58207,
+          "status": "neutral"
+        },
+        {
+          "key": "median_age",
+          "label": "Median age",
+          "value": 6.2,
+          "unit": "yrs",
+          "status": "neutral"
+        },
+        {
+          "key": "on_time_pct",
+          "label": "Filing on time",
+          "value": 86.7,
+          "unit": "%",
+          "note": "of 40,053 that file annual returns",
+          "status": "good"
+        },
+        {
+          "key": "shared_pct",
+          "label": "Shared / virtual address",
+          "value": 45.0,
+          "unit": "%",
+          "status": "risk"
+        },
+        {
+          "key": "home_pct",
+          "label": "Home-based (HDB)",
+          "value": 10.9,
+          "unit": "%",
+          "status": "neutral"
+        },
+        {
+          "key": "gebiz",
+          "label": "GeBIZ suppliers",
+          "value": 134,
+          "note": "award in 3 yrs",
+          "status": "good"
+        },
+        {
+          "key": "bca",
+          "label": "BCA contractors",
+          "value": 153,
+          "status": "good"
+        }
+      ],
+      "refs": [
+        "company-check/README.md"
+      ]
+    },
+    "vs_peers": {
+      "kind": "comparison",
+      "title": "This company vs its peers",
+      "items": [
+        {
+          "measure": "Age (yrs)",
+          "this": 79.3,
+          "peer_median": 6.2
+        },
+        {
+          "measure": "Officers",
+          "this": 40,
+          "peer_median": 4
+        }
+      ],
+      "refs": [
+        "company-check/README.md"
+      ]
+    },
+    "evidence": {
+      "kind": "rows",
+      "title": "Web evidence",
+      "columns": [
+        {
+          "key": "date",
+          "label": "Date"
+        },
+        {
+          "key": "headline",
+          "label": "What"
+        },
+        {
+          "key": "supports",
+          "label": "Supports"
+        }
+      ],
+      "rows": [
+        {
+          "date": "",
+          "headline": "VWR Singapore: contact listing at 18 Gul Drive",
+          "supports": "P4 premises",
+          "file": "company-check/evidence/194700098D/2026-12-16-identity-avantor-sg-local-contacts.md"
+        },
+        {
+          "date": "",
+          "headline": "VWR Singapore: official website (Avantor / VWR Singapore storefront)",
+          "supports": "A3 website",
+          "file": "company-check/evidence/194700098D/2026-12-16-identity-avantor-sg-website.md"
+        },
+        {
+          "date": "",
+          "headline": "VWR Singapore: ISO 45001 certificate at Gul Drive",
+          "supports": "P4 premises, A3 website",
+          "file": "company-check/evidence/194700098D/2026-12-16-identity-iso-certificate.md"
+        },
+        {
+          "date": "",
+          "headline": "VWR Singapore: JobStreet company profile",
+          "supports": "P4 premises",
+          "file": "company-check/evidence/194700098D/2026-12-16-identity-jobstreet-profile.md"
+        },
+        {
+          "date": "",
+          "headline": "Avantor job posting in Singapore: Key Account Manager, Biopharma",
+          "supports": "A4 activity (group-level, unconfirmed en",
+          "file": "company-check/evidence/194700098D/2026-12-16-people-avantor-kam-biopharma-job.md"
+        },
+        {
+          "date": "",
+          "headline": "Avantor job posting in Singapore: Legal Counsel (APAC)",
+          "supports": "A4 activity (group-level, unconfirmed en",
+          "file": "company-check/evidence/194700098D/2026-12-16-people-avantor-legal-counsel-job.md"
+        },
+        {
+          "date": "",
+          "headline": "Avantor press release: RIM single-use portfolio across APAC",
+          "supports": "A4 activity (parent group context only)",
+          "file": "company-check/evidence/194700098D/2026-12-16-people-avantor-rim-apac-release.md"
+        },
+        {
+          "date": "",
+          "headline": "HSA contract award to VWR Singapore Pte. Ltd. (lab chemicals)",
+          "supports": "A4 activity",
+          "file": "company-check/evidence/194700098D/2026-12-16-people-hsa-contract-award.md"
+        },
+        {
+          "date": "",
+          "headline": "MAS Investor Alert List: no match",
+          "supports": "R1 adverse",
+          "file": "company-check/evidence/194700098D/2026-12-16-risk-mas-ial.md"
+        },
+        {
+          "date": "",
+          "headline": "Recruitment-fraud warning by the Avantor group (impersonation context)",
+          "supports": "R1 adverse (context)",
+          "file": "company-check/evidence/194700098D/2026-12-16-risk-recruitment-fraud-impersonation.md"
+        },
+        {
+          "date": "",
+          "headline": "Risk search: no Singapore adverse media found",
+          "supports": "R1 adverse",
+          "file": "company-check/evidence/194700098D/2026-12-16-risk-sg-adverse-search.md"
+        },
+        {
+          "date": "",
+          "headline": "US settlement involving group sister company VWR International, LLC",
+          "supports": "R1 adverse (context, other party)",
+          "file": "company-check/evidence/194700098D/2026-12-16-risk-us-fca-settlement-parent.md"
+        }
+      ],
+      "refs": [
+        "company-check/evidence/194700098D/2026-12-16-identity-avantor-sg-local-contacts.md",
+        "company-check/evidence/194700098D/2026-12-16-identity-avantor-sg-website.md",
+        "company-check/evidence/194700098D/2026-12-16-identity-iso-certificate.md",
+        "company-check/evidence/194700098D/2026-12-16-identity-jobstreet-profile.md",
+        "company-check/evidence/194700098D/2026-12-16-people-avantor-kam-biopharma-job.md",
+        "company-check/evidence/194700098D/2026-12-16-people-avantor-legal-counsel-job.md"
+      ]
+    }
+  },
+  "as_of": "2026-10-14",
+  "licence": "Contains information from ACRA, BCA, GeBIZ and HDB datasets accessed on 2026-10-14 from data.gov.sg, made available under the terms of the Singapore Open Data Licence version 1.0 (https://data.gov.sg/open-data-licence)."
+}

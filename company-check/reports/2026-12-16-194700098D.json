@@ -1,0 +1,239 @@
+{
+  "query": "194700098D",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-16",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "194700098D",
+  "name": "VWR SINGAPORE PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1947-06-26",
+  "ssic": "46900 ",
+  "address": "18 GUL DRIVE Singapore 629468",
+  "verdict": "Verified",
+  "score": 95,
+  "reasons": [
+    "Adverse media / MAS alert: historic, subsidiary or undated: US parent Avantor, Inc. paid USD 5.325m to settle False Claims Act allegations about its US subsidiary VWR International"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "194700098D by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-09-29 (0 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1947-06-26 (79.5 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 62",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "6 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Avantor SG local-contacts page, ISO 45001 certificate and JobStreet profile place it at its registered Tuas address (search snippets)",
+      "source": "company-check/evidence/194700098D/2026-12-16-identity-avantor-sg-local-contacts.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "above 50 (EMIS public profile) (EMIS, estimate)",
+      "source": "company-check/evidence/194700098D/2026-12-16-size-emis-profile.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "pass",
+      "detail": "5 award(s), last 2026-02-24, S$253,951",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.vwr.com/sg/en/ shows the legal name",
+      "source": "company-check/evidence/194700098D/2026-12-16-identity-avantor-sg-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. HSA contract award for analytical reagents and lab chemicals (tender aggregator)",
+      "source": "company-check/evidence/194700098D/2026-12-16-people-hsa-contract-award.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "warn",
+      "detail": "historic, subsidiary or undated: US parent Avantor, Inc. paid USD 5.325m to settle False Claims Act allegations about its US subsidiary VWR International",
+      "source": "company-check/evidence/194700098D/2026-12-16-risk-us-fca-settlement-parent.md"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): Tuas (sector 62) (Avantor contact listing)",
+      "source": "company-check/evidence/194700098D/2026-12-16-size-avantor-sg-address.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 50,
+        "max": null,
+        "detail": "above 50 (EMIS public profile)",
+        "source": "EMIS",
+        "date": "2026-10",
+        "estimate": true,
+        "snapshot": "company-check/evidence/194700098D/2026-12-16-size-emis-profile.md",
+        "text": "above 50 (EMIS public profile) (EMIS, estimate)"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): Tuas (sector 62) (Avantor contact listing)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "VWR Singapore, Gul Drive",
+          "area": "Tuas (sector 62)",
+          "source": "Avantor contact listing",
+          "snapshot": "company-check/evidence/194700098D/2026-12-16-size-avantor-sg-address.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-05-28",
+        "what": "HSA contract award for analytical reagents and lab chemicals (tender aggregator)",
+        "snapshot": "company-check/evidence/194700098D/2026-12-16-people-hsa-contract-award.md"
+      }
+    ],
+    "adverse": [
+      {
+        "what": "US parent Avantor, Inc. paid USD 5.325m to settle False Claims Act allegations about its US subsidiary VWR International, LLC; no Singapore entity named",
+        "date": "2024-07-31",
+        "about": "other",
+        "snapshot": "company-check/evidence/194700098D/2026-12-16-risk-us-fca-settlement-parent.md"
+      }
+    ],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 50,
+        "max": null,
+        "detail": "above 50 (EMIS public profile)",
+        "source": "EMIS",
+        "date": "2026-10",
+        "estimate": true,
+        "snapshot": "company-check/evidence/194700098D/2026-12-16-size-emis-profile.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "VWR Singapore, Gul Drive",
+        "area": "Tuas (sector 62)",
+        "source": "Avantor contact listing",
+        "snapshot": "company-check/evidence/194700098D/2026-12-16-size-avantor-sg-address.md"
+      }
+    ],
+    "uen": "194700098D",
+    "focus": "identity",
+    "website": {
+      "url": "https://www.vwr.com/sg/en/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/194700098D/2026-12-16-identity-avantor-sg-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Avantor SG local-contacts page, ISO 45001 certificate and JobStreet profile place it at its registered Tuas address (search snippets)",
+      "snapshot": "company-check/evidence/194700098D/2026-12-16-identity-avantor-sg-local-contacts.md"
+    },
+    "suspicious": [],
+    "mas_alert": false
+  }
+}
