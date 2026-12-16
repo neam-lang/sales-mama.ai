@@ -1,0 +1,11 @@
+{"uen": "197502230K", "focus": "all",
+ "website": {"url": "https://www.kimly.com.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197502230K/2026-12-16-all-website.md"},
+ "premises": {"seen": true, "detail": "office at the registered address (Kimly Building, 3 New Industrial Road) per website footer/contact details", "snapshot": "company-check/evidence/197502230K/2026-12-16-all-website.md"},
+ "headcount": [{"kind": "news", "min": 450, "max": 450, "detail": "TAFEP (gov) case study states 450 employees, data for 2022-2023", "source": "TAFEP case study", "date": "2024", "estimate": false, "snapshot": "company-check/evidence/197502230K/2026-12-16-all-tafep-case-study.md"}],
+ "sites": [{"kind": "office", "name": "Kimly Building HQ", "area": "New Industrial Road (536)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197502230K/2026-12-16-all-website.md"}],
+ "activity": [{"date": "2026-01-12", "what": "listed as MOE SGIS scholarship sponsoring organisation (page updated)", "snapshot": "company-check/evidence/197502230K/2026-12-16-all-moe-sgis.md"},
+              {"date": "2025-09-03", "what": "won IBEW Company of the Year 2025, small and mid-sized firms (trade news; just outside 12 months)", "snapshot": "company-check/evidence/197502230K/2026-12-16-all-ibew-award-2025.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Headcount 450 is 2022-23 data; no MyCareersFuture postings surfaced via search; JobStreet and inner site pages returned 403; no revenue found; KIMLY Limited (SGX) is unrelated.",
+ "suspicious": []}

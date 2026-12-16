@@ -1,0 +1,12 @@
+{"uen": "197302305N", "focus": "all",
+ "website": {"url": "https://www.cyclect.com", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/197302305N/2026-12-16-all-website-cyclect-com.md"},
+ "premises": {"seen": true, "detail": "Singapore HQ at 33 Tuas View Crescent 637654 (matches registered address) per homepage and careers page", "snapshot": "company-check/evidence/197302305N/2026-12-16-all-website-cyclect-com.md"},
+ "headcount": [{"kind": "size_band", "min": 101, "max": 1000, "detail": "JobStreet company page band for The Cyclect Group (group level, search snippet; page 403)", "source": "JobStreet", "date": "2026-12", "estimate": true, "snapshot": "company-check/evidence/197302305N/2026-12-16-all-job-boards.md"},
+               {"kind": "size_band", "min": 20, "max": 20, "detail": "EMIS modelled estimate of about 20 employees for the legal entity (search snippet); conflicts with group band", "source": "EMIS", "date": "2026-12", "estimate": true, "snapshot": "company-check/evidence/197302305N/2026-12-16-all-job-boards.md"}],
+ "sites": [{"kind": "office", "name": "Cyclect Singapore HQ", "area": "Tuas (postal sector 63)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197302305N/2026-12-16-all-website-cyclect-com.md"}],
+ "activity": [{"date": "2026-08-03", "what": "group FM arm (Cyclect Facilities Management) won FMES 2026 FM Team of the Year (company news)", "snapshot": "company-check/evidence/197302305N/2026-12-16-all-fmes-2026-award.md"},
+              {"date": "2026-12", "what": "7 open Singapore roles on careers page naming Cyclect Engineering as employer (undated)", "snapshot": "company-check/evidence/197302305N/2026-12-16-all-careers-page.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site is group-branded (Cyclect Group), no legal name or UEN; E50/SME1000 claims undated and pages 404, no revenue figure; headcount sources conflict (group vs entity); MyCareersFuture postings not countable via search.",
+ "suspicious": ["cyc26.duckdns.org appears in search results mirroring cyclect.com pages with a self-signed certificate; possible look-alike or staging mirror, owner unknown"]}
