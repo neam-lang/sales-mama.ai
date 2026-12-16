@@ -176,9 +176,11 @@ def headcount_items(ev: dict, crm_n: int | None, crm_src: str) -> list[dict]:
 
 def _hc_text(h: dict) -> str:
     lo, hi = _int(h.get("min")), _int(h.get("max"))
-    n = h.get("detail") or (f"{lo}-{hi}" if lo is not None and hi is not None and lo != hi
-                            else f"{lo or hi} people")
-    return f"{n} ({h.get('source') or h['kind']}{', estimate' if h.get('estimate') else ''})"
+    src = f"{h.get('source') or h['kind']}{', estimate' if h.get('estimate') else ''}"
+    if h.get("detail"):
+        return f"{h['detail']} · {src}"
+    n = f"{lo}-{hi}" if lo is not None and hi is not None and lo != hi else f"{lo if lo is not None else hi} people"
+    return f"{n} ({src})"
 
 
 def revenue_text(r: dict) -> str:
@@ -525,9 +527,11 @@ def save(root: Path, res: dict, user: str) -> Path:
 def batch_queries(root: Path, args) -> list[tuple[str, str]]:
     out = []
     if args.file:
+        seen = set()
         for r in mc.read_csv(Path(args.file)):
-            q = mc.norm(r.get("uen") or r.get("UEN") or r.get("name") or r.get("company"))
-            if q:
+            q = mc.norm(r.get("uen") or r.get("UEN") or r.get("name") or r.get("company") or r.get("Company"))
+            if q and q.upper() not in seen:
+                seen.add(q.upper())
                 out.append((q, q))
         return out
     user = mc.current_user(root) or {}
@@ -541,6 +545,125 @@ def batch_queries(root: Path, args) -> list[tuple[str, str]]:
         q = re.sub(r"\s+", "", mc.norm(m.get("reg_id"))).upper() if mc.norm(m.get("reg_type")) == "uen" else ""
         out.append((page.id, q or mc.norm(m.get("name"))))
     return out
+
+
+def latest_report(root: Path, uen: str) -> dict | None:
+    """The newest saved check for a UEN (with its merged web evidence), or None."""
+    files = sorted((root / "company-check" / "reports").glob(f"*-{uen}.json")) if uen else []
+    if not files:
+        return None
+    try:
+        return json.loads(mc.read_text(files[-1])) | {"report_file": mc.rel_posix(files[-1].with_suffix(".md"), root)}
+    except ValueError:
+        return None
+
+
+TABLE_FIELDS = ("input", "uen", "name", "status", "verdict", "score", "evidence_level", "checked",
+                "employees", "employees_source", "employees_estimate", "revenue", "revenue_source", "revenue_estimate",
+                "sites_count", "multi_site", "sites_source", "website", "gebiz", "bca", "adverse", "issues", "report")
+UNRESOLVED = ("Not found", "Ambiguous", "Not active")
+
+
+def table_row(root: Path, label: str, res: dict) -> dict:
+    """One flat row for the bulk table. Blank = unknown; size values always carry their source."""
+    by = {c["id"]: c for c in res.get("checks", [])}
+    ev = res.get("evidence") or {}
+    size = res.get("size") or (size_of(root, res["uen"], ev) if res.get("uen") else {})
+    hc = (size.get("headcount") or [None])[0]
+    rev = (size.get("revenue") or [None])[0]
+    st = size.get("sites") or {}
+
+    def num(h):
+        lo, hi = _int(h.get("min")), _int(h.get("max"))
+        return "" if lo is None and hi is None else (f"{lo}-{hi}" if lo is not None and hi is not None and lo != hi
+                                                     else f"{lo}+" if hi is None else str(lo if lo is not None else hi))
+
+    def detail(cid, ok=("pass",)):
+        c = by.get(cid)
+        return c["detail"] if c and c["result"] in ok else ""
+    srcs = sorted({str(s.get("source") or "web") for s in st.get("items") or []})
+    return {
+        "input": label, "uen": res.get("uen", ""), "name": res.get("name", ""), "status": res.get("status", ""),
+        "verdict": res["verdict"], "score": res["score"], "evidence_level": "web" if ev else "registry",
+        "checked": res.get("checked", ""),
+        "employees": num(hc) if hc else "", "employees_source": (hc or {}).get("source") or (hc or {}).get("kind", ""),
+        "employees_estimate": ("yes" if hc.get("estimate") else "no") if hc else "",
+        "revenue": revenue_text(rev).rsplit(" (", 1)[0] if rev else "", "revenue_source": (rev or {}).get("source", ""),
+        "revenue_estimate": ("yes" if rev.get("estimate") else "no") if rev else "",
+        "sites_count": st.get("count", ""), "multi_site": ("yes" if st.get("multi") else "no") if st else "",
+        "sites_source": ", ".join(srcs),
+        "website": (ev.get("website") or {}).get("url", ""), "gebiz": detail("A2"), "bca": detail("A1"),
+        "adverse": detail("R1", ("warn", "fail")),
+        "issues": "; ".join(res.get("reasons", [])[:3]), "report": res.get("report_file") or res.get("report", ""),
+    }
+
+
+def batch_rows(root: Path, con, cfg: dict, args) -> list[dict]:
+    rows, seen = [], set()
+    cutoff = (mc.today() - dt.timedelta(days=int(args.max_age))).isoformat()
+    for label, q in batch_queries(root, args):
+        uen = q.upper() if UEN_RE.fullmatch(q.upper()) else (lookup(con, q, cfg).get("match") or {}).get("uen", "")
+        saved = latest_report(root, uen) if uen else None
+        res = saved if saved and str(saved.get("checked", "")) >= cutoff else run_check(root, con, cfg, q)
+        if res.get("uen") and res["uen"] in seen:
+            continue
+        seen.add(res.get("uen") or label)
+        rows.append(table_row(root, label, res))
+    return rows
+
+
+def web_queue(rows: list[dict], limit: int = 0) -> list[dict]:
+    """Live companies with no fresh web report, Caution first, then Registry OK, then the rest."""
+    order = {"Caution": 0, "Registry OK - needs web check": 1}
+    q = [r for r in rows if r["uen"] and r["verdict"] not in UNRESOLVED and r["evidence_level"] == "registry"]
+    q.sort(key=lambda r: (order.get(r["verdict"], 2), -int(r["score"] or 0), r["uen"]))
+    return [{"uen": r["uen"], "name": r["name"], "verdict": r["verdict"], "score": r["score"]}
+            for r in (q[:limit] if limit else q)]
+
+
+def write_xlsx(path: Path, fields: tuple | list, rows: list[dict], sheet: str = "Companies") -> None:
+    """A minimal Excel workbook (stdlib only): one sheet, bold frozen header, autofilter, numbers as numbers."""
+    import zipfile
+    from xml.sax.saxutils import escape
+
+    def col(i: int) -> str:
+        s = ""
+        i += 1
+        while i:
+            i, r = divmod(i - 1, 26)
+            s = chr(65 + r) + s
+        return s
+
+    def cell(ref: str, v, style: int = 0) -> str:
+        st = f' s="{style}"' if style else ""
+        if isinstance(v, (int, float)) and not isinstance(v, bool):
+            return f'<c r="{ref}"{st}><v>{v}</v></c>'
+        text = escape(re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", str(v if v is not None else "")))
+        return f'<c r="{ref}"{st} t="inlineStr"><is><t xml:space="preserve">{text}</t></is></c>'
+    last = col(len(fields) - 1)
+    data = ['<row r="1">' + "".join(cell(f"{col(i)}1", f, 1) for i, f in enumerate(fields)) + "</row>"]
+    for n, r in enumerate(rows, start=2):
+        data.append(f'<row r="{n}">' + "".join(cell(f"{col(i)}{n}", r.get(f, "")) for i, f in enumerate(fields))
+                    + "</row>")
+    widths = "".join(f'<col min="{i + 1}" max="{i + 1}" width="{min(60, max(10, len(f) + 2, *(min(60, len(str(r.get(f, "")))) for r in rows[:200])))}" customWidth="1"/>'
+                     for i, f in enumerate(fields))
+    ws = ('<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+          '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">'
+          '<sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" state="frozen"/></sheetView></sheetViews>'
+          f'<cols>{widths}</cols><sheetData>{"".join(data)}</sheetData>'
+          f'<autoFilter ref="A1:{last}{len(rows) + 1}"/></worksheet>')
+    parts = {
+        "[Content_Types].xml": '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>',
+        "_rels/.rels": '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>',
+        "xl/workbook.xml": f'<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="{escape(sheet)}" sheetId="1" r:id="rId1"/></sheets><definedNames><definedName name="_xlnm._FilterDatabase" localSheetId="0" hidden="1">\'{escape(sheet)}\'!$A$1:${last}${len(rows) + 1}</definedName></definedNames></workbook>',
+        "xl/_rels/workbook.xml.rels": '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>',
+        "xl/styles.xml": '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><name val="Calibri"/></font></fonts><fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills><borders count="1"><border/></borders><cellStyleXfs count="1"><xf/></cellStyleXfs><cellXfs count="2"><xf/><xf fontId="1" applyFont="1"/></cellXfs></styleSheet>',
+        "xl/worksheets/sheet1.xml": ws,
+    }
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
+        for name, text in parts.items():
+            z.writestr(name, text)
 
 
 LEAD_FIELDS = ("name", "reg_id", "reg_type", "market", "industry", "city", "employees", "domain", "ssic",
@@ -662,8 +785,11 @@ def main(argv: list[str] | None = None) -> int:
     g.add_argument("--owner", help="'me' or a rep id: that book's SG accounts")
     g.add_argument("--pool", action="store_true", help="unowned SG accounts")
     g.add_argument("--file", help="CSV with a uen or name column")
-    b.add_argument("--save", action="store_true", help="write company-check/reports/batch-<date>.csv")
+    b.add_argument("--save", action="store_true", help="write company-check/reports/batch-<date>.csv, .xlsx and .json")
     b.add_argument("--json", action="store_true")
+    b.add_argument("--max-age", type=int, default=90, help="reuse a saved check (with web evidence) this many days")
+    b.add_argument("--queue", type=int, nargs="?", const=0, default=None,
+                   help="print the companies that still need a web check (optionally the first N), as JSON")
     ld = sub.add_parser("leads", help="live ACRA companies that fit the SG ICP and pass the registry rules")
     ld.add_argument("--industries", default="", help="ontology industries, comma-separated (default: icp.md SG)")
     ld.add_argument("--limit", type=int, default=0)
@@ -705,25 +831,37 @@ def main(argv: list[str] | None = None) -> int:
             res["report"] = mc.rel_posix(save(root, res, user), root)
         print(json.dumps(res, indent=2, ensure_ascii=False))
         return 0 if res.get("uen") else 1
-    rows = []
-    for label, q in batch_queries(root, args):
-        res = run_check(root, con, cfg, q)
-        rows.append({"input": label, "uen": res.get("uen", ""), "name": res.get("name", ""),
-                     "verdict": res["verdict"], "score": res["score"],
-                     "issues": "; ".join(res.get("reasons", [])[:3])})
+    rows = batch_rows(root, con, cfg, args)
+    if args.queue is not None:
+        print(json.dumps(web_queue(rows, args.queue), indent=2, ensure_ascii=False))
+        return 0
     if args.save:
         p = root / "company-check" / "reports" / f"batch-{mc.today().isoformat()}.csv"
         p.parent.mkdir(parents=True, exist_ok=True)
         with open(p, "w", encoding="utf-8", newline="") as fh:
-            w = csv.DictWriter(fh, fieldnames=list(rows[0]) if rows else ["input"])
+            w = csv.DictWriter(fh, fieldnames=list(TABLE_FIELDS))
             w.writeheader()
             w.writerows(rows)
+        mc.write_text(p.with_suffix(".json"), json.dumps({"type": "company_check_batch", "checked": mc.today().isoformat(),
+                                                          "fields": list(TABLE_FIELDS), "rows": rows},
+                                                         indent=2, ensure_ascii=False) + "\n")
+        write_xlsx(p.with_suffix(".xlsx"), TABLE_FIELDS, rows)
         mc.append_log("check", user, "company-check/batch", f"{len(rows)} companies", root)
     if args.json:
         print(json.dumps(rows, indent=2, ensure_ascii=False))
     else:
         for r in rows:
-            print(f"{r['verdict']:32} {r['score']:>3}  {r['uen']:12} {r['name'] or r['input']}  {r['issues']}")
+            size = " · ".join(x for x in (r["employees"] and f"{r['employees']} staff", r["revenue"],
+                                          r["sites_count"] != "" and f"{r['sites_count']} site(s)") if x)
+            print(f"{r['verdict']:32} {r['score']:>3}  {r['uen']:12} {(r['name'] or r['input'])[:40]:40} "
+                  f"{r['evidence_level']:8} {size}")
+        counts: dict[str, int] = {}
+        for r in rows:
+            counts[r["verdict"]] = counts.get(r["verdict"], 0) + 1
+        print(f"{len(rows)} companies: " + ", ".join(f"{k} {v}" for k, v in sorted(counts.items()))
+              + f"; web-checked {sum(r['evidence_level'] == 'web' for r in rows)}")
+        if args.save:
+            print(f"saved {mc.rel_posix(p, root)} (+ .xlsx, .json)")
     return 0
 
 

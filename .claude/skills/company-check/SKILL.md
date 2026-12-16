@@ -6,7 +6,7 @@ description: 'Check whether a Singapore company is legitimate, by UEN or name: A
 
 ## When to use
 - `/company-check <UEN or company name>`: one company, full check with web evidence.
-- `/company-check batch` (my book), `batch --pool`, or `batch --file <csv>`: registry checks for many companies.
+- `/company-check batch` (my book), `batch --pool`, or `batch --file <csv>`: a table for many companies (score, verdict, employees, revenue, sites, sources), exported to CSV and Excel; optional web checks for a chosen subset (see bulk table).
 - `/company-check refresh`: download the latest ACRA, BCA, GeBIZ and HDB data (ACRA updates mid-month).
 - `/company-check stats`: data freshness, counts and the cross-check (~2.12M UEN register rows, ~624K live).
 - `/company-check leads [industries]`: new leads from live ACRA companies that fit the SG ICP, optionally enriched by a data vendor.
@@ -32,6 +32,13 @@ description: 'Check whether a Singapore company is legitimate, by UEN or name: A
 1. `python3 scripts/company_check.py batch --owner me --save` (or `--pool`, `--file <csv>`). It runs registry checks only and writes `company-check/reports/batch-<date>.csv`.
 2. Show the table sorted by verdict: Not active and Caution first.
 3. Offer a full web check for the ones worth it (Caution, or "Registry OK - needs web check" on hot accounts): one `verifier` per company with all four focuses in one go, at most 5 at a time, then step 3 above for each.
+
+## Steps: bulk table (hundreds or thousands of UENs)
+1. Registry pass, free and fast: `python3 scripts/company_check.py batch --file <csv> --save` (a `uen`, `name` or `company` column; duplicates are dropped). It reuses any saved check newer than `--max-age` days (default 90), so companies already web-checked keep their headcount, revenue and sites. It writes `company-check/reports/batch-<date>.csv`, `.xlsx` (Excel) and `.json`. Show the counts by verdict.
+2. Web queue: `python3 scripts/company_check.py batch --file <csv> --queue` lists live companies with no fresh web check, Caution first. Say how many there are and the rough cost (about 1-1.5 minutes and ~40K tokens per company). Ask how many to web-check: Caution only, the top N (`--queue N`), or all. Never start without the answer.
+3. For each queued company, one `verifier` with `focus: all`, at most 5 at a time. After each: `python3 scripts/company_check.py check <uen> --evidence company-check/evidence/<uen>/<date>-evidence.json --save`. Report progress every 50; the user may stop at any time, and re-running step 2 resumes where it stopped.
+4. Final table: run step 1 again. Show the top rows (verdict, score, employees, revenue, sites, each with its source) and the paths of the `.xlsx` and `.csv`. Blank cells mean unknown. "estimate" columns flag modelled figures. Size never comes from ACRA.
+5. In console mode (`MAMA_CARDS=on`), show a `DataTable` bound to `/rows` of the batch `.json` (dataRef); never type the numbers.
 
 ## Steps: leads
 1. `python3 scripts/company_check.py leads --save` (or `--industries fnb,clinics --limit 50`). It lists live Local Companies whose SSIC fits an ICP industry (`knowledge/icp.md` `ssic_prefixes`), with an annual return in 13 months, at least 12 months old, an own address (not shared, not home-based), not a shell-like SSIC, and not already an account; ranked by age, officers, audit, GeBIZ and BCA. Saved to `company-check/leads/<date>-acra-leads.csv`.

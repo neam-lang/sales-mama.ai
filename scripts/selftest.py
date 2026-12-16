@@ -1362,6 +1362,47 @@ def t_company_check(r: Runner) -> None:
     r.record("company_check: vendor enrichment fills employees/domain and flags the ICP size band",
              code == 0 and rows and rows[0].get("icp_size") == "yes" and rows[0].get("domain") == "brightpath.example",
              out + err)
+
+    # bulk table: saved web reports are reused, registry-only rows stay blank, queue resumes the web phase
+    mc.write_text(hc, json.dumps({"headcount": [{"kind": "size_band", "min": 50, "detail": "above 50 (EMIS profile)",
+                                                 "source": "EMIS", "estimate": True}]}))
+    c = e1(check("202012345K", "--evidence", str(hc)))
+    r.record("company_check: headcount text has no double brackets",
+             c.get("result") == "pass" and ") (" not in c.get("detail", "") and "((" not in c.get("detail", ""),
+             str(c))
+    bulk = root.parent / "bulk.csv"
+    mc.write_text(bulk, "uen\n202012345K\n202012345K\n201811111A\n202599999B\n201500001C\n201900002D\n")
+    code, out, err = r.py("company_check.py", "batch", "--file", str(bulk), "--json", email=MEI)
+    rows = _json(out) if out.strip().startswith("[") else []
+    by = {x.get("uen"): x for x in rows}
+    web, reg = by.get("202012345K") or {}, by.get("201900002D") or {}
+    cols = {"verdict", "score", "evidence_level", "employees", "employees_source", "revenue", "revenue_source",
+            "sites_count", "multi_site", "sites_source", "website", "gebiz", "bca", "adverse", "report"}
+    r.record("company_check: bulk table has size + source columns; saved web report reused; dupes dropped",
+             code == 0 and len(rows) == 5 and cols <= set(web) and web.get("evidence_level") == "web"
+             and web.get("employees") and web.get("employees_source") and str(web.get("sites_count")) == "2"
+             and web.get("multi_site") == "yes" and reg.get("evidence_level") == "registry"
+             and not reg.get("employees") and not reg.get("sites_count"), json.dumps(rows)[:600] + err)
+    code, out, err = r.py("company_check.py", "batch", "--file", str(bulk), "--save", email=MEI)
+    stem = root / "company-check" / "reports" / "batch-2026-11-03"
+    xl = stem.with_suffix(".xlsx")
+    try:
+        import zipfile
+        with zipfile.ZipFile(xl) as z:
+            sheet = z.read("xl/worksheets/sheet1.xml").decode()
+            xl_ok = z.testzip() is None and "BRIGHTPATH" in sheet and sheet.count("<row ") == 6
+    except (OSError, KeyError, zipfile.BadZipFile):
+        xl_ok = False
+    r.record("company_check: bulk --save writes CSV + Excel + JSON data (no view: ADR-0009)",
+             code == 0 and stem.with_suffix(".csv").is_file() and xl_ok
+             and len(_json(mc.read_text(stem.with_suffix(".json"))).get("rows", [])) == 5, out[-300:] + err)
+    code, out, err = r.py("company_check.py", "batch", "--file", str(bulk), "--queue", email=MEI)
+    q = [x.get("uen") for x in (_json(out) if out.strip().startswith("[") else [])]
+    r.record("company_check: --queue lists live companies without a web report, Caution first",
+             code == 0 and "202012345K" not in q and "201500001C" not in q and q[:1] == ["201811111A"]
+             and "201900002D" in q, str(q) + err)
+    for f in (bulk, stem.with_suffix(".csv"), stem.with_suffix(".json"), stem.with_suffix(".xlsx")):
+        f.unlink(missing_ok=True)
     for f in (rep_md, rep_md.with_suffix(".json"), ev, bad, few, est, vj, lead_csv):
         f.unlink(missing_ok=True)
 

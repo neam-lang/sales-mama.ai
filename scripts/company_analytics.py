@@ -238,13 +238,7 @@ def district_series(rows: list[dict]) -> dict:
 # Questions
 # ----------------------------------------------------------------------------
 def latest_report(root: Path, uen: str) -> dict | None:
-    files = sorted((root / "company-check" / "reports").glob(f"*-{uen}.json"))
-    if not files:
-        return None
-    try:
-        return json.loads(mc.read_text(files[-1])) | {"report_file": mc.rel_posix(files[-1].with_suffix(".md"), root)}
-    except ValueError:
-        return None
+    return cc.latest_report(root, uen)
 
 
 def evidence_list(root: Path, uen: str) -> list[dict]:
