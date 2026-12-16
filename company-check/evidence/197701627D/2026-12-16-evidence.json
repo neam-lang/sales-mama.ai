@@ -1,0 +1,12 @@
+{"uen": "197701627D", "focus": "all",
+ "website": {"url": "https://nkrcontinental.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197701627D/2026-12-16-all-website.md"},
+ "premises": {"seen": true, "detail": "corporate office and showroom at Midview City, 40 Sin Ming Lane (registered address) per group site", "snapshot": "company-check/evidence/197701627D/2026-12-16-all-website.md"},
+ "headcount": [{"kind": "job_postings", "min": 2, "max": null, "detail": "2 distinct roles seen (e2i Field Service Technician with UEN; foundit driver role); posting dates not shown", "source": "e2i, foundit.sg (snippet)", "date": "2026", "estimate": false, "snapshot": "company-check/evidence/197701627D/2026-12-16-all-hiring.md"}],
+ "sites": [{"kind": "office", "name": "Corporate Office & Showroom, Midview City", "area": "Sin Ming (57)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197701627D/2026-12-16-all-website.md"},
+           {"kind": "warehouse", "name": "Service Centre & Warehouse, Corporation Place", "area": "Jurong (61)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197701627D/2026-12-16-all-website.md"},
+           {"kind": "site", "name": "17A Joo Yee Road", "area": "Jurong (61)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197701627D/2026-12-16-all-website.md"}],
+ "activity": [{"date": "2026", "what": "hiring field service technician (e2i job page, exact date not shown)", "snapshot": "company-check/evidence/197701627D/2026-12-16-all-hiring.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website is the NKR Continental group site; Malaysian group entities not counted; Joo Yee Road entry purpose unclear; job posting dates unverified; about/careers pages timed out.",
+ "suspicious": []}

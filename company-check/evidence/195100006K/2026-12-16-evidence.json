@@ -1,0 +1,10 @@
+{"uen": "195100006K", "focus": "all",
+ "website": {"url": "https://guthrie.com.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/195100006K/2026-12-16-all-website.md"},
+ "premises": {"seen": true, "detail": "office at registered address 6 Aljunied Ave 3 #04-00 per website contact and BCA directory snippet", "snapshot": "company-check/evidence/195100006K/2026-12-16-all-website.md"},
+ "headcount": [{"kind": "size_band", "min": 101, "max": 1000, "detail": "JobStreet employer profile size band", "source": "JobStreet", "date": "undated", "estimate": true, "snapshot": "company-check/evidence/195100006K/2026-12-16-all-jobs.md"}],
+ "sites": [{"kind": "office", "name": "Guthrie Engineering Building", "area": "Aljunied (389932)", "count": null, "source": "company site", "snapshot": "company-check/evidence/195100006K/2026-12-16-all-website.md"}],
+ "activity": [{"date": "2026", "what": "hiring construction managers, electrical engineers, PM and accountant on job boards (dates per search summary)", "snapshot": "company-check/evidence/195100006K/2026-12-16-all-jobs.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Subsidiary of Guthrie GTS; job posting dates and BCA renewal after 2026-07-01 not verified; no MyCareersFuture postings surfaced; no revenue found.",
+ "suspicious": []}

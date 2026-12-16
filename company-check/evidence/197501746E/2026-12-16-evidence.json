@@ -1,0 +1,11 @@
+{"uen": "197501746E", "focus": "all",
+ "website": {"url": "https://www.munichre.com", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197501746E/2026-12-16-all-munichre-50-years.md"},
+ "premises": {"seen": true, "detail": "Munich Re Singapore office at 18 Cross Street #08-01 (the registered address) per group contact page and 50-year article", "snapshot": "company-check/evidence/197501746E/2026-12-16-all-munichre-contact.md"},
+ "headcount": [{"kind": "job_postings", "min": 1, "max": null, "detail": "1 Senior Underwriter posting dated 2026-12-06, seen via aggregator, not on MyCareersFuture directly", "source": "RecordOwl job listing", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/197501746E/2026-12-16-all-recordowl-profile.md"}],
+ "sites": [{"kind": "office", "name": "Munich Re Singapore, 18 Cross", "area": "Raffles Place / Cross Street (048)", "count": null, "source": "group contact page", "snapshot": "company-check/evidence/197501746E/2026-12-16-all-munichre-contact.md"}],
+ "activity": [{"date": "2026-12-06", "what": "Senior Underwriter job posted (aggregator)", "snapshot": "company-check/evidence/197501746E/2026-12-16-all-recordowl-profile.md"},
+              {"date": "2025-11-20", "what": "Munich Re article on 50 years of the Singapore hub names the company's 1975 founding", "snapshot": "company-check/evidence/197501746E/2026-12-16-all-munichre-50-years.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Munich Re subsidiary; the group site names the company but the office belongs to the Singapore branch; nearly 400 hub staff (2024) cover several group units and are not counted as this entity's headcount; no revenue found",
+ "suspicious": []}

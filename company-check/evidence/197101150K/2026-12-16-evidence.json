@@ -1,0 +1,11 @@
+{"uen": "197101150K", "focus": "all",
+ "website": {"url": "http://www.ngeecheng.com", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/197101150K/2026-12-16-identity-ngeecheng-website.md"},
+ "premises": {"seen": true, "detail": "Street Directory business listing at 130 Tagore Lane, the registered address", "snapshot": "company-check/evidence/197101150K/2026-12-16-identity-listings.md"},
+ "headcount": [],
+ "revenue": [],
+ "sites": [{"kind": "office", "name": "Ngee Cheng Electric, Tagore Lane", "area": "Sindo Industrial Estate / Yio Chu Kang (787555)", "count": null, "source": "business listing", "snapshot": "company-check/evidence/197101150K/2026-12-16-identity-listings.md"}],
+ "activity": [],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website uses short form 'Ngee Cheng Electric Co. Pte. Ltd.' (not exact legal name), copyright 2025, sub-pages 404; no MCF postings, news or dated activity found in 12 months; searches partly timed out.",
+ "suspicious": []}

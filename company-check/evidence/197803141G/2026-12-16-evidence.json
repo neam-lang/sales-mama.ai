@@ -1,0 +1,9 @@
+{"uen": "197803141G", "focus": "all",
+ "website": {"url": "https://www.technomarine.com.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197803141G/2026-12-16-all-website.md"},
+ "premises": {"seen": true, "detail": "office at 127 Ubi Avenue 4, Tong Xing Complex (registered address) per contact page", "snapshot": "company-check/evidence/197803141G/2026-12-16-all-website.md"},
+ "sites": [{"kind": "office", "name": "Techno-Marine Ubi office", "area": "Ubi (40)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197803141G/2026-12-16-all-website.md"}],
+ "activity": [],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Group units on the site are separately named companies and not counted; job ads seen on aggregators are undated and not on MyCareersFuture search; no headcount or revenue found.",
+ "suspicious": []}
