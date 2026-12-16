@@ -1,0 +1,18 @@
+{"uen": "196000026W", "focus": "all",
+ "website": {"url": "https://eaglebrand.com.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/196000026W/2026-12-16-all-eaglebrand-website.md"},
+ "premises": {"seen": true, "detail": "own 7-storey Borden Centre at the registered address (manufacturing, office, warehouse) per company site", "snapshot": "company-check/evidence/196000026W/2026-12-16-all-eaglebrand-website.md"},
+ "headcount": [
+  {"kind": "stated", "min": 60, "max": null, "detail": "company site: over 60 employees", "source": "company site", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/196000026W/2026-12-16-all-eaglebrand-website.md"},
+  {"kind": "size_band", "min": 51, "max": 100, "detail": "JobStreet company profile band (search snippet)", "source": "JobStreet", "date": "2026-12", "estimate": true, "snapshot": "company-check/evidence/196000026W/2026-12-16-all-jobs.md"}
+ ],
+ "sites": [
+  {"kind": "factory", "name": "Borden Centre (plant, office, warehouse, showroom)", "area": "Jalan Kilang, Bukit Merah (postal sector 15)", "count": null, "source": "company site", "snapshot": "company-check/evidence/196000026W/2026-12-16-all-eaglebrand-website.md"}
+ ],
+ "activity": [
+  {"date": "unknown", "what": "job postings (automation engineer, production and compliance executive) on Foundit; dates not confirmed", "snapshot": "company-check/evidence/196000026W/2026-12-16-all-jobs.md"},
+  {"date": "2024-03", "what": "latest brand news/blog items (approximate date); 2023 badminton sponsorship", "snapshot": "company-check/evidence/196000026W/2026-12-16-all-news-page.md"}
+ ],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No revenue source found; 'Borden Eagle Group' and 'Borden Eagle Singapore Pte Ltd' are related names, not counted as this company; recent activity within 12 months not confirmed by date.",
+ "suspicious": []}

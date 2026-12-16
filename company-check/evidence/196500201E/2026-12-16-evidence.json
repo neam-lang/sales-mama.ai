@@ -1,0 +1,14 @@
+{"uen": "196500201E", "focus": "all",
+ "website": {"url": "https://georgekent.net/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/196500201E/2026-12-16-identity-parent-website.md"},
+ "premises": {"seen": false, "detail": "only the registered office (Raffles City Tower) in a third-party directory; no contact page or map listing seen", "snapshot": "company-check/evidence/196500201E/2026-12-16-identity-registry-aggregator.md"},
+ "headcount": [],
+ "revenue": [],
+ "sites": [],
+ "activity": [
+  {"date": "2024-01-15", "what": "took 70% stake in George Kent (Vietnam) to assemble water meters (Malaysian press; older than 12 months)", "snapshot": "company-check/evidence/196500201E/2026-12-16-people-vietnam-jv.md"},
+  {"date": "2025-11", "what": "PUB large water meter supply award FY2025-26 per third-party directory snippet (unverified, dates inconsistent)", "snapshot": "company-check/evidence/196500201E/2026-12-16-identity-registry-aggregator.md"}
+ ],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Singapore holding/trading subsidiary of Bursa-listed George Kent (Malaysia) Bhd; no own website, no SG headcount, revenue or job postings found; PUB award not verified on GeBIZ.",
+ "suspicious": []}

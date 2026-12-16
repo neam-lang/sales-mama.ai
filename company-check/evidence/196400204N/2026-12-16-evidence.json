@@ -1,0 +1,15 @@
+{"uen": "196400204N", "focus": "all",
+ "website": {"url": "https://www.sigmacable.com", "shows_name": true, "shows_uen": false, "detail": "shows 'Sigma Cable Company (Pte) Ltd' (short form)", "snapshot": "company-check/evidence/196400204N/2026-12-16-all-sigmacable-website.md"},
+ "premises": {"seen": true, "detail": "factory/office at registered address 19 Benoi Road per company contact page and job postings", "snapshot": "company-check/evidence/196400204N/2026-12-16-all-sigmacable-website.md"},
+ "headcount": [],
+ "sites": [
+  {"kind": "factory", "name": "Benoi Road cable plant", "area": "Benoi, Jurong (postal sector 62)", "count": null, "source": "company site", "snapshot": "company-check/evidence/196400204N/2026-12-16-all-sigmacable-website.md"}
+ ],
+ "activity": [
+  {"date": "unknown", "what": "job postings for maintenance engineer and deputy GM under the legal name (Foundit; dates not visible)", "snapshot": "company-check/evidence/196400204N/2026-12-16-all-jobs.md"},
+  {"date": "2026-04", "what": "parent APWC FY2025 results cite Singapore public-sector order completions (group level, not confirmed as this company)", "snapshot": "company-check/evidence/196400204N/2026-12-16-all-parent-apwc-fy2025.md"}
+ ],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No company-level headcount or revenue found; parent APWC (Nasdaq) figures are group/segment only; website copyright 2021 and stale.",
+ "suspicious": ["official website footer carries an unrelated 'Boris FX Crack' pirated-software ad link (possible compromise or SEO spam)"]}

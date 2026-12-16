@@ -1,0 +1,13 @@
+{"uen": "197902191W", "focus": "all",
+ "website": {"url": "https://www.lego.com/en-sg", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/197902191W/2026-12-16-all-website.md"},
+ "premises": {"seen": true, "detail": "office at 38 Beach Road #13-11 South Beach Tower (registered address) per lego.com contact page; hub over four floors per 2026 news", "snapshot": "company-check/evidence/197902191W/2026-12-16-all-website.md"},
+ "headcount": [{"kind": "stated", "min": 540, "max": null, "detail": "LEGO careers page: 540+ people at the Singapore hub", "source": "lego.com careers", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/197902191W/2026-12-16-all-careers-hub.md"},
+               {"kind": "news", "min": 500, "max": null, "detail": "more than 500 people in Singapore after hub expansion", "source": "Alvinology / Marketech APAC", "date": "2026-02", "estimate": false, "snapshot": "company-check/evidence/197902191W/2026-12-16-all-hub-expansion.md"}],
+ "sites": [{"kind": "office", "name": "LEGO Asia-Pacific hub, South Beach Tower", "area": "Beach Road (189767)", "count": null, "source": "lego.com contact page and news", "snapshot": "company-check/evidence/197902191W/2026-12-16-all-hub-expansion.md"}],
+ "activity": [{"date": "2026-02-16", "what": "expanded Singapore APAC hub to four floors, 7,000+ sqm (news)", "snapshot": "company-check/evidence/197902191W/2026-12-16-all-hub-expansion.md"},
+              {"date": "2026-05", "what": "LEGO Botanicals activation at Jewel Changi (LEGO SG local news)", "snapshot": "company-check/evidence/197902191W/2026-12-16-all-local-events.md"},
+              {"date": "2026-06", "what": "World Cup promotion across Singapore LEGO Certified Stores", "snapshot": "company-check/evidence/197902191W/2026-12-16-all-local-events.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Group site names only LEGO System A/S, not this entity; headcount figures are for the LEGO Singapore hub and assumed to sit in this company; Certified Stores not counted (operator unconfirmed); no revenue found.",
+ "suspicious": []}

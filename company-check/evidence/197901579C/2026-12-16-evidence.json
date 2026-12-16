@@ -1,0 +1,11 @@
+{"uen": "197901579C", "focus": "all",
+ "website": {"url": "https://www.jmss.com.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197901579C/2026-12-16-all-website.md"},
+ "premises": {"seen": true, "detail": "manufacturing plant at 440 Ang Mo Kio Industrial Park 1 (registered address) per directory and employer profiles; website shows no address", "snapshot": "company-check/evidence/197901579C/2026-12-16-all-premises-headcount.md"},
+ "headcount": [{"kind": "stated", "min": 730, "max": 730, "detail": "JobStreet employer profile states a workforce of about 730 (snippet; page 403)", "source": "JobStreet company profile", "date": "undated", "estimate": false, "snapshot": "company-check/evidence/197901579C/2026-12-16-all-premises-headcount.md"},
+               {"kind": "news", "min": 600, "max": null, "detail": "more than 600 employees in 2018 trade profile", "source": "APAC Outlook", "date": "2018-06", "estimate": false, "snapshot": "company-check/evidence/197901579C/2026-12-16-all-apac-outlook-2018.md"}],
+ "sites": [{"kind": "factory", "name": "JMS Singapore plant", "area": "Ang Mo Kio Industrial Park 1 (569620)", "count": null, "source": "directory listings and APAC Outlook", "snapshot": "company-check/evidence/197901579C/2026-12-16-all-premises-headcount.md"}],
+ "activity": [{"date": "2026-04", "what": "formed an Egypt blood-bag joint venture (18% stake) per parent JMS Co. disclosure", "snapshot": "company-check/evidence/197901579C/2026-12-16-all-egypt-jv.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "730 headcount is undated; Batam/Philippines/Thailand units are group companies, not counted as this company's sites; no MyCareersFuture postings surfaced; no revenue found.",
+ "suspicious": []}

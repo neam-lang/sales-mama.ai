@@ -1,0 +1,15 @@
+{"uen": "197000400K", "focus": "all",
+ "website": {"url": "https://parkavenuegroup.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197000400K/2026-12-16-all-website.md"},
+ "premises": {"seen": true, "detail": "Park Avenue Clemenceau serviced residences at the registered address 81A Clemenceau Ave (UE Square), per group site and booking listings", "snapshot": "company-check/evidence/197000400K/2026-12-16-all-listings.md"},
+ "sites": [
+  {"kind": "site", "name": "Park Avenue Clemenceau (serviced residence + serviced office)", "area": "River Valley / UE Square (sector 23)", "count": 3, "source": "company site (3 Singapore properties listed)", "snapshot": "company-check/evidence/197000400K/2026-12-16-all-website.md"},
+  {"kind": "site", "name": "Park Avenue Rochester (serviced residence + serviced office)", "area": "one-north / Buona Vista", "count": null, "source": "company site", "snapshot": "company-check/evidence/197000400K/2026-12-16-all-website.md"},
+  {"kind": "site", "name": "Park Avenue Robertson", "area": "Kim Yam Road / Robertson Quay", "count": null, "source": "company site", "snapshot": "company-check/evidence/197000400K/2026-12-16-all-website.md"}
+ ],
+ "activity": [
+  {"date": "2026-01", "what": "former Park Avenue Changi hotel sold by ESR-REIT to Coliwoo for S$101m (completed 2026-03); link to this company not confirmed", "snapshot": "company-check/evidence/197000400K/2026-12-16-all-changi-sale.md"}
+ ],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site footer names the company but group structure (UE/Yanlord) not stated; 537 rooms figure is group-level; no MyCareersFuture postings or staff/revenue figures found; China properties not counted.",
+ "suspicious": []}

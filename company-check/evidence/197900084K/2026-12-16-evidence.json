@@ -1,0 +1,11 @@
+{"uen": "197900084K", "focus": "all",
+ "website": {"url": "https://www.src.com.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197900084K/2026-12-16-all-website.md"},
+ "premises": {"seen": true, "detail": "refinery at 1 Merlimau Road (Jurong Island), the registered address, per site contact details", "snapshot": "company-check/evidence/197900084K/2026-12-16-all-website.md"},
+ "headcount": [{"kind": "job_postings", "min": 3, "max": null, "detail": "3 distinct roles listed in e2i jobs booklet as of April 2026; no MyCareersFuture pages surfaced", "source": "e2i (search snippet)", "date": "2026-04", "estimate": false, "snapshot": "company-check/evidence/197900084K/2026-12-16-all-hiring.md"}],
+ "sites": [{"kind": "factory", "name": "SRC refinery (290,000 bpd)", "area": "Jurong Island (Pulau Merlimau)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197900084K/2026-12-16-all-website.md"}],
+ "activity": [{"date": "2026-05-14", "what": "ENEOS agreed to buy Chevron's 50% stake in SRC (news), closing expected 2027", "snapshot": "company-check/evidence/197900084K/2026-12-16-all-eneos-stake.md"},
+              {"date": "2026-04-14", "what": "hiring engineers and process technicians (e2i jobs booklet)", "snapshot": "company-check/evidence/197900084K/2026-12-16-all-hiring.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site shows trading name without 'Private Limited'; no revenue disclosed (50/50 JV of SPC/PetroChina and Chevron); third-party headcount models (~255 to ~765) conflict and were not used.",
+ "suspicious": []}

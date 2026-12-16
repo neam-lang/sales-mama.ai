@@ -1,0 +1,22 @@
+{"uen": "197501452K", "focus": "all",
+ "website": {"url": "https://www.kwe.com/local/singapore/en/about/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197501452K/2026-12-16-all-website.md"},
+ "premises": {"seen": true, "detail": "head office at the registered address (#07-21 ESR BizPark @ Changi) per KWE Singapore page, with phone and fax", "snapshot": "company-check/evidence/197501452K/2026-12-16-all-website.md"},
+ "headcount": [
+  {"kind": "size_band", "min": 101, "max": 1000, "detail": "JobStreet Singapore company profile band (search snippet; page 403); same band shown for Malaysia, may be generic", "source": "JobStreet", "date": "2026-12", "estimate": true, "snapshot": "company-check/evidence/197501452K/2026-12-16-all-jobs-size.md"}
+ ],
+ "sites": [
+  {"kind": "office", "name": "KWE Singapore head office (temporary during rebuild)", "area": "Changi Business Park (sector 48)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197501452K/2026-12-16-all-website.md"},
+  {"kind": "warehouse", "name": "Changi South headquarters warehouse (under reconstruction, opening 2027-12)", "area": "Changi South (sector 48)", "count": null, "source": "press release 2025-08-27", "snapshot": "company-check/evidence/197501452K/2026-12-16-all-hq-warehouse-2025.md"},
+  {"kind": "warehouse", "name": "Jurong West Bulim warehouse", "area": "Bulim / Jurong West", "count": null, "source": "company site news (2020)", "snapshot": "company-check/evidence/197501452K/2026-12-16-all-gdp-cert-2020.md"},
+  {"kind": "site", "name": "Air Freight Centre", "area": "Changi (area not stated)", "count": null, "source": "company site news (2020)", "snapshot": "company-check/evidence/197501452K/2026-12-16-all-gdp-cert-2020.md"}
+ ],
+ "activity": [
+  {"date": "2025-08-27", "what": "announced reconstruction of Changi South HQ warehouse (groundbreaking 2025-08-01, opening 2027-12); outside 12-month window but project ongoing", "snapshot": "company-check/evidence/197501452K/2026-12-16-all-hq-warehouse-2025.md"},
+  {"date": "2026-12", "what": "multiple job openings on aggregators under the legal name (undated, not counted)", "snapshot": "company-check/evidence/197501452K/2026-12-16-all-jobs-size.md"}
+ ],
+ "adverse": [
+  {"what": "CCS penalty (~S$771,497, leniency discount) for Japan-Singapore air freight forwarding price fixing, jointly with Japanese parent", "date": "2014-12-11", "about": "company", "snapshot": "company-check/evidence/197501452K/2026-12-16-all-cccs-2014.md"}
+ ],
+ "mas_alert": false,
+ "notes": "Subsidiary of Kintetsu World Express Inc (kwe.com); no Singapore headcount or revenue found; global headcount figures not used; Air Freight Centre location not stated; adverse item is 2014 and historical.",
+ "suspicious": []}
