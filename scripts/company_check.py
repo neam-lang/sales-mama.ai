@@ -120,12 +120,23 @@ def chk(cid: str, name: str, result: str, detail: str, source: str = "ACRA") -> 
     return {"id": cid, "check": name, "result": result, "detail": detail, "source": source}
 
 
-def merge_evidence(paths: list[str]) -> dict:
-    ev: dict = {"activity": [], "adverse": [], "vendor": [], "headcount": [], "revenue": [], "sites": []}
+LIST_KEYS = ("activity", "adverse", "vendor", "headcount", "revenue", "sites")
+RISK_KEYS = {"adverse", "mas_alert"}
+
+
+def merge_evidence(paths: list) -> dict:
+    """Merge verifier / data evidence (file paths or dicts). `searched` records which topics were actually
+    looked at, so a topic nobody searched stays unknown instead of reading as "none found"."""
+    ev: dict = {k: [] for k in LIST_KEYS}
+    searched: set[str] = set()
     for p in paths:
-        data = json.loads(Path(p).read_text(encoding="utf-8"))
+        data = p if isinstance(p, (dict, list)) else json.loads(Path(p).read_text(encoding="utf-8"))
         for item in data if isinstance(data, list) else [data]:
             for k, v in (item or {}).items():
+                if k in LIST_KEYS or k == "mas_alert" or k == "premises":
+                    searched.add(k)
+                elif k == "website" and isinstance(v, dict) and ("shows_name" in v or "shows_uen" in v):
+                    searched.add(k)
                 if k in ("activity", "adverse", "vendor", "headcount", "revenue", "sites"):
                     ev[k] += list(v or [])
                 elif k == "mas_alert":
@@ -134,18 +145,36 @@ def merge_evidence(paths: list[str]) -> dict:
                     ev[k] = {**ev[k], **{a: b for a, b in v.items() if b not in (None, "")}}
                 elif v not in (None, ""):
                     ev.setdefault(k, v)
+    ev["searched"] = sorted(searched | set(ev.get("searched") or []))
     return ev
 
 
+def web_checked(ev: dict | None) -> bool:
+    """A verifier searched the risk topic (legacy saved evidence without `searched` counts as web-checked)."""
+    if not ev:
+        return False
+    s = ev.get("searched")
+    return True if s is None else bool(RISK_KEYS & set(s))
+
+
+_CRM_CACHE: dict[str, dict[str, tuple[int | None, str]]] = {}
+
+
 def crm_employees(root: Path, uen: str) -> tuple[int | None, str]:
-    for page in mc.iter_pages("account", root):
-        m = page.meta or {}
-        if re.sub(r"\s+", "", mc.norm(m.get("reg_id"))).upper() == uen:
-            try:
-                return int(m.get("employees")), page.rel
-            except (TypeError, ValueError):
-                return None, page.rel
-    return None, ""
+    """Headcount from the account page with this registry ID (read once per process; batches call it a lot)."""
+    key = str(root)
+    if key not in _CRM_CACHE:
+        idx: dict[str, tuple[int | None, str]] = {}
+        for page in mc.iter_pages("account", root):
+            m = page.meta or {}
+            rid = re.sub(r"\s+", "", mc.norm(m.get("reg_id"))).upper()
+            if rid and rid not in idx:
+                try:
+                    idx[rid] = (int(m.get("employees")), page.rel)
+                except (TypeError, ValueError):
+                    idx[rid] = (None, page.rel)
+        _CRM_CACHE[key] = idx
+    return _CRM_CACHE[key].get(uen, (None, ""))
 
 
 HEADCOUNT_RANK = {"stated": 0, "team_page": 1, "job_postings": 2, "award": 3, "news": 3, "crm": 4,
@@ -334,14 +363,17 @@ def evaluate(root: Path, con: sqlite3.Connection, row: dict, cfg: dict, ev: dict
         out.append(chk("A3", "Website identity", "pass",
                        f"{web['url']} shows the {'UEN' if web.get('shows_uen') else 'legal name'}", web.get("snapshot") or "web"))
     else:
-        out.append(chk("A3", "Website identity", "unknown" if not web else "warn",
-                       "no web evidence yet" if not web else f"{web.get('url') or 'no website'}: name/UEN not shown",
+        looked = bool(web) and (ev.get("searched") is None or "website" in ev["searched"])
+        out.append(chk("A3", "Website identity", "warn" if web and looked else "unknown",
+                       f"{web.get('url') or 'no website'}: name/UEN not shown" if web and looked
+                       else (f"{web['url']}: identity not checked" if web.get("url") else "no web evidence yet"),
                        web.get("snapshot") or "web"))
     cutoff = (today - dt.timedelta(days=365)).isoformat()
     recent = [a for a in ev.get("activity") or [] if str(a.get("date", "")) >= cutoff]
-    out.append(chk("A4", "Recent activity", "pass" if recent else ("unknown" if not ev else "warn"),
+    act_looked = bool(ev) and (ev.get("searched") is None or "activity" in ev["searched"])
+    out.append(chk("A4", "Recent activity", "pass" if recent else ("warn" if act_looked else "unknown"),
                    f"{len(recent)} item(s) in 12 months, e.g. {recent[0].get('what', '')}" if recent
-                   else ("no web evidence yet" if not ev else "nothing found in 12 months"),
+                   else ("nothing found in 12 months" if act_looked else "not searched yet"),
                    recent[0].get("snapshot", "web") if recent else "web"))
 
     # R1-R3 red flags
@@ -359,8 +391,8 @@ def evaluate(root: Path, con: sqlite3.Connection, row: dict, cfg: dict, ev: dict
                        "historic, subsidiary or undated: " + "; ".join(a.get("what", "")[:120] for a in adverse),
                        adverse[0].get("snapshot") or "web"))
     else:
-        out.append(chk("R1", "Adverse media / MAS alert", "pass" if ev else "unknown",
-                       "none found" if ev else "no web evidence yet", "web"))
+        out.append(chk("R1", "Adverse media / MAS alert", "pass" if web_checked(ev) else "unknown",
+                       "none found" if web_checked(ev) else "not searched yet", "web"))
     shell = any(str(row.get("ssic") or "").startswith(str(p)) for p in mc.as_list(f.get("shell_ssic_prefixes")))
     shared = any(c["id"] == "P2" and c["result"] == "warn" for c in out)
     no_web = not (web.get("url"))
@@ -429,17 +461,17 @@ def verdict(checks: list[dict], has_evidence: bool, cfg: dict) -> tuple[str, int
         return "Red flag", score, reasons
     ar_ok = r.get("C1") in ("pass", "n/a")
     physical = r.get("P1") == "pass" and r.get("P2") != "warn"
-    if ar_ok and physical and r.get("E1") == "pass" and external >= 2 and r.get("R2") != "warn":
-        return "Verified", score, reasons
     if not has_evidence:
         return ("Registry OK - needs web check" if ar_ok and physical and r.get("C2") != "warn" else "Caution"), \
             score, reasons
+    if ar_ok and physical and r.get("E1") == "pass" and external >= 2 and r.get("R2") != "warn":
+        return "Verified", score, reasons
     if (ar_ok or r.get("C1") == "warn") and r.get("P1") == "pass" and external >= 1 and r.get("R2") != "warn":
         return "Likely legitimate", score, reasons  # a filing only just due (grace window) doesn't block this
     return "Caution", score, reasons
 
 
-def run_check(root: Path, con, cfg: dict, query: str, evidence: list[str] | None = None) -> dict:
+def run_check(root: Path, con, cfg: dict, query: str, evidence: list | None = None) -> dict:
     found = lookup(con, query, cfg)
     row = found["match"]
     base = {"query": query, "how": found["how"], "candidates": found["candidates"],
@@ -455,7 +487,7 @@ def run_check(root: Path, con, cfg: dict, query: str, evidence: list[str] | None
     ev = merge_evidence(evidence) if evidence else None
     checks = [chk("G1", "Found in ACRA", "pass", f"{row['uen']} by {found['how']}"),
               chk("G2", "Live", "pass", row["status"])] + evaluate(root, con, row, cfg, ev)
-    v, score, reasons = verdict(checks, bool(ev), cfg)
+    v, score, reasons = verdict(checks, web_checked(ev), cfg)
     home = any(c["id"] == "P3" and c["result"] == "info" for c in checks)
     address = (f"Home-based (HDB residential), postal sector {row['postal'][:2]}" if home else
                " ".join(x for x in (row.get("block"), row.get("street"), f"#{row['level']}-{row['unit']}"
@@ -584,7 +616,8 @@ def table_row(root: Path, label: str, res: dict) -> dict:
     srcs = sorted({str(s.get("source") or "web") for s in st.get("items") or []})
     return {
         "input": label, "uen": res.get("uen", ""), "name": res.get("name", ""), "status": res.get("status", ""),
-        "verdict": res["verdict"], "score": res["score"], "evidence_level": "web" if ev else "registry",
+        "verdict": res["verdict"], "score": res["score"],
+        "evidence_level": "web" if web_checked(ev) else ("data" if ev else "registry"),
         "checked": res.get("checked", ""),
         "employees": num(hc) if hc else "", "employees_source": (hc or {}).get("source") or (hc or {}).get("kind", ""),
         "employees_estimate": ("yes" if hc.get("estimate") else "no") if hc else "",
@@ -598,41 +631,107 @@ def table_row(root: Path, label: str, res: dict) -> dict:
     }
 
 
+def _yes(v) -> bool:
+    return str(v).strip().lower() in ("true", "1", "yes", "y")
+
+
+def extra_evidence(x: dict, src: str) -> dict:
+    """Evidence from a bulk data extract (MyCareersFuture + web presence). Only values that exist."""
+    snap = x.get("mcf_snapshot_date") or "?"
+    ev: dict = {}
+    n = _int(int(float(x["mcf_employee_count_declared"]))) if (x.get("mcf_employee_count_declared") or "").strip() else None
+    jobs = int(float(x["mcf_jobs"])) if (x.get("mcf_jobs") or "").strip() else 0
+    hc = []
+    if n is not None:
+        hc.append({"kind": "stated", "min": n, "max": n, "detail": f"{n} employees declared on MyCareersFuture ({snap})",
+                   "source": "MyCareersFuture (employer-declared)", "date": snap, "snapshot": src})
+    if jobs > 0:
+        hc.append({"kind": "job_postings", "min": jobs, "max": None,
+                   "detail": f"{jobs} live job posting(s) on MyCareersFuture ({snap})",
+                   "source": "MyCareersFuture job postings", "date": snap, "snapshot": src})
+    if hc:
+        ev["headcount"] = hc
+    new30 = int(float(x["mcf_jobs_new_30d"])) if (x.get("mcf_jobs_new_30d") or "").strip() else 0
+    if new30 > 0:
+        ev["activity"] = [{"date": snap, "what": f"{new30} new job posting(s) in the 30 days to {snap} (MyCareersFuture)",
+                           "snapshot": src}]
+    dom = (x.get("web_domain") or "").strip()
+    if dom:
+        ev["website"] = {"url": f"https://{dom}", "snapshot": src}
+        if _yes(x.get("web_uen_verified")):
+            ev["website"]["shows_uen"] = True
+    return ev
+
+
+def read_extra(path: str | None) -> tuple[dict, list[str], list[dict]]:
+    """Bulk extract CSV keyed by UEN, its extra columns, and its sources (sibling .sources.json)."""
+    if not path:
+        return {}, [], []
+    p = Path(path)
+    rows = mc.read_csv(p)
+    cols = [c for c in (rows[0].keys() if rows else []) if c.lower() != "uen"]
+    src = p.with_name(p.stem + ".sources.json")
+    sources = json.loads(mc.read_text(src)) if src.is_file() else [{"source": "extra data", "path": str(path)}]
+    return {mc.norm(r.get("uen") or r.get("UEN")).upper(): r for r in rows}, cols, sources
+
+
 def batch_rows(root: Path, con, cfg: dict, args) -> list[dict]:
     rows, seen = [], set()
     cutoff = (mc.today() - dt.timedelta(days=int(args.max_age))).isoformat()
+    extra, cols, _ = read_extra(getattr(args, "extra", None))
+    try:
+        src = mc.rel_posix(Path(args.extra).resolve(), root) if extra else ""
+    except ValueError:
+        src = str(args.extra) if extra else ""
     for label, q in batch_queries(root, args):
         uen = q.upper() if UEN_RE.fullmatch(q.upper()) else (lookup(con, q, cfg).get("match") or {}).get("uen", "")
         saved = latest_report(root, uen) if uen else None
-        res = saved if saved and str(saved.get("checked", "")) >= cutoff else run_check(root, con, cfg, q)
+        x = extra.get(uen) or {}
+        if saved and str(saved.get("checked", "")) >= cutoff:
+            res = saved
+        else:
+            xe = extra_evidence(x, src) if x else {}
+            res = run_check(root, con, cfg, q, [xe] if xe else None)
         if res.get("uen") and res["uen"] in seen:
             continue
         seen.add(res.get("uen") or label)
-        rows.append(table_row(root, label, res))
+        rows.append({**table_row(root, label, res), **{c: x.get(c, "") for c in cols}})
     return rows
 
 
-def web_queue(rows: list[dict], limit: int = 0) -> list[dict]:
-    """Live companies with no fresh web report, Caution first, then Registry OK, then the rest."""
+def web_queue(rows: list[dict], limit: int = 0, by: str = "caution") -> list[dict]:
+    """Live companies with no fresh web check. by=caution: Caution first, then Registry OK, then the rest;
+    by=score: highest score first, older companies first on a tie."""
     order = {"Caution": 0, "Registry OK - needs web check": 1}
-    q = [r for r in rows if r["uen"] and r["verdict"] not in UNRESOLVED and r["evidence_level"] == "registry"]
-    q.sort(key=lambda r: (order.get(r["verdict"], 2), -int(r["score"] or 0), r["uen"]))
+    q = [r for r in rows if r["uen"] and r["verdict"] not in UNRESOLVED and r["evidence_level"] != "web"]
+    if by == "score":
+        q.sort(key=lambda r: (-int(r["score"] or 0), r.get("acra_registration_incorporation_date") or "9999", r["uen"]))
+    else:
+        q.sort(key=lambda r: (order.get(r["verdict"], 2), -int(r["score"] or 0), r["uen"]))
     return [{"uen": r["uen"], "name": r["name"], "verdict": r["verdict"], "score": r["score"]}
             for r in (q[:limit] if limit else q)]
 
 
-def write_xlsx(path: Path, fields: tuple | list, rows: list[dict], sheet: str = "Companies") -> None:
-    """A minimal Excel workbook (stdlib only): one sheet, bold frozen header, autofilter, numbers as numbers."""
-    import zipfile
-    from xml.sax.saxutils import escape
+def write_xlsx(path: Path, fields: tuple | list, rows: list[dict], sheet: str = "Companies",
+               more: list[tuple[str, list, list[dict]]] | None = None) -> None:
+    """A minimal Excel workbook (stdlib only): bold frozen header, autofilter, numbers as numbers.
+    `more` adds further sheets as (name, fields, rows)."""
+    sheets = [(sheet, list(fields), rows)] + list(more or [])
+    xml_sheets = [_sheet_xml(f, r) for _, f, r in sheets]
+    _write_workbook(path, [(n, f, r) for n, f, r in sheets], xml_sheets)
 
-    def col(i: int) -> str:
-        s = ""
-        i += 1
-        while i:
-            i, r = divmod(i - 1, 26)
-            s = chr(65 + r) + s
-        return s
+
+def _xl_col(i: int) -> str:
+    s = ""
+    i += 1
+    while i:
+        i, r = divmod(i - 1, 26)
+        s = chr(65 + r) + s
+    return s
+
+
+def _sheet_xml(fields: list, rows: list[dict]) -> str:
+    from xml.sax.saxutils import escape
 
     def cell(ref: str, v, style: int = 0) -> str:
         st = f' s="{style}"' if style else ""
@@ -640,26 +739,59 @@ def write_xlsx(path: Path, fields: tuple | list, rows: list[dict], sheet: str = 
             return f'<c r="{ref}"{st}><v>{v}</v></c>'
         text = escape(re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", str(v if v is not None else "")))
         return f'<c r="{ref}"{st} t="inlineStr"><is><t xml:space="preserve">{text}</t></is></c>'
-    last = col(len(fields) - 1)
-    data = ['<row r="1">' + "".join(cell(f"{col(i)}1", f, 1) for i, f in enumerate(fields)) + "</row>"]
+    last = _xl_col(len(fields) - 1)
+    data = ['<row r="1">' + "".join(cell(f"{_xl_col(i)}1", f, 1) for i, f in enumerate(fields)) + "</row>"]
     for n, r in enumerate(rows, start=2):
-        data.append(f'<row r="{n}">' + "".join(cell(f"{col(i)}{n}", r.get(f, "")) for i, f in enumerate(fields))
+        data.append(f'<row r="{n}">' + "".join(cell(f"{_xl_col(i)}{n}", r.get(f, "")) for i, f in enumerate(fields))
                     + "</row>")
-    widths = "".join(f'<col min="{i + 1}" max="{i + 1}" width="{min(60, max(10, len(f) + 2, *(min(60, len(str(r.get(f, "")))) for r in rows[:200])))}" customWidth="1"/>'
-                     for i, f in enumerate(fields))
-    ws = ('<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
-          '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">'
-          '<sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" state="frozen"/></sheetView></sheetViews>'
-          f'<cols>{widths}</cols><sheetData>{"".join(data)}</sheetData>'
-          f'<autoFilter ref="A1:{last}{len(rows) + 1}"/></worksheet>')
+    widths = "".join(f'<col min="{i + 1}" max="{i + 1}" width="'
+                     f'{min(60, max(10, len(f) + 2, *(min(60, len(str(r.get(f, "")))) for r in rows[:200])))}" '
+                     'customWidth="1"/>' for i, f in enumerate(fields))
+    return ('<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+            '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">'
+            '<sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" state="frozen"/>'
+            '</sheetView></sheetViews>'
+            f'<cols>{widths}</cols><sheetData>{"".join(data)}</sheetData>'
+            f'<autoFilter ref="A1:{last}{len(rows) + 1}"/></worksheet>')
+
+
+def _write_workbook(path: Path, sheets: list[tuple[str, list, list[dict]]], xml_sheets: list[str]) -> None:
+    import zipfile
+    from xml.sax.saxutils import escape
+    ns = "http://schemas.openxmlformats.org"
+    head = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+    ct = "".join(f'<Override PartName="/xl/worksheets/sheet{i + 1}.xml" ContentType="application/vnd.openxmlformats-'
+                 'officedocument.spreadsheetml.worksheet+xml"/>' for i in range(len(sheets)))
+    names = [escape(n[:31]) for n, _, _ in sheets]
+    wb_sheets = "".join(f'<sheet name="{n}" sheetId="{i + 1}" r:id="rId{i + 1}"/>' for i, n in enumerate(names))
+    filters = "".join(f'<definedName name="_xlnm._FilterDatabase" localSheetId="{i}" hidden="1">\'{names[i]}\'!$A$1:$'
+                      f'{_xl_col(len(f) - 1)}${len(r) + 1}</definedName>' for i, (_, f, r) in enumerate(sheets))
+    rels = "".join(f'<Relationship Id="rId{i + 1}" Type="{ns}/officeDocument/2006/relationships/worksheet" '
+                   f'Target="worksheets/sheet{i + 1}.xml"/>' for i in range(len(sheets)))
     parts = {
-        "[Content_Types].xml": '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>',
-        "_rels/.rels": '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>',
-        "xl/workbook.xml": f'<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="{escape(sheet)}" sheetId="1" r:id="rId1"/></sheets><definedNames><definedName name="_xlnm._FilterDatabase" localSheetId="0" hidden="1">\'{escape(sheet)}\'!$A$1:${last}${len(rows) + 1}</definedName></definedNames></workbook>',
-        "xl/_rels/workbook.xml.rels": '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>',
-        "xl/styles.xml": '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><name val="Calibri"/></font></fonts><fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills><borders count="1"><border/></borders><cellStyleXfs count="1"><xf/></cellStyleXfs><cellXfs count="2"><xf/><xf fontId="1" applyFont="1"/></cellXfs></styleSheet>',
-        "xl/worksheets/sheet1.xml": ws,
+        "[Content_Types].xml": f'{head}<Types xmlns="{ns}/package/2006/content-types"><Default Extension="rels" '
+                               'ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default '
+                               'Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" '
+                               'ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/>'
+                               f'{ct}<Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-'
+                               'officedocument.spreadsheetml.styles+xml"/></Types>',
+        "_rels/.rels": f'{head}<Relationships xmlns="{ns}/package/2006/relationships"><Relationship Id="rId1" '
+                       f'Type="{ns}/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/>'
+                       '</Relationships>',
+        "xl/workbook.xml": f'{head}<workbook xmlns="{ns}/spreadsheetml/2006/main" xmlns:r="{ns}/officeDocument/2006/'
+                           f'relationships"><sheets>{wb_sheets}</sheets><definedNames>{filters}</definedNames></workbook>',
+        "xl/_rels/workbook.xml.rels": f'{head}<Relationships xmlns="{ns}/package/2006/relationships">{rels}'
+                                      f'<Relationship Id="rId{len(sheets) + 1}" Type="{ns}/officeDocument/2006/'
+                                      'relationships/styles" Target="styles.xml"/></Relationships>',
+        "xl/styles.xml": f'{head}<styleSheet xmlns="{ns}/spreadsheetml/2006/main"><fonts count="2"><font><sz val="11"/>'
+                         '<name val="Calibri"/></font><font><b/><sz val="11"/><name val="Calibri"/></font></fonts>'
+                         '<fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill '
+                         'patternType="gray125"/></fill></fills><borders count="1"><border/></borders><cellStyleXfs '
+                         'count="1"><xf/></cellStyleXfs><cellXfs count="2"><xf/><xf fontId="1" applyFont="1"/>'
+                         '</cellXfs></styleSheet>',
     }
+    for i, x in enumerate(xml_sheets):
+        parts[f"xl/worksheets/sheet{i + 1}.xml"] = x
     path.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
         for name, text in parts.items():
@@ -788,6 +920,9 @@ def main(argv: list[str] | None = None) -> int:
     b.add_argument("--save", action="store_true", help="write company-check/reports/batch-<date>.csv, .xlsx and .json")
     b.add_argument("--json", action="store_true")
     b.add_argument("--max-age", type=int, default=90, help="reuse a saved check (with web evidence) this many days")
+    b.add_argument("--extra", help="bulk data extract CSV by UEN (scripts/universe_extract.py): acra_* columns, "
+                                   "MyCareersFuture and web-presence values")
+    b.add_argument("--order", choices=("caution", "score"), default="caution", help="--queue order")
     b.add_argument("--queue", type=int, nargs="?", const=0, default=None,
                    help="print the companies that still need a web check (optionally the first N), as JSON")
     ld = sub.add_parser("leads", help="live ACRA companies that fit the SG ICP and pass the registry rules")
@@ -833,19 +968,28 @@ def main(argv: list[str] | None = None) -> int:
         return 0 if res.get("uen") else 1
     rows = batch_rows(root, con, cfg, args)
     if args.queue is not None:
-        print(json.dumps(web_queue(rows, args.queue), indent=2, ensure_ascii=False))
+        print(json.dumps(web_queue(rows, args.queue, args.order), indent=2, ensure_ascii=False))
         return 0
     if args.save:
         p = root / "company-check" / "reports" / f"batch-{mc.today().isoformat()}.csv"
         p.parent.mkdir(parents=True, exist_ok=True)
+        _, xcols, xsources = read_extra(args.extra)
+        fields = list(TABLE_FIELDS) + xcols
+        sources = ([{"source": "ACRA, BCA, GeBIZ, HDB open data (local registry index)", "as_of": _dataset(con),
+                     "path": "company-check/data/ (local, git-ignored)",
+                     "licence": "Singapore Open Data Licence v1.0"}] + xsources
+                   + [{"source": "Web verifiers (rows with evidence_level = web)", "as_of": "see the 'checked' column",
+                       "path": "company-check/evidence/<uen>/ and company-check/reports/<date>-<uen>.md",
+                       "licence": "public web pages; 60-word summaries only"}])
         with open(p, "w", encoding="utf-8", newline="") as fh:
-            w = csv.DictWriter(fh, fieldnames=list(TABLE_FIELDS))
+            w = csv.DictWriter(fh, fieldnames=fields)
             w.writeheader()
             w.writerows(rows)
         mc.write_text(p.with_suffix(".json"), json.dumps({"type": "company_check_batch", "checked": mc.today().isoformat(),
-                                                          "fields": list(TABLE_FIELDS), "rows": rows},
+                                                          "fields": fields, "sources": sources, "rows": rows},
                                                          indent=2, ensure_ascii=False) + "\n")
-        write_xlsx(p.with_suffix(".xlsx"), TABLE_FIELDS, rows)
+        write_xlsx(p.with_suffix(".xlsx"), fields, rows,
+                   more=[("Sources", ["source", "as_of", "path", "licence"], sources)])
         mc.append_log("check", user, "company-check/batch", f"{len(rows)} companies", root)
     if args.json:
         print(json.dumps(rows, indent=2, ensure_ascii=False))

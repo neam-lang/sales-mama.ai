@@ -1401,7 +1401,48 @@ def t_company_check(r: Runner) -> None:
     r.record("company_check: --queue lists live companies without a web report, Caution first",
              code == 0 and "202012345K" not in q and "201500001C" not in q and q[:1] == ["201811111A"]
              and "201900002D" in q, str(q) + err)
-    for f in (bulk, stem.with_suffix(".csv"), stem.with_suffix(".json"), stem.with_suffix(".xlsx")):
+    # never claim an unsearched result: headcount-only evidence leaves adverse/activity unknown
+    mc.write_text(hc, json.dumps({"headcount": [{"kind": "stated", "min": 25, "source": "MyCareersFuture"}]}))
+    plain = check("201900002D")
+    d = check("201900002D", "--evidence", str(hc))
+    x = res(d)
+    r.record("company_check: data-only evidence -> R1/A4/P4 unknown, registry verdict kept, E1 points added",
+             x.get("R1") == "unknown" and x.get("A4") == "unknown" and x.get("P4") == "unknown"
+             and x.get("E1") == "pass" and d.get("verdict") == plain.get("verdict")
+             and d.get("score") == plain.get("score") + 10, str(x) + str(d.get("verdict")) + str(d.get("score")))
+    extra = root.parent / "extra.csv"
+    mc.write_text(extra, "uen,acra_entity_type_description,acra_no_of_officers,mcf_snapshot_date,"
+                         "mcf_employee_count_declared,mcf_jobs,mcf_jobs_new_30d,web_domain,web_uen_verified\n"
+                         "201900002D,Local Company,4,2026-11-12,25,3,1,example.com,false\n"
+                         "202599999B,Local Company,1,2026-11-12,,,,,\n")
+    code, out, err = r.py("company_check.py", "batch", "--file", str(bulk), "--extra", str(extra), "--json", email=MEI)
+    rows = _json(out) if out.strip().startswith("[") else []
+    by = {x.get("uen"): x for x in rows}
+    a, b = by.get("201900002D") or {}, by.get("202599999B") or {}
+    r.record("company_check: --extra adds acra_* columns; MCF headcount with source; blanks stay blank",
+             code == 0 and a.get("acra_no_of_officers") == "4" and a.get("employees") == "25"
+             and "MyCareersFuture" in a.get("employees_source", "") and a.get("evidence_level") == "data"
+             and a.get("mcf_jobs") == "3" and not b.get("employees") and b.get("evidence_level") == "registry"
+             and b.get("acra_entity_type_description") == "Local Company", json.dumps([a, b])[:700] + err)
+    code, out, err = r.py("company_check.py", "batch", "--file", str(bulk), "--extra", str(extra), "--queue",
+                          "--order", "score", email=MEI)
+    allq = _json(out) if out.strip().startswith("[") else []
+    code2, out2, _ = r.py("company_check.py", "batch", "--file", str(bulk), "--extra", str(extra), "--queue", "2",
+                          "--order", "score", email=MEI)
+    top2 = _json(out2) if out2.strip().startswith("[") else []
+    r.record("company_check: --queue 2 --order score -> the two highest scores",
+             code == 0 and code2 == 0 and len(top2) == 2 and [x["score"] for x in top2] ==
+             sorted([x["score"] for x in allq], reverse=True)[:2], str(allq) + str(top2))
+    code, out, err = r.py("company_check.py", "batch", "--file", str(bulk), "--extra", str(extra), "--save", email=MEI)
+    try:
+        with zipfile.ZipFile(xl) as z:
+            wb = z.read("xl/workbook.xml").decode()
+            two = wb.count("<sheet ") == 2 and "Sources" in wb and "acra_no_of_officers" in \
+                z.read("xl/worksheets/sheet1.xml").decode()
+    except (OSError, KeyError, zipfile.BadZipFile):
+        two = False
+    r.record("company_check: Excel has Companies + Sources sheets", code == 0 and two, out[-300:] + err)
+    for f in (bulk, extra, stem.with_suffix(".csv"), stem.with_suffix(".json"), stem.with_suffix(".xlsx")):
         f.unlink(missing_ok=True)
     for f in (rep_md, rep_md.with_suffix(".json"), ev, bad, few, est, vj, lead_csv):
         f.unlink(missing_ok=True)

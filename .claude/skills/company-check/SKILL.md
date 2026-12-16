@@ -34,8 +34,9 @@ description: 'Check whether a Singapore company is legitimate, by UEN or name: A
 3. Offer a full web check for the ones worth it (Caution, or "Registry OK - needs web check" on hot accounts): one `verifier` per company with all four focuses in one go, at most 5 at a time, then step 3 above for each.
 
 ## Steps: bulk table (hundreds or thousands of UENs)
+0. Optional free bulk data, if an `acra_analysis_universe` checkout exists (e.g. `~/Public/offp/acra_analysis/acra_analysis_universe`): `<universe>/.venv/bin/python -I scripts/universe_extract.py --universe <universe> --file <csv> --out raw/company-data/<date>-acra-universe-<n>.csv`. It adds core ACRA columns (`acra_*`, no officer names or addresses), MyCareersFuture headcount and postings, and website domains, each with its snapshot date. Pass it to every batch call below as `--extra <that csv>`. Data-only rows show `evidence_level = data`: they gain headcount points but keep a registry-level verdict, because adverse media was not searched.
 1. Registry pass, free and fast: `python3 scripts/company_check.py batch --file <csv> --save` (a `uen`, `name` or `company` column; duplicates are dropped). It reuses any saved check newer than `--max-age` days (default 90), so companies already web-checked keep their headcount, revenue and sites. It writes `company-check/reports/batch-<date>.csv`, `.xlsx` (Excel) and `.json`. Show the counts by verdict.
-2. Web queue: `python3 scripts/company_check.py batch --file <csv> --queue` lists live companies with no fresh web check, Caution first. Say how many there are and the rough cost (about 1-1.5 minutes and ~40K tokens per company). Ask how many to web-check: Caution only, the top N (`--queue N`), or all. Never start without the answer.
+2. Web queue: `python3 scripts/company_check.py batch --file <csv> --queue` lists live companies with no fresh web check, Caution first. Say how many there are and the rough cost (about 1-1.5 minutes and ~40K tokens per company). Ask how many to web-check: Caution only, the top N (`--queue N`; add `--order score` for the highest scores instead of Caution first), or all. Never start without the answer.
 3. For each queued company, one `verifier` with `focus: all`, at most 5 at a time. After each: `python3 scripts/company_check.py check <uen> --evidence company-check/evidence/<uen>/<date>-evidence.json --save`. Report progress every 50; the user may stop at any time, and re-running step 2 resumes where it stopped.
 4. Final table: run step 1 again. Show the top rows (verdict, score, employees, revenue, sites, each with its source) and the paths of the `.xlsx` and `.csv`. Blank cells mean unknown. "estimate" columns flag modelled figures. Size never comes from ACRA.
 5. In console mode (`MAMA_CARDS=on`), show a `DataTable` bound to `/rows` of the batch `.json` (dataRef); never type the numbers.
@@ -64,6 +65,7 @@ description: 'Check whether a Singapore company is legitimate, by UEN or name: A
 
 ## Never
 - Guess a headcount, revenue, a site count, an address or a website. Unknown stays unknown.
+- Report a topic as clear ("none found") unless a verifier searched it: unsearched topics stay unknown.
 - Use ACRA officers, auditors, filings or the registered address as a headcount or a site count.
 - Print or store a home address: home-based businesses show only "home-based" and the postal sector (rule 8).
 - Edit account pages, `knowledge/`, or `raw/`; draft or send anything.
