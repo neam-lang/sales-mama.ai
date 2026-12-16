@@ -1,0 +1,10 @@
+{"uen": "202130119M", "focus": "all",
+ "website": {"url": "https://arkproductions.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202130119M/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "website contact section and job postings give 50 Ubi Ave 3 #04-24 Frontier, the registered address", "snapshot": "company-check/evidence/202130119M/2026-12-17-all-website.md"},
+ "headcount": [{"kind": "job_postings", "min": 2, "max": null, "detail": "2 distinct dated InternSG postings (Jan 2026) naming the legal entity; further undated listings on other boards not counted", "source": "InternSG", "date": "2026-01", "estimate": false, "snapshot": "company-check/evidence/202130119M/2026-12-17-all-jobs.md"}],
+ "sites": [{"kind": "office", "name": "Ark Media Productions Frontier", "area": "Ubi (postal sector 40)", "count": null, "source": "company site", "snapshot": "company-check/evidence/202130119M/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-01-09", "what": "posted media production and audio-visual crew internships", "snapshot": "company-check/evidence/202130119M/2026-12-17-all-jobs.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site emails use arkstream.sg (likely a related brand, unverified); site projects are dated 2021-2023 only; SSIC 43210 (electrical works) does not match the media/events activity shown.",
+ "suspicious": []}

@@ -1,14 +1,56 @@
-{"uen": "196800047D", "focus": "all",
- "website": {"url": "https://alliance.sg/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/196800047D/2026-12-16-identity-alliance-website.md"},
- "premises": {"seen": true, "detail": "operating office at SUTL House, 100J Pasir Panjang Road (not the registered Cove Drive address) per own contact page", "snapshot": "company-check/evidence/196800047D/2026-12-16-identity-alliance-website.md"},
- "headcount": [{"kind": "stated", "min": null, "max": null, "detail": "JobStreet profile says over 5,000 staff across 18 Asian countries, group-wide; Singapore entity share not stated, not counted", "source": "JobStreet (snippet)", "date": "2026-12", "estimate": true, "snapshot": "company-check/evidence/196800047D/2026-12-16-size-jobstreet-profile.md"}],
- "revenue": [],
- "sites": [{"kind": "office", "name": "SUTL House", "area": "Pasir Panjang (118525)", "count": null, "source": "company site", "snapshot": "company-check/evidence/196800047D/2026-12-16-identity-alliance-website.md"}],
- "activity": [
-  {"date": "2026-03-09", "what": "marketing intern posting on InternSG; IT executive and warehouse roles on other boards", "snapshot": "company-check/evidence/196800047D/2026-12-16-people-job-postings.md"},
-  {"date": "2026-07-21", "what": "named on Singapore Customs licensed liquor premises list (Mar and Jul 2026 editions)", "snapshot": "company-check/evidence/196800047D/2026-12-16-people-liquor-licence.md"}
- ],
- "adverse": [],
- "mas_alert": false,
- "notes": "alliance.sg is the SUTL/Alliance group site and does not show the legal name or UEN; link rests on JobStreet 'formerly SUTL Corporation' and postings; overseas offices are separate entities; no MCF postings found via search.",
- "suspicious": []}
+{
+  "uen": "196800047D",
+  "focus": "all",
+  "website": {
+    "url": "https://alliance.sg/",
+    "shows_name": false,
+    "shows_uen": false,
+    "snapshot": "company-check/evidence/196800047D/2026-12-16-identity-alliance-website.md"
+  },
+  "premises": {
+    "seen": true,
+    "detail": "operating office at SUTL House, 100J Pasir Panjang Road (not the registered Cove Drive address) per own contact page",
+    "snapshot": "company-check/evidence/196800047D/2026-12-16-identity-alliance-website.md"
+  },
+  "headcount": [],
+  "revenue": [],
+  "sites": [
+    {
+      "kind": "office",
+      "name": "SUTL House",
+      "area": "Pasir Panjang (118525)",
+      "count": null,
+      "source": "company site",
+      "snapshot": "company-check/evidence/196800047D/2026-12-16-identity-alliance-website.md"
+    }
+  ],
+  "activity": [
+    {
+      "date": "2026-03-09",
+      "what": "marketing intern posting on InternSG; IT executive and warehouse roles on other boards",
+      "snapshot": "company-check/evidence/196800047D/2026-12-16-people-job-postings.md"
+    },
+    {
+      "date": "2026-07-21",
+      "what": "named on Singapore Customs licensed liquor premises list (Mar and Jul 2026 editions)",
+      "snapshot": "company-check/evidence/196800047D/2026-12-16-people-liquor-licence.md"
+    }
+  ],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "alliance.sg is the SUTL/Alliance group site and does not show the legal name or UEN; link rests on JobStreet 'formerly SUTL Corporation' and postings; overseas offices are separate entities; no MCF postings found via search.",
+  "suspicious": [],
+  "excluded_group_figures": [
+    {
+      "kind": "stated",
+      "min": null,
+      "max": null,
+      "detail": "JobStreet profile says over 5,000 staff across 18 Asian countries, group-wide; Singapore entity share not stated, not counted",
+      "source": "JobStreet (snippet)",
+      "date": "2026-12",
+      "estimate": true,
+      "snapshot": "company-check/evidence/196800047D/2026-12-16-size-jobstreet-profile.md",
+      "field": "headcount"
+    }
+  ]
+}

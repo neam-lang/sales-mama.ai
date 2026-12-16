@@ -1,12 +1,66 @@
-{"uen": "198000410H", "focus": "all",
- "website": {"url": "https://aikmoh.com.sg/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/198000410H/2026-12-17-all-website.md"},
- "premises": {"seen": true, "detail": "head office and manufacturing site at 20 Tuas Street (registered address) per company locations page", "snapshot": "company-check/evidence/198000410H/2026-12-17-all-website.md"},
- "revenue": [{"min": 76600000, "max": 76600000, "currency": "EUR", "year": 2022, "detail": "Aik Moh Group sales about EUR 76.6m for FY ended 31 Mar 2022 (group, not entity)", "source": "CHEManager news", "estimate": false, "snapshot": "company-check/evidence/198000410H/2026-12-17-all-brenntag-acquisition.md"}],
- "sites": [{"kind": "factory", "name": "Singapore head office and manufacturing site", "area": "Tuas (638457)", "count": null, "source": "company site", "snapshot": "company-check/evidence/198000410H/2026-12-17-all-website.md"},
-           {"kind": "factory", "name": "Joo Koon Circle manufacturing site", "area": "Joo Koon (629093)", "count": null, "source": "company site", "snapshot": "company-check/evidence/198000410H/2026-12-17-all-website.md"},
-           {"kind": "factory", "name": "Tuas Basin Link manufacturing site", "area": "Tuas (638775)", "count": null, "source": "company site", "snapshot": "company-check/evidence/198000410H/2026-12-17-all-website.md"}],
- "activity": [{"date": "2023-07-31", "what": "acquired into Brenntag group (company site; announced 2023-03-23)", "snapshot": "company-check/evidence/198000410H/2026-12-17-all-brenntag-acquisition.md"}],
- "adverse": [],
- "mas_alert": false,
- "notes": "Group revenue EUR 76.6m (FY2022) is group-level, not entity-specific; no MyCareersFuture postings found; aggregator staff bands inconsistent and not counted; no activity within 12 months found.",
- "suspicious": []}
+{
+  "uen": "198000410H",
+  "focus": "all",
+  "website": {
+    "url": "https://aikmoh.com.sg/",
+    "shows_name": false,
+    "shows_uen": false,
+    "snapshot": "company-check/evidence/198000410H/2026-12-17-all-website.md"
+  },
+  "premises": {
+    "seen": true,
+    "detail": "head office and manufacturing site at 20 Tuas Street (registered address) per company locations page",
+    "snapshot": "company-check/evidence/198000410H/2026-12-17-all-website.md"
+  },
+  "revenue": [],
+  "sites": [
+    {
+      "kind": "factory",
+      "name": "Singapore head office and manufacturing site",
+      "area": "Tuas (638457)",
+      "count": null,
+      "source": "company site",
+      "snapshot": "company-check/evidence/198000410H/2026-12-17-all-website.md"
+    },
+    {
+      "kind": "factory",
+      "name": "Joo Koon Circle manufacturing site",
+      "area": "Joo Koon (629093)",
+      "count": null,
+      "source": "company site",
+      "snapshot": "company-check/evidence/198000410H/2026-12-17-all-website.md"
+    },
+    {
+      "kind": "factory",
+      "name": "Tuas Basin Link manufacturing site",
+      "area": "Tuas (638775)",
+      "count": null,
+      "source": "company site",
+      "snapshot": "company-check/evidence/198000410H/2026-12-17-all-website.md"
+    }
+  ],
+  "activity": [
+    {
+      "date": "2023-07-31",
+      "what": "acquired into Brenntag group (company site; announced 2023-03-23)",
+      "snapshot": "company-check/evidence/198000410H/2026-12-17-all-brenntag-acquisition.md"
+    }
+  ],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Group revenue EUR 76.6m (FY2022) is group-level, not entity-specific; no MyCareersFuture postings found; aggregator staff bands inconsistent and not counted; no activity within 12 months found.",
+  "suspicious": [],
+  "excluded_group_figures": [
+    {
+      "min": 76600000,
+      "max": 76600000,
+      "currency": "EUR",
+      "year": 2022,
+      "detail": "Aik Moh Group sales about EUR 76.6m for FY ended 31 Mar 2022 (group, not entity)",
+      "source": "CHEManager news",
+      "estimate": false,
+      "snapshot": "company-check/evidence/198000410H/2026-12-17-all-brenntag-acquisition.md",
+      "field": "revenue"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{"uen": "202346707H", "focus": "all",
+ "website": {"url": "https://skinworkzaesthetics.com", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202346707H/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "SkinWorkz Aesthetics salon at #03-12 Midpoint Orchard (registered address) per own site and ClassPass listing", "snapshot": "company-check/evidence/202346707H/2026-12-17-all-website.md"},
+ "sites": [{"kind": "outlet", "name": "SkinWorkz Aesthetics Midpoint Orchard", "area": "Orchard / Somerset (238852)", "count": null, "source": "company site", "snapshot": "company-check/evidence/202346707H/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026", "what": "social posts promoting treatments and packages, running into mid-2026 (via directory mirror)", "snapshot": "company-check/evidence/202346707H/2026-12-17-all-listing.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Brand-to-entity link rests on the matching unit address and the MyCareersFuture domain hint; site shows no legal name or UEN. No headcount or revenue found.",
+ "suspicious": []}

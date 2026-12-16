@@ -1,0 +1,10 @@
+{"uen": "T10LL1716G", "focus": "all",
+ "website": {"url": "https://absolutefencing.squarespace.com/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/T10LL1716G/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "fencing school at 27 West Coast Highway #02-03 ORTO @ Westway (registered address) per own site", "snapshot": "company-check/evidence/T10LL1716G/2026-12-17-all-website.md"},
+ "headcount": [{"kind": "team_page", "min": 13, "max": null, "detail": "13 coaches listed on the team page", "source": "company site", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/T10LL1716G/2026-12-17-all-website.md"}],
+ "sites": [{"kind": "site", "name": "Absolute Fencing, ORTO @ Westway", "area": "West Coast (117867)", "count": null, "source": "company site", "snapshot": "company-check/evidence/T10LL1716G/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026", "what": "listed in a 2026 'best fencing in Singapore' roundup (sbo.sg, snippet)", "snapshot": "company-check/evidence/T10LL1716G/2026-12-17-all-activity-risk.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website shows trading name only, not the LLP name or UEN; team page coaches may include part-time or partner roles; directory shows an older Tradehub 21 address; Sports School mention undated and page now 404.",
+ "suspicious": []}

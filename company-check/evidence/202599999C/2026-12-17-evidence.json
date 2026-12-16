@@ -1,0 +1,8 @@
+{"uen": "202599999C", "focus": "all",
+ "premises": {"seen": true, "detail": "third-party maritime listing (MagicPort) gives the registered West Connect Building, Buroh Street unit as its address; no own contact page or map listing found", "snapshot": "company-check/evidence/202599999C/2026-12-17-all-magicport.md"},
+ "sites": [{"kind": "office", "name": "Golden Sands Shipping West Connect", "area": "Buroh Street / Jurong (postal sector 62)", "count": null, "source": "MagicPort listing", "snapshot": "company-check/evidence/202599999C/2026-12-17-all-magicport.md"}],
+ "activity": [{"date": "2026-12-16", "what": "MagicPort lists it as commercial manager of one tug/harbour craft (database profile, not news)", "snapshot": "company-check/evidence/202599999C/2026-12-17-all-magicport.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No company website found; the UEN 202599999C appears in no public source (unusual sequence, worth confirming in the local ACRA index); only evidence is a third-party maritime database; no headcount or revenue found.",
+ "suspicious": []}

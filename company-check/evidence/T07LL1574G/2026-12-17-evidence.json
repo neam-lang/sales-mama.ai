@@ -1,13 +1,78 @@
-{"uen": "T07LL1574G", "focus": "all",
- "website": {"url": "https://www.ashurstperkinscoie.com/en/legal-notices/singapore/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-website.md"},
- "premises": {"seen": true, "detail": "Singapore office at 12 Marina Boulevard #24-01 MBFC Tower 3 (registered address) per firm site", "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-website.md"},
- "headcount": [{"kind": "news", "min": 3500, "max": null, "detail": "about 3,500 client-facing practitioners firm-wide in 52 offices (global group, not the Singapore LLP)", "source": "Lawyers Weekly / Global Legal Post", "date": "2026-06", "estimate": false, "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-merger-news.md"},
-               {"kind": "job_postings", "min": 2, "max": null, "detail": "2 Singapore openings on Indeed company page (snippet, over 30 days old); none found on MyCareersFuture", "source": "Indeed", "date": "undated", "estimate": false, "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-jobs-risk.md"}],
- "revenue": [{"min": 2800000000, "max": 2800000000, "currency": "USD", "year": 2026, "detail": "combined merged-firm revenue about USD 2.8bn (global, not Singapore entity)", "source": "Global Legal Post", "estimate": false, "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-merger-news.md"}],
- "sites": [{"kind": "office", "name": "Ashurst Perkins Coie Singapore", "area": "Marina Bay (018982)", "count": null, "source": "company site", "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-website.md"}],
- "activity": [{"date": "2026-06-29", "what": "Ashurst and Perkins Coie merger went live (legal press)", "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-merger-news.md"},
-              {"date": "2026-12-04", "what": "Singapore office page lists deal news (PrimeMovers on Willowglen deal)", "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-website.md"}],
- "adverse": [],
- "mas_alert": false,
- "notes": "Legal notice gives registration LL0701574M rather than the UEN; it matches the 07/1574 sequence but is not the UEN itself; headcount and revenue are global group figures; Risk Advisory branch (T25FC0062J) is a separate entity.",
- "suspicious": []}
+{
+  "uen": "T07LL1574G",
+  "focus": "all",
+  "website": {
+    "url": "https://www.ashurstperkinscoie.com/en/legal-notices/singapore/",
+    "shows_name": true,
+    "shows_uen": false,
+    "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-website.md"
+  },
+  "premises": {
+    "seen": true,
+    "detail": "Singapore office at 12 Marina Boulevard #24-01 MBFC Tower 3 (registered address) per firm site",
+    "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-website.md"
+  },
+  "headcount": [
+    {
+      "kind": "job_postings",
+      "min": 2,
+      "max": null,
+      "detail": "2 Singapore openings on Indeed company page (snippet, over 30 days old); none found on MyCareersFuture",
+      "source": "Indeed",
+      "date": "undated",
+      "estimate": false,
+      "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-jobs-risk.md"
+    }
+  ],
+  "revenue": [],
+  "sites": [
+    {
+      "kind": "office",
+      "name": "Ashurst Perkins Coie Singapore",
+      "area": "Marina Bay (018982)",
+      "count": null,
+      "source": "company site",
+      "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-website.md"
+    }
+  ],
+  "activity": [
+    {
+      "date": "2026-06-29",
+      "what": "Ashurst and Perkins Coie merger went live (legal press)",
+      "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-merger-news.md"
+    },
+    {
+      "date": "2026-12-04",
+      "what": "Singapore office page lists deal news (PrimeMovers on Willowglen deal)",
+      "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-website.md"
+    }
+  ],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Legal notice gives registration LL0701574M rather than the UEN; it matches the 07/1574 sequence but is not the UEN itself; headcount and revenue are global group figures; Risk Advisory branch (T25FC0062J) is a separate entity.",
+  "suspicious": [],
+  "excluded_group_figures": [
+    {
+      "kind": "news",
+      "min": 3500,
+      "max": null,
+      "detail": "about 3,500 client-facing practitioners firm-wide in 52 offices (global group, not the Singapore LLP)",
+      "source": "Lawyers Weekly / Global Legal Post",
+      "date": "2026-06",
+      "estimate": false,
+      "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-merger-news.md",
+      "field": "headcount"
+    },
+    {
+      "min": 2800000000,
+      "max": 2800000000,
+      "currency": "USD",
+      "year": 2026,
+      "detail": "combined merged-firm revenue about USD 2.8bn (global, not Singapore entity)",
+      "source": "Global Legal Post",
+      "estimate": false,
+      "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-merger-news.md",
+      "field": "revenue"
+    }
+  ]
+}
