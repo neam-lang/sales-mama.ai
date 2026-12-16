@@ -1,0 +1,10 @@
+{"uen": "197401217C", "focus": "all",
+ "website": {"url": "https://www.unionalloy.com.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197401217C/2026-12-16-all-website.md"},
+ "premises": {"seen": true, "detail": "contact page gives 9 Woodlands Sector 1 (738358), not the registered First Lok Yang Road address; about page cites two fabrication shops", "snapshot": "company-check/evidence/197401217C/2026-12-16-all-website.md"},
+ "sites": [{"kind": "office", "name": "Union Alloy Woodlands", "area": "Woodlands (73)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197401217C/2026-12-16-all-website.md"},
+           {"kind": "factory", "name": "fabrication shops (2, ~10,000 sq ft each)", "area": "Singapore (location not stated)", "count": 2, "source": "company site", "snapshot": "company-check/evidence/197401217C/2026-12-16-all-website.md"}],
+ "activity": [],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site appears dated (copyright 2014); no MyCareersFuture postings, headcount, revenue or recent activity found; site address differs from registered address.",
+ "suspicious": []}

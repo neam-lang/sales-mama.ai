@@ -1,0 +1,10 @@
+{"uen": "202412762N", "focus": "all",
+ "website": {"url": "https://www.nacosmarine.com", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202412762N/2026-12-16-all-website.md"},
+ "premises": {"seen": true, "detail": "group site lists Singapore office at The JTC Summit #24-03/04 (registered unit is #24-06, same building), under the name NACOS Marine Pte.,Ltd.", "snapshot": "company-check/evidence/202412762N/2026-12-16-all-website.md"},
+ "sites": [{"kind": "office", "name": "NACOS Marine Singapore office", "area": "Jurong East (609434)", "count": null, "source": "company site", "snapshot": "company-check/evidence/202412762N/2026-12-16-all-website.md"}],
+ "activity": [{"date": "2026-09-01", "what": "group launched Vision Assist AR bridge product (group news)", "snapshot": "company-check/evidence/202412762N/2026-12-16-all-news.md"},
+              {"date": "2026-12", "what": "several Singapore engineering job postings seen on job boards (undated)", "snapshot": "company-check/evidence/202412762N/2026-12-16-all-jobs.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website names 'NACOS Marine Pte.,Ltd.' not the exact legal name; registered 2024-04 as part of NACOS group; job postings undated and not on MyCareersFuture in search, so no headcount; no revenue found.",
+ "suspicious": []}

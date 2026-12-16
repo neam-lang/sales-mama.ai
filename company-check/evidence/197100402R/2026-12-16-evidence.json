@@ -1,0 +1,14 @@
+{"uen": "197100402R", "focus": "all",
+ "website": {"url": "https://www.klenco-asia.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197100402R/2026-12-16-identity-contact-page.md"},
+ "premises": {"seen": true, "detail": "head office at 18 Gul Crescent (registered address) per own contact page and SEC Green Label directory", "snapshot": "company-check/evidence/197100402R/2026-12-16-identity-contact-page.md"},
+ "headcount": [{"kind": "stated", "min": null, "max": null, "detail": "own site states over 100 staff group-wide across Singapore, Malaysia and China; Singapore share not stated, so not counted for this company", "source": "company site (our-people)", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/197100402R/2026-12-16-size-our-people.md"}],
+ "revenue": [],
+ "sites": [{"kind": "office", "name": "Klenco head office", "area": "Gul / Tuas (629527)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197100402R/2026-12-16-identity-contact-page.md"}],
+ "activity": [
+  {"date": "2026-12", "what": "own site live with 55th-anniversary banner (image paths dated 2026-05 and 2026-12)", "snapshot": "company-check/evidence/197100402R/2026-12-16-identity-klenco-asia-website.md"},
+  {"date": "2028-03-17", "what": "current SEC Green Label certificate for ProGreen floor cleaner (valid to this date; issue date unpublished)", "snapshot": "company-check/evidence/197100402R/2026-12-16-people-green-label.md"}
+ ],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website footer uses 'Klenco Singapore Pte. Ltd.' but contact page shows exact legal name; 100+ staff is group-wide; Malaysia and China sites belong to sister entities; no MCF postings or news found.",
+ "suspicious": []}

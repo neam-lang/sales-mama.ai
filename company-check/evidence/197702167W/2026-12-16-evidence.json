@@ -1,0 +1,14 @@
+{"uen": "197702167W", "focus": "all",
+ "website": {"url": "https://www.dsv.com/en/countries/asia/singapore", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/197702167W/2026-12-16-all-website.md"},
+ "premises": {"seen": true, "detail": "DSV careers postings give working location 17 Changi South Street 2 (registered address) for DSV Air & Sea Singapore Pte. Ltd.", "snapshot": "company-check/evidence/197702167W/2026-12-16-all-jobs.md"},
+ "sites": [
+  {"kind": "office", "name": "DSV Air & Sea Singapore, Changi South", "area": "Changi South (sector 48)", "count": null, "source": "DSV careers postings", "snapshot": "company-check/evidence/197702167W/2026-12-16-all-jobs.md"}
+ ],
+ "activity": [
+  {"date": "2025/2026", "what": "several DSV careers postings for Singapore Air & Sea roles at Changi South (dates unclear; one filled)", "snapshot": "company-check/evidence/197702167W/2026-12-16-all-jobs.md"},
+  {"date": "2025-07-09", "what": "DSV group opened RedLion2 logistics campus in Singapore (contract logistics arm; group context, not this entity)", "snapshot": "company-check/evidence/197702167W/2026-12-16-all-redlion2-2025.md"}
+ ],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Subsidiary of DSV A/S; group site does not name this entity; no entity-level headcount or revenue found; group warehouses (RedLion2, SLC3) and Schenker sites belong to other DSV entities and are not counted; older trade-data addresses unverified.",
+ "suspicious": []}
