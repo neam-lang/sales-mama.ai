@@ -34,7 +34,9 @@ An optional data.gov.sg API key raises rate limits: `DATAGOV_API_KEY` or `~/.con
 | C2–C3 | Accounts, age | accounts not 30+ days overdue; warn under 12 months old |
 | P1–P2 | Physical or virtual | address on record; 20+ live entities at the same postal code and unit = shared registered address (corporate secretary or virtual office) |
 | P3–P4 | Home-based, premises | HDB residential block; premises seen on the web |
-| E1–E2 | Employees > 3 | only from evidence (CRM, website, job postings); ACRA has no headcount, so otherwise unknown |
+| E1 | Employees > 3 | only from web evidence (company site, MyCareersFuture postings, job-board size bands, SME 1000 / news), a vendor or the CRM; never ACRA officers or auditors. Estimates pass or warn, never fail |
+| S1 | Revenue | information only: SME 1000 / Enterprise 50 bands, company statements, SGX reports, news; never changes the verdict or score |
+| S2 | Sites / outlets | information only: distinct operating sites from locations pages, listings and directories; ACRA's registered address is not a site list |
 | A1–A4 | Outside signals | BCA contractor, GeBIZ supplier, website shows name or UEN, activity in 12 months |
 | R1–R3 | Red flags | adverse media or MAS alert; shell-like (holding/consultancy SSIC at a shared address, no web); 3+ name changes |
 
