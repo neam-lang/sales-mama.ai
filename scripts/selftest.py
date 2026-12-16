@@ -29,6 +29,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import shutil
 import stat
 import subprocess
@@ -1293,6 +1294,60 @@ def t_company_check(r: Runner) -> None:
                                    "vendor": [{"name": "rocketreach", "employees": "1-2"}]}))
     r.record("company_check: vendor headcount estimate <= 3 -> E1 warn, never fail",
              res(check("202012345K", "--evidence", str(est))).get("E1") == "warn")
+
+    # size focus: web headcount + revenue; ACRA is never an employee signal
+    def e1(d: dict) -> dict:
+        return next((c for c in d.get("checks", []) if c["id"] == "E1"), {})
+
+    d = check("202012345K")
+    r.record("company_check: no ACRA size hints (no E2), E1 unknown text names no ACRA/officers",
+             "E2" not in res(d) and not re.search(r"ACRA|officer", e1(d).get("detail", ""), re.I), str(e1(d)))
+    hc = root.parent / "ev-hc.json"
+    mc.write_text(hc, json.dumps({"headcount": [
+        {"kind": "size_band", "min": 1, "max": 10, "detail": "1-10 band", "source": "JobStreet", "estimate": True},
+        {"kind": "stated", "min": 12, "detail": "team of 12 on About page", "source": "company site",
+         "snapshot": "company-check/evidence/202012345K/hc.md"}]}))
+    c = e1(check("202012345K", "--evidence", str(hc)))
+    r.record("company_check: stated headcount beats an estimate band -> E1 pass citing the source",
+             c.get("result") == "pass" and "company site" in c.get("detail", "") and "estimate" not in c.get("detail", ""),
+             str(c))
+    mc.write_text(hc, json.dumps({"headcount": [{"kind": "job_postings", "min": 6, "source": "MyCareersFuture",
+                                                 "detail": "6 distinct postings since 2026-01"}]}))
+    r.record("company_check: 6 MyCareersFuture postings -> E1 pass",
+             e1(check("202012345K", "--evidence", str(hc))).get("result") == "pass")
+    mc.write_text(hc, json.dumps({"headcount": [{"kind": "size_band", "min": 1, "max": 10, "source": "JobStreet",
+                                                 "detail": "1-10 band", "estimate": True}]}))
+    c = e1(check("202012345K", "--evidence", str(hc)))
+    r.record("company_check: a 1-10 band alone is inconclusive -> E1 unknown (never fail), band shown",
+             c.get("result") == "unknown" and "JobStreet" in c.get("detail", ""), str(c))
+    mc.write_text(hc, json.dumps({"headcount": [{"kind": "size_band", "min": 11, "max": 50, "source": "JobStreet",
+                                                 "detail": "11-50 band", "estimate": True}]}))
+    c = e1(check("202012345K", "--evidence", str(hc)))
+    r.record("company_check: an 11-50 band -> E1 pass marked estimate",
+             c.get("result") == "pass" and "estimate" in c.get("detail", ""), str(c))
+    rv = root.parent / "ev-rev.json"
+    mc.write_text(rv, json.dumps({"revenue": [{"min": 5000000, "max": 10000000, "currency": "SGD", "year": 2025,
+                                               "detail": "S$5-10M turnover band", "source": "SME 1000"}]}))
+    base_d = check("202012345K", "--evidence", str(ev))
+    rev_d = check("202012345K", "--evidence", str(ev), "--evidence", str(rv))
+    s1 = next((c for c in rev_d.get("checks", []) if c["id"] == "S1"), {})
+    r.record("company_check: revenue -> S1 info with S$ and source, score and verdict unchanged",
+             s1.get("result") == "info" and "S$" in s1.get("detail", "") and "SME 1000" in s1.get("detail", "")
+             and rev_d.get("score") == base_d.get("score") and rev_d.get("verdict") == base_d.get("verdict")
+             and (rev_d.get("size") or {}).get("revenue"), str(s1) + str(rev_d.get("size")))
+    sv = root.parent / "ev-sites.json"
+    mc.write_text(sv, json.dumps({"sites": [
+        {"kind": "outlet", "name": "Brightpath Tampines", "area": "Tampines", "source": "company site"},
+        {"kind": "outlet", "name": "Brightpath Jurong", "area": "Jurong East", "source": "company site"},
+        {"kind": "outlet", "name": "Brightpath Jurong", "area": "Jurong East", "source": "news"}]}))
+    site_d = check("202012345K", "--evidence", str(ev), "--evidence", str(sv), "--save")
+    s2 = next((c for c in site_d.get("checks", []) if c["id"] == "S2"), {})
+    rep_text = mc.read_text(rep_md) if rep_md.is_file() else ""
+    r.record("company_check: 2 distinct outlets (dupe dropped) -> S2 info multi-site, score unchanged, in report",
+             s2.get("result") == "info" and s2.get("detail", "").startswith("2 outlets")
+             and (site_d.get("size") or {}).get("sites", {}).get("multi") is True
+             and site_d.get("score") == base_d.get("score") and "Sites / outlets: 2 outlets" in rep_text,
+             str(s2) + rep_text[-300:])
     code, out, err = r.py("company_check.py", "leads", "--save", "--json", email=MEI)
     leads = _json(out[out.index("["):]) if "[" in out else []
     r.record("company_check: ACRA leads = live ICP companies with clean filings, not home-based or shared",

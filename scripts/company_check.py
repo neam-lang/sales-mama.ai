@@ -12,10 +12,15 @@ knowledge/company_check.yaml. Each check returns pass, warn, fail, unknown or n/
 verdict is one of: Not found, Not active, Red flag, Verified, Likely legitimate,
 Registry OK - needs web check, Caution.
 
-Evidence files come from the `verifier` subagents (one per focus: identity, people, risk):
+Evidence files come from the `verifier` subagents (one per focus: identity, people, size, risk):
     {"uen": "...", "website": {"url", "shows_name", "shows_uen", "snapshot"},
      "premises": {"seen", "detail", "snapshot"}, "employees": {"min", "max", "detail", "snapshot"},
+     "headcount": [{"kind", "min", "max", "detail", "source", "date", "estimate", "snapshot"}],
+     "revenue": [{"min", "max", "currency", "year", "detail", "source", "estimate", "snapshot"}],
+     "sites": [{"kind", "name", "area", "count", "source", "snapshot"}],
      "activity": [{"date", "what", "snapshot"}], "adverse": [{"what", "snapshot"}], "mas_alert": false}
+Headcount comes only from the web, a vendor or the CRM, never from ACRA (officers are not employees).
+Revenue (S1) and sites/outlets (S2) are shown for information and never change the verdict or score.
 Vendor lookups (CompanyData, RocketReach, Apollo MCP) add {"vendor": [{"name", "employees", "industry",
 "website", "founded", "snapshot"}]} and may set employees {"min", "max", "estimate": true, "source"}.
 A vendor headcount is an estimate: it can pass E1 but never fails it on its own.
@@ -116,12 +121,12 @@ def chk(cid: str, name: str, result: str, detail: str, source: str = "ACRA") -> 
 
 
 def merge_evidence(paths: list[str]) -> dict:
-    ev: dict = {"activity": [], "adverse": [], "vendor": []}
+    ev: dict = {"activity": [], "adverse": [], "vendor": [], "headcount": [], "revenue": [], "sites": []}
     for p in paths:
         data = json.loads(Path(p).read_text(encoding="utf-8"))
         for item in data if isinstance(data, list) else [data]:
             for k, v in (item or {}).items():
-                if k in ("activity", "adverse", "vendor"):
+                if k in ("activity", "adverse", "vendor", "headcount", "revenue", "sites"):
                     ev[k] += list(v or [])
                 elif k == "mas_alert":
                     ev[k] = bool(ev.get(k)) or bool(v)
@@ -141,6 +146,52 @@ def crm_employees(root: Path, uen: str) -> tuple[int | None, str]:
             except (TypeError, ValueError):
                 return None, page.rel
     return None, ""
+
+
+HEADCOUNT_RANK = {"stated": 0, "team_page": 1, "job_postings": 2, "award": 3, "news": 3, "crm": 4,
+                  "size_band": 5, "vendor": 6}
+
+
+def _int(x) -> int | None:
+    return x if isinstance(x, int) and not isinstance(x, bool) else None
+
+
+def headcount_items(ev: dict, crm_n: int | None, crm_src: str) -> list[dict]:
+    """Every headcount claim from the web, a vendor or the CRM, best first. Never ACRA."""
+    items = [{**h, "kind": h.get("kind") or "news"} for h in ev.get("headcount") or []
+             if _int(h.get("min")) is not None or _int(h.get("max")) is not None]
+    emp = ev.get("employees") or {}
+    if _int(emp.get("min")) is not None or _int(emp.get("max")) is not None:  # legacy single-claim shape
+        items.append({**emp, "kind": "vendor" if emp.get("estimate") else "stated",
+                      "source": emp.get("source") or ("vendor" if emp.get("estimate") else "web")})
+    if crm_n is not None:
+        items.append({"kind": "crm", "min": crm_n, "max": crm_n, "detail": f"{crm_n} employees", "source": "CRM",
+                      "snapshot": crm_src})
+    for h in items:
+        if h["kind"] in ("size_band", "vendor"):
+            h["estimate"] = True
+    return sorted(items, key=lambda h: (bool(h.get("estimate")), HEADCOUNT_RANK.get(h["kind"], 3),
+                                        -(_int(h.get("min")) or 0)))
+
+
+def _hc_text(h: dict) -> str:
+    lo, hi = _int(h.get("min")), _int(h.get("max"))
+    n = h.get("detail") or (f"{lo}-{hi}" if lo is not None and hi is not None and lo != hi
+                            else f"{lo or hi} people")
+    return f"{n} ({h.get('source') or h['kind']}{', estimate' if h.get('estimate') else ''})"
+
+
+def revenue_text(r: dict) -> str:
+    cur = {"SGD": "S$", "MYR": "RM", "INR": "₹", "USD": "US$"}.get(str(r.get("currency") or "SGD").upper(),
+                                                                   str(r.get("currency")) + " ")
+
+    def money(x):
+        return f"{cur}{x / 1e6:g}M" if x >= 1e6 else f"{cur}{x:,.0f}"
+    lo, hi = _int(r.get("min")), _int(r.get("max"))
+    amt = (f"{money(lo)}-{money(hi).replace(cur, '')}" if lo is not None and hi is not None and lo != hi
+           else money(lo if lo is not None else hi) if (lo is not None or hi is not None) else (r.get("detail") or "?"))
+    year = f" {r['year']}" if r.get("year") else ""
+    return f"{amt}{year} ({r.get('source') or 'web'}{', estimate' if r.get('estimate') else ''})"
 
 
 def evaluate(root: Path, con: sqlite3.Connection, row: dict, cfg: dict, ev: dict | None) -> list[dict]:
@@ -242,30 +293,25 @@ def evaluate(root: Path, con: sqlite3.Connection, row: dict, cfg: dict, ev: dict
                    prem.get("detail") or ("no web evidence yet" if not prem else "no operating premises found"),
                    prem.get("snapshot") or "web"))
 
-    # E1 employees > 3 (never guessed)
+    # E1 employees > 3: web, vendor or CRM evidence only, never ACRA, never guessed
     need = int(f.get("min_employees", 4))
-    emp = ev.get("employees") or {}
     crm_n, crm_src = crm_employees(root, row["uen"])
-    lo = max([x for x in (emp.get("min"), crm_n) if isinstance(x, int)] or [0])
-    hi = emp.get("max") if isinstance(emp.get("max"), int) else None
-    est = " (vendor estimate)" if emp.get("estimate") and (emp.get("min") or 0) >= (crm_n or 0) else ""
-    if lo >= need:
-        src = emp.get("snapshot") if (emp.get("min") or 0) >= need else crm_src
-        out.append(chk("E1", "Employees > 3", "pass", (emp.get("detail") or f"{lo} employees (CRM)") + est,
-                       src or emp.get("source") or "web"))
-    elif hi is not None and hi < need:
+    items = headcount_items(ev, crm_n, crm_src)
+    firm = [h for h in items if not h.get("estimate")]
+    passing = next((h for h in items if (_int(h.get("min")) or 0) >= need), None)
+    below = next((h for h in firm if _int(h.get("max")) is not None and h["max"] < need), None)
+    if passing and not (passing.get("estimate") and below):
+        out.append(chk("E1", "Employees > 3", "pass", _hc_text(passing), passing.get("snapshot") or "web"))
+    elif below:
+        out.append(chk("E1", "Employees > 3", "fail", _hc_text(below), below.get("snapshot") or "web"))
+    elif items and _int(items[0].get("max")) is not None and items[0]["max"] < need:
         # an estimate (profile-based counts undercount frontline staff) can warn, never fail
-        out.append(chk("E1", "Employees > 3", "warn" if emp.get("estimate") else "fail",
-                       (emp.get("detail") or f"at most {hi} people") + (" (vendor estimate)" if emp.get("estimate") else ""),
-                       emp.get("snapshot") or emp.get("source") or "web"))
+        out.append(chk("E1", "Employees > 3", "warn", _hc_text(items[0]), items[0].get("snapshot") or "web"))
+    elif items:
+        out.append(chk("E1", "Employees > 3", "unknown", "inconclusive: " + _hc_text(items[0]),
+                       items[0].get("snapshot") or "web"))
     else:
-        out.append(chk("E1", "Employees > 3", "unknown", "no reliable headcount evidence (ACRA has none)", "web"))
-    hints = []
-    if (row.get("officers") or 0) >= 2:
-        hints.append(f"{row['officers']} officers")
-    if (row.get("auditors") or 0) > 0:
-        hints.append("audited accounts")
-    out.append(chk("E2", "Size hints", "info", ", ".join(hints) or "1 officer or none listed, no auditor"))
+        out.append(chk("E1", "Employees > 3", "unknown", "no headcount found on the web or in the CRM", "web"))
 
     # A1-A4 external
     b = con.execute("SELECT * FROM bca WHERE uen = ? ORDER BY expiry DESC LIMIT 1", (row["uen"],)).fetchone()
@@ -325,7 +371,44 @@ def evaluate(root: Path, con: sqlite3.Connection, row: dict, cfg: dict, ev: dict
     fn = int(row.get("former_names") or 0)
     out.append(chk("R3", "Name changes", "warn" if fn >= int(f.get("name_changes_flag", 3)) else "pass",
                    f"{fn} former name(s)"))
+
+    # S1-S2 size: shown for information, never part of the verdict or score
+    rev = best_revenue(ev)
+    out.append(chk("S1", "Revenue", "info" if rev else "unknown",
+                   revenue_text(rev) if rev else ("no revenue found on the web" if ev else "no web evidence yet"),
+                   (rev or {}).get("snapshot") or "web"))
+    st = sites_summary(ev)
+    out.append(chk("S2", "Sites / outlets", "info" if st else "unknown",
+                   st["text"] if st else ("no sites or outlets found on the web" if ev else "no web evidence yet"),
+                   (st or {}).get("snapshot") or "web"))
     return out
+
+
+def best_revenue(ev: dict) -> dict | None:
+    """Prefer a stated figure over an estimate band, then the latest year."""
+    items = [r for r in ev.get("revenue") or [] if _int(r.get("min")) is not None or _int(r.get("max")) is not None]
+    return sorted(items, key=lambda r: (bool(r.get("estimate")), -int(r.get("year") or 0)))[0] if items else None
+
+
+def sites_summary(ev: dict) -> dict | None:
+    """Distinct operating sites (outlets, branches, clinics, offices, warehouses) seen on the web."""
+    sites = ev.get("sites") or []
+    seen, uniq = set(), []
+    for s in sites:
+        key = mc.norm(s.get("name") or s.get("area") or "").lower()
+        if key and key not in seen:
+            seen.add(key)
+            uniq.append(s)
+    n = max([len(uniq)] + [_int(s.get("count")) or 0 for s in sites])
+    if not n:
+        return None
+    kinds = sorted({str(s.get("kind") or "site") for s in sites})
+    src = sorted({str(s.get("source") or "web") for s in sites})
+    areas = ", ".join(dict.fromkeys(str(s.get("area")) for s in uniq if s.get("area")))
+    text = (f"{n} {'/'.join(kinds)}{'s' if n > 1 else ''}" + ("" if n > 1 else " (single site)")
+            + (f": {areas[:120]}" if areas else "") + f" ({', '.join(src)[:60]})")
+    return {"count": n, "multi": n > 1, "text": text, "snapshot": next((s.get("snapshot") for s in sites
+                                                                         if s.get("snapshot")), "")}
 
 
 def verdict(checks: list[dict], has_evidence: bool, cfg: dict) -> tuple[str, int, list[str]]:
@@ -379,7 +462,19 @@ def run_check(root: Path, con, cfg: dict, query: str, evidence: list[str] | None
     return {**base, "uen": row["uen"], "name": row["name"], "status": row["status"],
             "entity_type": row["entity_type"], "registered": row["reg_date"], "ssic": f"{row['ssic']} {row['ssic_desc']}",
             "address": address, "verdict": v, "score": score, "reasons": reasons, "checks": checks,
-            "evidence": ev or {}}
+            "size": size_of(root, row["uen"], ev or {}), "evidence": ev or {}}
+
+
+def size_of(root: Path, uen: str, ev: dict) -> dict:
+    """Headcount, revenue and sites with their sources, for the report and the console. Never from ACRA."""
+    crm_n, crm_src = crm_employees(root, uen)
+    hc = headcount_items(ev, crm_n, crm_src)
+    rev = sorted(ev.get("revenue") or [], key=lambda r: (bool(r.get("estimate")), -int(r.get("year") or 0)))
+    st = sites_summary(ev)
+    return {"headcount": [{**h, "text": _hc_text(h)} for h in hc],
+            "revenue": [{**r, "text": revenue_text(r)} for r in rev],
+            "sites": {"count": st["count"], "multi": st["multi"], "text": st["text"], "items": ev.get("sites") or []}
+            if st else {}}
 
 
 def _dataset(con) -> str:
@@ -402,6 +497,15 @@ def report_md(res: dict, user: str) -> tuple[dict, str]:
                   f"registered {res.get('registered', '')}", ""]
     lines += ["## Checks", ""]
     lines += [f"- {c['id']} {c['check']}: {c['result']} ({c['source']})" for c in res["checks"]]
+    size = res.get("size") or {}
+    if any(size.values()):
+        lines += ["", "## Size (web, vendor or CRM; never ACRA)", ""]
+        lines += [f"- Headcount: {h['text']}" + (f" · {h['snapshot']}" if h.get("snapshot") else "")
+                  for h in size.get("headcount") or []]
+        lines += [f"- Revenue: {r['text']}" + (f" · {r['snapshot']}" if r.get("snapshot") else "")
+                  for r in size.get("revenue") or []]
+        if size.get("sites"):
+            lines += [f"- Sites / outlets: {size['sites']['text']}"]
     lines += ["", "## Sources", "", rd.LICENCE.format(what="ACRA, BCA, GeBIZ and HDB datasets", date=res["checked"]),
               "Details, vendor estimates and reasons: the sibling .json. Web evidence: company-check/evidence/."]
     return meta, "\n".join(lines) + "\n"

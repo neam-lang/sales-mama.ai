@@ -33,8 +33,8 @@ import company_check as cc  # noqa: E402
 import mama_common as mc  # noqa: E402
 import registry_data as rd  # noqa: E402
 
-GROUPS = (("Registry", ("G", "C")), ("Address", ("P",)), ("People", ("E",)), ("Outside signals", ("A",)),
-          ("Red flags", ("R",)))
+GROUPS = (("Registry", ("G", "C")), ("Address", ("P",)), ("People", ("E",)), ("Size", ("S",)),
+          ("Outside signals", ("A",)), ("Red flags", ("R",)))
 AGE_BANDS = ((0, 1, "< 1 yr"), (1, 3, "1–3 yrs"), (3, 5, "3–5 yrs"), (5, 10, "5–10 yrs"), (10, 20, "10–20 yrs"),
              (20, 999, "20+ yrs"))
 NO_AR = cc.NO_AR
@@ -270,8 +270,15 @@ def company_section(res: dict) -> dict:
     vend = (res.get("evidence") or {}).get("vendor") or []
     facts = {"Entity type": res.get("entity_type", ""), "Registered": res.get("registered", ""),
              "Activity": res.get("ssic", ""), "Address": res.get("address", "")}
-    if vend:
-        facts["Vendor headcount"] = f"{vend[0].get('employees', '')} ({vend[0].get('name', '')}, estimate)"
+    size = res.get("size") or {}
+    if size.get("headcount"):
+        facts["Headcount"] = size["headcount"][0]["text"]
+    elif vend:
+        facts["Headcount"] = f"{vend[0].get('employees', '')} ({vend[0].get('name', '')}, estimate)"
+    if size.get("revenue"):
+        facts["Revenue"] = size["revenue"][0]["text"]
+    if size.get("sites"):
+        facts["Sites / outlets"] = size["sites"]["text"]
     refs = [x for x in [res.get("report_file"), "company-check/README.md"] if x]
     return section("company", res.get("name") or res.get("query", ""), refs=refs, uen=res.get("uen", ""),
                 status=res.get("status", ""), verdict=res["verdict"], score=res["score"], facts=facts, groups=groups,
