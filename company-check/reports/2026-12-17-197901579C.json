@@ -1,0 +1,263 @@
+{
+  "query": "197901579C",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197901579C",
+  "name": "JMS SINGAPORE PTE LTD",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1979-06-06",
+  "ssic": "32502 MANUFACTURE AND TRADE IN MEDICAL AND SURGICAL SUPPLIES",
+  "address": "440 ANG MO KIO INDUSTRIAL PARK 1 Singapore 569620",
+  "verdict": "Verified",
+  "score": 90,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197901579C by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-30 (2 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-10-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1979-06-06 (47.5 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 56",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "manufacturing plant at 440 Ang Mo Kio Industrial Park 1 (registered address) per directory and employer profiles; website shows no address",
+      "source": "company-check/evidence/197901579C/2026-12-16-all-premises-headcount.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "JobStreet employer profile states a workforce of about 730 (snippet; page 403) · JobStreet company profile",
+      "source": "company-check/evidence/197901579C/2026-12-16-all-premises-headcount.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.jmss.com.sg shows the legal name",
+      "source": "company-check/evidence/197901579C/2026-12-16-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. formed an Egypt blood-bag joint venture (18% stake) per parent JMS Co. disclosure",
+      "source": "company-check/evidence/197901579C/2026-12-16-all-egypt-jv.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 factory (single site): Ang Mo Kio Industrial Park 1 (569620) (directory listings and APAC Outlook)",
+      "source": "company-check/evidence/197901579C/2026-12-16-all-premises-headcount.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 730,
+        "max": 730,
+        "detail": "JobStreet employer profile states a workforce of about 730 (snippet; page 403)",
+        "source": "JobStreet company profile",
+        "date": "undated",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197901579C/2026-12-16-all-premises-headcount.md",
+        "text": "JobStreet employer profile states a workforce of about 730 (snippet; page 403) · JobStreet company profile"
+      },
+      {
+        "kind": "news",
+        "min": 600,
+        "max": null,
+        "detail": "more than 600 employees in 2018 trade profile",
+        "source": "APAC Outlook",
+        "date": "2018-06",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197901579C/2026-12-16-all-apac-outlook-2018.md",
+        "text": "more than 600 employees in 2018 trade profile · APAC Outlook"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 factory (single site): Ang Mo Kio Industrial Park 1 (569620) (directory listings and APAC Outlook)",
+      "items": [
+        {
+          "kind": "factory",
+          "name": "JMS Singapore plant",
+          "area": "Ang Mo Kio Industrial Park 1 (569620)",
+          "count": null,
+          "source": "directory listings and APAC Outlook",
+          "snapshot": "company-check/evidence/197901579C/2026-12-16-all-premises-headcount.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-04",
+        "what": "formed an Egypt blood-bag joint venture (18% stake) per parent JMS Co. disclosure",
+        "snapshot": "company-check/evidence/197901579C/2026-12-16-all-egypt-jv.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 730,
+        "max": 730,
+        "detail": "JobStreet employer profile states a workforce of about 730 (snippet; page 403)",
+        "source": "JobStreet company profile",
+        "date": "undated",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197901579C/2026-12-16-all-premises-headcount.md"
+      },
+      {
+        "kind": "news",
+        "min": 600,
+        "max": null,
+        "detail": "more than 600 employees in 2018 trade profile",
+        "source": "APAC Outlook",
+        "date": "2018-06",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197901579C/2026-12-16-all-apac-outlook-2018.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "factory",
+        "name": "JMS Singapore plant",
+        "area": "Ang Mo Kio Industrial Park 1 (569620)",
+        "count": null,
+        "source": "directory listings and APAC Outlook",
+        "snapshot": "company-check/evidence/197901579C/2026-12-16-all-premises-headcount.md"
+      }
+    ],
+    "uen": "197901579C",
+    "focus": "all",
+    "website": {
+      "url": "https://www.jmss.com.sg",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197901579C/2026-12-16-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "manufacturing plant at 440 Ang Mo Kio Industrial Park 1 (registered address) per directory and employer profiles; website shows no address",
+      "snapshot": "company-check/evidence/197901579C/2026-12-16-all-premises-headcount.md"
+    },
+    "mas_alert": false,
+    "notes": "730 headcount is undated; Batam/Philippines/Thailand units are group companies, not counted as this company's sites; no MyCareersFuture postings surfaced; no revenue found.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

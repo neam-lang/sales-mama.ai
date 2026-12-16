@@ -1,0 +1,242 @@
+{
+  "query": "195100006K",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "195100006K",
+  "name": "GUTHRIE ENGINEERING (S) PTE LTD",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1951-01-06",
+  "ssic": "71121 ENGRG & INDUSTRIAL CONTRACTS, PROJECT MGMT, CARPARK MGMT & OPERATION SERVICES",
+  "address": "6 ALJUNIED AVENUE 3 #04-00 GUTHRIE ENGINEERING BUILDING Singapore 389932",
+  "verdict": "Verified",
+  "score": 95,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "195100006K by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-06 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1951-01-06 (75.9 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 38",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at registered address 6 Aljunied Ave 3 #04-00 per website contact and BCA directory snippet",
+      "source": "company-check/evidence/195100006K/2026-12-16-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "JobStreet employer profile size band · JobStreet, estimate",
+      "source": "company-check/evidence/195100006K/2026-12-16-all-jobs.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "info",
+      "detail": "registration expired 2026-07-01",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "pass",
+      "detail": "5 award(s), last 2026-02-23, S$416,289,717",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://guthrie.com.sg shows the legal name",
+      "source": "company-check/evidence/195100006K/2026-12-16-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. hiring construction managers, electrical engineers, PM and accountant on job boards (dates per search summary)",
+      "source": "company-check/evidence/195100006K/2026-12-16-all-jobs.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Aljunied (389932) (company site)",
+      "source": "company-check/evidence/195100006K/2026-12-16-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 101,
+        "max": 1000,
+        "detail": "JobStreet employer profile size band",
+        "source": "JobStreet",
+        "date": "undated",
+        "estimate": true,
+        "snapshot": "company-check/evidence/195100006K/2026-12-16-all-jobs.md",
+        "text": "JobStreet employer profile size band · JobStreet, estimate"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Aljunied (389932) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Guthrie Engineering Building",
+          "area": "Aljunied (389932)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/195100006K/2026-12-16-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026",
+        "what": "hiring construction managers, electrical engineers, PM and accountant on job boards (dates per search summary)",
+        "snapshot": "company-check/evidence/195100006K/2026-12-16-all-jobs.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 101,
+        "max": 1000,
+        "detail": "JobStreet employer profile size band",
+        "source": "JobStreet",
+        "date": "undated",
+        "estimate": true,
+        "snapshot": "company-check/evidence/195100006K/2026-12-16-all-jobs.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Guthrie Engineering Building",
+        "area": "Aljunied (389932)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/195100006K/2026-12-16-all-website.md"
+      }
+    ],
+    "uen": "195100006K",
+    "focus": "all",
+    "website": {
+      "url": "https://guthrie.com.sg",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/195100006K/2026-12-16-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office at registered address 6 Aljunied Ave 3 #04-00 per website contact and BCA directory snippet",
+      "snapshot": "company-check/evidence/195100006K/2026-12-16-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Subsidiary of Guthrie GTS; job posting dates and BCA renewal after 2026-07-01 not verified; no MyCareersFuture postings surfaced; no revenue found.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

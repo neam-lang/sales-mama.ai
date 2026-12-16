@@ -1,0 +1,268 @@
+{
+  "query": "196000026W",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "196000026W",
+  "name": "BORDEN COMPANY (PRIVATE) LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1960-03-26",
+  "ssic": "21022 MANUF MEDICINAL & PHARMACEUTICAL PRODS",
+  "address": "9 JALAN KILANG #06-01 BORDEN CENTRE Singapore 159409",
+  "verdict": "Verified",
+  "score": 90,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "196000026W by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-09 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1960-03-26 (66.7 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 15",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "own 7-storey Borden Centre at the registered address (manufacturing, office, warehouse) per company site",
+      "source": "company-check/evidence/196000026W/2026-12-16-all-eaglebrand-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "company site: over 60 employees · company site",
+      "source": "company-check/evidence/196000026W/2026-12-16-all-eaglebrand-website.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://eaglebrand.com.sg shows the legal name",
+      "source": "company-check/evidence/196000026W/2026-12-16-all-eaglebrand-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. job postings (automation engineer, production and compliance executive) on Foundit; dates not confirmed",
+      "source": "company-check/evidence/196000026W/2026-12-16-all-jobs.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 factory (single site): Jalan Kilang, Bukit Merah (postal sector 15) (company site)",
+      "source": "company-check/evidence/196000026W/2026-12-16-all-eaglebrand-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 60,
+        "max": null,
+        "detail": "company site: over 60 employees",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/196000026W/2026-12-16-all-eaglebrand-website.md",
+        "text": "company site: over 60 employees · company site"
+      },
+      {
+        "kind": "size_band",
+        "min": 51,
+        "max": 100,
+        "detail": "JobStreet company profile band (search snippet)",
+        "source": "JobStreet",
+        "date": "2026-12",
+        "estimate": true,
+        "snapshot": "company-check/evidence/196000026W/2026-12-16-all-jobs.md",
+        "text": "JobStreet company profile band (search snippet) · JobStreet, estimate"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 factory (single site): Jalan Kilang, Bukit Merah (postal sector 15) (company site)",
+      "items": [
+        {
+          "kind": "factory",
+          "name": "Borden Centre (plant, office, warehouse, showroom)",
+          "area": "Jalan Kilang, Bukit Merah (postal sector 15)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/196000026W/2026-12-16-all-eaglebrand-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "unknown",
+        "what": "job postings (automation engineer, production and compliance executive) on Foundit; dates not confirmed",
+        "snapshot": "company-check/evidence/196000026W/2026-12-16-all-jobs.md"
+      },
+      {
+        "date": "2024-03",
+        "what": "latest brand news/blog items (approximate date); 2023 badminton sponsorship",
+        "snapshot": "company-check/evidence/196000026W/2026-12-16-all-news-page.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 60,
+        "max": null,
+        "detail": "company site: over 60 employees",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/196000026W/2026-12-16-all-eaglebrand-website.md"
+      },
+      {
+        "kind": "size_band",
+        "min": 51,
+        "max": 100,
+        "detail": "JobStreet company profile band (search snippet)",
+        "source": "JobStreet",
+        "date": "2026-12",
+        "estimate": true,
+        "snapshot": "company-check/evidence/196000026W/2026-12-16-all-jobs.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "factory",
+        "name": "Borden Centre (plant, office, warehouse, showroom)",
+        "area": "Jalan Kilang, Bukit Merah (postal sector 15)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/196000026W/2026-12-16-all-eaglebrand-website.md"
+      }
+    ],
+    "uen": "196000026W",
+    "focus": "all",
+    "website": {
+      "url": "https://eaglebrand.com.sg",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/196000026W/2026-12-16-all-eaglebrand-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "own 7-storey Borden Centre at the registered address (manufacturing, office, warehouse) per company site",
+      "snapshot": "company-check/evidence/196000026W/2026-12-16-all-eaglebrand-website.md"
+    },
+    "mas_alert": false,
+    "notes": "No revenue source found; 'Borden Eagle Group' and 'Borden Eagle Singapore Pte Ltd' are related names, not counted as this company; recent activity within 12 months not confirmed by date.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

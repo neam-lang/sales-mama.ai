@@ -1,0 +1,247 @@
+{
+  "query": "197900084K",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197900084K",
+  "name": "SINGAPORE REFINING COMPANY PRIVATE LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1979-01-11",
+  "ssic": "19201 ",
+  "address": "1 MERLIMAU ROAD Singapore 628260",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197900084K by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-05-25 (5 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1979-01-11 (47.9 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 62",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "refinery at 1 Merlimau Road (Jurong Island), the registered address, per site contact details",
+      "source": "company-check/evidence/197900084K/2026-12-16-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "inconclusive: 3 distinct roles listed in e2i jobs booklet as of April 2026; no MyCareersFuture pages surfaced · e2i (search snippet)",
+      "source": "company-check/evidence/197900084K/2026-12-16-all-hiring.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.src.com.sg shows the legal name",
+      "source": "company-check/evidence/197900084K/2026-12-16-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. ENEOS agreed to buy Chevron's 50% stake in SRC (news), closing expected 2027",
+      "source": "company-check/evidence/197900084K/2026-12-16-all-eneos-stake.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 factory (single site): Jurong Island (Pulau Merlimau) (company site)",
+      "source": "company-check/evidence/197900084K/2026-12-16-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 3,
+        "max": null,
+        "detail": "3 distinct roles listed in e2i jobs booklet as of April 2026; no MyCareersFuture pages surfaced",
+        "source": "e2i (search snippet)",
+        "date": "2026-04",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197900084K/2026-12-16-all-hiring.md",
+        "text": "3 distinct roles listed in e2i jobs booklet as of April 2026; no MyCareersFuture pages surfaced · e2i (search snippet)"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 factory (single site): Jurong Island (Pulau Merlimau) (company site)",
+      "items": [
+        {
+          "kind": "factory",
+          "name": "SRC refinery (290,000 bpd)",
+          "area": "Jurong Island (Pulau Merlimau)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197900084K/2026-12-16-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-05-14",
+        "what": "ENEOS agreed to buy Chevron's 50% stake in SRC (news), closing expected 2027",
+        "snapshot": "company-check/evidence/197900084K/2026-12-16-all-eneos-stake.md"
+      },
+      {
+        "date": "2026-04-14",
+        "what": "hiring engineers and process technicians (e2i jobs booklet)",
+        "snapshot": "company-check/evidence/197900084K/2026-12-16-all-hiring.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 3,
+        "max": null,
+        "detail": "3 distinct roles listed in e2i jobs booklet as of April 2026; no MyCareersFuture pages surfaced",
+        "source": "e2i (search snippet)",
+        "date": "2026-04",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197900084K/2026-12-16-all-hiring.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "factory",
+        "name": "SRC refinery (290,000 bpd)",
+        "area": "Jurong Island (Pulau Merlimau)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197900084K/2026-12-16-all-website.md"
+      }
+    ],
+    "uen": "197900084K",
+    "focus": "all",
+    "website": {
+      "url": "https://www.src.com.sg",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197900084K/2026-12-16-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "refinery at 1 Merlimau Road (Jurong Island), the registered address, per site contact details",
+      "snapshot": "company-check/evidence/197900084K/2026-12-16-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Site shows trading name without 'Private Limited'; no revenue disclosed (50/50 JV of SPC/PetroChina and Chevron); third-party headcount models (~255 to ~765) conflict and were not used.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

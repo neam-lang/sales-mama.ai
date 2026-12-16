@@ -1,0 +1,225 @@
+{
+  "query": "197201537D",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197201537D",
+  "name": "CHUBB SINGAPORE PRIVATE LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1972-11-07",
+  "ssic": "43210 ",
+  "address": "60 MACPHERSON ROAD #05-01/07 THE SIEMENS CENTRE Singapore 348615",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [
+    "Website identity: https://chubbfs.com/sg-en/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197201537D by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-22 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1972-11-07 (54.1 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 34",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Chubb Singapore Head Office at 60 Macpherson Road #05-01/07 (registered address) per chubbfs.com locations page",
+      "source": "company-check/evidence/197201537D/2026-12-16-all-premises-locations-page.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "info",
+      "detail": "registration expired 2026-07-01",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "pass",
+      "detail": "3 award(s), last 2025-01-21, S$315,790",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://chubbfs.com/sg-en/: name/UEN not shown",
+      "source": "company-check/evidence/197201537D/2026-12-16-all-website-chubbfs-sg.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. remote perimeter security and monitoring project for Berger Paints Singapore (company news)",
+      "source": "company-check/evidence/197201537D/2026-12-16-all-activity-berger-paints.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): MacPherson (348615) (chubbfs.com locations page)",
+      "source": "company-check/evidence/197201537D/2026-12-16-all-premises-locations-page.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): MacPherson (348615) (chubbfs.com locations page)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Chubb Singapore Head Office",
+          "area": "MacPherson (348615)",
+          "count": null,
+          "source": "chubbfs.com locations page",
+          "snapshot": "company-check/evidence/197201537D/2026-12-16-all-premises-locations-page.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-02-26",
+        "what": "remote perimeter security and monitoring project for Berger Paints Singapore (company news)",
+        "snapshot": "company-check/evidence/197201537D/2026-12-16-all-activity-berger-paints.md"
+      },
+      {
+        "date": "2026-06",
+        "what": "hiring in Singapore on careers.chubbfs.com (service engineer, technicians, sales); postings name Chubb Singapore Pte Ltd",
+        "snapshot": "company-check/evidence/197201537D/2026-12-16-all-jobs-careers-site.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Chubb Singapore Head Office",
+        "area": "MacPherson (348615)",
+        "count": null,
+        "source": "chubbfs.com locations page",
+        "snapshot": "company-check/evidence/197201537D/2026-12-16-all-premises-locations-page.md"
+      }
+    ],
+    "uen": "197201537D",
+    "focus": "all",
+    "website": {
+      "url": "https://chubbfs.com/sg-en/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197201537D/2026-12-16-all-website-chubbfs-sg.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Chubb Singapore Head Office at 60 Macpherson Road #05-01/07 (registered address) per chubbfs.com locations page",
+      "snapshot": "company-check/evidence/197201537D/2026-12-16-all-premises-locations-page.md"
+    },
+    "mas_alert": false,
+    "notes": "Site is Chubb Fire & Security (APi Group) and shows neither legal name nor UEN; link rests on matching address and careers postings naming Chubb Singapore Pte Ltd. 12,000 staff figure is group-wide, so no headcount given; no MyCareersFuture postings found; JobStreet 403. 2023 false-claims case is Chubb insurance, a different company.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

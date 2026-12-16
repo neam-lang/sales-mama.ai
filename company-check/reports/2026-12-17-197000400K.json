@@ -1,0 +1,250 @@
+{
+  "query": "197000400K",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197000400K",
+  "name": "UE PARK AVENUE INTERNATIONAL PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1970-05-26",
+  "ssic": "68102 ",
+  "address": "81A CLEMENCEAU AVENUE #05-18 PARK AVENUE CLEMENCEAU SUITES Singapore 239918",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197000400K by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-03 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1970-05-26 (56.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 23",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "17 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Park Avenue Clemenceau serviced residences at the registered address 81A Clemenceau Ave (UE Square), per group site and booking listings",
+      "source": "company-check/evidence/197000400K/2026-12-16-all-listings.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://parkavenuegroup.com/ shows the legal name",
+      "source": "company-check/evidence/197000400K/2026-12-16-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. former Park Avenue Changi hotel sold by ESR-REIT to Coliwoo for S$101m (completed 2026-03); link to this company not confirmed",
+      "source": "company-check/evidence/197000400K/2026-12-16-all-changi-sale.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "2 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "3 sites: River Valley / UE Square (sector 23), one-north / Buona Vista, Kim Yam Road / Robertson Quay (company site, company site (3 Singapore properties listed))",
+      "source": "company-check/evidence/197000400K/2026-12-16-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 3,
+      "multi": true,
+      "text": "3 sites: River Valley / UE Square (sector 23), one-north / Buona Vista, Kim Yam Road / Robertson Quay (company site, company site (3 Singapore properties listed))",
+      "items": [
+        {
+          "kind": "site",
+          "name": "Park Avenue Clemenceau (serviced residence + serviced office)",
+          "area": "River Valley / UE Square (sector 23)",
+          "count": 3,
+          "source": "company site (3 Singapore properties listed)",
+          "snapshot": "company-check/evidence/197000400K/2026-12-16-all-website.md"
+        },
+        {
+          "kind": "site",
+          "name": "Park Avenue Rochester (serviced residence + serviced office)",
+          "area": "one-north / Buona Vista",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197000400K/2026-12-16-all-website.md"
+        },
+        {
+          "kind": "site",
+          "name": "Park Avenue Robertson",
+          "area": "Kim Yam Road / Robertson Quay",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197000400K/2026-12-16-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-01",
+        "what": "former Park Avenue Changi hotel sold by ESR-REIT to Coliwoo for S$101m (completed 2026-03); link to this company not confirmed",
+        "snapshot": "company-check/evidence/197000400K/2026-12-16-all-changi-sale.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "Park Avenue Clemenceau (serviced residence + serviced office)",
+        "area": "River Valley / UE Square (sector 23)",
+        "count": 3,
+        "source": "company site (3 Singapore properties listed)",
+        "snapshot": "company-check/evidence/197000400K/2026-12-16-all-website.md"
+      },
+      {
+        "kind": "site",
+        "name": "Park Avenue Rochester (serviced residence + serviced office)",
+        "area": "one-north / Buona Vista",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197000400K/2026-12-16-all-website.md"
+      },
+      {
+        "kind": "site",
+        "name": "Park Avenue Robertson",
+        "area": "Kim Yam Road / Robertson Quay",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197000400K/2026-12-16-all-website.md"
+      }
+    ],
+    "uen": "197000400K",
+    "focus": "all",
+    "website": {
+      "url": "https://parkavenuegroup.com/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197000400K/2026-12-16-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Park Avenue Clemenceau serviced residences at the registered address 81A Clemenceau Ave (UE Square), per group site and booking listings",
+      "snapshot": "company-check/evidence/197000400K/2026-12-16-all-listings.md"
+    },
+    "mas_alert": false,
+    "notes": "Site footer names the company but group structure (UE/Yanlord) not stated; 537 rooms figure is group-level; no MyCareersFuture postings or staff/revenue figures found; China properties not counted.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

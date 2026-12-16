@@ -1,0 +1,225 @@
+{
+  "query": "197001116C",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197001116C",
+  "name": "SINGAPORE ENGINEERING & CONSTRUCTION PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1970-12-07",
+  "ssic": "41009 ",
+  "address": "50 CHANGI SOUTH STREET 1 BBR BUILDING Singapore 486126",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [
+    "Website identity: https://www.bbr.com.sg: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197001116C by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-06 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1970-12-07 (56.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 48",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "info",
+      "detail": "no unit number in ACRA; 20 live entities list this building without a unit",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "parent BBR Holdings site footer lists BBR Building, 50 Changi South Street 1, matching the registered address (group HQ)",
+      "source": "company-check/evidence/197001116C/2026-12-16-all-bbr-group-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "info",
+      "detail": "registration expired 2026-07-01",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "pass",
+      "detail": "2 award(s), last 2025-05-23, S$192,816,733",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.bbr.com.sg: name/UEN not shown",
+      "source": "company-check/evidence/197001116C/2026-12-16-all-bbr-group-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. listed by exact name and UEN on MOM approved scaffold contractors list",
+      "source": "company-check/evidence/197001116C/2026-12-16-all-mom-scaffold-list.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Changi South (48) (parent group website)",
+      "source": "company-check/evidence/197001116C/2026-12-16-all-bbr-group-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Changi South (48) (parent group website)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "BBR Building (group HQ)",
+          "area": "Changi South (48)",
+          "count": null,
+          "source": "parent group website",
+          "snapshot": "company-check/evidence/197001116C/2026-12-16-all-bbr-group-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-10-09",
+        "what": "listed by exact name and UEN on MOM approved scaffold contractors list",
+        "snapshot": "company-check/evidence/197001116C/2026-12-16-all-mom-scaffold-list.md"
+      },
+      {
+        "date": "2026-07-06",
+        "what": "parent BBR Holdings secured >S$100m general construction works, 2026-2029 (subsidiary not named)",
+        "snapshot": "company-check/evidence/197001116C/2026-12-16-all-bbr-award-jul-2026.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "BBR Building (group HQ)",
+        "area": "Changi South (48)",
+        "count": null,
+        "source": "parent group website",
+        "snapshot": "company-check/evidence/197001116C/2026-12-16-all-bbr-group-website.md"
+      }
+    ],
+    "uen": "197001116C",
+    "focus": "all",
+    "website": {
+      "url": "https://www.bbr.com.sg",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197001116C/2026-12-16-all-bbr-group-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "parent BBR Holdings site footer lists BBR Building, 50 Changi South Street 1, matching the registered address (group HQ)",
+      "snapshot": "company-check/evidence/197001116C/2026-12-16-all-bbr-group-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Wholly owned general-construction subsidiary of SGX-listed BBR Holdings (formerly Singapore Piling & Civil Engineering); no own website; no entity-level headcount or revenue found (group figures not attributed); no MCF postings found by name.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

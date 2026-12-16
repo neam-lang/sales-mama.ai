@@ -1,0 +1,247 @@
+{
+  "query": "197502230K",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197502230K",
+  "name": "KIMLY CONSTRUCTION PRIVATE LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1975-12-22",
+  "ssic": "41009 ",
+  "address": "3 NEW INDUSTRIAL ROAD #05-01/02 KIMLY BUILDING Singapore 536197",
+  "verdict": "Verified",
+  "score": 95,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197502230K by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-06-30 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1975-12-22 (51.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 53",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "4 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at the registered address (Kimly Building, 3 New Industrial Road) per website footer/contact details",
+      "source": "company-check/evidence/197502230K/2026-12-16-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "TAFEP (gov) case study states 450 employees, data for 2022-2023 · TAFEP case study",
+      "source": "company-check/evidence/197502230K/2026-12-16-all-tafep-case-study.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "info",
+      "detail": "registration expired 2026-07-01",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "pass",
+      "detail": "1 award(s), last 2025-01-03, S$162,800,000",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.kimly.com.sg shows the legal name",
+      "source": "company-check/evidence/197502230K/2026-12-16-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. listed as MOE SGIS scholarship sponsoring organisation (page updated)",
+      "source": "company-check/evidence/197502230K/2026-12-16-all-moe-sgis.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): New Industrial Road (536) (company site)",
+      "source": "company-check/evidence/197502230K/2026-12-16-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "news",
+        "min": 450,
+        "max": 450,
+        "detail": "TAFEP (gov) case study states 450 employees, data for 2022-2023",
+        "source": "TAFEP case study",
+        "date": "2024",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197502230K/2026-12-16-all-tafep-case-study.md",
+        "text": "TAFEP (gov) case study states 450 employees, data for 2022-2023 · TAFEP case study"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): New Industrial Road (536) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Kimly Building HQ",
+          "area": "New Industrial Road (536)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197502230K/2026-12-16-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-01-12",
+        "what": "listed as MOE SGIS scholarship sponsoring organisation (page updated)",
+        "snapshot": "company-check/evidence/197502230K/2026-12-16-all-moe-sgis.md"
+      },
+      {
+        "date": "2025-09-03",
+        "what": "won IBEW Company of the Year 2025, small and mid-sized firms (trade news; just outside 12 months)",
+        "snapshot": "company-check/evidence/197502230K/2026-12-16-all-ibew-award-2025.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "news",
+        "min": 450,
+        "max": 450,
+        "detail": "TAFEP (gov) case study states 450 employees, data for 2022-2023",
+        "source": "TAFEP case study",
+        "date": "2024",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197502230K/2026-12-16-all-tafep-case-study.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Kimly Building HQ",
+        "area": "New Industrial Road (536)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197502230K/2026-12-16-all-website.md"
+      }
+    ],
+    "uen": "197502230K",
+    "focus": "all",
+    "website": {
+      "url": "https://www.kimly.com.sg",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197502230K/2026-12-16-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office at the registered address (Kimly Building, 3 New Industrial Road) per website footer/contact details",
+      "snapshot": "company-check/evidence/197502230K/2026-12-16-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Headcount 450 is 2022-23 data; no MyCareersFuture postings surfaced via search; JobStreet and inner site pages returned 403; no revenue found; KIMLY Limited (SGX) is unrelated.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

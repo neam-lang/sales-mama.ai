@@ -1,0 +1,272 @@
+{
+  "query": "197302305N",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197302305N",
+  "name": "CYCLECT ENGINEERING PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1973-12-07",
+  "ssic": "43210 ",
+  "address": "33 TUAS VIEW CRESCENT Singapore 637654",
+  "verdict": "Verified",
+  "score": 90,
+  "reasons": [
+    "Website identity: https://www.cyclect.com: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197302305N by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-06-30 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1973-12-07 (53.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 63",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "14 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Singapore HQ at 33 Tuas View Crescent 637654 (matches registered address) per homepage and careers page",
+      "source": "company-check/evidence/197302305N/2026-12-16-all-website-cyclect-com.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "JobStreet company page band for The Cyclect Group (group level, search snippet; page 403) · JobStreet, estimate",
+      "source": "company-check/evidence/197302305N/2026-12-16-all-job-boards.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "info",
+      "detail": "registration expired 2026-07-01",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "pass",
+      "detail": "1 award(s), last 2024-08-03, S$1,497,272",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.cyclect.com: name/UEN not shown",
+      "source": "company-check/evidence/197302305N/2026-12-16-all-website-cyclect-com.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. group FM arm (Cyclect Facilities Management) won FMES 2026 FM Team of the Year (company news)",
+      "source": "company-check/evidence/197302305N/2026-12-16-all-fmes-2026-award.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Tuas (postal sector 63) (company site)",
+      "source": "company-check/evidence/197302305N/2026-12-16-all-website-cyclect-com.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 101,
+        "max": 1000,
+        "detail": "JobStreet company page band for The Cyclect Group (group level, search snippet; page 403)",
+        "source": "JobStreet",
+        "date": "2026-12",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197302305N/2026-12-16-all-job-boards.md",
+        "text": "JobStreet company page band for The Cyclect Group (group level, search snippet; page 403) · JobStreet, estimate"
+      },
+      {
+        "kind": "size_band",
+        "min": 20,
+        "max": 20,
+        "detail": "EMIS modelled estimate of about 20 employees for the legal entity (search snippet); conflicts with group band",
+        "source": "EMIS",
+        "date": "2026-12",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197302305N/2026-12-16-all-job-boards.md",
+        "text": "EMIS modelled estimate of about 20 employees for the legal entity (search snippet); conflicts with group band · EMIS, estimate"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Tuas (postal sector 63) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Cyclect Singapore HQ",
+          "area": "Tuas (postal sector 63)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197302305N/2026-12-16-all-website-cyclect-com.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-08-03",
+        "what": "group FM arm (Cyclect Facilities Management) won FMES 2026 FM Team of the Year (company news)",
+        "snapshot": "company-check/evidence/197302305N/2026-12-16-all-fmes-2026-award.md"
+      },
+      {
+        "date": "2026-12",
+        "what": "7 open Singapore roles on careers page naming Cyclect Engineering as employer (undated)",
+        "snapshot": "company-check/evidence/197302305N/2026-12-16-all-careers-page.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 101,
+        "max": 1000,
+        "detail": "JobStreet company page band for The Cyclect Group (group level, search snippet; page 403)",
+        "source": "JobStreet",
+        "date": "2026-12",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197302305N/2026-12-16-all-job-boards.md"
+      },
+      {
+        "kind": "size_band",
+        "min": 20,
+        "max": 20,
+        "detail": "EMIS modelled estimate of about 20 employees for the legal entity (search snippet); conflicts with group band",
+        "source": "EMIS",
+        "date": "2026-12",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197302305N/2026-12-16-all-job-boards.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Cyclect Singapore HQ",
+        "area": "Tuas (postal sector 63)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197302305N/2026-12-16-all-website-cyclect-com.md"
+      }
+    ],
+    "uen": "197302305N",
+    "focus": "all",
+    "website": {
+      "url": "https://www.cyclect.com",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197302305N/2026-12-16-all-website-cyclect-com.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Singapore HQ at 33 Tuas View Crescent 637654 (matches registered address) per homepage and careers page",
+      "snapshot": "company-check/evidence/197302305N/2026-12-16-all-website-cyclect-com.md"
+    },
+    "mas_alert": false,
+    "notes": "Site is group-branded (Cyclect Group), no legal name or UEN; E50/SME1000 claims undated and pages 404, no revenue figure; headcount sources conflict (group vs entity); MyCareersFuture postings not countable via search.",
+    "suspicious": [
+      "cyc26.duckdns.org appears in search results mirroring cyclect.com pages with a self-signed certificate; possible look-alike or staging mirror, owner unknown"
+    ],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

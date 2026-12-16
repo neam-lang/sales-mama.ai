@@ -1,0 +1,274 @@
+{
+  "query": "195800125E",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "195800125E",
+  "name": "CHLORIDE BATTERIES S. E. ASIA PTE. LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1958-09-04",
+  "ssic": "27109 ",
+  "address": "106 NEYTHAL ROAD Singapore 628594",
+  "verdict": "Likely legitimate",
+  "score": 85,
+  "reasons": [
+    "Website identity: no website: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "195800125E by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-06-05 (4 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-10-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1958-09-04 (68.3 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 62",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "company holds leasehold land and building at 106 Neythal Road (registered address), per FY2026 audited accounts and parent page",
+      "source": "company-check/evidence/195800125E/2026-12-16-all-annual-report-fy2026.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "JobStreet company profile band (search snippet; page blocked) · JobStreet, estimate",
+      "source": "company-check/evidence/195800125E/2026-12-16-all-jobs-and-size-band.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "info",
+      "detail": "registration expired 2026-10-01",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "no website: name/UEN not shown",
+      "source": "company-check/evidence/195800125E/2026-12-16-all-exide-subsidiary-page.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. FY2026 audited annual report published by parent (year to 31 Mar 2026)",
+      "source": "company-check/evidence/195800125E/2026-12-16-all-annual-report-fy2026.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "info",
+      "detail": "S$16.466M 2026 (Company annual report published by Exide Industries)",
+      "source": "company-check/evidence/195800125E/2026-12-16-all-annual-report-fy2026.md"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 factory (single site): Jurong (postal sector 62) (annual report / Exide subsidiaries page)",
+      "source": "company-check/evidence/195800125E/2026-12-16-all-annual-report-fy2026.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 51,
+        "max": 100,
+        "detail": "JobStreet company profile band (search snippet; page blocked)",
+        "source": "JobStreet",
+        "date": "2026-12",
+        "estimate": true,
+        "snapshot": "company-check/evidence/195800125E/2026-12-16-all-jobs-and-size-band.md",
+        "text": "JobStreet company profile band (search snippet; page blocked) · JobStreet, estimate"
+      }
+    ],
+    "revenue": [
+      {
+        "min": 16466000,
+        "max": 16466000,
+        "currency": "SGD",
+        "year": 2026,
+        "detail": "audited revenue FY ended 31 Mar 2026 (FY2025: S$19.77m)",
+        "source": "Company annual report published by Exide Industries",
+        "estimate": false,
+        "snapshot": "company-check/evidence/195800125E/2026-12-16-all-annual-report-fy2026.md",
+        "text": "S$16.466M 2026 (Company annual report published by Exide Industries)"
+      }
+    ],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 factory (single site): Jurong (postal sector 62) (annual report / Exide subsidiaries page)",
+      "items": [
+        {
+          "kind": "factory",
+          "name": "Neythal Road plant and office",
+          "area": "Jurong (postal sector 62)",
+          "count": null,
+          "source": "annual report / Exide subsidiaries page",
+          "snapshot": "company-check/evidence/195800125E/2026-12-16-all-annual-report-fy2026.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026",
+        "what": "FY2026 audited annual report published by parent (year to 31 Mar 2026)",
+        "snapshot": "company-check/evidence/195800125E/2026-12-16-all-annual-report-fy2026.md"
+      },
+      {
+        "date": "unknown",
+        "what": "technician job postings on Glints/Epicareer (undated in snippets)",
+        "snapshot": "company-check/evidence/195800125E/2026-12-16-all-jobs-and-size-band.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 51,
+        "max": 100,
+        "detail": "JobStreet company profile band (search snippet; page blocked)",
+        "source": "JobStreet",
+        "date": "2026-12",
+        "estimate": true,
+        "snapshot": "company-check/evidence/195800125E/2026-12-16-all-jobs-and-size-band.md"
+      }
+    ],
+    "revenue": [
+      {
+        "min": 16466000,
+        "max": 16466000,
+        "currency": "SGD",
+        "year": 2026,
+        "detail": "audited revenue FY ended 31 Mar 2026 (FY2025: S$19.77m)",
+        "source": "Company annual report published by Exide Industries",
+        "estimate": false,
+        "snapshot": "company-check/evidence/195800125E/2026-12-16-all-annual-report-fy2026.md"
+      }
+    ],
+    "sites": [
+      {
+        "kind": "factory",
+        "name": "Neythal Road plant and office",
+        "area": "Jurong (postal sector 62)",
+        "count": null,
+        "source": "annual report / Exide subsidiaries page",
+        "snapshot": "company-check/evidence/195800125E/2026-12-16-all-annual-report-fy2026.md"
+      }
+    ],
+    "uen": "195800125E",
+    "focus": "all",
+    "website": {
+      "url": null,
+      "shows_name": false,
+      "shows_uen": false,
+      "detail": "no own website found; parent Exide Industries subsidiaries page names the company and its address",
+      "snapshot": "company-check/evidence/195800125E/2026-12-16-all-exide-subsidiary-page.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "company holds leasehold land and building at 106 Neythal Road (registered address), per FY2026 audited accounts and parent page",
+      "snapshot": "company-check/evidence/195800125E/2026-12-16-all-annual-report-fy2026.md"
+    },
+    "mas_alert": false,
+    "notes": "No standalone website found; no MyCareersFuture postings surfaced; job posting dates unknown; revenue declining ~17% year on year.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "revenue",
+      "sites",
+      "website"
+    ]
+  }
+}

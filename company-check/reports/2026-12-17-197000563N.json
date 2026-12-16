@@ -1,0 +1,331 @@
+{
+  "query": "197000563N",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197000563N",
+  "name": "ASIA PROJECTS ENGINEERING PRIVATE LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1970-07-13",
+  "ssic": "41009 ",
+  "address": "32 PENJURU ROAD Singapore 609136",
+  "verdict": "Verified",
+  "score": 90,
+  "reasons": [
+    "Recent activity: nothing found in 12 months"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197000563N by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-20 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1970-07-13 (56.4 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 60",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at registered address 32 Penjuru Road per company contact page (phone, fax, email)",
+      "source": "company-check/evidence/197000563N/2026-12-16-all-apeco-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "company profile in Asia Business Outlook: over 450 employees, 9 nationalities (likely group-wide incl. overseas) · Asia Business Outlook",
+      "source": "company-check/evidence/197000563N/2026-12-16-all-asiabusinessoutlook-profile.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "info",
+      "detail": "registration expired 2026-07-01",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "pass",
+      "detail": "2 award(s), last 2025-04-08, S$8,706,488",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://apeco.com.sg shows the legal name",
+      "source": "company-check/evidence/197000563N/2026-12-16-all-apeco-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "warn",
+      "detail": "nothing found in 12 months",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "info",
+      "detail": "S$68M 2012 (APAC Outlook interview)",
+      "source": "company-check/evidence/197000563N/2026-12-16-all-apacoutlook-2013.md"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Penjuru Road (Jurong, postal sector 60) (company site)",
+      "source": "company-check/evidence/197000563N/2026-12-16-all-apeco-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 450,
+        "max": null,
+        "detail": "company profile in Asia Business Outlook: over 450 employees, 9 nationalities (likely group-wide incl. overseas)",
+        "source": "Asia Business Outlook",
+        "date": "2022-10",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197000563N/2026-12-16-all-asiabusinessoutlook-profile.md",
+        "text": "company profile in Asia Business Outlook: over 450 employees, 9 nationalities (likely group-wide incl. overseas) · Asia Business Outlook"
+      },
+      {
+        "kind": "news",
+        "min": 100,
+        "max": 100,
+        "detail": "about 100 employees in 2013 interview (historical)",
+        "source": "APAC Outlook",
+        "date": "2013-07",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197000563N/2026-12-16-all-apacoutlook-2013.md",
+        "text": "about 100 employees in 2013 interview (historical) · APAC Outlook"
+      },
+      {
+        "kind": "size_band",
+        "min": 51,
+        "max": 200,
+        "detail": "Clodura band; RocketReach separately lists 187 (search snippets)",
+        "source": "Clodura / RocketReach",
+        "date": "2026-12",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197000563N/2026-12-16-all-third-party-size.md",
+        "text": "Clodura band; RocketReach separately lists 187 (search snippets) · Clodura / RocketReach, estimate"
+      }
+    ],
+    "revenue": [
+      {
+        "min": 68000000,
+        "max": 68000000,
+        "currency": "SGD",
+        "year": 2012,
+        "detail": "self-reported ~S$68m in 2012 (S$83m 2009); historical",
+        "source": "APAC Outlook interview",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197000563N/2026-12-16-all-apacoutlook-2013.md",
+        "text": "S$68M 2012 (APAC Outlook interview)"
+      },
+      {
+        "min": 31800000,
+        "max": 31800000,
+        "currency": "USD",
+        "year": 2025,
+        "detail": "RocketReach modelled figure; Clodura says ~US$5.5m (conflicting)",
+        "source": "RocketReach",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197000563N/2026-12-16-all-third-party-size.md",
+        "text": "US$31.8M 2025 (RocketReach, estimate)"
+      }
+    ],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Penjuru Road (Jurong, postal sector 60) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "APECO head office",
+          "area": "Penjuru Road (Jurong, postal sector 60)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197000563N/2026-12-16-all-apeco-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2025",
+        "what": "named a WSH Awards 2025 CARE award recipient (WSH Council list); possibly outside 12-month window",
+        "snapshot": "company-check/evidence/197000563N/2026-12-16-all-wsh-award-2025.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 450,
+        "max": null,
+        "detail": "company profile in Asia Business Outlook: over 450 employees, 9 nationalities (likely group-wide incl. overseas)",
+        "source": "Asia Business Outlook",
+        "date": "2022-10",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197000563N/2026-12-16-all-asiabusinessoutlook-profile.md"
+      },
+      {
+        "kind": "size_band",
+        "min": 51,
+        "max": 200,
+        "detail": "Clodura band; RocketReach separately lists 187 (search snippets)",
+        "source": "Clodura / RocketReach",
+        "date": "2026-12",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197000563N/2026-12-16-all-third-party-size.md"
+      },
+      {
+        "kind": "news",
+        "min": 100,
+        "max": 100,
+        "detail": "about 100 employees in 2013 interview (historical)",
+        "source": "APAC Outlook",
+        "date": "2013-07",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197000563N/2026-12-16-all-apacoutlook-2013.md"
+      }
+    ],
+    "revenue": [
+      {
+        "min": 68000000,
+        "max": 68000000,
+        "currency": "SGD",
+        "year": 2012,
+        "detail": "self-reported ~S$68m in 2012 (S$83m 2009); historical",
+        "source": "APAC Outlook interview",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197000563N/2026-12-16-all-apacoutlook-2013.md"
+      },
+      {
+        "min": 31800000,
+        "max": 31800000,
+        "currency": "USD",
+        "year": 2025,
+        "detail": "RocketReach modelled figure; Clodura says ~US$5.5m (conflicting)",
+        "source": "RocketReach",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197000563N/2026-12-16-all-third-party-size.md"
+      }
+    ],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "APECO head office",
+        "area": "Penjuru Road (Jurong, postal sector 60)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197000563N/2026-12-16-all-apeco-website.md"
+      }
+    ],
+    "uen": "197000563N",
+    "focus": "all",
+    "website": {
+      "url": "https://apeco.com.sg",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197000563N/2026-12-16-all-apeco-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office at registered address 32 Penjuru Road per company contact page (phone, fax, email)",
+      "snapshot": "company-check/evidence/197000563N/2026-12-16-all-apeco-website.md"
+    },
+    "mas_alert": false,
+    "notes": "No MyCareersFuture postings or news found in last 12 months; Indonesia/Bangladesh pages are overseas branches, not counted as SG sites; group listed as KRAFTIA on site vs Kyudenko in older sources; headcount sources conflict.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "revenue",
+      "sites",
+      "website"
+    ]
+  }
+}

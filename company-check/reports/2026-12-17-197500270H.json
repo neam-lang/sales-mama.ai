@@ -1,0 +1,214 @@
+{
+  "query": "197500270H",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197500270H",
+  "name": "YEW CHOON PTE LTD",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1975-02-21",
+  "ssic": "49231 ",
+  "address": "8 PIONEER SECTOR 1 Singapore 628420",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [
+    "Recent activity: nothing found in 12 months"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197500270H by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-01-23 (9 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-01-30",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1975-02-21 (51.8 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 62",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "main office and ~17,900 sq m yard with jetty at 8 Pioneer Sector 1, the registered address, per contact and profile pages",
+      "source": "company-check/evidence/197500270H/2026-12-16-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "pass",
+      "detail": "ME11 grade L1, valid to 2027-05-01",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.yewchoon.com.sg shows the legal name",
+      "source": "company-check/evidence/197500270H/2026-12-16-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "warn",
+      "detail": "nothing found in 12 months",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): Pioneer / Tuas (62) (company site)",
+      "source": "company-check/evidence/197500270H/2026-12-16-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): Pioneer / Tuas (62) (company site)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "Yew Choon Pioneer Sector premises (office, yard, jetty)",
+          "area": "Pioneer / Tuas (62)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197500270H/2026-12-16-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "Yew Choon Pioneer Sector premises (office, yard, jetty)",
+        "area": "Pioneer / Tuas (62)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197500270H/2026-12-16-all-website.md"
+      }
+    ],
+    "uen": "197500270H",
+    "focus": "all",
+    "website": {
+      "url": "https://www.yewchoon.com.sg",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197500270H/2026-12-16-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "main office and ~17,900 sq m yard with jetty at 8 Pioneer Sector 1, the registered address, per contact and profile pages",
+      "snapshot": "company-check/evidence/197500270H/2026-12-16-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Overseas offices listed on site belong to separately named related companies (Vietnam, Brunei, Indonesia, China) and are not counted; careers page says all positions filled; no headcount or revenue found.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

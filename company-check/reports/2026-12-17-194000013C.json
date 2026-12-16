@@ -1,0 +1,266 @@
+{
+  "query": "194000013C",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "194000013C",
+  "name": "SINGAPORE CASKET COMPANY (PRIVATE) LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1940-04-02",
+  "ssic": "96030 ",
+  "address": "131 LAVENDER STREET JOHN HOCHSTADT BUILDING Singapore 338737",
+  "verdict": "Likely legitimate",
+  "score": 85,
+  "reasons": [
+    "Website identity: https://www.singaporecasket.com.sg: name/UEN not shown",
+    "Recent activity: nothing found in 12 months"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "194000013C by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2025-12-22 (10 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-01-30",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1940-04-02 (86.7 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 33",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "info",
+      "detail": "no unit number in ACRA; 21 live entities list this building without a unit",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "funeral parlours at the registered address 131 Lavender Street per website contact details",
+      "source": "company-check/evidence/194000013C/2026-12-16-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "aggregator profile says over 70 staff / more than 60 funeral advisors and directors (inconsistent) · RecordOwl profile, estimate",
+      "source": "company-check/evidence/194000013C/2026-12-16-all-profile-tenders.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "pass",
+      "detail": "1 award(s), last 2025-05-30, S$2,574,030",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.singaporecasket.com.sg: name/UEN not shown",
+      "source": "company-check/evidence/194000013C/2026-12-16-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "warn",
+      "detail": "nothing found in 12 months",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): Lavender (338737) (company site)",
+      "source": "company-check/evidence/194000013C/2026-12-16-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 60,
+        "max": null,
+        "detail": "aggregator profile says over 70 staff / more than 60 funeral advisors and directors (inconsistent)",
+        "source": "RecordOwl profile",
+        "date": "undated",
+        "estimate": true,
+        "snapshot": "company-check/evidence/194000013C/2026-12-16-all-profile-tenders.md",
+        "text": "aggregator profile says over 70 staff / more than 60 funeral advisors and directors (inconsistent) · RecordOwl profile, estimate"
+      },
+      {
+        "kind": "size_band",
+        "min": 51,
+        "max": 100,
+        "detail": "JobStreet listing size band (snippet; page 403)",
+        "source": "JobStreet",
+        "date": "undated",
+        "estimate": true,
+        "snapshot": "company-check/evidence/194000013C/2026-12-16-all-jobs.md",
+        "text": "JobStreet listing size band (snippet; page 403) · JobStreet, estimate"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): Lavender (338737) (company site)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "Singapore Casket funeral parlours (12 named halls)",
+          "area": "Lavender (338737)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/194000013C/2026-12-16-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2025-05-30",
+        "what": "awarded MHA undertaker services for coroner's cases tender (~S$2.57m)",
+        "snapshot": "company-check/evidence/194000013C/2026-12-16-all-profile-tenders.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 60,
+        "max": null,
+        "detail": "aggregator profile says over 70 staff / more than 60 funeral advisors and directors (inconsistent)",
+        "source": "RecordOwl profile",
+        "date": "undated",
+        "estimate": true,
+        "snapshot": "company-check/evidence/194000013C/2026-12-16-all-profile-tenders.md"
+      },
+      {
+        "kind": "size_band",
+        "min": 51,
+        "max": 100,
+        "detail": "JobStreet listing size band (snippet; page 403)",
+        "source": "JobStreet",
+        "date": "undated",
+        "estimate": true,
+        "snapshot": "company-check/evidence/194000013C/2026-12-16-all-jobs.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "Singapore Casket funeral parlours (12 named halls)",
+        "area": "Lavender (338737)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/194000013C/2026-12-16-all-website.md"
+      }
+    ],
+    "uen": "194000013C",
+    "focus": "all",
+    "website": {
+      "url": "https://www.singaporecasket.com.sg",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/194000013C/2026-12-16-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "funeral parlours at the registered address 131 Lavender Street per website contact details",
+      "snapshot": "company-check/evidence/194000013C/2026-12-16-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Website footer uses 'Singapore Casket Co Pte Ltd' short form; founding 1920 (site) vs 1940 registration; similarly named casket firms nearby not counted; no revenue found; latest activity is May 2025 (outside 12 months).",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "query": "197501746E",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197501746E",
+  "name": "MUNICH MANAGEMENT PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1975-10-03",
+  "ssic": "70201 ",
+  "address": "18 CROSS STREET #08-01 18 CROSS Singapore 048423",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197501746E by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-05-18 (5 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1975-10-03 (51.2 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 04",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "3 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Munich Re Singapore office at 18 Cross Street #08-01 (the registered address) per group contact page and 50-year article",
+      "source": "company-check/evidence/197501746E/2026-12-16-all-munichre-contact.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "inconclusive: 1 Senior Underwriter posting dated 2026-12-06, seen via aggregator, not on MyCareersFuture directly · RecordOwl job listing",
+      "source": "company-check/evidence/197501746E/2026-12-16-all-recordowl-profile.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.munichre.com shows the legal name",
+      "source": "company-check/evidence/197501746E/2026-12-16-all-munichre-50-years.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. Senior Underwriter job posted (aggregator)",
+      "source": "company-check/evidence/197501746E/2026-12-16-all-recordowl-profile.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Raffles Place / Cross Street (048) (group contact page)",
+      "source": "company-check/evidence/197501746E/2026-12-16-all-munichre-contact.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 Senior Underwriter posting dated 2026-12-06, seen via aggregator, not on MyCareersFuture directly",
+        "source": "RecordOwl job listing",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197501746E/2026-12-16-all-recordowl-profile.md",
+        "text": "1 Senior Underwriter posting dated 2026-12-06, seen via aggregator, not on MyCareersFuture directly · RecordOwl job listing"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Raffles Place / Cross Street (048) (group contact page)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Munich Re Singapore, 18 Cross",
+          "area": "Raffles Place / Cross Street (048)",
+          "count": null,
+          "source": "group contact page",
+          "snapshot": "company-check/evidence/197501746E/2026-12-16-all-munichre-contact.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-12-06",
+        "what": "Senior Underwriter job posted (aggregator)",
+        "snapshot": "company-check/evidence/197501746E/2026-12-16-all-recordowl-profile.md"
+      },
+      {
+        "date": "2025-11-20",
+        "what": "Munich Re article on 50 years of the Singapore hub names the company's 1975 founding",
+        "snapshot": "company-check/evidence/197501746E/2026-12-16-all-munichre-50-years.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 Senior Underwriter posting dated 2026-12-06, seen via aggregator, not on MyCareersFuture directly",
+        "source": "RecordOwl job listing",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197501746E/2026-12-16-all-recordowl-profile.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Munich Re Singapore, 18 Cross",
+        "area": "Raffles Place / Cross Street (048)",
+        "count": null,
+        "source": "group contact page",
+        "snapshot": "company-check/evidence/197501746E/2026-12-16-all-munichre-contact.md"
+      }
+    ],
+    "uen": "197501746E",
+    "focus": "all",
+    "website": {
+      "url": "https://www.munichre.com",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197501746E/2026-12-16-all-munichre-50-years.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Munich Re Singapore office at 18 Cross Street #08-01 (the registered address) per group contact page and 50-year article",
+      "snapshot": "company-check/evidence/197501746E/2026-12-16-all-munichre-contact.md"
+    },
+    "mas_alert": false,
+    "notes": "Munich Re subsidiary; the group site names the company but the office belongs to the Singapore branch; nearly 400 hub staff (2024) cover several group units and are not counted as this entity's headcount; no revenue found",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

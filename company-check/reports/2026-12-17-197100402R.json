@@ -1,0 +1,236 @@
+{
+  "query": "197100402R",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197100402R",
+  "name": "KLENCO (SINGAPORE) PRIVATE LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1971-04-22",
+  "ssic": "20119 MFG OF INDUSTRIAL CLEANING AND MAINTENANCE CHEMICALS",
+  "address": "18 GUL CRESCENT Singapore 629527",
+  "verdict": "Likely legitimate",
+  "score": 85,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197100402R by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-29 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1971-04-22 (55.7 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 62",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "4 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "head office at 18 Gul Crescent (registered address) per own contact page and SEC Green Label directory",
+      "source": "company-check/evidence/197100402R/2026-12-16-identity-contact-page.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "pass",
+      "detail": "SY02 grade L2, valid to 2028-01-01",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.klenco-asia.com/ shows the legal name",
+      "source": "company-check/evidence/197100402R/2026-12-16-identity-contact-page.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. own site live with 55th-anniversary banner (image paths dated 2026-05 and 2026-12)",
+      "source": "company-check/evidence/197100402R/2026-12-16-identity-klenco-asia-website.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Gul / Tuas (629527) (company site)",
+      "source": "company-check/evidence/197100402R/2026-12-16-identity-contact-page.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Gul / Tuas (629527) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Klenco head office",
+          "area": "Gul / Tuas (629527)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197100402R/2026-12-16-identity-contact-page.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-12",
+        "what": "own site live with 55th-anniversary banner (image paths dated 2026-05 and 2026-12)",
+        "snapshot": "company-check/evidence/197100402R/2026-12-16-identity-klenco-asia-website.md"
+      },
+      {
+        "date": "2028-03-17",
+        "what": "current SEC Green Label certificate for ProGreen floor cleaner (valid to this date; issue date unpublished)",
+        "snapshot": "company-check/evidence/197100402R/2026-12-16-people-green-label.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": null,
+        "max": null,
+        "detail": "own site states over 100 staff group-wide across Singapore, Malaysia and China; Singapore share not stated, so not counted for this company",
+        "source": "company site (our-people)",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197100402R/2026-12-16-size-our-people.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Klenco head office",
+        "area": "Gul / Tuas (629527)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197100402R/2026-12-16-identity-contact-page.md"
+      }
+    ],
+    "uen": "197100402R",
+    "focus": "all",
+    "website": {
+      "url": "https://www.klenco-asia.com/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197100402R/2026-12-16-identity-contact-page.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "head office at 18 Gul Crescent (registered address) per own contact page and SEC Green Label directory",
+      "snapshot": "company-check/evidence/197100402R/2026-12-16-identity-contact-page.md"
+    },
+    "mas_alert": false,
+    "notes": "Website footer uses 'Klenco Singapore Pte. Ltd.' but contact page shows exact legal name; 100+ staff is group-wide; Malaysia and China sites belong to sister entities; no MCF postings or news found.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "revenue",
+      "sites",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "query": "197701627D",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197701627D",
+  "name": "CONTINENTAL EQUIPMENT PTE LTD",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1977-07-26",
+  "ssic": "28251 KITCHEN EQUIPMENT DESIGN, SUPPLY, REPAIR AND MAINTENANCE",
+  "address": "40 SIN MING LANE MIDVIEW CITY Singapore 573958",
+  "verdict": "Likely legitimate",
+  "score": 90,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197701627D by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-13 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1977-07-26 (49.4 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 57",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "corporate office and showroom at Midview City, 40 Sin Ming Lane (registered address) per group site",
+      "source": "company-check/evidence/197701627D/2026-12-16-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "inconclusive: 2 distinct roles seen (e2i Field Service Technician with UEN; foundit driver role); posting dates not shown · e2i, foundit.sg (snippet)",
+      "source": "company-check/evidence/197701627D/2026-12-16-all-hiring.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "pass",
+      "detail": "SY09 grade L5, valid to 2028-10-01",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "pass",
+      "detail": "2 award(s), last 2025-08-29, S$343,440",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://nkrcontinental.com/ shows the legal name",
+      "source": "company-check/evidence/197701627D/2026-12-16-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. hiring field service technician (e2i job page, exact date not shown)",
+      "source": "company-check/evidence/197701627D/2026-12-16-all-hiring.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "3 office/site/warehouses: Sin Ming (57), Jurong (61) (company site)",
+      "source": "company-check/evidence/197701627D/2026-12-16-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 2,
+        "max": null,
+        "detail": "2 distinct roles seen (e2i Field Service Technician with UEN; foundit driver role); posting dates not shown",
+        "source": "e2i, foundit.sg (snippet)",
+        "date": "2026",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197701627D/2026-12-16-all-hiring.md",
+        "text": "2 distinct roles seen (e2i Field Service Technician with UEN; foundit driver role); posting dates not shown · e2i, foundit.sg (snippet)"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 3,
+      "multi": true,
+      "text": "3 office/site/warehouses: Sin Ming (57), Jurong (61) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Corporate Office & Showroom, Midview City",
+          "area": "Sin Ming (57)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197701627D/2026-12-16-all-website.md"
+        },
+        {
+          "kind": "warehouse",
+          "name": "Service Centre & Warehouse, Corporation Place",
+          "area": "Jurong (61)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197701627D/2026-12-16-all-website.md"
+        },
+        {
+          "kind": "site",
+          "name": "17A Joo Yee Road",
+          "area": "Jurong (61)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197701627D/2026-12-16-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026",
+        "what": "hiring field service technician (e2i job page, exact date not shown)",
+        "snapshot": "company-check/evidence/197701627D/2026-12-16-all-hiring.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 2,
+        "max": null,
+        "detail": "2 distinct roles seen (e2i Field Service Technician with UEN; foundit driver role); posting dates not shown",
+        "source": "e2i, foundit.sg (snippet)",
+        "date": "2026",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197701627D/2026-12-16-all-hiring.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Corporate Office & Showroom, Midview City",
+        "area": "Sin Ming (57)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197701627D/2026-12-16-all-website.md"
+      },
+      {
+        "kind": "warehouse",
+        "name": "Service Centre & Warehouse, Corporation Place",
+        "area": "Jurong (61)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197701627D/2026-12-16-all-website.md"
+      },
+      {
+        "kind": "site",
+        "name": "17A Joo Yee Road",
+        "area": "Jurong (61)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197701627D/2026-12-16-all-website.md"
+      }
+    ],
+    "uen": "197701627D",
+    "focus": "all",
+    "website": {
+      "url": "https://nkrcontinental.com/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197701627D/2026-12-16-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "corporate office and showroom at Midview City, 40 Sin Ming Lane (registered address) per group site",
+      "snapshot": "company-check/evidence/197701627D/2026-12-16-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Website is the NKR Continental group site; Malaysian group entities not counted; Joo Yee Road entry purpose unclear; job posting dates unverified; about/careers pages timed out.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

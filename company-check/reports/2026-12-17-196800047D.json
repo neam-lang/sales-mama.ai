@@ -1,0 +1,239 @@
+{
+  "query": "196800047D",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "196800047D",
+  "name": "ALLIANCE GLOBAL DISTRIBUTION PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1968-02-26",
+  "ssic": "46308 TRADING, MARKETING AND DISTRIBUTION OF CONSUMER GOODS",
+  "address": "11 COVE DRIVE #01-01 ONE15 MARINA CLUB Singapore 098497",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Accounts due: accounts were due 2026-07-31",
+    "Website identity: https://alliance.sg/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "196800047D by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2025-12-16 (10 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "warn",
+      "detail": "accounts were due 2026-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1968-02-26 (58.8 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 09",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "16 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "operating office at SUTL House, 100J Pasir Panjang Road (not the registered Cove Drive address) per own contact page",
+      "source": "company-check/evidence/196800047D/2026-12-16-identity-alliance-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://alliance.sg/: name/UEN not shown",
+      "source": "company-check/evidence/196800047D/2026-12-16-identity-alliance-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. marketing intern posting on InternSG; IT executive and warehouse roles on other boards",
+      "source": "company-check/evidence/196800047D/2026-12-16-people-job-postings.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "2 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Pasir Panjang (118525) (company site)",
+      "source": "company-check/evidence/196800047D/2026-12-16-identity-alliance-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Pasir Panjang (118525) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "SUTL House",
+          "area": "Pasir Panjang (118525)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/196800047D/2026-12-16-identity-alliance-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-03-09",
+        "what": "marketing intern posting on InternSG; IT executive and warehouse roles on other boards",
+        "snapshot": "company-check/evidence/196800047D/2026-12-16-people-job-postings.md"
+      },
+      {
+        "date": "2026-07-21",
+        "what": "named on Singapore Customs licensed liquor premises list (Mar and Jul 2026 editions)",
+        "snapshot": "company-check/evidence/196800047D/2026-12-16-people-liquor-licence.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": null,
+        "max": null,
+        "detail": "JobStreet profile says over 5,000 staff across 18 Asian countries, group-wide; Singapore entity share not stated, not counted",
+        "source": "JobStreet (snippet)",
+        "date": "2026-12",
+        "estimate": true,
+        "snapshot": "company-check/evidence/196800047D/2026-12-16-size-jobstreet-profile.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "SUTL House",
+        "area": "Pasir Panjang (118525)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/196800047D/2026-12-16-identity-alliance-website.md"
+      }
+    ],
+    "uen": "196800047D",
+    "focus": "all",
+    "website": {
+      "url": "https://alliance.sg/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/196800047D/2026-12-16-identity-alliance-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "operating office at SUTL House, 100J Pasir Panjang Road (not the registered Cove Drive address) per own contact page",
+      "snapshot": "company-check/evidence/196800047D/2026-12-16-identity-alliance-website.md"
+    },
+    "mas_alert": false,
+    "notes": "alliance.sg is the SUTL/Alliance group site and does not show the legal name or UEN; link rests on JobStreet 'formerly SUTL Corporation' and postings; overseas offices are separate entities; no MCF postings found via search.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "revenue",
+      "sites",
+      "website"
+    ]
+  }
+}

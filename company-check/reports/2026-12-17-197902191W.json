@@ -1,0 +1,275 @@
+{
+  "query": "197902191W",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197902191W",
+  "name": "LEGO SINGAPORE PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1979-07-23",
+  "ssic": "46443 SELLING AND DISTRIBUTION OF TOYS OF ALL KINDS AND DESCRIPTIONS,",
+  "address": "38 BEACH ROAD #13-11 SOUTH BEACH TOWER Singapore 189767",
+  "verdict": "Likely legitimate",
+  "score": 85,
+  "reasons": [
+    "Website identity: https://www.lego.com/en-sg: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197902191W by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-06-24 (4 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1979-07-23 (47.4 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 18",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at 38 Beach Road #13-11 South Beach Tower (registered address) per lego.com contact page; hub over four floors per 2026 news",
+      "source": "company-check/evidence/197902191W/2026-12-16-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "LEGO careers page: 540+ people at the Singapore hub · lego.com careers",
+      "source": "company-check/evidence/197902191W/2026-12-16-all-careers-hub.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.lego.com/en-sg: name/UEN not shown",
+      "source": "company-check/evidence/197902191W/2026-12-16-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "3 item(s) in 12 months, e.g. expanded Singapore APAC hub to four floors, 7,000+ sqm (news)",
+      "source": "company-check/evidence/197902191W/2026-12-16-all-hub-expansion.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Beach Road (189767) (lego.com contact page and news)",
+      "source": "company-check/evidence/197902191W/2026-12-16-all-hub-expansion.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 540,
+        "max": null,
+        "detail": "LEGO careers page: 540+ people at the Singapore hub",
+        "source": "lego.com careers",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197902191W/2026-12-16-all-careers-hub.md",
+        "text": "LEGO careers page: 540+ people at the Singapore hub · lego.com careers"
+      },
+      {
+        "kind": "news",
+        "min": 500,
+        "max": null,
+        "detail": "more than 500 people in Singapore after hub expansion",
+        "source": "Alvinology / Marketech APAC",
+        "date": "2026-02",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197902191W/2026-12-16-all-hub-expansion.md",
+        "text": "more than 500 people in Singapore after hub expansion · Alvinology / Marketech APAC"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Beach Road (189767) (lego.com contact page and news)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "LEGO Asia-Pacific hub, South Beach Tower",
+          "area": "Beach Road (189767)",
+          "count": null,
+          "source": "lego.com contact page and news",
+          "snapshot": "company-check/evidence/197902191W/2026-12-16-all-hub-expansion.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-02-16",
+        "what": "expanded Singapore APAC hub to four floors, 7,000+ sqm (news)",
+        "snapshot": "company-check/evidence/197902191W/2026-12-16-all-hub-expansion.md"
+      },
+      {
+        "date": "2026-05",
+        "what": "LEGO Botanicals activation at Jewel Changi (LEGO SG local news)",
+        "snapshot": "company-check/evidence/197902191W/2026-12-16-all-local-events.md"
+      },
+      {
+        "date": "2026-06",
+        "what": "World Cup promotion across Singapore LEGO Certified Stores",
+        "snapshot": "company-check/evidence/197902191W/2026-12-16-all-local-events.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 540,
+        "max": null,
+        "detail": "LEGO careers page: 540+ people at the Singapore hub",
+        "source": "lego.com careers",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197902191W/2026-12-16-all-careers-hub.md"
+      },
+      {
+        "kind": "news",
+        "min": 500,
+        "max": null,
+        "detail": "more than 500 people in Singapore after hub expansion",
+        "source": "Alvinology / Marketech APAC",
+        "date": "2026-02",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197902191W/2026-12-16-all-hub-expansion.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "LEGO Asia-Pacific hub, South Beach Tower",
+        "area": "Beach Road (189767)",
+        "count": null,
+        "source": "lego.com contact page and news",
+        "snapshot": "company-check/evidence/197902191W/2026-12-16-all-hub-expansion.md"
+      }
+    ],
+    "uen": "197902191W",
+    "focus": "all",
+    "website": {
+      "url": "https://www.lego.com/en-sg",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197902191W/2026-12-16-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office at 38 Beach Road #13-11 South Beach Tower (registered address) per lego.com contact page; hub over four floors per 2026 news",
+      "snapshot": "company-check/evidence/197902191W/2026-12-16-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Group site names only LEGO System A/S, not this entity; headcount figures are for the LEGO Singapore hub and assumed to sit in this company; Certified Stores not counted (operator unconfirmed); no revenue found.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

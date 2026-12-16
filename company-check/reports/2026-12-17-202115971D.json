@@ -1,0 +1,286 @@
+{
+  "query": "202115971D",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202115971D",
+  "name": "YI TCM PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2021-05-05",
+  "ssic": "86202 TCM CLINIC AND SERVICES",
+  "address": "111 SOMERSET ROAD #04-18 111 SOMERSET Singapore 238164",
+  "verdict": "Likely legitimate",
+  "score": 85,
+  "reasons": [
+    "Website identity: https://yitcm.com.sg: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202115971D by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-06-22 (4 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2021-05-05 (5.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 23",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Somerset clinic at TripleOne Somerset #04-18/26 matches the registered address, per contact page",
+      "source": "company-check/evidence/202115971D/2026-12-16-all-contact-clinics.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "8 TCMPB-registered physicians listed on the brand site (support staff not listed) · yitcm.com.sg",
+      "source": "company-check/evidence/202115971D/2026-12-16-all-website-yitcm.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://yitcm.com.sg: name/UEN not shown",
+      "source": "company-check/evidence/202115971D/2026-12-16-all-website-yitcm.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "3 item(s) in 12 months, e.g. new blog posts on the brand site",
+      "source": "company-check/evidence/202115971D/2026-12-16-all-website-yitcm.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "3 clinics: Somerset / Orchard (238164), Novena (307470), Raffles Place / Downtown Core (049705) (company site)",
+      "source": "company-check/evidence/202115971D/2026-12-16-all-contact-clinics.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 8,
+        "max": null,
+        "detail": "8 TCMPB-registered physicians listed on the brand site (support staff not listed)",
+        "source": "yitcm.com.sg",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202115971D/2026-12-16-all-website-yitcm.md",
+        "text": "8 TCMPB-registered physicians listed on the brand site (support staff not listed) · yitcm.com.sg"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 3,
+      "multi": true,
+      "text": "3 clinics: Somerset / Orchard (238164), Novena (307470), Raffles Place / Downtown Core (049705) (company site)",
+      "items": [
+        {
+          "kind": "clinic",
+          "name": "Yi TCM Somerset",
+          "area": "Somerset / Orchard (238164)",
+          "count": 3,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202115971D/2026-12-16-all-contact-clinics.md"
+        },
+        {
+          "kind": "clinic",
+          "name": "Yi TCM Novena Specialist Centre",
+          "area": "Novena (307470)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202115971D/2026-12-16-all-contact-clinics.md"
+        },
+        {
+          "kind": "clinic",
+          "name": "Yi TCM Raffles Place",
+          "area": "Raffles Place / Downtown Core (049705)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202115971D/2026-12-16-all-contact-clinics.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-12-05",
+        "what": "new blog posts on the brand site",
+        "snapshot": "company-check/evidence/202115971D/2026-12-16-all-website-yitcm.md"
+      },
+      {
+        "date": "2026-10-17",
+        "what": "press release launching a Women's Wellness Starter Session",
+        "snapshot": "company-check/evidence/202115971D/2026-12-16-all-press-release-menopause.md"
+      },
+      {
+        "date": "2026-11",
+        "what": "hiring TCM physicians and clinic assistants (job aggregators)",
+        "snapshot": "company-check/evidence/202115971D/2026-12-16-all-job-postings.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 8,
+        "max": null,
+        "detail": "8 TCMPB-registered physicians listed on the brand site (support staff not listed)",
+        "source": "yitcm.com.sg",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202115971D/2026-12-16-all-website-yitcm.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "clinic",
+        "name": "Yi TCM Somerset",
+        "area": "Somerset / Orchard (238164)",
+        "count": 3,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202115971D/2026-12-16-all-contact-clinics.md"
+      },
+      {
+        "kind": "clinic",
+        "name": "Yi TCM Novena Specialist Centre",
+        "area": "Novena (307470)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202115971D/2026-12-16-all-contact-clinics.md"
+      },
+      {
+        "kind": "clinic",
+        "name": "Yi TCM Raffles Place",
+        "area": "Raffles Place / Downtown Core (049705)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202115971D/2026-12-16-all-contact-clinics.md"
+      }
+    ],
+    "uen": "202115971D",
+    "focus": "all",
+    "website": {
+      "url": "https://yitcm.com.sg",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202115971D/2026-12-16-all-website-yitcm.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Somerset clinic at TripleOne Somerset #04-18/26 matches the registered address, per contact page",
+      "snapshot": "company-check/evidence/202115971D/2026-12-16-all-contact-clinics.md"
+    },
+    "mas_alert": false,
+    "notes": "Site names only the brand, not the legal entity; sister company YI TCM (SUBSIDIARIES) PTE. LTD. exists, so Novena and Raffles Place clinics may belong to either entity; no revenue found",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

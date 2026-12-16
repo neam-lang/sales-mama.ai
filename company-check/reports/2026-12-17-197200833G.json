@@ -1,0 +1,267 @@
+{
+  "query": "197200833G",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197200833G",
+  "name": "ECOLAB PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1972-07-01",
+  "ssic": "20113 MANUFACTURE AND SUPPLY OF SPECIALISED CHEMICAL AND EQUIPMENT",
+  "address": "1 FUSIONOPOLIS LINK #02-02 NEXUS @ONE-NORTH Singapore 138542",
+  "verdict": "Verified",
+  "score": 90,
+  "reasons": [
+    "Accounts due: accounts were due 2026-06-30",
+    "Website identity: https://en-sg.ecolab.com/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197200833G by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2025-12-13 (10 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "warn",
+      "detail": "accounts were due 2026-06-30",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1972-07-01 (54.5 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 13",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "3 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "regional office at the registered address (Nexus @ one-north) per own 2023 news; Gul Lane site on own contact page",
+      "source": "company-check/evidence/197200833G/2026-12-16-identity-regional-office-news.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "EDB states Ecolab employs hundreds of associates at two Singapore locations (entity not named) · EDB",
+      "source": "company-check/evidence/197200833G/2026-12-16-size-edb-chip-cooling.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "pass",
+      "detail": "SY02 grade L3, valid to 2027-03-01",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://en-sg.ecolab.com/: name/UEN not shown",
+      "source": "company-check/evidence/197200833G/2026-12-16-identity-contact-page.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. about ten undated e2i job listings under Ecolab Pte Ltd, UEN-matched",
+      "source": "company-check/evidence/197200833G/2026-12-16-people-e2i-job-postings.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "2 office/sites: one-north (138542), Gul / Tuas (629416) (company news; EDB states two Singapore locations, company si)",
+      "source": "company-check/evidence/197200833G/2026-12-16-identity-regional-office-news.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "news",
+        "min": 100,
+        "max": null,
+        "detail": "EDB states Ecolab employs hundreds of associates at two Singapore locations (entity not named)",
+        "source": "EDB",
+        "date": "2025-10",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197200833G/2026-12-16-size-edb-chip-cooling.md",
+        "text": "EDB states Ecolab employs hundreds of associates at two Singapore locations (entity not named) · EDB"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 2,
+      "multi": true,
+      "text": "2 office/sites: one-north (138542), Gul / Tuas (629416) (company news; EDB states two Singapore locations, company si)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Ecolab regional office, Nexus @ one-north",
+          "area": "one-north (138542)",
+          "count": 2,
+          "source": "company news; EDB states two Singapore locations",
+          "snapshot": "company-check/evidence/197200833G/2026-12-16-identity-regional-office-news.md"
+        },
+        {
+          "kind": "site",
+          "name": "Ecolab Singapore, 21 Gul Lane",
+          "area": "Gul / Tuas (629416)",
+          "count": null,
+          "source": "company site contact page",
+          "snapshot": "company-check/evidence/197200833G/2026-12-16-identity-contact-page.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2025-10-09",
+        "what": "launched data-centre liquid-cooling monitoring in SEA from Singapore, ITE partnership (EDB; just over 12 months)",
+        "snapshot": "company-check/evidence/197200833G/2026-12-16-size-edb-chip-cooling.md"
+      },
+      {
+        "date": "2026-12",
+        "what": "about ten undated e2i job listings under Ecolab Pte Ltd, UEN-matched",
+        "snapshot": "company-check/evidence/197200833G/2026-12-16-people-e2i-job-postings.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "news",
+        "min": 100,
+        "max": null,
+        "detail": "EDB states Ecolab employs hundreds of associates at two Singapore locations (entity not named)",
+        "source": "EDB",
+        "date": "2025-10",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197200833G/2026-12-16-size-edb-chip-cooling.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Ecolab regional office, Nexus @ one-north",
+        "area": "one-north (138542)",
+        "count": 2,
+        "source": "company news; EDB states two Singapore locations",
+        "snapshot": "company-check/evidence/197200833G/2026-12-16-identity-regional-office-news.md"
+      },
+      {
+        "kind": "site",
+        "name": "Ecolab Singapore, 21 Gul Lane",
+        "area": "Gul / Tuas (629416)",
+        "count": null,
+        "source": "company site contact page",
+        "snapshot": "company-check/evidence/197200833G/2026-12-16-identity-contact-page.md"
+      }
+    ],
+    "uen": "197200833G",
+    "focus": "all",
+    "website": {
+      "url": "https://en-sg.ecolab.com/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197200833G/2026-12-16-identity-contact-page.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "regional office at the registered address (Nexus @ one-north) per own 2023 news; Gul Lane site on own contact page",
+      "snapshot": "company-check/evidence/197200833G/2026-12-16-identity-regional-office-news.md"
+    },
+    "mas_alert": false,
+    "notes": "Subsidiary of Ecolab Inc.; own site does not show legal name or UEN; Jurong Island plants (2014, 2024) may belong to other Ecolab entities and are not counted; no Singapore revenue found.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "revenue",
+      "sites",
+      "website"
+    ]
+  }
+}

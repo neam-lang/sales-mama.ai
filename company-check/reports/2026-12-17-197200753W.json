@@ -1,0 +1,242 @@
+{
+  "query": "197200753W",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197200753W",
+  "name": "PATHOLOGY AND CLINICAL LABORATORY PRIVATE LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1972-06-16",
+  "ssic": "86901 ",
+  "address": "45 KALLANG PUDDING ROAD #05-01 ALPHA BUILDING Singapore 349317",
+  "verdict": "Likely legitimate",
+  "score": 85,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197200753W by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-08-31 (1 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-01-30",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1972-06-16 (54.5 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 34",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "main laboratory at the registered address (45 Kallang Pudding Rd, Alpha Building) per site footer",
+      "source": "company-check/evidence/197200753W/2026-12-16-all-premises-sites.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "pass",
+      "detail": "1 award(s), last 2024-03-05, S$1",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.pathlabs.com.sg shows the legal name",
+      "source": "company-check/evidence/197200753W/2026-12-16-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. company news post announcing new tests",
+      "source": "company-check/evidence/197200753W/2026-12-16-all-activity-news.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "2 outlet/sites: Kallang Pudding (34), Orchard (23) (company site)",
+      "source": "company-check/evidence/197200753W/2026-12-16-all-premises-sites.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 2,
+      "multi": true,
+      "text": "2 outlet/sites: Kallang Pudding (34), Orchard (23) (company site)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "Pathlab Main Laboratory",
+          "area": "Kallang Pudding (34)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197200753W/2026-12-16-all-premises-sites.md"
+        },
+        {
+          "kind": "outlet",
+          "name": "Pathlab Phlebotomy Centre, Lucky Plaza",
+          "area": "Orchard (23)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197200753W/2026-12-16-all-premises-sites.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-06-23",
+        "what": "company news post announcing new tests",
+        "snapshot": "company-check/evidence/197200753W/2026-12-16-all-activity-news.md"
+      },
+      {
+        "date": "2025-10-01",
+        "what": "company news post summarising Q4 2025 service enhancements",
+        "snapshot": "company-check/evidence/197200753W/2026-12-16-all-activity-news.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "Pathlab Main Laboratory",
+        "area": "Kallang Pudding (34)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197200753W/2026-12-16-all-premises-sites.md"
+      },
+      {
+        "kind": "outlet",
+        "name": "Pathlab Phlebotomy Centre, Lucky Plaza",
+        "area": "Orchard (23)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197200753W/2026-12-16-all-premises-sites.md"
+      }
+    ],
+    "uen": "197200753W",
+    "focus": "all",
+    "website": {
+      "url": "https://www.pathlabs.com.sg",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197200753W/2026-12-16-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "main laboratory at the registered address (45 Kallang Pudding Rd, Alpha Building) per site footer",
+      "snapshot": "company-check/evidence/197200753W/2026-12-16-all-premises-sites.md"
+    },
+    "mas_alert": false,
+    "notes": "Site footer shows 'Pathology & Clinical Laboratory Pte. Ltd.' (no UEN). No headcount or revenue stated anywhere public; MyCareersFuture postings not indexed; one undated foundit pathologist posting not counted. Group-level '70+ operations' claim not counted as SG sites. Pathology & Clinical Laboratory (M) Sdn Bhd is a Malaysian sister, not this company. ZoomInfo revenue estimate ignored.",
+    "suspicious": [
+      "Directory (recordowl) lists Pathology Life Pte Ltd (inc. 2021) describing itself as PATHLAB Singapore since 1952; possible look-alike or related entity, unverified",
+      "One pathlabs.com.sg news link points to a URL titled '5 most promising fintech startups' (likely template leftover)"
+    ],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

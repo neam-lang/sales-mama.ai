@@ -1,0 +1,225 @@
+{
+  "query": "197702167W",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197702167W",
+  "name": "DSV AIR & SEA SINGAPORE PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1977-10-07",
+  "ssic": "52292 TRANSPORTATION AND FREIGHT FORWARDING AGENT",
+  "address": "17 CHANGI SOUTH STREET 2 Singapore 486129",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Website identity: https://www.dsv.com/en/countries/asia/singapore: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197702167W by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-06-02 (4 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1977-10-07 (49.2 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 48",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "4 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "DSV careers postings give working location 17 Changi South Street 2 (registered address) for DSV Air & Sea Singapore Pte. Ltd.",
+      "source": "company-check/evidence/197702167W/2026-12-16-all-jobs.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.dsv.com/en/countries/asia/singapore: name/UEN not shown",
+      "source": "company-check/evidence/197702167W/2026-12-16-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. several DSV careers postings for Singapore Air & Sea roles at Changi South (dates unclear; one filled)",
+      "source": "company-check/evidence/197702167W/2026-12-16-all-jobs.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Changi South (sector 48) (DSV careers postings)",
+      "source": "company-check/evidence/197702167W/2026-12-16-all-jobs.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Changi South (sector 48) (DSV careers postings)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "DSV Air & Sea Singapore, Changi South",
+          "area": "Changi South (sector 48)",
+          "count": null,
+          "source": "DSV careers postings",
+          "snapshot": "company-check/evidence/197702167W/2026-12-16-all-jobs.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2025/2026",
+        "what": "several DSV careers postings for Singapore Air & Sea roles at Changi South (dates unclear; one filled)",
+        "snapshot": "company-check/evidence/197702167W/2026-12-16-all-jobs.md"
+      },
+      {
+        "date": "2025-07-09",
+        "what": "DSV group opened RedLion2 logistics campus in Singapore (contract logistics arm; group context, not this entity)",
+        "snapshot": "company-check/evidence/197702167W/2026-12-16-all-redlion2-2025.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "DSV Air & Sea Singapore, Changi South",
+        "area": "Changi South (sector 48)",
+        "count": null,
+        "source": "DSV careers postings",
+        "snapshot": "company-check/evidence/197702167W/2026-12-16-all-jobs.md"
+      }
+    ],
+    "uen": "197702167W",
+    "focus": "all",
+    "website": {
+      "url": "https://www.dsv.com/en/countries/asia/singapore",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197702167W/2026-12-16-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "DSV careers postings give working location 17 Changi South Street 2 (registered address) for DSV Air & Sea Singapore Pte. Ltd.",
+      "snapshot": "company-check/evidence/197702167W/2026-12-16-all-jobs.md"
+    },
+    "mas_alert": false,
+    "notes": "Subsidiary of DSV A/S; group site does not name this entity; no entity-level headcount or revenue found; group warehouses (RedLion2, SLC3) and Schenker sites belong to other DSV entities and are not counted; older trade-data addresses unverified.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "query": "196400204N",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "196400204N",
+  "name": "SIGMA CABLE COMPANY (PRIVATE) LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1964-06-18",
+  "ssic": "27322 ",
+  "address": "19 BENOI ROAD Singapore 629909",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "196400204N by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-16 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1964-06-18 (62.5 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 62",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "7 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "factory/office at registered address 19 Benoi Road per company contact page and job postings",
+      "source": "company-check/evidence/196400204N/2026-12-16-all-sigmacable-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "info",
+      "detail": "registration expired 2026-12-01",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.sigmacable.com shows the legal name",
+      "source": "company-check/evidence/196400204N/2026-12-16-all-sigmacable-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. job postings for maintenance engineer and deputy GM under the legal name (Foundit; dates not visible)",
+      "source": "company-check/evidence/196400204N/2026-12-16-all-jobs.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 factory (single site): Benoi, Jurong (postal sector 62) (company site)",
+      "source": "company-check/evidence/196400204N/2026-12-16-all-sigmacable-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 factory (single site): Benoi, Jurong (postal sector 62) (company site)",
+      "items": [
+        {
+          "kind": "factory",
+          "name": "Benoi Road cable plant",
+          "area": "Benoi, Jurong (postal sector 62)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/196400204N/2026-12-16-all-sigmacable-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "unknown",
+        "what": "job postings for maintenance engineer and deputy GM under the legal name (Foundit; dates not visible)",
+        "snapshot": "company-check/evidence/196400204N/2026-12-16-all-jobs.md"
+      },
+      {
+        "date": "2026-04",
+        "what": "parent APWC FY2025 results cite Singapore public-sector order completions (group level, not confirmed as this company)",
+        "snapshot": "company-check/evidence/196400204N/2026-12-16-all-parent-apwc-fy2025.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "factory",
+        "name": "Benoi Road cable plant",
+        "area": "Benoi, Jurong (postal sector 62)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/196400204N/2026-12-16-all-sigmacable-website.md"
+      }
+    ],
+    "uen": "196400204N",
+    "focus": "all",
+    "website": {
+      "url": "https://www.sigmacable.com",
+      "shows_name": true,
+      "shows_uen": false,
+      "detail": "shows 'Sigma Cable Company (Pte) Ltd' (short form)",
+      "snapshot": "company-check/evidence/196400204N/2026-12-16-all-sigmacable-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "factory/office at registered address 19 Benoi Road per company contact page and job postings",
+      "snapshot": "company-check/evidence/196400204N/2026-12-16-all-sigmacable-website.md"
+    },
+    "mas_alert": false,
+    "notes": "No company-level headcount or revenue found; parent APWC (Nasdaq) figures are group/segment only; website copyright 2021 and stale.",
+    "suspicious": [
+      "official website footer carries an unrelated 'Boris FX Crack' pirated-software ad link (possible compromise or SEO spam)"
+    ],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "query": "197501452K",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197501452K",
+  "name": "KWE-KINTETSU WORLD EXPRESS (S) PTE LTD",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1975-08-15",
+  "ssic": "52292 ",
+  "address": "6 CHANGI BUSINESS PARK AVENUE 1 #7-21 ESR BIZPARK @ CHANGI Singapore 486017",
+  "verdict": "Verified",
+  "score": 90,
+  "reasons": [
+    "Adverse media / MAS alert: historic, subsidiary or undated: CCS penalty (~S$771,497, leniency discount) for Japan-Singapore air freight forwarding price fixing, jointly with Japane"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197501452K by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-09-09 (1 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-10-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1975-08-15 (51.3 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 48",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "head office at the registered address (#07-21 ESR BizPark @ Changi) per KWE Singapore page, with phone and fax",
+      "source": "company-check/evidence/197501452K/2026-12-16-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "JobStreet Singapore company profile band (search snippet; page 403); same band shown for Malaysia, may be generic · JobStreet, estimate",
+      "source": "company-check/evidence/197501452K/2026-12-16-all-jobs-size.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.kwe.com/local/singapore/en/about/ shows the legal name",
+      "source": "company-check/evidence/197501452K/2026-12-16-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. multiple job openings on aggregators under the legal name (undated, not counted)",
+      "source": "company-check/evidence/197501452K/2026-12-16-all-jobs-size.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "warn",
+      "detail": "historic, subsidiary or undated: CCS penalty (~S$771,497, leniency discount) for Japan-Singapore air freight forwarding price fixing, jointly with Japane",
+      "source": "company-check/evidence/197501452K/2026-12-16-all-cccs-2014.md"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "4 office/site/warehouses: Changi Business Park (sector 48), Changi South (sector 48), Bulim / Jurong West, Changi (area not stated) (company site, company site news (2020), press release 2025-0)",
+      "source": "company-check/evidence/197501452K/2026-12-16-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 101,
+        "max": 1000,
+        "detail": "JobStreet Singapore company profile band (search snippet; page 403); same band shown for Malaysia, may be generic",
+        "source": "JobStreet",
+        "date": "2026-12",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197501452K/2026-12-16-all-jobs-size.md",
+        "text": "JobStreet Singapore company profile band (search snippet; page 403); same band shown for Malaysia, may be generic · JobStreet, estimate"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 4,
+      "multi": true,
+      "text": "4 office/site/warehouses: Changi Business Park (sector 48), Changi South (sector 48), Bulim / Jurong West, Changi (area not stated) (company site, company site news (2020), press release 2025-0)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "KWE Singapore head office (temporary during rebuild)",
+          "area": "Changi Business Park (sector 48)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197501452K/2026-12-16-all-website.md"
+        },
+        {
+          "kind": "warehouse",
+          "name": "Changi South headquarters warehouse (under reconstruction, opening 2027-12)",
+          "area": "Changi South (sector 48)",
+          "count": null,
+          "source": "press release 2025-08-27",
+          "snapshot": "company-check/evidence/197501452K/2026-12-16-all-hq-warehouse-2025.md"
+        },
+        {
+          "kind": "warehouse",
+          "name": "Jurong West Bulim warehouse",
+          "area": "Bulim / Jurong West",
+          "count": null,
+          "source": "company site news (2020)",
+          "snapshot": "company-check/evidence/197501452K/2026-12-16-all-gdp-cert-2020.md"
+        },
+        {
+          "kind": "site",
+          "name": "Air Freight Centre",
+          "area": "Changi (area not stated)",
+          "count": null,
+          "source": "company site news (2020)",
+          "snapshot": "company-check/evidence/197501452K/2026-12-16-all-gdp-cert-2020.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2025-08-27",
+        "what": "announced reconstruction of Changi South HQ warehouse (groundbreaking 2025-08-01, opening 2027-12); outside 12-month window but project ongoing",
+        "snapshot": "company-check/evidence/197501452K/2026-12-16-all-hq-warehouse-2025.md"
+      },
+      {
+        "date": "2026-12",
+        "what": "multiple job openings on aggregators under the legal name (undated, not counted)",
+        "snapshot": "company-check/evidence/197501452K/2026-12-16-all-jobs-size.md"
+      }
+    ],
+    "adverse": [
+      {
+        "what": "CCS penalty (~S$771,497, leniency discount) for Japan-Singapore air freight forwarding price fixing, jointly with Japanese parent",
+        "date": "2014-12-11",
+        "about": "company",
+        "snapshot": "company-check/evidence/197501452K/2026-12-16-all-cccs-2014.md"
+      }
+    ],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 101,
+        "max": 1000,
+        "detail": "JobStreet Singapore company profile band (search snippet; page 403); same band shown for Malaysia, may be generic",
+        "source": "JobStreet",
+        "date": "2026-12",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197501452K/2026-12-16-all-jobs-size.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "KWE Singapore head office (temporary during rebuild)",
+        "area": "Changi Business Park (sector 48)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197501452K/2026-12-16-all-website.md"
+      },
+      {
+        "kind": "warehouse",
+        "name": "Changi South headquarters warehouse (under reconstruction, opening 2027-12)",
+        "area": "Changi South (sector 48)",
+        "count": null,
+        "source": "press release 2025-08-27",
+        "snapshot": "company-check/evidence/197501452K/2026-12-16-all-hq-warehouse-2025.md"
+      },
+      {
+        "kind": "warehouse",
+        "name": "Jurong West Bulim warehouse",
+        "area": "Bulim / Jurong West",
+        "count": null,
+        "source": "company site news (2020)",
+        "snapshot": "company-check/evidence/197501452K/2026-12-16-all-gdp-cert-2020.md"
+      },
+      {
+        "kind": "site",
+        "name": "Air Freight Centre",
+        "area": "Changi (area not stated)",
+        "count": null,
+        "source": "company site news (2020)",
+        "snapshot": "company-check/evidence/197501452K/2026-12-16-all-gdp-cert-2020.md"
+      }
+    ],
+    "uen": "197501452K",
+    "focus": "all",
+    "website": {
+      "url": "https://www.kwe.com/local/singapore/en/about/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197501452K/2026-12-16-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "head office at the registered address (#07-21 ESR BizPark @ Changi) per KWE Singapore page, with phone and fax",
+      "snapshot": "company-check/evidence/197501452K/2026-12-16-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Subsidiary of Kintetsu World Express Inc (kwe.com); no Singapore headcount or revenue found; global headcount figures not used; Air Freight Centre location not stated; adverse item is 2014 and historical.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}
