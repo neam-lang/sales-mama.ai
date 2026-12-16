@@ -1,0 +1,7 @@
+{"uen": "202535505K", "focus": "all",
+ "website": {"url": "https://www.thecollarclub.sg", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202535505K/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "brand site and a June 2026 venue guide list 'The Collar Club BT (Old Fire Station)' at the registered address, 262 Upper Bukit Timah Road #01-24/25", "snapshot": "company-check/evidence/202535505K/2026-12-17-all-website.md"},
+ "sites": [{"kind": "outlet", "name": "The Collar Club BT (Old Fire Station)", "area": "Upper Bukit Timah (postal sector 58)", "count": null, "source": "company site", "snapshot": "company-check/evidence/202535505K/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-06", "what": "listed as an operating pet boutique tenant at the Old Bukit Timah Fire Station (venue guide)", "snapshot": "company-check/evidence/202535505K/2026-12-17-all-firestation.md"}],
+ "notes": "Brand site is shared with sister companies (The Collar Club Pte Ltd at River Valley, The Collar Club (Punggol) Pte Ltd); only the BT outlet is counted for this entity. Web search budget ran out before the adverse-media, MAS Investor Alert List and MyCareersFuture checks, so risk and headcount are not checked (not 'none found').",
+ "suspicious": []}

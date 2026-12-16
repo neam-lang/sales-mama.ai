@@ -1,0 +1,6 @@
+{"uen": "202343540E", "focus": "all",
+ "website": {"url": "https://clovervet.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202343540E/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "clinic at the registered address Blk 678 Hougang Ave 8 #01-503 per the website, with opening hours", "snapshot": "company-check/evidence/202343540E/2026-12-17-all-website.md"},
+ "sites": [{"kind": "clinic", "name": "Clover Vet Hougang", "area": "Hougang (postal sector 53)", "count": 1, "source": "company site", "snapshot": "company-check/evidence/202343540E/2026-12-17-all-website.md"}],
+ "notes": "Web search budget ran out after the website fetch, so jobs, news, adverse media and the MAS Investor Alert List were not checked (adverse and mas_alert left out); a testimonial names four vets but that is not a stated headcount and was not counted.",
+ "suspicious": []}
