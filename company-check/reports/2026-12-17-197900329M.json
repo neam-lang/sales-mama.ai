@@ -1,0 +1,225 @@
+{
+  "query": "197900329M",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197900329M",
+  "name": "TRADITION SINGAPORE PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1979-02-08",
+  "ssic": "66122 ",
+  "address": "2 CENTRAL BOULEVARD #09-01 IOI CENTRAL BOULEVARD TOWERS Singapore 018916",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Website identity: https://www.tradition.com/regions/asia-pacific/singapore.aspx: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197900329M by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-05-05 (5 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1979-02-08 (47.9 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 01",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "7 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Singapore broking office per group site (older Market Street address shown) and directory listings at the registered IOI Central Boulevard Towers address",
+      "source": "company-check/evidence/197900329M/2026-12-17-all-licence.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.tradition.com/regions/asia-pacific/singapore.aspx: name/UEN not shown",
+      "source": "company-check/evidence/197900329M/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. group data unit TraditionData appointed a Singapore-based regional sales lead (news; group level)",
+      "source": "company-check/evidence/197900329M/2026-12-17-all-activity.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "2 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Marina Bay / Downtown Core (018916) (directory listings (ACRA-derived) and group site)",
+      "source": "company-check/evidence/197900329M/2026-12-17-all-licence.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Marina Bay / Downtown Core (018916) (directory listings (ACRA-derived) and group site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Tradition Singapore office",
+          "area": "Marina Bay / Downtown Core (018916)",
+          "count": null,
+          "source": "directory listings (ACRA-derived) and group site",
+          "snapshot": "company-check/evidence/197900329M/2026-12-17-all-licence.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-04-27",
+        "what": "group data unit TraditionData appointed a Singapore-based regional sales lead (news; group level)",
+        "snapshot": "company-check/evidence/197900329M/2026-12-17-all-activity.md"
+      },
+      {
+        "date": "2026-08",
+        "what": "MAS CMS licence still listed per directory check against MAS FID",
+        "snapshot": "company-check/evidence/197900329M/2026-12-17-all-licence.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Tradition Singapore office",
+        "area": "Marina Bay / Downtown Core (018916)",
+        "count": null,
+        "source": "directory listings (ACRA-derived) and group site",
+        "snapshot": "company-check/evidence/197900329M/2026-12-17-all-licence.md"
+      }
+    ],
+    "uen": "197900329M",
+    "focus": "all",
+    "website": {
+      "url": "https://www.tradition.com/regions/asia-pacific/singapore.aspx",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197900329M/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Singapore broking office per group site (older Market Street address shown) and directory listings at the registered IOI Central Boulevard Towers address",
+      "snapshot": "company-check/evidence/197900329M/2026-12-17-all-licence.md"
+    },
+    "mas_alert": false,
+    "notes": "Subsidiary of Swiss-listed Compagnie Financiere Tradition (group 2,300+ staff, not this entity); group site shows an outdated Singapore address; licence details from aggregators, MAS FID not fetched; no Singapore headcount found. Parent's ~CHF 1.2bn 2025 revenue is group-level and not counted.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

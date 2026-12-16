@@ -1,0 +1,184 @@
+{
+  "query": "T16LL2007E",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T16LL2007E",
+  "name": "REDOT EMPLOYMENT SERVICES LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2016-10-22",
+  "ssic": "78103 MAID AGENCIES",
+  "address": "170 UPPER BUKIT TIMAH ROAD #02-20 BUKIT TIMAH SHOPPING CENTRE Singapore 588179",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [
+    "Premises seen: only a third-party directory (RecordOwl) repeating the registered mall unit at Bukit Timah Shopping Centre; no own site or map listing confirmed",
+    "Recent activity: nothing found in 12 months"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T16LL2007E by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-05-23",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2016-10-22 (10.2 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 58",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "only a third-party directory (RecordOwl) repeating the registered mall unit at Bukit Timah Shopping Centre; no own site or map listing confirmed",
+      "source": "company-check/evidence/T16LL2007E/2026-12-17-all-listing.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "warn",
+      "detail": "nothing found in 12 months",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "T16LL2007E",
+    "focus": "all",
+    "premises": {
+      "seen": false,
+      "detail": "only a third-party directory (RecordOwl) repeating the registered mall unit at Bukit Timah Shopping Centre; no own site or map listing confirmed",
+      "snapshot": "company-check/evidence/T16LL2007E/2026-12-17-all-listing.md"
+    },
+    "mas_alert": false,
+    "notes": "No official website found; MOM EA licence 16C8397 per aggregator only (verify on MOM EA Directory); no MCF postings surfaced; separate entity Redot Employment Agency Pte Ltd (202404806K) not counted.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises"
+    ]
+  }
+}

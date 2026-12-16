@@ -1,0 +1,216 @@
+{
+  "query": "197400740Z",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197400740Z",
+  "name": "MAINGUARD SECURITY SERVICES (S) PTE LTD",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1974-04-25",
+  "ssic": "80100 ",
+  "address": "6001 BEACH ROAD #10-07 GOLDEN MILE TOWER Singapore 199589",
+  "verdict": "Likely legitimate",
+  "score": 85,
+  "reasons": [
+    "Premises seen: JobStreet snippet gives a Golden Mile Complex address, not the registered Golden Mile Tower address; no current contact page or map listing verified",
+    "Website identity: https://mainguardsecurity.yolasite.com: name/UEN not shown",
+    "Recent activity: nothing found in 12 months"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197400740Z by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-30 (2 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1974-04-25 (52.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 19",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "JobStreet snippet gives a Golden Mile Complex address, not the registered Golden Mile Tower address; no current contact page or map listing verified",
+      "source": "company-check/evidence/197400740Z/2026-12-17-all-jobstreet.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "JobStreet company page size band (search snippet; matched by name only) · JobStreet, estimate",
+      "source": "company-check/evidence/197400740Z/2026-12-17-all-jobstreet.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "pass",
+      "detail": "1 award(s), last 2025-11-26, S$8,221,224",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://mainguardsecurity.yolasite.com: name/UEN not shown",
+      "source": "company-check/evidence/197400740Z/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "warn",
+      "detail": "nothing found in 12 months",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 11,
+        "max": 50,
+        "detail": "JobStreet company page size band (search snippet; matched by name only)",
+        "source": "JobStreet",
+        "date": "2026-12",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197400740Z/2026-12-17-all-jobstreet.md",
+        "text": "JobStreet company page size band (search snippet; matched by name only) · JobStreet, estimate"
+      }
+    ],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 11,
+        "max": 50,
+        "detail": "JobStreet company page size band (search snippet; matched by name only)",
+        "source": "JobStreet",
+        "date": "2026-12",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197400740Z/2026-12-17-all-jobstreet.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [],
+    "uen": "197400740Z",
+    "focus": "all",
+    "website": {
+      "url": "https://mainguardsecurity.yolasite.com",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197400740Z/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": false,
+      "detail": "JobStreet snippet gives a Golden Mile Complex address, not the registered Golden Mile Tower address; no current contact page or map listing verified",
+      "snapshot": "company-check/evidence/197400740Z/2026-12-17-all-jobstreet.md"
+    },
+    "mas_alert": false,
+    "notes": "Website is a free yolasite page that returned 403, so name/UEN display unverified (shows_name false = not confirmed); JobStreet data may be stale; no MCF postings found.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{"uen": "T20LL2063B", "focus": "all",
+ "website": {"url": "https://www.altmansolon.com", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/T20LL2063B/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "Singapore office at 43 Tanjong Pagar Road #04-01 (registered address) on group offices page", "snapshot": "company-check/evidence/T20LL2063B/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "Altman Solon Singapore office", "area": "Tanjong Pagar (08)", "count": null, "source": "company site", "snapshot": "company-check/evidence/T20LL2063B/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-05-07", "what": "group won TMT Finance APAC 2026 digital infra due diligence advisor award (Singapore dateline)", "snapshot": "company-check/evidence/T20LL2063B/2026-12-17-all-activity.md"},
+              {"date": "2026-02-24", "what": "group lead advisor to KKR/Singtel on STT GDC takeover (firm site)", "snapshot": "company-check/evidence/T20LL2063B/2026-12-17-all-activity.md"},
+              {"date": "undated", "what": "Strategy Consultant job ad naming Altman Solon Singapore LLP (foundit, snippet only)", "snapshot": "company-check/evidence/T20LL2063B/2026-12-17-all-activity.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Singapore LLP of a global TMT consultancy; website shows brand only; '600+ person' figure in a job ad is group-wide so not counted; no MCF postings found via search; no Singapore headcount or revenue.",
+ "suspicious": []}

@@ -1,0 +1,244 @@
+{
+  "query": "202041517Z",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202041517Z",
+  "name": "MAGIC BUILD CONSTRUCTION PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2020-12-23",
+  "ssic": "41009 ELECTRICAL PLUMBING POLISHING FLOORING AND PAINTING",
+  "address": "1 SUNVIEW ROAD #08-73 ECO-TECH@SUNVIEW Singapore 627615",
+  "verdict": "Verified",
+  "score": 90,
+  "reasons": [
+    "Website identity: https://magicbuild.sg: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202041517Z by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-22 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2020-12-23 (6.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 62",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "3 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at 1 Sunview Road Eco-Tech@Sunview #08/09-73 per brand contact page (former registered address; registered address moved to Chinatown Point on 2026-11-19)",
+      "source": "company-check/evidence/202041517Z/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "brand site claims 30+ experienced professionals (site footer says Magic Build Pte Ltd) · company site",
+      "source": "company-check/evidence/202041517Z/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "pass",
+      "detail": "CR01 grade Single Grade, valid to 2027-09-01",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://magicbuild.sg: name/UEN not shown",
+      "source": "company-check/evidence/202041517Z/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. registered address changed to Chinatown Point (aggregator profile)",
+      "source": "company-check/evidence/202041517Z/2026-12-17-all-profile.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Jurong West / Sunview (62) (company site)",
+      "source": "company-check/evidence/202041517Z/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 30,
+        "max": null,
+        "detail": "brand site claims 30+ experienced professionals (site footer says Magic Build Pte Ltd)",
+        "source": "company site",
+        "date": "2026",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202041517Z/2026-12-17-all-website.md",
+        "text": "brand site claims 30+ experienced professionals (site footer says Magic Build Pte Ltd) · company site"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Jurong West / Sunview (62) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Magic Build Eco-Tech@Sunview office",
+          "area": "Jurong West / Sunview (62)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202041517Z/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-11-19",
+        "what": "registered address changed to Chinatown Point (aggregator profile)",
+        "snapshot": "company-check/evidence/202041517Z/2026-12-17-all-profile.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 30,
+        "max": null,
+        "detail": "brand site claims 30+ experienced professionals (site footer says Magic Build Pte Ltd)",
+        "source": "company site",
+        "date": "2026",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202041517Z/2026-12-17-all-website.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Magic Build Eco-Tech@Sunview office",
+        "area": "Jurong West / Sunview (62)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202041517Z/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "202041517Z",
+    "focus": "all",
+    "website": {
+      "url": "https://magicbuild.sg",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202041517Z/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office at 1 Sunview Road Eco-Tech@Sunview #08/09-73 per brand contact page (former registered address; registered address moved to Chinatown Point on 2026-11-19)",
+      "snapshot": "company-check/evidence/202041517Z/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Website linked via aggregator, matching phone and former address, but shows 'Magic Build Pte Ltd' not the legal name; sister firms (Magic Build Landscape, Magic Services) share phone/address, so headcount may cover the group; no MCF postings found.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

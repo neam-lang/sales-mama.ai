@@ -1,0 +1,235 @@
+{
+  "query": "197902365M",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197902365M",
+  "name": "MITSUI-SOKO (SINGAPORE) PTE LTD",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1979-08-08",
+  "ssic": "52292 TRANSPORTATION, FORWARDING, SHIPPING, WAREHOUSING AND RECORDS MGT SERVICES.",
+  "address": "NO 2 PIONEER SECTOR LANE Singapore 628321",
+  "verdict": "Verified",
+  "score": 90,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197902365M by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-29 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1979-08-08 (47.4 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 62",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "3 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "logistics office/warehouse at the registered address 2 Pioneer Sector Lane per group offices list and JobStreet profile",
+      "source": "company-check/evidence/197902365M/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "JobStreet company profile size band (search snippet) · JobStreet, estimate",
+      "source": "company-check/evidence/197902365M/2026-12-17-all-jobs.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "pass",
+      "detail": "1 award(s), last 2026-03-23, S$1,733,776",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.mitsui-soko.com/en/company/office/ shows the legal name",
+      "source": "company-check/evidence/197902365M/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 warehouse (single site): Pioneer (628321) (group website)",
+      "source": "company-check/evidence/197902365M/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 51,
+        "max": 100,
+        "detail": "JobStreet company profile size band (search snippet)",
+        "source": "JobStreet",
+        "date": "undated",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197902365M/2026-12-17-all-jobs.md",
+        "text": "JobStreet company profile size band (search snippet) · JobStreet, estimate"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 warehouse (single site): Pioneer (628321) (group website)",
+      "items": [
+        {
+          "kind": "warehouse",
+          "name": "Mitsui-Soko (Singapore) Pioneer Sector Lane",
+          "area": "Pioneer (628321)",
+          "count": null,
+          "source": "group website",
+          "snapshot": "company-check/evidence/197902365M/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 51,
+        "max": 100,
+        "detail": "JobStreet company profile size band (search snippet)",
+        "source": "JobStreet",
+        "date": "undated",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197902365M/2026-12-17-all-jobs.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "warehouse",
+        "name": "Mitsui-Soko (Singapore) Pioneer Sector Lane",
+        "area": "Pioneer (628321)",
+        "count": null,
+        "source": "group website",
+        "snapshot": "company-check/evidence/197902365M/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "197902365M",
+    "focus": "all",
+    "website": {
+      "url": "https://www.mitsui-soko.com/en/company/office/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197902365M/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "logistics office/warehouse at the registered address 2 Pioneer Sector Lane per group offices list and JobStreet profile",
+      "snapshot": "company-check/evidence/197902365M/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Website is the Japanese parent group's site (lists exact legal name, no UEN); no revenue or dated activity in the last 12 months found; MOL (Mitsui O.S.K. Lines) news is a different company and excluded.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "query": "196700378M",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "196700378M",
+  "name": "TAT HONG HEAVY LIFT & SHIFT PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1967-11-03",
+  "ssic": "43909 ",
+  "address": "82 UBI AVENUE 4 #05-01 EDWARD BOUSTEAD CENTRE Singapore 408832",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "196700378M by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2025-09-30 (12 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-10-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1967-11-03 (59.1 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 40",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "11 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "operating office at 33 Tuas Bay Drive per group contact page; registered address is the group HQ in Edward Boustead Centre, Ubi",
+      "source": "company-check/evidence/196700378M/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "info",
+      "detail": "registration expired 2026-12-01",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://tathong.com/contact/ shows the legal name",
+      "source": "company-check/evidence/196700378M/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. parent group's PE owner reportedly weighing stake sale (news, about parent not this company)",
+      "source": "company-check/evidence/196700378M/2026-12-17-all-news.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Tuas (637310) (group website)",
+      "source": "company-check/evidence/196700378M/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Tuas (637310) (group website)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Tat Hong Tuas Bay Drive office (shared with sister company)",
+          "area": "Tuas (637310)",
+          "count": null,
+          "source": "group website",
+          "snapshot": "company-check/evidence/196700378M/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-02",
+        "what": "parent group's PE owner reportedly weighing stake sale (news, about parent not this company)",
+        "snapshot": "company-check/evidence/196700378M/2026-12-17-all-news.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Tat Hong Tuas Bay Drive office (shared with sister company)",
+        "area": "Tuas (637310)",
+        "count": null,
+        "source": "group website",
+        "snapshot": "company-check/evidence/196700378M/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "196700378M",
+    "focus": "all",
+    "website": {
+      "url": "https://tathong.com/contact/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/196700378M/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "operating office at 33 Tuas Bay Drive per group contact page; registered address is the group HQ in Edward Boustead Centre, Ubi",
+      "snapshot": "company-check/evidence/196700378M/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Group site states ~500 employees and 600+ cranes for the whole Tat Hong group, not counted as this company's headcount; no company-level headcount or revenue found; UEN appears to have earlier name Tat Hong Plant Leasing (directory URL).",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

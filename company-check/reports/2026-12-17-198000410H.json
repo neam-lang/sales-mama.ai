@@ -1,0 +1,267 @@
+{
+  "query": "198000410H",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "198000410H",
+  "name": "AIK MOH PAINTS & CHEMICALS PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1980-02-04",
+  "ssic": "20114 BLENDING & MIXING OF CHEMICALS & SOLVENTS",
+  "address": "20 TUAS STREET Singapore 638457",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Website identity: https://aikmoh.com.sg/: name/UEN not shown",
+    "Recent activity: nothing found in 12 months"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "198000410H by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-28 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1980-02-04 (46.9 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 63",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "head office and manufacturing site at 20 Tuas Street (registered address) per company locations page",
+      "source": "company-check/evidence/198000410H/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "pass",
+      "detail": "2 award(s), last 2026-02-24, S$321,067",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://aikmoh.com.sg/: name/UEN not shown",
+      "source": "company-check/evidence/198000410H/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "warn",
+      "detail": "nothing found in 12 months",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "3 factorys: Tuas (638457), Joo Koon (629093), Tuas (638775) (company site)",
+      "source": "company-check/evidence/198000410H/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 3,
+      "multi": true,
+      "text": "3 factorys: Tuas (638457), Joo Koon (629093), Tuas (638775) (company site)",
+      "items": [
+        {
+          "kind": "factory",
+          "name": "Singapore head office and manufacturing site",
+          "area": "Tuas (638457)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/198000410H/2026-12-17-all-website.md"
+        },
+        {
+          "kind": "factory",
+          "name": "Joo Koon Circle manufacturing site",
+          "area": "Joo Koon (629093)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/198000410H/2026-12-17-all-website.md"
+        },
+        {
+          "kind": "factory",
+          "name": "Tuas Basin Link manufacturing site",
+          "area": "Tuas (638775)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/198000410H/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2023-07-31",
+        "what": "acquired into Brenntag group (company site; announced 2023-03-23)",
+        "snapshot": "company-check/evidence/198000410H/2026-12-17-all-brenntag-acquisition.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "factory",
+        "name": "Singapore head office and manufacturing site",
+        "area": "Tuas (638457)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/198000410H/2026-12-17-all-website.md"
+      },
+      {
+        "kind": "factory",
+        "name": "Joo Koon Circle manufacturing site",
+        "area": "Joo Koon (629093)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/198000410H/2026-12-17-all-website.md"
+      },
+      {
+        "kind": "factory",
+        "name": "Tuas Basin Link manufacturing site",
+        "area": "Tuas (638775)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/198000410H/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "198000410H",
+    "focus": "all",
+    "website": {
+      "url": "https://aikmoh.com.sg/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/198000410H/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "head office and manufacturing site at 20 Tuas Street (registered address) per company locations page",
+      "snapshot": "company-check/evidence/198000410H/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Group revenue EUR 76.6m (FY2022) is group-level, not entity-specific; no MyCareersFuture postings found; aggregator staff bands inconsistent and not counted; no activity within 12 months found.",
+    "suspicious": [],
+    "excluded_group_figures": [
+      {
+        "min": 76600000,
+        "max": 76600000,
+        "currency": "EUR",
+        "year": 2022,
+        "detail": "Aik Moh Group sales about EUR 76.6m for FY ended 31 Mar 2022 (group, not entity)",
+        "source": "CHEManager news",
+        "estimate": false,
+        "snapshot": "company-check/evidence/198000410H/2026-12-17-all-brenntag-acquisition.md",
+        "field": "revenue"
+      }
+    ],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "revenue",
+      "sites",
+      "website"
+    ]
+  }
+}

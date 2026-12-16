@@ -1,0 +1,272 @@
+{
+  "query": "T07LL1574G",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T07LL1574G",
+  "name": "ASHURST PERKINS COIE UK LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2007-10-29",
+  "ssic": "69101 LEGAL ACTIVITIES",
+  "address": "12 MARINA BOULEVARD #24-01 MARINA BAY FINANCIAL CENTRE Singapore 018982",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T07LL1574G by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-04-08",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2007-10-29 (19.1 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 01",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Singapore office at 12 Marina Boulevard #24-01 MBFC Tower 3 (registered address) per firm site",
+      "source": "company-check/evidence/T07LL1574G/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "inconclusive: 2 Singapore openings on Indeed company page (snippet, over 30 days old); none found on MyCareersFuture · Indeed",
+      "source": "company-check/evidence/T07LL1574G/2026-12-17-all-jobs-risk.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.ashurstperkinscoie.com/en/legal-notices/singapore/ shows the legal name",
+      "source": "company-check/evidence/T07LL1574G/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. Ashurst and Perkins Coie merger went live (legal press)",
+      "source": "company-check/evidence/T07LL1574G/2026-12-17-all-merger-news.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Marina Bay (018982) (company site)",
+      "source": "company-check/evidence/T07LL1574G/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 2,
+        "max": null,
+        "detail": "2 Singapore openings on Indeed company page (snippet, over 30 days old); none found on MyCareersFuture",
+        "source": "Indeed",
+        "date": "undated",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-jobs-risk.md",
+        "text": "2 Singapore openings on Indeed company page (snippet, over 30 days old); none found on MyCareersFuture · Indeed"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Marina Bay (018982) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Ashurst Perkins Coie Singapore",
+          "area": "Marina Bay (018982)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-06-29",
+        "what": "Ashurst and Perkins Coie merger went live (legal press)",
+        "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-merger-news.md"
+      },
+      {
+        "date": "2026-12-04",
+        "what": "Singapore office page lists deal news (PrimeMovers on Willowglen deal)",
+        "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-website.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 2,
+        "max": null,
+        "detail": "2 Singapore openings on Indeed company page (snippet, over 30 days old); none found on MyCareersFuture",
+        "source": "Indeed",
+        "date": "undated",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-jobs-risk.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Ashurst Perkins Coie Singapore",
+        "area": "Marina Bay (018982)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "T07LL1574G",
+    "focus": "all",
+    "website": {
+      "url": "https://www.ashurstperkinscoie.com/en/legal-notices/singapore/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Singapore office at 12 Marina Boulevard #24-01 MBFC Tower 3 (registered address) per firm site",
+      "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Legal notice gives registration LL0701574M rather than the UEN; it matches the 07/1574 sequence but is not the UEN itself; headcount and revenue are global group figures; Risk Advisory branch (T25FC0062J) is a separate entity.",
+    "suspicious": [],
+    "excluded_group_figures": [
+      {
+        "kind": "news",
+        "min": 3500,
+        "max": null,
+        "detail": "about 3,500 client-facing practitioners firm-wide in 52 offices (global group, not the Singapore LLP)",
+        "source": "Lawyers Weekly / Global Legal Post",
+        "date": "2026-06",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-merger-news.md",
+        "field": "headcount"
+      },
+      {
+        "min": 2800000000,
+        "max": 2800000000,
+        "currency": "USD",
+        "year": 2026,
+        "detail": "combined merged-firm revenue about USD 2.8bn (global, not Singapore entity)",
+        "source": "Global Legal Post",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T07LL1574G/2026-12-17-all-merger-news.md",
+        "field": "revenue"
+      }
+    ],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "revenue",
+      "sites",
+      "website"
+    ]
+  }
+}

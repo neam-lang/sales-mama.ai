@@ -1,0 +1,249 @@
+{
+  "query": "197701671C",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197701671C",
+  "name": "CWT INTEGRATED PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1977-08-01",
+  "ssic": "52292 VALUE ADDED LOGISTICS PROVIDER,STORAGE FOR CLASS CARGO&PORT STEVEDORINGSERVICE",
+  "address": "38 TANJONG PENJURU CWT LOGISTICS HUB 1 Singapore 609039",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Website identity: https://www.cwtlimited.com: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197701671C by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-06-26 (4 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1977-08-01 (49.4 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 60",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "info",
+      "detail": "no unit number in ACRA; 40 live entities list this building without a unit",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "group site describes the Singapore Mega Logistics Hub; registered address is CWT Logistics Hub 1, Tanjong Penjuru (aggregator and property listings)",
+      "source": "company-check/evidence/197701671C/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "inconclusive: 3 open postings dated 2026-12-08 shown on an aggregator profile matched by UEN · RecordOwl (job postings)",
+      "source": "company-check/evidence/197701671C/2026-12-17-all-profile.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.cwtlimited.com: name/UEN not shown",
+      "source": "company-check/evidence/197701671C/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. 3 job postings open (aggregator)",
+      "source": "company-check/evidence/197701671C/2026-12-17-all-profile.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "2 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 warehouse (single site): Tanjong Penjuru (60) (group website (operating entity not stated))",
+      "source": "company-check/evidence/197701671C/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 3,
+        "max": null,
+        "detail": "3 open postings dated 2026-12-08 shown on an aggregator profile matched by UEN",
+        "source": "RecordOwl (job postings)",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197701671C/2026-12-17-all-profile.md",
+        "text": "3 open postings dated 2026-12-08 shown on an aggregator profile matched by UEN · RecordOwl (job postings)"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 warehouse (single site): Tanjong Penjuru (60) (group website (operating entity not stated))",
+      "items": [
+        {
+          "kind": "warehouse",
+          "name": "CWT Mega Logistics Hub",
+          "area": "Tanjong Penjuru (60)",
+          "count": null,
+          "source": "group website (operating entity not stated)",
+          "snapshot": "company-check/evidence/197701671C/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-12-08",
+        "what": "3 job postings open (aggregator)",
+        "snapshot": "company-check/evidence/197701671C/2026-12-17-all-profile.md"
+      },
+      {
+        "date": "2026-06-26",
+        "what": "annual return filed (aggregator)",
+        "snapshot": "company-check/evidence/197701671C/2026-12-17-all-profile.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 3,
+        "max": null,
+        "detail": "3 open postings dated 2026-12-08 shown on an aggregator profile matched by UEN",
+        "source": "RecordOwl (job postings)",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197701671C/2026-12-17-all-profile.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "warehouse",
+        "name": "CWT Mega Logistics Hub",
+        "area": "Tanjong Penjuru (60)",
+        "count": null,
+        "source": "group website (operating entity not stated)",
+        "snapshot": "company-check/evidence/197701671C/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "197701671C",
+    "focus": "all",
+    "website": {
+      "url": "https://www.cwtlimited.com",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197701671C/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "group site describes the Singapore Mega Logistics Hub; registered address is CWT Logistics Hub 1, Tanjong Penjuru (aggregator and property listings)",
+      "snapshot": "company-check/evidence/197701671C/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Website is the CWT group site (CWT Pte. Limited) listing 'CWT Integrated' as a member, not the entity's own branded site; hub may be operated by a sister company; no revenue for this entity (parent CWT International is HKEX-listed).",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

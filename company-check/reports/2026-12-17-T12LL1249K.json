@@ -1,0 +1,216 @@
+{
+  "query": "T12LL1249K",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T12LL1249K",
+  "name": "ACCASSURANCE LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2012-07-31",
+  "ssic": "69201 ",
+  "address": "410 NORTH BRIDGE ROAD Singapore 188726",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [
+    "Premises seen: site shows no address; associated firm AccVisory listed at 104 Prinsep Street, not this LLP's registered address",
+    "Website identity: https://www.accassurance.com.sg: name/UEN not shown",
+    "Recent activity: nothing found in 12 months"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T12LL1249K by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-12-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2012-07-31 (14.4 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 18",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "info",
+      "detail": "no unit number in ACRA; 64 live entities list this building without a unit",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "site shows no address; associated firm AccVisory listed at 104 Prinsep Street, not this LLP's registered address",
+      "source": "company-check/evidence/T12LL1249K/2026-12-17-all-premises.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "inconclusive: team page lists 2 partners · company site",
+      "source": "company-check/evidence/T12LL1249K/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.accassurance.com.sg: name/UEN not shown",
+      "source": "company-check/evidence/T12LL1249K/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "warn",
+      "detail": "nothing found in 12 months",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 2,
+        "max": null,
+        "detail": "team page lists 2 partners",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T12LL1249K/2026-12-17-all-website.md",
+        "text": "team page lists 2 partners · company site"
+      }
+    ],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 2,
+        "max": null,
+        "detail": "team page lists 2 partners",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T12LL1249K/2026-12-17-all-website.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [],
+    "uen": "T12LL1249K",
+    "focus": "all",
+    "website": {
+      "url": "https://www.accassurance.com.sg",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T12LL1249K/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": false,
+      "detail": "site shows no address; associated firm AccVisory listed at 104 Prinsep Street, not this LLP's registered address",
+      "snapshot": "company-check/evidence/T12LL1249K/2026-12-17-all-premises.md"
+    },
+    "mas_alert": false,
+    "notes": "Site footer says 'AccAssurance Pte Ltd' not the LLP (brand matches, legal form differs); domain hint accassurace.com.sg is likely a typo; only job ad dated Oct 2025 (outside 12 months); no MCF postings found by search.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}

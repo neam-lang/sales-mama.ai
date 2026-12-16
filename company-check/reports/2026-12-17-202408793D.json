@@ -1,0 +1,247 @@
+{
+  "query": "202408793D",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202408793D",
+  "name": "ROBOACT PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2024-03-06",
+  "ssic": "63119 REFINING BUSINESS PROCESSES THROUGH DATA ANALYTICS & AI AUTOMATION INTEGRATION",
+  "address": "3 ANG MO KIO STREET 62 #06-06 LINK@AMK Singapore 569139",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202408793D by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-09-21 (1 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-09-28",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2024-03-06 (2.8 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 56",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "14 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at Link@AMK #06-06 (registered address) per website footer",
+      "source": "company-check/evidence/202408793D/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "inconclusive: 1 aggregator posting (IT & technology projects specialist), around Nov 2026; none found on MyCareersFuture via search · JobLeads (aggregator)",
+      "source": "company-check/evidence/202408793D/2026-12-17-all-jobs-risk.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://roboact.com.sg shows the legal name",
+      "source": "company-check/evidence/202408793D/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. hiring an IT & technology projects specialist (aggregator posting)",
+      "source": "company-check/evidence/202408793D/2026-12-17-all-jobs-risk.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Ang Mo Kio (569139) (company site)",
+      "source": "company-check/evidence/202408793D/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 aggregator posting (IT & technology projects specialist), around Nov 2026; none found on MyCareersFuture via search",
+        "source": "JobLeads (aggregator)",
+        "date": "2026-11",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202408793D/2026-12-17-all-jobs-risk.md",
+        "text": "1 aggregator posting (IT & technology projects specialist), around Nov 2026; none found on MyCareersFuture via search · JobLeads (aggregator)"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Ang Mo Kio (569139) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "RoboAct Link@AMK",
+          "area": "Ang Mo Kio (569139)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202408793D/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2025-11",
+        "what": "exhibited at Singapore FinTech Festival 2025, booth 5J15",
+        "snapshot": "company-check/evidence/202408793D/2026-12-17-all-fintechfestival.md"
+      },
+      {
+        "date": "2026-11",
+        "what": "hiring an IT & technology projects specialist (aggregator posting)",
+        "snapshot": "company-check/evidence/202408793D/2026-12-17-all-jobs-risk.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 aggregator posting (IT & technology projects specialist), around Nov 2026; none found on MyCareersFuture via search",
+        "source": "JobLeads (aggregator)",
+        "date": "2026-11",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202408793D/2026-12-17-all-jobs-risk.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "RoboAct Link@AMK",
+        "area": "Ang Mo Kio (569139)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202408793D/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "202408793D",
+    "focus": "all",
+    "website": {
+      "url": "https://roboact.com.sg",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202408793D/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office at Link@AMK #06-06 (registered address) per website footer",
+      "snapshot": "company-check/evidence/202408793D/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "An ACRA striking-off notice PDF (30 Mar 2025) appeared in a search for the name/UEN but nothing tied it to RoboAct; aggregators show it active and the site is current. FinTech Festival page now 404, used snippet. No revenue found.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

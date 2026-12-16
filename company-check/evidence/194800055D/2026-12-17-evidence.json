@@ -1,0 +1,10 @@
+{"uen": "194800055D", "focus": "all",
+ "website": {"url": "https://www.tokiomarine.com/sg/en/life.html", "shows_name": true, "shows_uen": true, "snapshot": "company-check/evidence/194800055D/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "Customer Service Department at 20 McCallum Street #07-01 Tokio Marine Centre (registered address) per contact page", "snapshot": "company-check/evidence/194800055D/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "Tokio Marine Centre customer service", "area": "Tanjong Pagar / CBD (069046)", "count": null, "source": "company site", "snapshot": "company-check/evidence/194800055D/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-04", "what": "appointed a new CEO (trade press)", "snapshot": "company-check/evidence/194800055D/2026-12-17-all-news-ceo.md"},
+              {"date": "2026", "what": "published FY2025 group financial statements and 78th AGM notice", "snapshot": "company-check/evidence/194800055D/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "UEN and legal name shown in FY2025 statements PDF on own site (shows_uen via that PDF). Statements too large to read, so no revenue captured; no MyCareersFuture postings or headcount found. Group (Tokio Marine Holdings) figures not used. Impersonation-scam advisories are context only.",
+ "suspicious": []}

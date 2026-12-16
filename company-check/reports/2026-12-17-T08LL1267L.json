@@ -1,0 +1,263 @@
+{
+  "query": "T08LL1267L",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T08LL1267L",
+  "name": "KPMG LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2008-10-01",
+  "ssic": "69201 ",
+  "address": "12 MARINA VIEW #15-01 ASIA SQUARE TOWER 2 Singapore 018961",
+  "verdict": "Verified",
+  "score": 90,
+  "reasons": [
+    "Website identity: https://kpmg.com/sg/en/about/office/singapore.html: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T08LL1267L by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-09-30",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2008-10-01 (18.2 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 01",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "9 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at Asia Square Tower 2, 12 Marina View #15-01 (registered address) per KPMG site",
+      "source": "company-check/evidence/T08LL1267L/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "average about 3,500 partners and employees (144 partners) in KPMG in Singapore, year to 30 Sep 2025 · KPMG Singapore Transparency Report 2025",
+      "source": "company-check/evidence/T08LL1267L/2026-12-17-all-transparency-report.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "pass",
+      "detail": "3 award(s), last 2025-09-24, S$2,111,048",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://kpmg.com/sg/en/about/office/singapore.html: name/UEN not shown",
+      "source": "company-check/evidence/T08LL1267L/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. KPMG and SID Budget 2026 proposals press release (snippet)",
+      "source": "company-check/evidence/T08LL1267L/2026-12-17-all-activity-risk.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Marina Bay (018961) (company site; transparency report states one office in Singa)",
+      "source": "company-check/evidence/T08LL1267L/2026-12-17-all-transparency-report.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 3500,
+        "max": 3500,
+        "detail": "average about 3,500 partners and employees (144 partners) in KPMG in Singapore, year to 30 Sep 2025",
+        "source": "KPMG Singapore Transparency Report 2025",
+        "date": "2025-09",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T08LL1267L/2026-12-17-all-transparency-report.md",
+        "text": "average about 3,500 partners and employees (144 partners) in KPMG in Singapore, year to 30 Sep 2025 · KPMG Singapore Transparency Report 2025"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Marina Bay (018961) (company site; transparency report states one office in Singa)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "KPMG Asia Square Tower 2",
+          "area": "Marina Bay (018961)",
+          "count": 1,
+          "source": "company site; transparency report states one office in Singapore",
+          "snapshot": "company-check/evidence/T08LL1267L/2026-12-17-all-transparency-report.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-01",
+        "what": "KPMG and SID Budget 2026 proposals press release (snippet)",
+        "snapshot": "company-check/evidence/T08LL1267L/2026-12-17-all-activity-risk.md"
+      },
+      {
+        "date": "2026-01",
+        "what": "published Transparency Report 2025",
+        "snapshot": "company-check/evidence/T08LL1267L/2026-12-17-all-transparency-report.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 3500,
+        "max": 3500,
+        "detail": "average about 3,500 partners and employees (144 partners) in KPMG in Singapore, year to 30 Sep 2025",
+        "source": "KPMG Singapore Transparency Report 2025",
+        "date": "2025-09",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T08LL1267L/2026-12-17-all-transparency-report.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "KPMG Asia Square Tower 2",
+        "area": "Marina Bay (018961)",
+        "count": 1,
+        "source": "company site; transparency report states one office in Singapore",
+        "snapshot": "company-check/evidence/T08LL1267L/2026-12-17-all-transparency-report.md"
+      }
+    ],
+    "uen": "T08LL1267L",
+    "focus": "all",
+    "website": {
+      "url": "https://kpmg.com/sg/en/about/office/singapore.html",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T08LL1267L/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office at Asia Square Tower 2, 12 Marina View #15-01 (registered address) per KPMG site",
+      "snapshot": "company-check/evidence/T08LL1267L/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Headcount covers 'KPMG in Singapore' (may include sister entities); website footer names KPMG Services Pte. Ltd., not the LLP; Hyflux audit coverage is older (2019-2020) with no confirmed sanction, not counted; revenue is global only.",
+    "suspicious": [],
+    "excluded_group_figures": [
+      {
+        "min": 42100000000,
+        "max": 42100000000,
+        "currency": "USD",
+        "year": 2026,
+        "detail": "KPMG global aggregated revenue FY to 30 Sep 2026 (global network, not this LLP)",
+        "source": "KPMG International press release",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T08LL1267L/2026-12-17-all-activity-risk.md",
+        "field": "revenue"
+      }
+    ],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "revenue",
+      "sites",
+      "website"
+    ]
+  }
+}

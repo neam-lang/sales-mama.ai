@@ -1,0 +1,220 @@
+{
+  "query": "202346707H",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202346707H",
+  "name": "ALL SKIN AESTHETICS PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2023-11-27",
+  "ssic": "96022 FACIAL AND SLIMMING SERVICES",
+  "address": "220 ORCHARD ROAD #03-12 MIDPOINT ORCHARD Singapore 238852",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Website identity: https://skinworkzaesthetics.com: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202346707H by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-01-10 (9 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2023-11-27 (3.1 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 23",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "SkinWorkz Aesthetics salon at #03-12 Midpoint Orchard (registered address) per own site and ClassPass listing",
+      "source": "company-check/evidence/202346707H/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://skinworkzaesthetics.com: name/UEN not shown",
+      "source": "company-check/evidence/202346707H/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. social posts promoting treatments and packages, running into mid-2026 (via directory mirror)",
+      "source": "company-check/evidence/202346707H/2026-12-17-all-listing.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Orchard / Somerset (238852) (company site)",
+      "source": "company-check/evidence/202346707H/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Orchard / Somerset (238852) (company site)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "SkinWorkz Aesthetics Midpoint Orchard",
+          "area": "Orchard / Somerset (238852)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202346707H/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026",
+        "what": "social posts promoting treatments and packages, running into mid-2026 (via directory mirror)",
+        "snapshot": "company-check/evidence/202346707H/2026-12-17-all-listing.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "SkinWorkz Aesthetics Midpoint Orchard",
+        "area": "Orchard / Somerset (238852)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202346707H/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "202346707H",
+    "focus": "all",
+    "website": {
+      "url": "https://skinworkzaesthetics.com",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202346707H/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "SkinWorkz Aesthetics salon at #03-12 Midpoint Orchard (registered address) per own site and ClassPass listing",
+      "snapshot": "company-check/evidence/202346707H/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Brand-to-entity link rests on the matching unit address and the MyCareersFuture domain hint; site shows no legal name or UEN. No headcount or revenue found.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "query": "202599999C",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202599999C",
+  "name": "GOLDEN SANDS SHIPPING PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2025-01-01",
+  "ssic": "50021 ",
+  "address": "10 BUROH STREET #04-38 WEST CONNECT BUILDING Singapore 627564",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202599999C by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-06-23 (4 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2025-01-01 (2.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 62",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "5 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "third-party maritime listing (MagicPort) gives the registered West Connect Building, Buroh Street unit as its address; no own contact page or map listing found",
+      "source": "company-check/evidence/202599999C/2026-12-17-all-magicport.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. MagicPort lists it as commercial manager of one tug/harbour craft (database profile, not news)",
+      "source": "company-check/evidence/202599999C/2026-12-17-all-magicport.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Buroh Street / Jurong (postal sector 62) (MagicPort listing)",
+      "source": "company-check/evidence/202599999C/2026-12-17-all-magicport.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Buroh Street / Jurong (postal sector 62) (MagicPort listing)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Golden Sands Shipping West Connect",
+          "area": "Buroh Street / Jurong (postal sector 62)",
+          "count": null,
+          "source": "MagicPort listing",
+          "snapshot": "company-check/evidence/202599999C/2026-12-17-all-magicport.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-12-16",
+        "what": "MagicPort lists it as commercial manager of one tug/harbour craft (database profile, not news)",
+        "snapshot": "company-check/evidence/202599999C/2026-12-17-all-magicport.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Golden Sands Shipping West Connect",
+        "area": "Buroh Street / Jurong (postal sector 62)",
+        "count": null,
+        "source": "MagicPort listing",
+        "snapshot": "company-check/evidence/202599999C/2026-12-17-all-magicport.md"
+      }
+    ],
+    "uen": "202599999C",
+    "focus": "all",
+    "premises": {
+      "seen": true,
+      "detail": "third-party maritime listing (MagicPort) gives the registered West Connect Building, Buroh Street unit as its address; no own contact page or map listing found",
+      "snapshot": "company-check/evidence/202599999C/2026-12-17-all-magicport.md"
+    },
+    "mas_alert": false,
+    "notes": "No company website found; the UEN 202599999C appears in no public source (unusual sequence, worth confirming in the local ACRA index); only evidence is a third-party maritime database; no headcount or revenue found.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites"
+    ]
+  }
+}

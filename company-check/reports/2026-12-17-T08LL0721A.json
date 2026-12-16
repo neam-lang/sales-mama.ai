@@ -1,0 +1,267 @@
+{
+  "query": "T08LL0721A",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T08LL0721A",
+  "name": "DELOITTE & TOUCHE LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2008-06-01",
+  "ssic": "69201 ",
+  "address": "6 SHENTON WAY #33-00 OUE DOWNTOWN Singapore 068809",
+  "verdict": "Likely legitimate",
+  "score": 70,
+  "reasons": [
+    "Physical or virtual: 50 live entities share this address: likely a registered-address service"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T08LL0721A by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-12-29",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2008-06-01 (18.5 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 06",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "50 live entities share this address: likely a registered-address service",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at 6 Shenton Way OUE Downtown 2 #33-00 (registered address) per firm site; lease reported to end end-2026",
+      "source": "company-check/evidence/T08LL0721A/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "pass",
+      "detail": "7 award(s), last 2026-01-22, S$7,821,700",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.deloitte.com/southeast-asia/en/about/singapore.html shows the legal name",
+      "source": "company-check/evidence/T08LL0721A/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. named Singapore Tax Advisory Firm of the Year at ITR Asia-Pacific Tax Awards (press release)",
+      "source": "company-check/evidence/T08LL0721A/2026-12-17-all-awards-revenue.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "2 offices: Tanjong Pagar / Shenton Way (068809), Orchard (160 Orchard Road) (company site, news)",
+      "source": "company-check/evidence/T08LL0721A/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 2,
+      "multi": true,
+      "text": "2 offices: Tanjong Pagar / Shenton Way (068809), Orchard (160 Orchard Road) (company site, news)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Deloitte OUE Downtown 2",
+          "area": "Tanjong Pagar / Shenton Way (068809)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/T08LL0721A/2026-12-17-all-website.md"
+        },
+        {
+          "kind": "office",
+          "name": "JustCo Orchard Point (leased co-working space)",
+          "area": "Orchard (160 Orchard Road)",
+          "count": null,
+          "source": "news",
+          "snapshot": "company-check/evidence/T08LL0721A/2026-12-17-all-office-move.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-11-16",
+        "what": "named Singapore Tax Advisory Firm of the Year at ITR Asia-Pacific Tax Awards (press release)",
+        "snapshot": "company-check/evidence/T08LL0721A/2026-12-17-all-awards-revenue.md"
+      },
+      {
+        "date": "2026-07",
+        "what": "moving part of staff to JustCo Orchard Point from September 2026 (news)",
+        "snapshot": "company-check/evidence/T08LL0721A/2026-12-17-all-office-move.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Deloitte OUE Downtown 2",
+        "area": "Tanjong Pagar / Shenton Way (068809)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/T08LL0721A/2026-12-17-all-website.md"
+      },
+      {
+        "kind": "office",
+        "name": "JustCo Orchard Point (leased co-working space)",
+        "area": "Orchard (160 Orchard Road)",
+        "count": null,
+        "source": "news",
+        "snapshot": "company-check/evidence/T08LL0721A/2026-12-17-all-office-move.md"
+      }
+    ],
+    "uen": "T08LL0721A",
+    "focus": "all",
+    "website": {
+      "url": "https://www.deloitte.com/southeast-asia/en/about/singapore.html",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T08LL0721A/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office at 6 Shenton Way OUE Downtown 2 #33-00 (registered address) per firm site; lease reported to end end-2026",
+      "snapshot": "company-check/evidence/T08LL0721A/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Headcount and revenue are regional/global network figures, not the Singapore LLP; Orchard Point office reported in news for 'Deloitte Singapore', entity not specified; Orchard Central 2027 plan from secondary sources only.",
+    "suspicious": [],
+    "excluded_group_figures": [
+      {
+        "kind": "stated",
+        "min": 14000,
+        "max": null,
+        "detail": "about 14,000 Deloitte Southeast Asia headcount FY2025 (regional, not this LLP)",
+        "source": "Deloitte SEA impact report 2025 (snippet)",
+        "date": "2025-05",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T08LL0721A/2026-12-17-all-awards-revenue.md",
+        "field": "headcount"
+      },
+      {
+        "min": 74500000000,
+        "max": 74500000000,
+        "currency": "USD",
+        "year": 2026,
+        "detail": "Deloitte global aggregate revenue FY ending May 2026 (global network, not this LLP)",
+        "source": "CPA Practice Advisor",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T08LL0721A/2026-12-17-all-awards-revenue.md",
+        "field": "revenue"
+      }
+    ],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "revenue",
+      "sites",
+      "website"
+    ]
+  }
+}
