@@ -1,0 +1,12 @@
+{
+  "uen": "T06LL1363H",
+  "focus": "all",
+  "website": {
+    "url": "https://hybridmatter.com",
+    "snapshot": "company-check/evidence/T06LL1363H/2026-12-17-all-website-unreachable.md"
+  },
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Website domain comes from RecordOwl (matched by UEN) but did not load on 2026-12-17 (certificate mismatch), so name and UEN on site are unknown. RecordOwl also lists two other Bukit Batok Crescent addresses (Wcega Tower #23-70 and no. 70) without saying they are operating sites; not counted. Its 4-to-2 change in July 2025 is an ACRA officer count, not headcount. No job postings, staff number, revenue, confirmed premises or dated business activity found. Adverse and MAS alert checks were by web search only.",
+  "suspicious": []
+}

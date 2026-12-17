@@ -1,0 +1,13 @@
+{
+  "uen": "T06LL0752B",
+  "focus": "all",
+  "premises": {
+    "seen": false,
+    "detail": "The registered unit is inside a showroom that U-Home Interior Design Pte Ltd, a different legal entity, lists as its main office; nothing found shows the LLP itself operating there",
+    "snapshot": "company-check/evidence/T06LL0752B/2026-12-17-all-u-home-website.md"
+  },
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "A directory lists u-home.com.sg as the LLP's website, but the pages read name only U-Home Interior Design Pte Ltd and show no UEN, so it is not recorded as this entity's website. Shared address and brand suggest a relationship; no page states one. The Pte Ltd's designer count, showrooms, awards and reviews are not counted here. One search summary mentioned mixed customer reviews of the Pte Ltd, not of this LLP. No headcount, job postings, revenue or activity found for the LLP. Adverse and MAS alert checks were by web search on the name only; the MAS list itself was not queried.",
+  "suspicious": []
+}
