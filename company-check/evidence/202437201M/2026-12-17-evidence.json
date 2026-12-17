@@ -1,0 +1,7 @@
+{"uen": "202437201M", "focus": "all",
+ "premises": {"seen": true, "detail": "optical shop called Chew Optics among the Teck Whye shophouses per an undated student blog snippet; no unit number given, and no current map or business listing found", "snapshot": "company-check/evidence/202437201M/2026-12-17-all-ntu-blog.md"},
+ "sites": [{"kind": "outlet", "name": "Chew's Optics, Teck Whye Lane", "area": "Teck Whye / Choa Chu Kang", "count": null, "source": "student blog (search snippet), matched by name and area", "snapshot": "company-check/evidence/202437201M/2026-12-17-all-ntu-blog.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The shop evidence is weak: an undated blog snippet, name and area match only, likely written about the older business. A sole proprietorship of the same name (UEN 39970200L, set up 1988) is registered at the same unit and shown as live; whether this company took over its trade is not confirmed. F Chew Optics in Bishan is a different business. No website, dated activity, job postings, headcount or revenue found. Adverse and MAS checks were web searches by name only; the MAS list itself was not queried.",
+ "suspicious": []}

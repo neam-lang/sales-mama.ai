@@ -1,0 +1,204 @@
+{
+  "query": "T24LL0627E",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T24LL0627E",
+  "name": "ACE STAR EDUCENTRE LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2024-05-28",
+  "ssic": "88912 BEFORE & AFTER SCHOOL CARE, STUDENT CARE",
+  "address": "447 CHOA CHU KANG AVENUE 4 #01-371 Singapore 680447",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T24LL0627E by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-11-03",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2024-05-28 (2.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 68",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "3 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "third-party directory profile under this UEN describes a student care centre near Concord Primary School and gives the registered shop unit; the unit comes from registry data and was not confirmed by a separate source",
+      "source": "company-check/evidence/T24LL0627E/2026-12-17-all-recordowl-profile.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): Choa Chu Kang (RecordOwl directory profile)",
+      "source": "company-check/evidence/T24LL0627E/2026-12-17-all-recordowl-profile.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): Choa Chu Kang (RecordOwl directory profile)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "Ace Star EduCentre (student care centre)",
+          "area": "Choa Chu Kang",
+          "count": null,
+          "source": "RecordOwl directory profile",
+          "snapshot": "company-check/evidence/T24LL0627E/2026-12-17-all-recordowl-profile.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "Ace Star EduCentre (student care centre)",
+        "area": "Choa Chu Kang",
+        "count": null,
+        "source": "RecordOwl directory profile",
+        "snapshot": "company-check/evidence/T24LL0627E/2026-12-17-all-recordowl-profile.md"
+      }
+    ],
+    "uen": "T24LL0627E",
+    "focus": "all",
+    "premises": {
+      "seen": true,
+      "detail": "third-party directory profile under this UEN describes a student care centre near Concord Primary School and gives the registered shop unit; the unit comes from registry data and was not confirmed by a separate source",
+      "snapshot": "company-check/evidence/T24LL0627E/2026-12-17-all-recordowl-profile.md"
+    },
+    "mas_alert": false,
+    "notes": "No official website found; directories list only a Facebook page, which was not opened. Scam.SG (snapshot 2026-12-17-all-scamsg-profile.md) shows a 4.6 rating from 12 reviews. The profile claims service since 2004 while the LLP dates from 2024, probably an earlier business. Ace Star Edutainment Pte Ltd, Ace Star Academy, Ace Star Tuition and Ace @ Work are separate registrations and are not counted. No staff, revenue, job postings or dated activity found. Adverse and MAS checks were web searches by name; the live MAS list was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites"
+    ]
+  }
+}

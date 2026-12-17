@@ -1,0 +1,9 @@
+{"uen": "202431452W", "focus": "all",
+ "website": {"url": "https://www.artermetal.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202431452W/2026-12-17-all-website-contact.md"},
+ "premises": {"seen": true, "detail": "contact page lists 86 Tuas Avenue 11, the registered address", "snapshot": "company-check/evidence/202431452W/2026-12-17-all-website-contact.md"},
+ "sites": [{"kind": "site", "name": "Arter Metal & Glass, Tuas", "area": "Tuas", "count": null, "source": "company site", "snapshot": "company-check/evidence/202431452W/2026-12-17-all-website-contact.md"}],
+ "activity": [{"date": "2025-12-23", "what": "website accessibility statement last updated (site maintenance only, not a project)", "snapshot": "company-check/evidence/202431452W/2026-12-17-all-website-statement.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "BCA directory lists it by UEN as a window contractor (RW01) valid until 1 November 2027, seen in search results: company-check/evidence/202431452W/2026-12-17-all-bca-directory.md. Another window contractor, Acme Metal & Glass Pte Ltd (201711726R), is listed at the same address; any link is unconfirmed. The works page shows past projects without dates. No headcount or revenue found; MyCareersFuture web search returned no postings. Adverse and MAS alert checks were by name through web search, plus a Scam.SG profile by UEN; the MAS list itself was not queried.",
+ "suspicious": []}

@@ -1,0 +1,8 @@
+{"uen": "202421950K", "focus": "all",
+ "premises": {"seen": true, "detail": "pool hall listed at the registered Grandlink Square unit, with opening hours and prices, in a TheSmartLocal guide updated February 2026", "snapshot": "company-check/evidence/202421950K/2026-12-17-all-smartlocal-guide.md"},
+ "sites": [{"kind": "outlet", "name": "Stellar Cue Club, Grandlink Square", "area": "Guillemard / Paya Lebar", "count": null, "source": "TheSmartLocal", "snapshot": "company-check/evidence/202421950K/2026-12-17-all-smartlocal-guide.md"}],
+ "activity": [{"date": "2026-02-23", "what": "listed with hours and prices in a pool hall guide last updated on this date", "snapshot": "company-check/evidence/202421950K/2026-12-17-all-smartlocal-guide.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No official website found; RecordOwl (snapshot 2026-12-17-all-recordowl-profile.md) lists only social media pages, which were not opened. No staff, revenue or job postings found. Adverse and MAS checks were web searches by name; the live MAS list was not queried.",
+ "suspicious": []}

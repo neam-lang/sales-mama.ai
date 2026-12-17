@@ -1,0 +1,7 @@
+{"uen": "T24LL0627E", "focus": "all",
+ "premises": {"seen": true, "detail": "third-party directory profile under this UEN describes a student care centre near Concord Primary School and gives the registered shop unit; the unit comes from registry data and was not confirmed by a separate source", "snapshot": "company-check/evidence/T24LL0627E/2026-12-17-all-recordowl-profile.md"},
+ "sites": [{"kind": "site", "name": "Ace Star EduCentre (student care centre)", "area": "Choa Chu Kang", "count": null, "source": "RecordOwl directory profile", "snapshot": "company-check/evidence/T24LL0627E/2026-12-17-all-recordowl-profile.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No official website found; directories list only a Facebook page, which was not opened. Scam.SG (snapshot 2026-12-17-all-scamsg-profile.md) shows a 4.6 rating from 12 reviews. The profile claims service since 2004 while the LLP dates from 2024, probably an earlier business. Ace Star Edutainment Pte Ltd, Ace Star Academy, Ace Star Tuition and Ace @ Work are separate registrations and are not counted. No staff, revenue, job postings or dated activity found. Adverse and MAS checks were web searches by name; the live MAS list was not queried.",
+ "suspicious": []}

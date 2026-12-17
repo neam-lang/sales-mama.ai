@@ -1,0 +1,213 @@
+{
+  "query": "202436148H",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202436148H",
+  "name": "LIFETIME VISION CARE (KR) PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2024-09-03",
+  "ssic": "47751 RETAIL SALE OF SPECTACLES",
+  "address": "1B SCIENCE PARK DRIVE #B2-44 GENEO Singapore 119315",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [
+    "Website identity: https://www.lifetimevisioncare.com.sg/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202436148H by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-06-23 (4 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2024-09-03 (2.3 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 11",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Geneo outlet at units B2-31 and B2-44 on the brand's contact page; B2-44 is the registered unit",
+      "source": "company-check/evidence/202436148H/2026-12-17-all-contact-page.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.lifetimevisioncare.com.sg/: name/UEN not shown",
+      "source": "company-check/evidence/202436148H/2026-12-17-all-company-site.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Kent Ridge / Science Park (company site)",
+      "source": "company-check/evidence/202436148H/2026-12-17-all-contact-page.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Kent Ridge / Science Park (company site)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "Lifetime Vision Care, Geneo (Kent Ridge)",
+          "area": "Kent Ridge / Science Park",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202436148H/2026-12-17-all-contact-page.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "Lifetime Vision Care, Geneo (Kent Ridge)",
+        "area": "Kent Ridge / Science Park",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202436148H/2026-12-17-all-contact-page.md"
+      }
+    ],
+    "uen": "202436148H",
+    "focus": "all",
+    "website": {
+      "url": "https://www.lifetimevisioncare.com.sg/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202436148H/2026-12-17-all-company-site.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Geneo outlet at units B2-31 and B2-44 on the brand's contact page; B2-44 is the registered unit",
+      "snapshot": "company-check/evidence/202436148H/2026-12-17-all-contact-page.md"
+    },
+    "mas_alert": false,
+    "notes": "The site names Lifetime Vision Care Pte. Ltd., a different legal entity, and not '(KR)'; the link to this company is inferred from the brand name and the matching registered unit B2-44. The brand's United Square outlet is not counted because it is not shown to be this entity's. No dated activity, headcount or revenue found, and no MyCareersFuture posting by web search. Adverse and MAS checks were web searches by name only; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "query": "202437201M",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202437201M",
+  "name": "CHEW'S OPTICS PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2024-09-10",
+  "ssic": "47751 ",
+  "address": "144 TECK WHYE LANE #01-211 Singapore 680144",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202437201M by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-04-17 (6 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-03-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2024-09-10 (2.3 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 68",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "optical shop called Chew Optics among the Teck Whye shophouses per an undated student blog snippet; no unit number given, and no current map or business listing found",
+      "source": "company-check/evidence/202437201M/2026-12-17-all-ntu-blog.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Teck Whye / Choa Chu Kang (student blog (search snippet), matched by name and area)",
+      "source": "company-check/evidence/202437201M/2026-12-17-all-ntu-blog.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Teck Whye / Choa Chu Kang (student blog (search snippet), matched by name and area)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "Chew's Optics, Teck Whye Lane",
+          "area": "Teck Whye / Choa Chu Kang",
+          "count": null,
+          "source": "student blog (search snippet), matched by name and area",
+          "snapshot": "company-check/evidence/202437201M/2026-12-17-all-ntu-blog.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "Chew's Optics, Teck Whye Lane",
+        "area": "Teck Whye / Choa Chu Kang",
+        "count": null,
+        "source": "student blog (search snippet), matched by name and area",
+        "snapshot": "company-check/evidence/202437201M/2026-12-17-all-ntu-blog.md"
+      }
+    ],
+    "uen": "202437201M",
+    "focus": "all",
+    "premises": {
+      "seen": true,
+      "detail": "optical shop called Chew Optics among the Teck Whye shophouses per an undated student blog snippet; no unit number given, and no current map or business listing found",
+      "snapshot": "company-check/evidence/202437201M/2026-12-17-all-ntu-blog.md"
+    },
+    "mas_alert": false,
+    "notes": "The shop evidence is weak: an undated blog snippet, name and area match only, likely written about the older business. A sole proprietorship of the same name (UEN 39970200L, set up 1988) is registered at the same unit and shown as live; whether this company took over its trade is not confirmed. F Chew Optics in Bishan is a different business. No website, dated activity, job postings, headcount or revenue found. Adverse and MAS checks were web searches by name only; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites"
+    ]
+  }
+}

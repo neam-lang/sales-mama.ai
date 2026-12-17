@@ -1,0 +1,9 @@
+{"uen": "202433298W", "focus": "all",
+ "website": {"url": "https://www.aleague.com.sg/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202433298W/2026-12-17-identity-website.md"},
+ "premises": {"seen": true, "detail": "student care centre at the registered address and unit per the site's student care page", "snapshot": "company-check/evidence/202433298W/2026-12-17-identity-website.md"},
+ "sites": [{"kind": "site", "name": "The A League student care centre", "area": "Hougang", "count": null, "source": "company site", "snapshot": "company-check/evidence/202433298W/2026-12-17-identity-website.md"}],
+ "activity": [{"date": "2026", "what": "tuition page shows 2026 timetables (page itself undated)", "snapshot": "company-check/evidence/202433298W/2026-12-17-people-tuition-timetable.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The site uses the brand The A League without a legal name or UEN; it is matched by brand plus the exact registered unit. A directory ties the same site to a separate entity, The A League Learning Centre LLP (T14LL0097C, shown as struck off); the site says established 2014, before this company's 2024 UEN, so a handover is possible but not confirmed. The enrichment page's figures (about 70 premises, over 1,500 students) describe where a programme is taught and are not counted as sites. A job ad seen in search names The A League Learning Centre, not this company, and its page could not be opened, so it is not counted. No headcount or revenue found. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

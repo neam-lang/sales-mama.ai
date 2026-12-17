@@ -1,0 +1,8 @@
+{"uen": "202436148H", "focus": "all",
+ "website": {"url": "https://www.lifetimevisioncare.com.sg/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202436148H/2026-12-17-all-company-site.md"},
+ "premises": {"seen": true, "detail": "Geneo outlet at units B2-31 and B2-44 on the brand's contact page; B2-44 is the registered unit", "snapshot": "company-check/evidence/202436148H/2026-12-17-all-contact-page.md"},
+ "sites": [{"kind": "outlet", "name": "Lifetime Vision Care, Geneo (Kent Ridge)", "area": "Kent Ridge / Science Park", "count": null, "source": "company site", "snapshot": "company-check/evidence/202436148H/2026-12-17-all-contact-page.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The site names Lifetime Vision Care Pte. Ltd., a different legal entity, and not '(KR)'; the link to this company is inferred from the brand name and the matching registered unit B2-44. The brand's United Square outlet is not counted because it is not shown to be this entity's. No dated activity, headcount or revenue found, and no MyCareersFuture posting by web search. Adverse and MAS checks were web searches by name only; the MAS list itself was not queried.",
+ "suspicious": []}

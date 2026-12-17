@@ -1,0 +1,7 @@
+{"uen": "202439335C", "focus": "all",
+ "premises": {"seen": true, "detail": "one SFA-licensed takeaway outlet per a third-party profile that gives the V Hotel Lavender unit as the company address; not confirmed on SFA's own site", "snapshot": "company-check/evidence/202439335C/2026-12-17-all-recordowl-profile.md"},
+ "sites": [{"kind": "outlet", "name": "Leaf Bliss licensed takeaway outlet, V Hotel Lavender", "area": "Lavender", "count": 1, "source": "RecordOwl (third-party profile citing an SFA licence)", "snapshot": "company-check/evidence/202439335C/2026-12-17-all-recordowl-profile.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Premises and outlet rest on one third-party profile; it gives the licence and the company address, and the outlet is taken to be at that address. The trading name on the shopfront is unknown. No website, dated activity, job postings, headcount or revenue found by web search. Adverse and MAS checks were web searches by name only; the MAS list itself was not queried.",
+ "suspicious": []}

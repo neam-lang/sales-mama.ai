@@ -1,0 +1,247 @@
+{
+  "query": "202430766C",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202430766C",
+  "name": "TERRA-X PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2024-07-29",
+  "ssic": "74904 PROVIDE SUSTAINABILITY AND CARBON CONSULTANCY SERVICES",
+  "address": "34 WOODLANDS TERRACE Singapore 738453",
+  "verdict": "Verified",
+  "score": 90,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202430766C by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-29 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2024-07-29 (2.4 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 73",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "contact section lists 34 Woodlands Terrace #02-01, the same building as the registered address",
+      "source": "company-check/evidence/202430766C/2026-12-17-all-website-contact.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "6 people shown by role in the site's team section, including an adviser and an intern · company site",
+      "source": "company-check/evidence/202430766C/2026-12-17-all-website-team.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://terra-x.sg/ shows the legal name",
+      "source": "company-check/evidence/202430766C/2026-12-17-all-website-contact.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. published a blog article on data-centre energy rules; other posts in November, August and January 2026",
+      "source": "company-check/evidence/202430766C/2026-12-17-all-website-blog.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Woodlands (company site)",
+      "source": "company-check/evidence/202430766C/2026-12-17-all-website-contact.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 6,
+        "max": null,
+        "detail": "6 people shown by role in the site's team section, including an adviser and an intern",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202430766C/2026-12-17-all-website-team.md",
+        "text": "6 people shown by role in the site's team section, including an adviser and an intern · company site"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Woodlands (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Terra-X office",
+          "area": "Woodlands",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202430766C/2026-12-17-all-website-contact.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-12-02",
+        "what": "published a blog article on data-centre energy rules; other posts in November, August and January 2026",
+        "snapshot": "company-check/evidence/202430766C/2026-12-17-all-website-blog.md"
+      },
+      {
+        "date": "2026-04",
+        "what": "job board listing for a business development intern, contract from April to September 2026 (start month given; posting date unknown)",
+        "snapshot": "company-check/evidence/202430766C/2026-12-17-all-foundit-intern.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 6,
+        "max": null,
+        "detail": "6 people shown by role in the site's team section, including an adviser and an intern",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202430766C/2026-12-17-all-website-team.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Terra-X office",
+        "area": "Woodlands",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202430766C/2026-12-17-all-website-contact.md"
+      }
+    ],
+    "uen": "202430766C",
+    "focus": "all",
+    "website": {
+      "url": "https://terra-x.sg/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202430766C/2026-12-17-all-website-contact.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "contact section lists 34 Woodlands Terrace #02-01, the same building as the registered address",
+      "snapshot": "company-check/evidence/202430766C/2026-12-17-all-website-contact.md"
+    },
+    "mas_alert": false,
+    "notes": "The site says Terra-X began in 2023, while the UEN indicates a 2024 registration; this was not explained. No revenue found. MyCareersFuture web search returned no postings. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried. Tera-X Pte Ltd (202221469C), Terra SG and Terrascope are different companies.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

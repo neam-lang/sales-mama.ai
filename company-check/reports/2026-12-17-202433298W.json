@@ -1,0 +1,220 @@
+{
+  "query": "202433298W",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202433298W",
+  "name": "THE A LEAGUE PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2024-08-14",
+  "ssic": "88912 ",
+  "address": "435 HOUGANG AVENUE 8 #B1-1679 Singapore 530435",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Website identity: https://www.aleague.com.sg/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202433298W by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-03-31 (6 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2024-08-14 (2.3 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 53",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "student care centre at the registered address and unit per the site's student care page",
+      "source": "company-check/evidence/202433298W/2026-12-17-identity-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.aleague.com.sg/: name/UEN not shown",
+      "source": "company-check/evidence/202433298W/2026-12-17-identity-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. tuition page shows 2026 timetables (page itself undated)",
+      "source": "company-check/evidence/202433298W/2026-12-17-people-tuition-timetable.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): Hougang (company site)",
+      "source": "company-check/evidence/202433298W/2026-12-17-identity-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): Hougang (company site)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "The A League student care centre",
+          "area": "Hougang",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202433298W/2026-12-17-identity-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026",
+        "what": "tuition page shows 2026 timetables (page itself undated)",
+        "snapshot": "company-check/evidence/202433298W/2026-12-17-people-tuition-timetable.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "The A League student care centre",
+        "area": "Hougang",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202433298W/2026-12-17-identity-website.md"
+      }
+    ],
+    "uen": "202433298W",
+    "focus": "all",
+    "website": {
+      "url": "https://www.aleague.com.sg/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202433298W/2026-12-17-identity-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "student care centre at the registered address and unit per the site's student care page",
+      "snapshot": "company-check/evidence/202433298W/2026-12-17-identity-website.md"
+    },
+    "mas_alert": false,
+    "notes": "The site uses the brand The A League without a legal name or UEN; it is matched by brand plus the exact registered unit. A directory ties the same site to a separate entity, The A League Learning Centre LLP (T14LL0097C, shown as struck off); the site says established 2014, before this company's 2024 UEN, so a handover is possible but not confirmed. The enrichment page's figures (about 70 premises, over 1,500 students) describe where a programme is taught and are not counted as sites. A job ad seen in search names The A League Learning Centre, not this company, and its page could not be opened, so it is not counted. No headcount or revenue found. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

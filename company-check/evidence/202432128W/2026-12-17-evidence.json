@@ -1,0 +1,10 @@
+{"uen": "202432128W", "focus": "all",
+ "website": {"url": "https://www.equate.com.sg/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202432128W/2026-12-17-identity-website.md"},
+ "premises": {"seen": true, "detail": "showroom at the registered address per the site's contact page and a November 2026 TheSmartLocal feature", "snapshot": "company-check/evidence/202432128W/2026-12-17-identity-website.md"},
+ "headcount": [{"kind": "team_page", "min": 5, "max": null, "detail": "5 people shown on the about page; page undated, read 2026-12-17", "source": "company site", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/202432128W/2026-12-17-size-team-page.md"}],
+ "sites": [{"kind": "outlet", "name": "Equate showroom", "area": "Kallang Bahru", "count": null, "source": "company site", "snapshot": "company-check/evidence/202432128W/2026-12-17-identity-website.md"}],
+ "activity": [{"date": "2026-11-13", "what": "featured by TheSmartLocal (may be paid content; no label seen)", "snapshot": "company-check/evidence/202432128W/2026-12-17-people-thesmartlocal.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The site uses the trading name Equate, not the legal name or UEN, on the home, about and contact pages; it is matched by name plus the same unit as the registered address. No MyCareersFuture postings or revenue found by web search. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}
