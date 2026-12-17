@@ -1,0 +1,184 @@
+{
+  "query": "197300647W",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197300647W",
+  "name": "SEMBAWANG HOLDINGS (PTE) LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1973-04-09",
+  "ssic": "64201 HOLDING COMPANIES",
+  "address": "30 HILL STREET #05-04 Singapore 179360",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [
+    "Premises seen: no website, contact page or map listing found showing operations; registered address is a Hill Street office unit shared with Sembawang Corporation Limited and Sembawang Capital Pte Ltd",
+    "Recent activity: nothing found in 12 months"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197300647W by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-06-19 (4 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1973-04-09 (53.7 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 17",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "group address: 37 of 39 entities here share the name “SEMBAWANG…”",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "no website, contact page or map listing found showing operations; registered address is a Hill Street office unit shared with Sembawang Corporation Limited and Sembawang Capital Pte Ltd",
+      "source": "company-check/evidence/197300647W/2026-12-17-all-directories.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "warn",
+      "detail": "nothing found in 12 months",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "197300647W",
+    "focus": "all",
+    "premises": {
+      "seen": false,
+      "detail": "no website, contact page or map listing found showing operations; registered address is a Hill Street office unit shared with Sembawang Corporation Limited and Sembawang Capital Pte Ltd",
+      "snapshot": "company-check/evidence/197300647W/2026-12-17-all-directories.md"
+    },
+    "mas_alert": false,
+    "notes": "Private holding company with no public footprint. Sister companies at the same address (Sembawang Corporation Limited 196800254M, Sembawang Capital Pte Ltd) are separate and not counted. Not linked to Bukit Sembawang Estates in any source found.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises"
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "query": "197200834W",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197200834W",
+  "name": "ROLAND RESTAURANT PTE LTD",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1972-07-03",
+  "ssic": "56111 ",
+  "address": "89 MARINE PARADE CENTRAL #06-750 MARINE PARADE PROMENADE Singapore 440089",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197200834W by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-02-12 (8 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-03-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1972-07-03 (54.5 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 44",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "operating restaurant at Marine Parade (6th floor, Marine Parade Central carpark building) per listings; third-party registry snippet ties the UEN's registered address (postal sector 44) to this restaurant premises",
+      "source": "company-check/evidence/197200834W/2026-12-17-all-premises.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://rolandrestaurant.com.sg shows the legal name",
+      "source": "company-check/evidence/197200834W/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. website promotes 2027 CNY menu and 2026 set menus (trading)",
+      "source": "company-check/evidence/197200834W/2026-12-17-all-website.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Marine Parade (Time Out, Chope and registry listings seen in search results)",
+      "source": "company-check/evidence/197200834W/2026-12-17-all-premises.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Marine Parade (Time Out, Chope and registry listings seen in search results)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "Roland Restaurant",
+          "area": "Marine Parade",
+          "count": null,
+          "source": "Time Out, Chope and registry listings seen in search results",
+          "snapshot": "company-check/evidence/197200834W/2026-12-17-all-premises.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-12",
+        "what": "website promotes 2027 CNY menu and 2026 set menus (trading)",
+        "snapshot": "company-check/evidence/197200834W/2026-12-17-all-website.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "Roland Restaurant",
+        "area": "Marine Parade",
+        "count": null,
+        "source": "Time Out, Chope and registry listings seen in search results",
+        "snapshot": "company-check/evidence/197200834W/2026-12-17-all-premises.md"
+      }
+    ],
+    "uen": "197200834W",
+    "focus": "all",
+    "website": {
+      "url": "https://rolandrestaurant.com.sg",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197200834W/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "operating restaurant at Marine Parade (6th floor, Marine Parade Central carpark building) per listings; third-party registry snippet ties the UEN's registered address (postal sector 44) to this restaurant premises",
+      "snapshot": "company-check/evidence/197200834W/2026-12-17-all-premises.md"
+    },
+    "mas_alert": false,
+    "notes": "No headcount or revenue source found; no MyCareersFuture postings found. Registered address given as possibly residential by caller appears to be the restaurant premises per third-party snippet; full address not stored.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

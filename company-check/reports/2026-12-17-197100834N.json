@@ -1,0 +1,220 @@
+{
+  "query": "197100834N",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197100834N",
+  "name": "UNITED MOTOR TRADING (PTE) LTD",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1971-08-11",
+  "ssic": "46563 ",
+  "address": "22 NEW INDUSTRIAL ROAD #02-22 PRIMAX Singapore 536208",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197100834N by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-08-06 (2 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2028-01-30",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1971-08-11 (55.3 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 53",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Parts Centre at the registered Primax, New Industrial Road unit per own website",
+      "source": "company-check/evidence/197100834N/2026-12-17-all-unitedmotor-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.unitedmotor.com.sg shows the legal name",
+      "source": "company-check/evidence/197100834N/2026-12-17-all-unitedmotor-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. annual return filed (third-party registry aggregator)",
+      "source": "company-check/evidence/197100834N/2026-12-17-all-recordowl-profile.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 warehouse (single site): Paya Lebar / New Industrial Road (53) (company site)",
+      "source": "company-check/evidence/197100834N/2026-12-17-all-unitedmotor-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 warehouse (single site): Paya Lebar / New Industrial Road (53) (company site)",
+      "items": [
+        {
+          "kind": "warehouse",
+          "name": "United Motor Trading Parts Centre",
+          "area": "Paya Lebar / New Industrial Road (53)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197100834N/2026-12-17-all-unitedmotor-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-08-06",
+        "what": "annual return filed (third-party registry aggregator)",
+        "snapshot": "company-check/evidence/197100834N/2026-12-17-all-recordowl-profile.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "warehouse",
+        "name": "United Motor Trading Parts Centre",
+        "area": "Paya Lebar / New Industrial Road (53)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197100834N/2026-12-17-all-unitedmotor-website.md"
+      }
+    ],
+    "uen": "197100834N",
+    "focus": "all",
+    "website": {
+      "url": "https://www.unitedmotor.com.sg",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197100834N/2026-12-17-all-unitedmotor-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Parts Centre at the registered Primax, New Industrial Road unit per own website",
+      "snapshot": "company-check/evidence/197100834N/2026-12-17-all-unitedmotor-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Site mentions a Service Centre with no address, not counted. United Motor Trading Co (sole prop, 20744100J) and United Auto Trading are separate entities.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "revenue",
+      "sites",
+      "website"
+    ]
+  }
+}

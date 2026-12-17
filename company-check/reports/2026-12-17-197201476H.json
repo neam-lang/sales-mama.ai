@@ -1,0 +1,214 @@
+{
+  "query": "197201476H",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197201476H",
+  "name": "KHONG LIENG TRADING COMPANY PRIVATE LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1972-10-23",
+  "ssic": "46900 ",
+  "address": "102 NEYTHAL ROAD Singapore 628590",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Recent activity: nothing found in 12 months"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197201476H by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-23 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1972-10-23 (54.1 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 62",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "operating premises on Neythal Road (Jurong industrial area) per company site, matching registered address; site describes gasket-making equipment",
+      "source": "company-check/evidence/197201476H/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.khonglieng.com.sg shows the legal name",
+      "source": "company-check/evidence/197201476H/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "warn",
+      "detail": "nothing found in 12 months",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 warehouse (single site): Neythal Road, Jurong (postal sector 62) (company site)",
+      "source": "company-check/evidence/197201476H/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 warehouse (single site): Neythal Road, Jurong (postal sector 62) (company site)",
+      "items": [
+        {
+          "kind": "warehouse",
+          "name": "Khong Lieng Neythal Road",
+          "area": "Neythal Road, Jurong (postal sector 62)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197201476H/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "warehouse",
+        "name": "Khong Lieng Neythal Road",
+        "area": "Neythal Road, Jurong (postal sector 62)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197201476H/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "197201476H",
+    "focus": "all",
+    "website": {
+      "url": "https://www.khonglieng.com.sg",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197201476H/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "operating premises on Neythal Road (Jurong industrial area) per company site, matching registered address; site describes gasket-making equipment",
+      "snapshot": "company-check/evidence/197201476H/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Website shows 'Khong Lieng Trading Co Pte Ltd' (short form of legal name, same address). Pubrio third-party profile says 14 employees (modelled, not counted). Site kind 'warehouse' reflects stockist role; site also shows fabrication equipment. Khong Lieng Marine Pte Ltd at same address is a separate entity in voluntary winding up. No recent activity found.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

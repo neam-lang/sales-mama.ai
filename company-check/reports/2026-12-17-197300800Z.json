@@ -1,0 +1,196 @@
+{
+  "query": "197300800Z",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197300800Z",
+  "name": "PAN SYSTEMS (SINGAPORE) PRIVATE LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1973-04-28",
+  "ssic": "46900 DISTRIBUTORS OF OFFICE AND CAR PARK EQUIPMENT & SUPPLIES",
+  "address": "8 UBI ROAD 2 #05-33 ZERVEX Singapore 408538",
+  "verdict": "Red flag",
+  "score": 70,
+  "reasons": [
+    "Premises seen: no website, contact page or listing found confirming the Ubi Road 2 (Zervex) unit",
+    "Adverse media / MAS alert: Non-official OpenSanctions/RUSI DPRK dataset lists Pan Systems (S) Pte Ltd as an intermediary in the Glocom network (not itself sanctioned); 2025 Defense News also ties Glocom to a same-name Singapore firm"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197300800Z by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-06-02 (4 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1973-04-28 (53.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 40",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "4 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "no website, contact page or listing found confirming the Ubi Road 2 (Zervex) unit",
+      "source": "company-check/evidence/197300800Z/2026-12-17-all-risk.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "fail",
+      "detail": "Non-official OpenSanctions/RUSI DPRK dataset lists Pan Systems (S) Pte Ltd as an intermediary in the Glocom network (not itself sanctioned); 2025 Defense News also ties Glocom to a same-name Singapore firm",
+      "source": "company-check/evidence/197300800Z/2026-12-17-all-opensanctions.md"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [
+      {
+        "what": "UN expert panel report linked Pan Systems Pyongyang, described as a branch of Singapore-based Pan Systems, to Glocom, a North Korean front selling military radios against sanctions; Singapore firm's MD denied running it; no prosecution found",
+        "date": "2017-03-09",
+        "about": "company",
+        "snapshot": "company-check/evidence/197300800Z/2026-12-17-all-un-panel-glocom.md"
+      },
+      {
+        "what": "Non-official OpenSanctions/RUSI DPRK dataset lists Pan Systems (S) Pte Ltd as an intermediary in the Glocom network (not itself sanctioned); 2025 Defense News also ties Glocom to a same-name Singapore firm",
+        "date": "2023-08",
+        "about": "company",
+        "snapshot": "company-check/evidence/197300800Z/2026-12-17-all-opensanctions.md"
+      }
+    ],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "197300800Z",
+    "focus": "all",
+    "premises": {
+      "seen": false,
+      "detail": "no website, contact page or listing found confirming the Ubi Road 2 (Zervex) unit",
+      "snapshot": "company-check/evidence/197300800Z/2026-12-17-all-risk.md"
+    },
+    "mas_alert": false,
+    "notes": "Adverse items match by name only (Pan Systems (S) Pte Ltd); no source shows UEN 197300800Z, though name, Singapore base and age make a match likely. Related sanctioned entity is Pan Systems Pyongyang, not this company. No website, jobs, headcount, revenue or sites found.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises"
+    ]
+  }
+}
