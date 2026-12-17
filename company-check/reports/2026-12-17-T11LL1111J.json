@@ -1,0 +1,182 @@
+{
+  "query": "T11LL1111J",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T11LL1111J",
+  "name": "BOON M&E LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2011-06-21",
+  "ssic": "43291 LIFT AND ESCALATOR INSTALLATION",
+  "address": "61 WOODLANDS INDUSTRIAL PARK E9 #04-23 E9 PREMIUM Singapore 757047",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [
+    "Premises seen: Only directory entries repeating the registered E9 Premium unit were found (BCA directory search result, Scam.SG); no company contact page or map listing seen for this entity"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T11LL1111J by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-08-06",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2011-06-21 (15.5 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 75",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "5 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "Only directory entries repeating the registered E9 Premium unit were found (BCA directory search result, Scam.SG); no company contact page or map listing seen for this entity",
+      "source": "company-check/evidence/T11LL1111J/2026-12-17-all-bca-directory.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "info",
+      "detail": "registration expired 2026-08-01",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "T11LL1111J",
+    "focus": "all",
+    "premises": {
+      "seen": false,
+      "detail": "Only directory entries repeating the registered E9 Premium unit were found (BCA directory search result, Scam.SG); no company contact page or map listing seen for this entity",
+      "snapshot": "company-check/evidence/T11LL1111J/2026-12-17-all-bca-directory.md"
+    },
+    "mas_alert": false,
+    "notes": "BCA's directory shows this UEN as Boon Engineering LLP, apparently its former name. A separate company, Boon Engineering Pte. Ltd. (202500723G, dated 7 Jan 2025 in a search result), is listed at the same unit, with website boon.com.sg, a 2011 start and a claim of over 150 staff; that figure and site are not counted here. Whether the business moved to the Pte. Ltd. is unconfirmed, so check which entity is trading. boon.com.sg returned an error. No headcount, job postings, revenue or dated activity found for the LLP. Adverse searches covered both Boon M&E and Boon Engineering, by name only; the MAS check was a web search on Boon M&E only and the list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises"
+    ]
+  }
+}

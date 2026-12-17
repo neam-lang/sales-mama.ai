@@ -1,0 +1,9 @@
+{
+  "uen": "T11LL1111J",
+  "focus": "all",
+  "premises": {"seen": false, "detail": "Only directory entries repeating the registered E9 Premium unit were found (BCA directory search result, Scam.SG); no company contact page or map listing seen for this entity", "snapshot": "company-check/evidence/T11LL1111J/2026-12-17-all-bca-directory.md"},
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "BCA's directory shows this UEN as Boon Engineering LLP, apparently its former name. A separate company, Boon Engineering Pte. Ltd. (202500723G, dated 7 Jan 2025 in a search result), is listed at the same unit, with website boon.com.sg, a 2011 start and a claim of over 150 staff; that figure and site are not counted here. Whether the business moved to the Pte. Ltd. is unconfirmed, so check which entity is trading. boon.com.sg returned an error. No headcount, job postings, revenue or dated activity found for the LLP. Adverse searches covered both Boon M&E and Boon Engineering, by name only; the MAS check was a web search on Boon M&E only and the list itself was not queried.",
+  "suspicious": []
+}

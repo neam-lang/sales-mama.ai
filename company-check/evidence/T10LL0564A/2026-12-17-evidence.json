@@ -1,0 +1,14 @@
+{
+  "uen": "T10LL0564A",
+  "focus": "all",
+  "website": {
+    "url": "http://www.mmoonbeam.com/",
+    "shows_name": true,
+    "shows_uen": false,
+    "snapshot": "company-check/evidence/T10LL0564A/2026-12-17-all-website.md"
+  },
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Home-based (postal sector 53), so no premises or outlets were looked for. Only the website home page was read; RecordOwl and Scam.SG both link the domain to this UEN. Website footer is dated 2023. No job postings, staff number, revenue or dated business activity found. Adverse and MAS checks were by web search only, name match.",
+  "suspicious": []
+}

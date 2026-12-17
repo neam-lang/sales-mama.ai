@@ -1,0 +1,29 @@
+{
+  "uen": "T10LL0944K",
+  "focus": "all",
+  "website": {
+    "url": "http://www.esgroup-tech.com/",
+    "shows_name": true,
+    "shows_uen": true,
+    "snapshot": "company-check/evidence/T10LL0944K/2026-12-17-all-website.md"
+  },
+  "premises": {
+    "seen": true,
+    "detail": "Singapore HQ at 2 Bukit Batok Street 24 #05-13 on the company's locations page; matches the registered address",
+    "snapshot": "company-check/evidence/T10LL0944K/2026-12-17-all-website-locations.md"
+  },
+  "sites": [
+    {
+      "kind": "office",
+      "name": "ES Asia Technologies Singapore HQ",
+      "area": "Bukit Batok",
+      "count": null,
+      "source": "company site",
+      "snapshot": "company-check/evidence/T10LL0944K/2026-12-17-all-website-locations.md"
+    }
+  ],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "The site describes Singapore as commercial HQ; manufacturing is at a Suzhou plant (operator not named), certificates are held by a Shanghai entity, and Germany is a separate GmbH. None of these are counted. The site labels its programme examples as draft placeholders, not real customer cases. No job postings, staff number, revenue or activity dated within 12 months found (2026 footer only). Adverse and MAS checks were by web search only, name match; an MAS alert on ES-Growth Pte Ltd is a different company.",
+  "suspicious": []
+}

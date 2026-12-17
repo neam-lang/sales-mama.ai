@@ -1,0 +1,9 @@
+{
+  "uen": "T11LL0654C",
+  "focus": "all",
+  "premises": {"seen": false, "detail": "A directory repeats the registered address, 8A Race Course Lane, but no contact page, shop or map listing naming this LLP was found", "snapshot": "company-check/evidence/T11LL0654C/2026-12-17-all-acrawatch.md"},
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "No website, staff number, revenue, outlets, job postings or activity found for this LLP itself. Herbal Pharm Pte Ltd, a separate company listed at the same address, is the one directories tie to the Herbal Pharm supplement brand and herbalpharm.com.sg; a Singapore Polytechnic write-up says the brand employs over 50 people across Singapore, Vietnam and the UAE, not counted here. The home page did not name the LLP (footer may not have been read). Any ownership link is unconfirmed. Adverse and MAS checks were by web search only, name match; the MAS list itself was not queried.",
+  "suspicious": []
+}

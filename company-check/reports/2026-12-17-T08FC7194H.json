@@ -1,0 +1,198 @@
+{
+  "query": "T08FC7194H",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T08FC7194H",
+  "name": "ASPEN INSURANCE UK LIMITED Singapore Branch",
+  "status": "Live Company",
+  "entity_type": "Foreign Company Branch",
+  "registered": "2008-04-25",
+  "ssic": "65202 TO CARRY ON GENERAL REINSURANCE BUSINESS",
+  "address": "12 MARINA BOULEVARD #38-03 MARINA BAY FINANCIAL CENTRE Singapore 018982",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T08FC7194H by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-06-24 (4 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2008-04-25 (18.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 01",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "4 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "info",
+      "detail": "S$33,981 2025 (MAS insurance company returns, R980G)",
+      "source": "company-check/evidence/T08FC7194H/2026-12-17-all-mas-return-2025.md"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [
+      {
+        "min": 33981,
+        "max": 33981,
+        "currency": "SGD",
+        "year": 2025,
+        "detail": "Gross premiums of the Singapore branch for 2025 in its MAS annual return (net premiums written S$649,636); distorted by negative prior-year adjustments",
+        "source": "MAS insurance company returns, R980G",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T08FC7194H/2026-12-17-all-mas-return-2025.md",
+        "text": "S$33,981 2025 (MAS insurance company returns, R980G)"
+      }
+    ],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [
+      {
+        "min": 33981,
+        "max": 33981,
+        "currency": "SGD",
+        "year": 2025,
+        "detail": "Gross premiums of the Singapore branch for 2025 in its MAS annual return (net premiums written S$649,636); distorted by negative prior-year adjustments",
+        "source": "MAS insurance company returns, R980G",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T08FC7194H/2026-12-17-all-mas-return-2025.md"
+      }
+    ],
+    "sites": [],
+    "uen": "T08FC7194H",
+    "focus": "all",
+    "mas_alert": false,
+    "notes": "KEY: the insurer's 2025 solvency report says the Singapore branch ceased writing new business from 2021 (snapshot 2026-12-17-all-sfcr-2025.md), so it appears to be settling old business only; its 2025 MAS return shows zero staff costs and zero office rent, which does not prove it has no staff. The same report gives US$0.2m Singapore gross written premium for 2025, which differs from the MAS return figure (reason not stated). Company-wide gross written premium was US$398.6m in 2025, not counted. Premises not confirmed: the registered address appears only in registry-data directories. Aspen's regulatory page did not load, so no website is recorded. Aspen Bermuda Limited Singapore Branch and Aspen Singapore Pte. Ltd. are separate entities and were not counted. Parent context, from search results only: Sompo completed its purchase of the Aspen group on 2026-02-24. Adverse context, not about this branch: a $10,000 late-filing penalty on Aspen Insurance UK Limited by British Columbia's regulator (snapshot 2026-12-17-all-bcfsa-penalty.md). No MyCareersFuture postings found. mas_alert false means web search surfaced no listing; the list itself was not queried. Not in the MOM demerit list dated 2026-12-17 (snapshot 2026-12-17-all-mom-demerit-list.md).",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "revenue"
+    ]
+  }
+}
