@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/alliance-hr-management-pte-ltd
+- Item date: 2026-11-26 (page last updated); read 2026-12-17
+- Headline: Directory entry for Alliance HR Management Pte. Ltd.
+- Summary: Matched by UEN. Shows a live employment agency incorporated 29 January 2026, with domestic worker placement as its second activity. No website, licence or job postings listed. Says 23 live entities share the same unit, which may indicate a registered or virtual office.
+- Supports: P4 premises

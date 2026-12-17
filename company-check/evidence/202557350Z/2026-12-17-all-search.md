@@ -1,0 +1,5 @@
+- URL: none (web searches run 2026-12-17; no page about this company was returned)
+- Item date: unknown
+- Headline: No public web result for JINDIANZI CONSULTANCY PTE. LTD.
+- Summary: Searches by legal name, UEN, likely Chinese name, building, job postings and adverse terms returned no page naming this company. Results were other consultancies and other occupants of Paya Lebar Square, so none was counted.
+- Supports: P4 premises (none seen), A4 activity (none seen), R1 adverse (none found)

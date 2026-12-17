@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/53236696D/ziqi
+- Item date: unknown; seen 2026-12-17 in search results only
+- Headline: Directory profile for a business named ZIQI
+- Summary: A directory profile covers an older business called ZIQI under a different UEN (53236696D), in handicraft and gift retail. The search summary showed no scam report in it. It is a different registration from Ziqi Consulting Pte. Ltd. and is kept only to avoid a wrong match.
+- Supports: R1 adverse (context only, not this company)

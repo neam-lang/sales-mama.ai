@@ -1,0 +1,6 @@
+{"uen": "202557350Z", "focus": "all",
+ "premises": {"seen": false, "detail": "no website, business or map listing found for the Paya Lebar Square registered address", "snapshot": "company-check/evidence/202557350Z/2026-12-17-all-search.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No public web footprint found (no website, job postings, news or size data). MAS alert check was by web search, not a direct list query.",
+ "suspicious": []}

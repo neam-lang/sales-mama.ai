@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/hures-consultancy-pte-ltd
+- Item date: 2026-11-26 (page last updated); read 2026-12-17
+- Headline: Directory entry for Hures Consultancy Pte. Ltd.
+- Summary: Matched by UEN. Shows a live HR-management company incorporated 31 January 2026, with bookkeeping as its second activity. No website, licence or jobs listed. Describes the registered unit as a virtual office run by VOffice Singapore, with 12,300 live entities registered there.
+- Supports: P4 premises
