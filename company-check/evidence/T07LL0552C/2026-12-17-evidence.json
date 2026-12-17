@@ -1,0 +1,35 @@
+{
+  "uen": "T07LL0552C",
+  "focus": "all",
+  "website": {
+    "url": "https://bksmotorworks.com",
+    "snapshot": "company-check/evidence/T07LL0552C/2026-12-17-all-website-suspended.md"
+  },
+  "premises": {
+    "seen": true,
+    "detail": "Workshop at North Link Building, 10 Admiralty Street #03-80 (registered unit), per third-party listing only; not confirmed on a company page",
+    "snapshot": "company-check/evidence/T07LL0552C/2026-12-17-all-recordowl-listing.md"
+  },
+  "sites": [
+    {
+      "kind": "site",
+      "name": "BKS Motor Works, North Link Building (workshop)",
+      "area": "Sembawang (757695)",
+      "count": null,
+      "source": "RecordOwl profile (third party, undated)",
+      "snapshot": "company-check/evidence/T07LL0552C/2026-12-17-all-recordowl-listing.md"
+    },
+    {
+      "kind": "site",
+      "name": "BKS Motor Works, AMK Autopoint (workshop)",
+      "area": "Ang Mo Kio",
+      "count": null,
+      "source": "RecordOwl profile (third party, undated); not corroborated elsewhere",
+      "snapshot": "company-check/evidence/T07LL0552C/2026-12-17-all-recordowl-listing.md"
+    }
+  ],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "On 2026-12-17 the company domain showed only a hosting 'account suspended' notice, so name and UEN on site are unknown and it may not be trading online. The Ang Mo Kio site rests on one undated third-party profile. Two closed companies, BKS Pte. Ltd. and BKS Performance Pte. Ltd., are listed with the same website. Scam.SG cites 107 Google reviews; the Google listing itself was not seen. No headcount, job postings, revenue or dated activity found. Adverse and MAS alert checks were by web search only.",
+  "suspicious": []
+}

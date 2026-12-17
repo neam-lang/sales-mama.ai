@@ -1,0 +1,15 @@
+{
+  "uen": "T10LL1079L",
+  "focus": "all",
+  "website": {"url": "https://www.kydz.com.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T10LL1079L/2026-12-17-all-website.md"},
+  "premises": {"seen": true, "detail": "Contact page gives 3791 Jalan Bukit Merah #01-01/02, E-Centre@Redhill, matching the registered address, with weekday opening hours", "snapshot": "company-check/evidence/T10LL1079L/2026-12-17-all-contact.md"},
+  "sites": [{"kind": "office", "name": "KYDZ International, E-Centre@Redhill", "area": "Bukit Merah / Redhill", "count": null, "source": "company site", "snapshot": "company-check/evidence/T10LL1079L/2026-12-17-all-contact.md"}],
+  "activity": [
+    {"date": "2026-06-19", "what": "Posted a learning outreach item on its own news page", "snapshot": "company-check/evidence/T10LL1079L/2026-12-17-all-news-events.md"},
+    {"date": "2026-05-30", "what": "Posted about Super Kids Expo 2026 on its own news page", "snapshot": "company-check/evidence/T10LL1079L/2026-12-17-all-news-events.md"}
+  ],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "UEN not seen on the home or contact pages; a directory ties the UEN to the website. A separate entity, KYDZ LLP (T06LL1354K), is listed with the same website, phone and unit, so do not mix the two. No job postings, staff number or revenue found. Adverse and MAS checks were by web search only, name match; the MAS list itself was not queried.",
+  "suspicious": []
+}

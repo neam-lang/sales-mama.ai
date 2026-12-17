@@ -1,0 +1,235 @@
+{
+  "query": "T10LL0252J",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T10LL0252J",
+  "name": "WEE, TAY & LIM LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2010-02-17",
+  "ssic": "69101 ",
+  "address": "133 NEW BRIDGE ROAD #19-09 CHINATOWN POINT Singapore 059413",
+  "verdict": "Likely legitimate",
+  "score": 85,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T10LL0252J by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-06-03",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2010-02-17 (16.8 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 05",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Office at 133 New Bridge Road #19-09/10, Chinatown Point, on the firm's website; matches the registered address",
+      "source": "company-check/evidence/T10LL0252J/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "Website states four lawyers plus four consultants; support staff not stated, and consultants may not be employees · company site",
+      "source": "company-check/evidence/T10LL0252J/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.weetaylim.com/ shows the legal name",
+      "source": "company-check/evidence/T10LL0252J/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Chinatown (company site)",
+      "source": "company-check/evidence/T10LL0252J/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 4,
+        "max": null,
+        "detail": "Website states four lawyers plus four consultants; support staff not stated, and consultants may not be employees",
+        "source": "company site",
+        "date": "unknown (footer 2025, read 2026-12-17)",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T10LL0252J/2026-12-17-all-website.md",
+        "text": "Website states four lawyers plus four consultants; support staff not stated, and consultants may not be employees · company site"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Chinatown (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Wee, Tay & Lim LLP",
+          "area": "Chinatown",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/T10LL0252J/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 4,
+        "max": null,
+        "detail": "Website states four lawyers plus four consultants; support staff not stated, and consultants may not be employees",
+        "source": "company site",
+        "date": "unknown (footer 2025, read 2026-12-17)",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T10LL0252J/2026-12-17-all-website.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Wee, Tay & Lim LLP",
+        "area": "Chinatown",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/T10LL0252J/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "T10LL0252J",
+    "focus": "all",
+    "website": {
+      "url": "https://www.weetaylim.com/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T10LL0252J/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Office at 133 New Bridge Road #19-09/10, Chinatown Point, on the firm's website; matches the registered address",
+      "snapshot": "company-check/evidence/T10LL0252J/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Scam.SG links weetaylim.com to this UEN. The lawyer count is undated. No MyCareersFuture postings, revenue or activity dated within 12 months found. Adverse and MAS checks were by web search only, name match.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

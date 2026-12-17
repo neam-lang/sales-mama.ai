@@ -1,0 +1,14 @@
+{
+  "uen": "T07LL1485F",
+  "focus": "all",
+  "website": {
+    "url": "https://portique.com/",
+    "shows_name": true,
+    "shows_uen": false,
+    "snapshot": "company-check/evidence/T07LL1485F/2026-12-17-all-website.md"
+  },
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Website found through a directory entry for this UEN (recordowl.com) and confirmed by the legal name on the site; matched by name, as the site shows no UEN. The site gives no address, so premises are not confirmed; the directory says the registered address moved to Ubi Techpark in June 2026. No headcount, revenue, job postings or dated activity found; the 2026 footer year is not counted as activity. mas_alert false means web search surfaced no listing; the list itself was not queried. Not in the MOM demerit list dated 2026-12-17 (snapshot 2026-12-17-all-mom-demerit-list.md).",
+  "suspicious": []
+}

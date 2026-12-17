@@ -1,0 +1,41 @@
+{
+  "uen": "T10LL0252J",
+  "focus": "all",
+  "website": {
+    "url": "https://www.weetaylim.com/",
+    "shows_name": true,
+    "shows_uen": false,
+    "snapshot": "company-check/evidence/T10LL0252J/2026-12-17-all-website.md"
+  },
+  "premises": {
+    "seen": true,
+    "detail": "Office at 133 New Bridge Road #19-09/10, Chinatown Point, on the firm's website; matches the registered address",
+    "snapshot": "company-check/evidence/T10LL0252J/2026-12-17-all-website.md"
+  },
+  "headcount": [
+    {
+      "kind": "stated",
+      "min": 4,
+      "max": null,
+      "detail": "Website states four lawyers plus four consultants; support staff not stated, and consultants may not be employees",
+      "source": "company site",
+      "date": "unknown (footer 2025, read 2026-12-17)",
+      "estimate": false,
+      "snapshot": "company-check/evidence/T10LL0252J/2026-12-17-all-website.md"
+    }
+  ],
+  "sites": [
+    {
+      "kind": "office",
+      "name": "Wee, Tay & Lim LLP",
+      "area": "Chinatown",
+      "count": null,
+      "source": "company site",
+      "snapshot": "company-check/evidence/T10LL0252J/2026-12-17-all-website.md"
+    }
+  ],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Scam.SG links weetaylim.com to this UEN. The lawyer count is undated. No MyCareersFuture postings, revenue or activity dated within 12 months found. Adverse and MAS checks were by web search only, name match.",
+  "suspicious": []
+}
