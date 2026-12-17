@@ -1,0 +1,13 @@
+{
+  "uen": "T06LL0367A",
+  "focus": "all",
+  "premises": {
+    "seen": false,
+    "detail": "Only a registry-style directory page was found, with a phone number; no independent listing places the company at the Tampines unit",
+    "snapshot": "company-check/evidence/T06LL0367A/2026-12-17-all-directory-listing.md"
+  },
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "No official website, job postings, headcount, revenue, news or activity found. The name is generic; similarly named Singapore companies of a different legal form were not counted. Adverse and MAS alert checks were by web search on the name only; the MAS list itself was not queried.",
+  "suspicious": []
+}
