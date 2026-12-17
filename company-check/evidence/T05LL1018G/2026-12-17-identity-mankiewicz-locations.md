@@ -1,0 +1,5 @@
+- URL: https://www.mankiewicz.com/en/company/locations
+- Item date: unknown (seen 2026-12-17)
+- Headline: Mankiewicz group locations page
+- Summary: The Hamburg coatings group's website lists Mankiewicz Singapore LLP by its exact legal name under Asia. The address given is 4 Tuas South Drive #04-22, JTC Chemical Hub, with a Singapore phone number. The registered Shaw Centre address is not mentioned. No UEN or staff number is shown.
+- Supports: A3 website, P4 premises, S2 sites

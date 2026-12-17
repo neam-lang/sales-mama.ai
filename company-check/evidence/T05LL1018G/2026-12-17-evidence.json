@@ -1,0 +1,11 @@
+{
+  "uen": "T05LL1018G",
+  "focus": "all",
+  "website": {"url": "https://www.mankiewicz.com/en/company/locations", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T05LL1018G/2026-12-17-identity-mankiewicz-locations.md"},
+  "premises": {"seen": true, "detail": "the group's locations page lists this LLP at 4 Tuas South Drive #04-22, JTC Chemical Hub, not at the registered Shaw Centre address", "snapshot": "company-check/evidence/T05LL1018G/2026-12-17-identity-mankiewicz-locations.md"},
+  "sites": [{"kind": "site", "name": "Mankiewicz Singapore LLP, JTC Chemical Hub @ Tuas South", "area": "Tuas (postal sector 63)", "count": null, "source": "group website", "snapshot": "company-check/evidence/T05LL1018G/2026-12-17-identity-mankiewicz-locations.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "The website is the parent group's; the UEN check covers the locations page only. A separate entity, Mankiewicz Coatings Singapore Pte. Ltd., appears in an EMIS directory search result at the same Tuas unit; that result's headcount band and growth figure are about that entity and were not counted. No MyCareersFuture posting, headcount, revenue or activity within 12 months was found for the LLP. The adverse and MAS results mean nothing surfaced in one web search by name; the MAS list itself was not queried.",
+  "suspicious": []
+}
