@@ -1,0 +1,5 @@
+- URL: https://www.amcham.co.nz/Latest-News/13541912
+- Item date: 2025-08-31
+- Headline: AmCham New Zealand article on SHOTT Beverages' export growth
+- Summary: A New Zealand syrup maker, SHOTT Beverages Ltd, is described expanding in the United States with local hiring and a Texas warehouse, after first exporting to South Korea. Singapore is not mentioned. The shared name and beverage trade suggest a possible group link with the Singapore company, but the article does not confirm one.
+- Supports: A3 website (context only, group link unconfirmed)

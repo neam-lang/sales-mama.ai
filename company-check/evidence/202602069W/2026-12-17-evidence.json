@@ -1,0 +1,8 @@
+{"uen": "202602069W", "focus": "all",
+ "website": {"url": "https://savvilio.com/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202602069W/2026-12-17-all-website-terms.md"},
+ "premises": {"seen": true, "detail": "Savvilio brand site lists its Singapore office at the same unit as the registered address; the site does not name this entity, and the address is shared by many entities", "snapshot": "company-check/evidence/202602069W/2026-12-17-all-website-contact.md"},
+ "activity": [{"date": "2026-03-01", "what": "Savvilio group privacy policy issued (group level, entity not named)", "snapshot": "company-check/evidence/202602069W/2026-12-17-all-website-privacy.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "savvilio.com is the group brand site: brand, address and services match, but the only legal entity it names is Savvilio Singapore Pte. Ltd. (a separate company), so the tie to this entity is inferred. The group careers page (https://savvilio.com/careers/) shows 5 undated Singapore listings with the same title and no hiring entity; not counted as headcount. Group offices in Johor Bahru and Guangzhou are not this entity's sites. No headcount or revenue found. MAS Investor Alert List checked by web search only; the full list was not read.",
+ "suspicious": []}

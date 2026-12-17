@@ -1,0 +1,5 @@
+- URL: https://untappd.com/v/quality-drops-craft-beer/10417896
+- Item date: unknown; seen 2026-12-17 in search results only (page refused access)
+- Headline: Venue listing for Quality Drops Craft Beer
+- Summary: A search result shows a craft beer store, Quality Drops Craft Beer, listed at 68 Circular Road, level 02-01, on a venue page not verified by its owner. This is the same unit as Shott Beverages Singapore. The listing does not mention Shott, and no link between the two was found.
+- Supports: P4 premises (context only)

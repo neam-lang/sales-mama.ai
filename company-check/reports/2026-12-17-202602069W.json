@@ -1,0 +1,198 @@
+{
+  "query": "202602069W",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202602069W",
+  "name": "SAVVILIO TAX SOLUTIONS PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2026-01-14",
+  "ssic": "69201 ",
+  "address": "138 ROBINSON ROAD #26-01 OXLEY TOWER Singapore 068906",
+  "verdict": "Likely legitimate",
+  "score": 50,
+  "reasons": [
+    "Age: new company: registered 2026-01-14 (11 months)",
+    "Physical or virtual: 1050 live entities share this address: corporate secretary or virtual office",
+    "Website identity: https://savvilio.com/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202602069W by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "incorporated 2026-01-14 (11 months): first annual return not due",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-04-30",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "warn",
+      "detail": "new company: registered 2026-01-14 (11 months)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 06",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "1050 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Savvilio brand site lists its Singapore office at the same unit as the registered address; the site does not name this entity, and the address is shared by many entities",
+      "source": "company-check/evidence/202602069W/2026-12-17-all-website-contact.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://savvilio.com/: name/UEN not shown",
+      "source": "company-check/evidence/202602069W/2026-12-17-all-website-terms.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. Savvilio group privacy policy issued (group level, entity not named)",
+      "source": "company-check/evidence/202602069W/2026-12-17-all-website-privacy.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-03-01",
+        "what": "Savvilio group privacy policy issued (group level, entity not named)",
+        "snapshot": "company-check/evidence/202602069W/2026-12-17-all-website-privacy.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "202602069W",
+    "focus": "all",
+    "website": {
+      "url": "https://savvilio.com/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202602069W/2026-12-17-all-website-terms.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Savvilio brand site lists its Singapore office at the same unit as the registered address; the site does not name this entity, and the address is shared by many entities",
+      "snapshot": "company-check/evidence/202602069W/2026-12-17-all-website-contact.md"
+    },
+    "mas_alert": false,
+    "notes": "savvilio.com is the group brand site: brand, address and services match, but the only legal entity it names is Savvilio Singapore Pte. Ltd. (a separate company), so the tie to this entity is inferred. The group careers page (https://savvilio.com/careers/) shows 5 undated Singapore listings with the same title and no hiring entity; not counted as headcount. Group offices in Johor Bahru and Guangzhou are not this entity's sites. No headcount or revenue found. MAS Investor Alert List checked by web search only; the full list was not read.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}

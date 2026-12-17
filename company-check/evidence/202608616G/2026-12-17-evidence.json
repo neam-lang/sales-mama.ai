@@ -1,0 +1,6 @@
+{"uen": "202608616G", "focus": "all",
+ "premises": {"seen": false, "detail": "no listing found for this company; an owner-unverified venue page shows a differently named craft beer store at the same Circular Road unit", "snapshot": "company-check/evidence/202608616G/2026-12-17-all-address-listing.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The name and trade match SHOTT Beverages Ltd, a New Zealand syrup maker (company-check/evidence/202608616G/2026-12-17-all-nz-shott-brand.md), but no source found names the Singapore company or confirms a group link, so group news, staff and sites are not counted. shottbeverages.com loaded with almost no readable text and could not be tied to this entity, so it is not recorded as its website. No headcount, revenue, sites, job postings or activity found for the Singapore entity. Adverse and MAS results mean nothing surfaced in web searches by name; the MAS list itself was not queried.",
+ "suspicious": []}

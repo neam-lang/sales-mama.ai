@@ -1,0 +1,6 @@
+{"uen": "202607863K", "focus": "all",
+ "premises": {"seen": false, "detail": "directory matched by UEN lists 135 live entities at the same unit, possibly a registered or virtual office; no operating premises seen", "snapshot": "company-check/evidence/202607863K/2026-12-17-all-recordowl.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Only a directory entry found. No website, job posting, headcount, revenue, sites or news surfaced in web searches by name; incorporated February 2026. Cor.E Systems Pte Ltd (in liquidation) and Core IT Solution (S) Pte. Ltd. are different companies with different UENs and are not counted. Adverse check was a web search by name. MAS Investor Alert List public search for 'core' returned no records.",
+ "suspicious": []}

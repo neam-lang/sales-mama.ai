@@ -1,0 +1,5 @@
+- URL: none (web searches run 2026-12-17; no page about this company was returned)
+- Item date: unknown
+- Headline: No public web result for ASTRA ELITE PTE. LTD.
+- Summary: Searches by legal name, UEN, location, education services, job postings, adverse terms and MAS alert list returned no page naming this company. Results concerned differently named entities (Astra Academy, Astra Group, Elite Astar), so none was counted.
+- Supports: A3 website (none seen), P4 premises (none seen), E1 employees (none seen), A4 activity (none seen), R1 adverse (none found)

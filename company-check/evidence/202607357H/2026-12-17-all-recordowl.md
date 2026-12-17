@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/eio-sing-services-pte-ltd
+- Item date: 2026-11-26 (page last updated); read 2026-12-17
+- Headline: Directory entry for EIO Sing Services Pte. Ltd.
+- Summary: Matched by UEN. Shows a live general cleaning company incorporated 13 February 2026, with packaging as its second activity. No website, licence or jobs listed. Says 35 live entities share the same unit, which may be a registered or virtual office.
+- Supports: P4 premises

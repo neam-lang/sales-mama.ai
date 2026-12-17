@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/gus-holidays-pte-ltd
+- Item date: 2026-11-26 (page last updated); read 2026-12-17
+- Headline: Directory entry for GUS Holidays Pte. Ltd.
+- Summary: Matched by UEN. Shows a live travel agency incorporated 4 February 2026, with one travel agent licence record marked active. No website or jobs listed. Says 92 live entities share the same unit, which may be a virtual or registered office.
+- Supports: P4 premises, A4 activity

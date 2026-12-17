@@ -1,0 +1,5 @@
+- URL: https://law.asia/adnaan-noor-ashmere-law-asia-singapore-launch/
+- Item date: 2026-05-06
+- Headline: Ex-WongPartnership lawyer starts Ashmere Law Asia in Singapore
+- Summary: Trade press reports the launch of a founder-led Singapore disputes practice covering litigation, arbitration, fraud, insolvency, investigations and asset recovery. At publication the founder was its only lawyer, supported by AI tools, with two more lawyers planned within 12 months. No address, website or UEN is given.
+- Supports: A4 activity, E1 employees

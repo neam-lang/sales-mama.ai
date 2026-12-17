@@ -1,0 +1,6 @@
+{"uen": "202610919K", "focus": "all",
+ "premises": {"seen": false, "detail": "no website, business or map listing found for the Venture Drive registered address", "snapshot": "company-check/evidence/202610919K/2026-12-17-all-search.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No public web footprint found (no website, job postings, news or size data). Similarly named logistics firms (Yuandong, Yuanlong, Yang Kee) are different companies; not counted. MAS alert check was by web search only; the full list was not read.",
+ "suspicious": []}

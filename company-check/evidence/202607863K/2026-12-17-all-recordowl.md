@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/core-sys-solutions-pte-ltd
+- Item date: 2026-11-26 (page last updated); read 2026-12-17
+- Headline: Directory entry for Core Sys Solutions Pte. Ltd.
+- Summary: Matched by UEN. Shows a live IT consultancy incorporated 20 February 2026, with data analytics and processing as its second activity. No website, licence or jobs listed. Says 135 live entities share the same unit, which may be a registered or virtual office.
+- Supports: P4 premises
