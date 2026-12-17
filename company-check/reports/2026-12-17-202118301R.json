@@ -1,0 +1,187 @@
+{
+  "query": "202118301R",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202118301R",
+  "name": "CAR CHILLI PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2021-05-25",
+  "ssic": "63901 ",
+  "address": "1 GOLDHILL PLAZA #03-39 GOLDHILL PLAZA Singapore 308899",
+  "verdict": "Caution",
+  "score": 55,
+  "reasons": [
+    "Physical or virtual: 236 live entities share this address: corporate secretary or virtual office",
+    "Premises seen: a directory says the registered unit is shared by 230 other live entities and may be a virtual or registered-office address; no operating premises found"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202118301R by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2025-12-01 (10 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-11-30",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2021-05-25 (5.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 30",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "236 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "a directory says the registered unit is shared by 230 other live entities and may be a virtual or registered-office address; no operating premises found",
+      "source": "company-check/evidence/202118301R/2026-12-17-identity-recordowl-profile.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "https://www.carchilli.com/: identity not checked",
+      "source": "company-check/evidence/202118301R/2026-12-17-identity-recordowl-profile.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "202118301R",
+    "focus": "all",
+    "website": {
+      "url": "https://www.carchilli.com/",
+      "snapshot": "company-check/evidence/202118301R/2026-12-17-identity-recordowl-profile.md"
+    },
+    "premises": {
+      "seen": false,
+      "detail": "a directory says the registered unit is shared by 230 other live entities and may be a virtual or registered-office address; no operating premises found",
+      "snapshot": "company-check/evidence/202118301R/2026-12-17-identity-recordowl-profile.md"
+    },
+    "mas_alert": false,
+    "notes": "IMPORTANT: ACRA gazetted this company (matched by UEN) on 2026-11-03 to be struck off 60 days later, under section 344A, the route for a company's own application; this is a registry status, not misconduct (snapshot company-check/evidence/202118301R/2026-12-17-risk-acra-first-gazette.md). The website, named by a directory and the company's 2023 release, returned 404 on 2026-12-17, so name and UEN display are unknown; the Singapore App Store listing also returned 404. Latest activity found is a March 2024 partnership (snapshot company-check/evidence/202118301R/2026-12-17-people-lylodrive-partnership.md). The 2023 launch release mentions four service areas, which are car locations and not counted as sites, and a fleet belonging to the parent (snapshot company-check/evidence/202118301R/2026-12-17-people-launch-release.md). No headcount, revenue or job postings found. Adverse and MAS results mean nothing surfaced in web searches by name; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises"
+    ]
+  }
+}

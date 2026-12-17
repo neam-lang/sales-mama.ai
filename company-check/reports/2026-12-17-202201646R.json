@@ -1,0 +1,191 @@
+{
+  "query": "202201646R",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202201646R",
+  "name": "TROTEC LASER ASIA PACIFIC PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2022-01-13",
+  "ssic": "46541 SALES, MARKETING AND DISTRIBUTION OF INDUSTRIAL LASER SYSTEMS",
+  "address": "1 SCOTTS ROAD #21-10 SHAW CENTRE Singapore 228208",
+  "verdict": "Caution",
+  "score": 55,
+  "reasons": [
+    "Physical or virtual: 73 live entities share this address: likely a registered-address service",
+    "Premises seen: no premises confirmed for this entity: the group site's Singapore address is 180 Paya Lebar Road, not the registered unit, and no operator is named; the directory page counts 75 live entities at the registered unit",
+    "Website identity: https://www.troteclaser.com/en-sg: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202201646R by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-09-29 (0 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2022-01-13 (4.9 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 22",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "73 live entities share this address: likely a registered-address service",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "no premises confirmed for this entity: the group site's Singapore address is 180 Paya Lebar Road, not the registered unit, and no operator is named; the directory page counts 75 live entities at the registered unit",
+      "source": "company-check/evidence/202201646R/2026-12-17-all-website-contact.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.troteclaser.com/en-sg: name/UEN not shown",
+      "source": "company-check/evidence/202201646R/2026-12-17-all-website-contact.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "202201646R",
+    "focus": "all",
+    "website": {
+      "url": "https://www.troteclaser.com/en-sg",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202201646R/2026-12-17-all-website-contact.md"
+    },
+    "premises": {
+      "seen": false,
+      "detail": "no premises confirmed for this entity: the group site's Singapore address is 180 Paya Lebar Road, not the registered unit, and no operator is named; the directory page counts 75 live entities at the registered unit",
+      "snapshot": "company-check/evidence/202201646R/2026-12-17-all-website-contact.md"
+    },
+    "mas_alert": false,
+    "notes": "The website is the Trotec group's, linked to this UEN by the directory page; the pages read name only Trotec Laser GmbH. A search result places Finmark Laser, described as a Trotec distributor and a separate company, in a building at the same 180 Paya Lebar Road address, so it was not counted as this entity's site. June 2022 news describes a Singapore Asia-Pacific hub without naming the entity (2026-12-17-all-singapore-opening.md). Group figures: 17 sales offices and more than 50 showrooms worldwide (https://www.troteclaser.com/en/about-us/trotec-worldwide). No Singapore activity in the last 12 months, job postings, headcount or revenue found. Adverse and MAS alert list checked by the name Trotec Laser through web search only.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}

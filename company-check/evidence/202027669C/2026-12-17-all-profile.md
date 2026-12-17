@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/202027669C/aegir-technologies-pte-ltd
+- Item date: 2026-09-17 (status date on the page)
+- Headline: Directory profile for Aegir Technologies Pte. Ltd.
+- Summary: Unclaimed directory profile, matched by UEN. It lists aegir-technologies.com as the website, shows no user reports or flags, and says 3,487 other entities share the registered Suntec address, typical of serviced offices. A former name, Classbook, appears in one section but is denied in another.
+- Supports: A3 website, P4 premises, R1 adverse (none recorded)

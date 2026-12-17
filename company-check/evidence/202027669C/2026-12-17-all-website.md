@@ -1,0 +1,5 @@
+- URL: https://aegir-technologies.com
+- Item date: unknown; tried 2026-12-17
+- Headline: Listed website returned "404 Not Found"
+- Summary: The address a directory lists for this company returned a not-found error on the home and contact pages, so ownership, legal name and UEN could not be checked.
+- Supports: A3 website (unconfirmed)
