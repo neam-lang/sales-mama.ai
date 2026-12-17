@@ -1,0 +1,6 @@
+{"uen": "202610103R", "focus": "all",
+ "premises": {"seen": false, "detail": "Only a third-party directory repeating the registered Defu Lane 10 unit was found; no contact page, map or business listing shows it operating there.", "snapshot": "company-check/evidence/202610103R/2026-12-17-identity-acrawatch-listing.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The directory listing matches by UEN but was read from search results only, as the page returned a server error. rehtom.com (a guessed domain) did not respond, so it is not known whether it belongs to this company; two other guessed domains did not resolve. No website, headcount, job postings, revenue, sites or activity found. MAS alert check was by web search only.",
+ "suspicious": []}

@@ -1,0 +1,5 @@
+- URL: https://acrawatch.sg/company/rehtom-engineering-pte-ltd
+- Item date: unknown (seen 2026-12-17 as a search result; the page itself returned a server error)
+- Headline: Rehtom Engineering Pte. Ltd. directory listing
+- Summary: Third-party directory built from imported registry data, not a live lookup. It lists UEN 202610103R as a live local company registered on 6 March 2026, with the Defu Lane 10 unit as registered office and plumbing and air-conditioning installation as activity. This repeats registry data and does not show an operating premises.
+- Supports: P4 premises (registered address only, not confirmed as operating)

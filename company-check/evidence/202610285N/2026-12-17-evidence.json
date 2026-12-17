@@ -1,0 +1,9 @@
+{"uen": "202610285N", "focus": "all",
+ "premises": {"seen": false, "detail": "Registered Suntec Tower Four unit appears in a registry-derived directory and the parent's filing, shared with other Xingtong companies; no contact page or business listing found for this entity itself", "snapshot": "company-check/evidence/202610285N/2026-12-17-all-recordowl-listing.md"},
+ "revenue": [{"min": 0, "max": 0, "currency": "USD", "year": 2026, "detail": "Nil revenue for January to June 2026 only, unaudited, per the listed parent's filing; company was incorporated on 9 March 2026, so this is not a full-year figure", "source": "Xingtong Shipping Co., Ltd. announcement 2026-073", "estimate": false, "snapshot": "company-check/evidence/202610285N/2026-12-17-all-parent-guarantee-filing.md"}],
+ "activity": [{"date": "2026-10-13", "what": "parent signed a guarantee for 51 percent of a RMB 232.75 million CITIC Bank fixed-asset loan sought by this company (UEN match)", "snapshot": "company-check/evidence/202610285N/2026-12-17-all-parent-guarantee-filing.md"},
+  {"date": "2026-03-20", "what": "named as buyer, by novation, of a 25,900 DWT chemical tanker under construction for up to USD 47.5 million (name match)", "snapshot": "company-check/evidence/202610285N/2026-12-17-all-tanker-purchase-news.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Indirect 51 percent subsidiary of Shanghai-listed Xingtong Shipping Co., Ltd. (603209), held through Xingtong Lianfa Holdings. The group site xtshipping.com loads but its home page does not name this entity, so it is not recorded as its website. The year of the tanker news item is inferred from the matching March 2026 newspaper filing, which did not load. No headcount or job postings found. MAS alert list checked by web search only.",
+ "suspicious": []}
