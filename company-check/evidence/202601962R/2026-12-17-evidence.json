@@ -1,0 +1,9 @@
+{"uen": "202601962R", "focus": "all",
+ "website": {"url": "https://varion-ai.pages.dev/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202601962R/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "company site states its headquarters at 6 Raffles Quay (the registered address); self-stated only, and the address is shared by many entities", "snapshot": "company-check/evidence/202601962R/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "Varion Core headquarters", "area": "Raffles Quay", "count": null, "source": "company site", "snapshot": "company-check/evidence/202601962R/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-02-22", "what": "website terms last updated (privacy policy 2026-02-11)", "snapshot": "company-check/evidence/202601962R/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site is on a generic pages.dev address; the branded domain varioncore.ai cited in its policies returned a server error (522), so its content is unknown. The site lists data centre regions (Japan, Malaysia, Thailand, Singapore, Indonesia) but names no facility, so none are counted as sites. No independent news, job posting, headcount or revenue found. Varion Ventures (varionfund.com), rated suspicious by an automated site checker, shares only the word Varion; no link found. MAS Investor Alert List checked by web search only; the full list was not read.",
+ "suspicious": []}

@@ -1,0 +1,5 @@
+- URL: none (web searches run 2026-12-17; no page about this company was returned)
+- Item date: unknown
+- Headline: No public web result for ARNSIDE CAPITAL PTE. LTD.
+- Summary: Searches by legal name, UEN, job postings and adverse or regulator-warning terms returned no page naming this company. Regulator warnings that surfaced concern differently named firms (ARC Capital Consultants, ARB Capital, Arc Capital), so none was counted.
+- Supports: P4 premises (none seen), A4 activity (none seen), R1 adverse (none found)

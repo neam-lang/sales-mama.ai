@@ -1,0 +1,221 @@
+{
+  "query": "202601962R",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202601962R",
+  "name": "VARION CORE INFRASTRUCTURE PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2026-01-13",
+  "ssic": "63112 ",
+  "address": "6 RAFFLES QUAY #14-02 Singapore 048580",
+  "verdict": "Likely legitimate",
+  "score": 55,
+  "reasons": [
+    "Age: new company: registered 2026-01-13 (11 months)",
+    "Physical or virtual: 568 live entities share this address: corporate secretary or virtual office"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202601962R by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "incorporated 2026-01-13 (11 months): first annual return not due",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "warn",
+      "detail": "new company: registered 2026-01-13 (11 months)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 04",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "568 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "company site states its headquarters at 6 Raffles Quay (the registered address); self-stated only, and the address is shared by many entities",
+      "source": "company-check/evidence/202601962R/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://varion-ai.pages.dev/ shows the legal name",
+      "source": "company-check/evidence/202601962R/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. website terms last updated (privacy policy 2026-02-11)",
+      "source": "company-check/evidence/202601962R/2026-12-17-all-website.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Raffles Quay (company site)",
+      "source": "company-check/evidence/202601962R/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Raffles Quay (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Varion Core headquarters",
+          "area": "Raffles Quay",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202601962R/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-02-22",
+        "what": "website terms last updated (privacy policy 2026-02-11)",
+        "snapshot": "company-check/evidence/202601962R/2026-12-17-all-website.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Varion Core headquarters",
+        "area": "Raffles Quay",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202601962R/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "202601962R",
+    "focus": "all",
+    "website": {
+      "url": "https://varion-ai.pages.dev/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202601962R/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "company site states its headquarters at 6 Raffles Quay (the registered address); self-stated only, and the address is shared by many entities",
+      "snapshot": "company-check/evidence/202601962R/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Site is on a generic pages.dev address; the branded domain varioncore.ai cited in its policies returned a server error (522), so its content is unknown. The site lists data centre regions (Japan, Malaysia, Thailand, Singapore, Indonesia) but names no facility, so none are counted as sites. No independent news, job posting, headcount or revenue found. Varion Ventures (varionfund.com), rated suspicious by an automated site checker, shares only the word Varion; no link found. MAS Investor Alert List checked by web search only; the full list was not read.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}
