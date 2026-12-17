@@ -1,0 +1,218 @@
+{
+  "query": "202034141E",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202034141E",
+  "name": "BESTZ CLEAN SG PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2020-10-26",
+  "ssic": "81211 CLEANING SERVICES",
+  "address": "Home-based (HDB residential), postal sector 73",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202034141E by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-01-22 (9 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-01-30",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2020-10-26 (6.1 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 73",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "info",
+      "detail": "HDB residential block: home-based business",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "company site gives a business address in Primz Bizhub, Woodlands (commercial building); registered address is home-based",
+      "source": "company-check/evidence/202034141E/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://bestzcleansg.com.sg/ shows the legal name",
+      "source": "company-check/evidence/202034141E/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. listed as a Household Services Scheme company (MOM list)",
+      "source": "company-check/evidence/202034141E/2026-12-17-all-hss.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "2 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Woodlands (73) (company site)",
+      "source": "company-check/evidence/202034141E/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Woodlands (73) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Bestz Clean SG, Primz Bizhub",
+          "area": "Woodlands (73)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202034141E/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-11-27",
+        "what": "listed as a Household Services Scheme company (MOM list)",
+        "snapshot": "company-check/evidence/202034141E/2026-12-17-all-hss.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Bestz Clean SG, Primz Bizhub",
+        "area": "Woodlands (73)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202034141E/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "202034141E",
+    "focus": "all",
+    "website": {
+      "url": "https://bestzcleansg.com.sg/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202034141E/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "company site gives a business address in Primz Bizhub, Woodlands (commercial building); registered address is home-based",
+      "snapshot": "company-check/evidence/202034141E/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Registered address is home-based (postal sector 73); the site's business address is undated and may be old, as the newest testimonial is May 2023. Site says operating since July 2022, which is when a different entity, Bestz Clean (UEN 202223959N, now All Clean), was registered, so the two may be related or confused; the MOM list links this legal name to the site. No MyCareersFuture postings, headcount or revenue found. MAS list checked through search only.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{"uen": "202118182Z", "focus": "all",
+ "website": {"url": "https://www.advanceddental.co/clinics/advanced-dental-punggol-northshore/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202118182Z/2026-12-17-all-clinic-page.md"},
+ "premises": {"seen": true, "detail": "Clinic at 407 Northshore Drive #02-19, Northshore Plaza 1 per the group site; a registry mirror lists the same unit under this UEN. Not the registered Sin Ming Lane address.", "snapshot": "company-check/evidence/202118182Z/2026-12-17-all-registry-address.md"},
+ "headcount": [{"kind": "team_page", "min": 4, "max": null, "detail": "4 dentists listed on the clinic page; support staff not shown, and dentists may also work at other group clinics", "source": "company site", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/202118182Z/2026-12-17-all-clinic-page.md"}],
+ "sites": [{"kind": "clinic", "name": "Advanced Dental Punggol Northshore", "area": "Punggol", "count": null, "source": "company site", "snapshot": "company-check/evidence/202118182Z/2026-12-17-all-clinic-page.md"}],
+ "activity": [{"date": "2026-10", "what": "patient review dated October 2026 shown on the clinic page", "snapshot": "company-check/evidence/202118182Z/2026-12-17-all-clinic-page.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website is the Advanced Dental group brand site and names no legal entity; the link to this company is by clinic name and matching unit address. The site states 22 clinics for the group, not counted here. The group home page appeared to list more dentists for this clinic than the 4 on the clinic page. No revenue figure or MyCareersFuture posting found. MAS list checked by web search only.",
+ "suspicious": []}

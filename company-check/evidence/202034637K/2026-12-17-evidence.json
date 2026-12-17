@@ -1,0 +1,6 @@
+{"uen": "202034637K", "focus": "all",
+ "revenue": [{"min": null, "max": 1000000, "currency": "SGD", "year": null, "detail": "directory band under S$1 million; basis and year not stated (search snippet)", "source": "SGP Grid", "estimate": true, "snapshot": "company-check/evidence/202034637K/2026-12-17-all-directory.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No website, independent premises listing, job postings or recent activity found; only a third-party directory that appears to reuse registry data. MOM demerit list not opened. MAS list checked through search only.",
+ "suspicious": []}

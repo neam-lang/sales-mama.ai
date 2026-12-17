@@ -1,0 +1,9 @@
+{"uen": "202034141E", "focus": "all",
+ "website": {"url": "https://bestzcleansg.com.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202034141E/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "company site gives a business address in Primz Bizhub, Woodlands (commercial building); registered address is home-based", "snapshot": "company-check/evidence/202034141E/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "Bestz Clean SG, Primz Bizhub", "area": "Woodlands (73)", "count": null, "source": "company site", "snapshot": "company-check/evidence/202034141E/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-11-27", "what": "listed as a Household Services Scheme company (MOM list)", "snapshot": "company-check/evidence/202034141E/2026-12-17-all-hss.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Registered address is home-based (postal sector 73); the site's business address is undated and may be old, as the newest testimonial is May 2023. Site says operating since July 2022, which is when a different entity, Bestz Clean (UEN 202223959N, now All Clean), was registered, so the two may be related or confused; the MOM list links this legal name to the site. No MyCareersFuture postings, headcount or revenue found. MAS list checked through search only.",
+ "suspicious": []}

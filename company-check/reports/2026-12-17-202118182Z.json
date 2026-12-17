@@ -1,0 +1,244 @@
+{
+  "query": "202118182Z",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202118182Z",
+  "name": "ADVANCED DENTAL CLINIC PUNGGOL NORTHSHORE PRIVATE LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2021-05-24",
+  "ssic": "86204 ",
+  "address": "26 SIN MING LANE #02-116 MIDVIEW CITY Singapore 573971",
+  "verdict": "Likely legitimate",
+  "score": 85,
+  "reasons": [
+    "Website identity: https://www.advanceddental.co/clinics/advanced-dental-punggol-northshore/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202118182Z by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-17 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2021-05-24 (5.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 57",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "group address: 25 of 35 entities here share the name “ADVANCED…”",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Clinic at 407 Northshore Drive #02-19, Northshore Plaza 1 per the group site; a registry mirror lists the same unit under this UEN. Not the registered Sin Ming Lane address.",
+      "source": "company-check/evidence/202118182Z/2026-12-17-all-registry-address.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "4 dentists listed on the clinic page; support staff not shown, and dentists may also work at other group clinics · company site",
+      "source": "company-check/evidence/202118182Z/2026-12-17-all-clinic-page.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.advanceddental.co/clinics/advanced-dental-punggol-northshore/: name/UEN not shown",
+      "source": "company-check/evidence/202118182Z/2026-12-17-all-clinic-page.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. patient review dated October 2026 shown on the clinic page",
+      "source": "company-check/evidence/202118182Z/2026-12-17-all-clinic-page.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 clinic (single site): Punggol (company site)",
+      "source": "company-check/evidence/202118182Z/2026-12-17-all-clinic-page.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 4,
+        "max": null,
+        "detail": "4 dentists listed on the clinic page; support staff not shown, and dentists may also work at other group clinics",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202118182Z/2026-12-17-all-clinic-page.md",
+        "text": "4 dentists listed on the clinic page; support staff not shown, and dentists may also work at other group clinics · company site"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 clinic (single site): Punggol (company site)",
+      "items": [
+        {
+          "kind": "clinic",
+          "name": "Advanced Dental Punggol Northshore",
+          "area": "Punggol",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202118182Z/2026-12-17-all-clinic-page.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-10",
+        "what": "patient review dated October 2026 shown on the clinic page",
+        "snapshot": "company-check/evidence/202118182Z/2026-12-17-all-clinic-page.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 4,
+        "max": null,
+        "detail": "4 dentists listed on the clinic page; support staff not shown, and dentists may also work at other group clinics",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202118182Z/2026-12-17-all-clinic-page.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "clinic",
+        "name": "Advanced Dental Punggol Northshore",
+        "area": "Punggol",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202118182Z/2026-12-17-all-clinic-page.md"
+      }
+    ],
+    "uen": "202118182Z",
+    "focus": "all",
+    "website": {
+      "url": "https://www.advanceddental.co/clinics/advanced-dental-punggol-northshore/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202118182Z/2026-12-17-all-clinic-page.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Clinic at 407 Northshore Drive #02-19, Northshore Plaza 1 per the group site; a registry mirror lists the same unit under this UEN. Not the registered Sin Ming Lane address.",
+      "snapshot": "company-check/evidence/202118182Z/2026-12-17-all-registry-address.md"
+    },
+    "mas_alert": false,
+    "notes": "Website is the Advanced Dental group brand site and names no legal entity; the link to this company is by clinic name and matching unit address. The site states 22 clinics for the group, not counted here. The group home page appeared to list more dentists for this clinic than the 4 on the clinic page. No revenue figure or MyCareersFuture posting found. MAS list checked by web search only.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{"uen": "202038102K", "focus": "all",
+ "website": {"url": "https://ihawkglobal.com/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202038102K/2026-12-17-all-website.md"},
+ "activity": [{"date": "2026-10-09", "what": "home page updated; site offers port and yard asset software with drone inspection", "snapshot": "company-check/evidence/202038102K/2026-12-17-all-website.md"},
+              {"date": "2026-09-18", "what": "product, about and research pages updated", "snapshot": "company-check/evidence/202038102K/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website shows the brand iHawk Global only, no legal name, UEN or address, so the match is by name and drone activity. No operating premises seen beyond registry aggregators. No MyCareersFuture postings, headcount, revenue or news found. Cyberhawk's iHawk software is a different company's product. MAS list checked through search only.",
+ "suspicious": []}

@@ -1,0 +1,11 @@
+{"uen": "202122654R", "focus": "all",
+ "website": {"url": "https://ardenteal.com/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202122654R/2026-12-17-all-company-website.md"},
+ "premises": {"seen": true, "detail": "showroom at the registered unit (T-Space #02-16) per the brand website", "snapshot": "company-check/evidence/202122654R/2026-12-17-all-company-website.md"},
+ "sites": [
+  {"kind": "outlet", "name": "Arden Teal flagship store, 313@Somerset #B1-16", "area": "Orchard / Somerset", "count": null, "source": "company site", "snapshot": "company-check/evidence/202122654R/2026-12-17-all-company-website.md"},
+  {"kind": "outlet", "name": "Arden Teal showroom, T-Space #02-16", "area": "Tampines North", "count": null, "source": "company site", "snapshot": "company-check/evidence/202122654R/2026-12-17-all-company-website.md"}],
+ "activity": [{"date": "2026-12-15", "what": "latest customer review shown on the brand website", "snapshot": "company-check/evidence/202122654R/2026-12-17-all-company-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website shows only the brand name; it is tied to this entity by the matching showroom unit and by a directory matched by UEN (company-check/evidence/202122654R/2026-12-17-all-scam-sg-profile.md). No headcount, revenue or MyCareersFuture postings found. Adverse and MAS alert checks were by name through web search only; the MAS list itself could not be queried.",
+ "suspicious": []}

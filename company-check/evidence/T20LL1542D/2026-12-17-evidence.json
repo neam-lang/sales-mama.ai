@@ -1,0 +1,8 @@
+{"uen": "T20LL1542D", "focus": "all",
+ "website": {"url": "https://fixso.sg", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/T20LL1542D/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "contact page lists the registered unit at Midview City, Sin Ming Lane; page undated", "snapshot": "company-check/evidence/T20LL1542D/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "Fixso office, Midview City", "area": "Sin Ming (57)", "count": null, "source": "company site", "snapshot": "company-check/evidence/T20LL1542D/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website matched by its registered-unit address and by a UEN-matched Scam.SG profile; it shows the brand only. A separate entity, Fixso Works (53470534X, founded 2023), lists the same website, so who runs the site today is uncertain (2026-12-17-all-fixso-works.md). No activity within 12 months, job postings, headcount or revenue found. MAS list checked by web search only.",
+ "suspicious": []}
