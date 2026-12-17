@@ -1,0 +1,8 @@
+{"uen": "202600341R", "focus": "all",
+ "website": {"url": "https://www.seriouslybeddings.com/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202600341R/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "showroom with opening hours at the registered unit, per the company's contact page", "snapshot": "company-check/evidence/202600341R/2026-12-17-all-website.md"},
+ "sites": [{"kind": "outlet", "name": "Seriously Beddings, Tan Boon Liat Building", "area": "Outram", "count": null, "source": "company site", "snapshot": "company-check/evidence/202600341R/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "shows_name is false only because the pages read omit 'Pte Ltd': they show the brand 'Seriously Beddings' at the exact registered unit, so the match is strong. No headcount, revenue, MyCareersFuture postings or dated activity found; the privacy policy's 15 Dec 2026 update date is not counted as activity. Scam.SG profile matched by UEN shows no reports (company-check/evidence/202600341R/2026-12-17-all-scamsg-profile.md). Adverse and MAS checks were by web search; the MAS list itself was not queried.",
+ "suspicious": []}

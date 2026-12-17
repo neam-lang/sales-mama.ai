@@ -1,0 +1,8 @@
+{"uen": "202557561M", "focus": "all",
+ "website": {"url": "https://bbdb.com.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202557561M/2026-12-17-identity-website.md"},
+ "premises": {"seen": true, "detail": "office at the registered Northstar @ AMK unit per the company website, shared with Bricks & Bonsai Design and Builders Pte. Ltd.", "snapshot": "company-check/evidence/202557561M/2026-12-17-identity-website.md"},
+ "sites": [{"kind": "office", "name": "Bricks & Bonsai office, Northstar @ AMK", "area": "Ang Mo Kio", "count": null, "source": "company site (shared with Design and Builders)", "snapshot": "company-check/evidence/202557561M/2026-12-17-identity-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website is shared with Bricks & Bonsai Design and Builders Pte. Ltd. and does not explain how the two are related or who does what. Its blog (company-check/evidence/202557561M/2026-12-17-people-blog.md) shows no years and names neither company in its posts, so no dated activity is recorded. A Construction Manager job advert seen in search results is for Design and Builders, not this company. No headcount or revenue found. Adverse and MAS alert checks were by brand name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}
