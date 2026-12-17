@@ -1,0 +1,8 @@
+{"uen": "202509966G", "focus": "all",
+ "website": {"url": "https://trustmanpower.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202509966G/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office at the registered address per the company website", "snapshot": "company-check/evidence/202509966G/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "Trust Manpower, Fook Hai Building", "area": "South Bridge Road", "count": null, "source": "company site", "snapshot": "company-check/evidence/202509966G/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website shows the same MOM licence number (25C2937) that a third-party profile ties to this UEN; the MOM directory was not queried directly. A separate sole proprietorship, Trust Manpower Resource (52174100M), appeared in search results with an older directory listing at the same unit; any link is unconfirmed and it is not counted. Website articles are undated, so no dated activity. No job postings, headcount or revenue found by web search. Adverse and MAS checks were web searches by name only; the MAS list was not queried directly.",
+ "suspicious": []}

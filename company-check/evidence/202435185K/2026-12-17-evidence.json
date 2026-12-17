@@ -1,0 +1,9 @@
+{"uen": "202435185K", "focus": "all",
+ "website": {"url": "https://www.edulab.sg/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202435185K/2026-12-17-identity-website.md"},
+ "premises": {"seen": true, "detail": "tuition centre at the registered address and unit per the site", "snapshot": "company-check/evidence/202435185K/2026-12-17-identity-website.md"},
+ "sites": [{"kind": "site", "name": "Edulab Academy", "area": "Orchard (Scotts Road)", "count": null, "source": "company site", "snapshot": "company-check/evidence/202435185K/2026-12-17-identity-website.md"}],
+ "activity": [{"date": "2026-08-31", "what": "published IB tuition blog posts", "snapshot": "company-check/evidence/202435185K/2026-12-17-people-blog.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The site uses the brand Edulab Academy without the legal name or UEN; it is matched by brand, activity and the exact registered unit. The about page claims 100 certified teachers (company-check/evidence/202435185K/2026-12-17-size-about.md); this is not counted as headcount because it does not say they are employees, and a job ad seen in search offers freelance or part-time tutor work. The site says it has helped students since 2019, before this company's 2024 UEN. A separate company with a near-identical name, EDULABSG PTE. LTD. (202613529N), appeared in search; its page did not load, so any link to this company or the site is unknown. No revenue or MyCareersFuture postings found by web search. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

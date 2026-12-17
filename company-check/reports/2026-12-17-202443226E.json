@@ -1,0 +1,246 @@
+{
+  "query": "202443226E",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202443226E",
+  "name": "FRESH TEA EVERYDAY PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2024-10-21",
+  "ssic": "46900 ",
+  "address": "101 THOMSON ROAD #28-03A UNITED SQUARE Singapore 307591",
+  "verdict": "Likely legitimate",
+  "score": 60,
+  "reasons": [
+    "Physical or virtual: 299 live entities share this address: corporate secretary or virtual office"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202443226E by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-20 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2024-10-21 (2.2 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 30",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "299 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "ChaPanda outlet at Century Square #01-36 under an SFA licence listed for this UEN on a third-party profile; the registered United Square office was not independently seen",
+      "source": "company-check/evidence/202443226E/2026-12-17-all-recordowl-profile.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "inconclusive: 1 MyCareersFuture posting dated 2026-12-10 (business development executive), as shown on a third-party profile matched by UEN · MyCareersFuture via RecordOwl",
+      "source": "company-check/evidence/202443226E/2026-12-17-all-recordowl-profile.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "https://www.chabaidao.com: identity not checked",
+      "source": "company-check/evidence/202443226E/2026-12-17-all-scape-directory.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. posted a business development executive role covering retail expansion and franchising",
+      "source": "company-check/evidence/202443226E/2026-12-17-all-recordowl-profile.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Tampines (RecordOwl (third-party profile citing an SFA licence))",
+      "source": "company-check/evidence/202443226E/2026-12-17-all-recordowl-profile.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 MyCareersFuture posting dated 2026-12-10 (business development executive), as shown on a third-party profile matched by UEN",
+        "source": "MyCareersFuture via RecordOwl",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202443226E/2026-12-17-all-recordowl-profile.md",
+        "text": "1 MyCareersFuture posting dated 2026-12-10 (business development executive), as shown on a third-party profile matched by UEN · MyCareersFuture via RecordOwl"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Tampines (RecordOwl (third-party profile citing an SFA licence))",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "ChaPanda Century Square",
+          "area": "Tampines",
+          "count": null,
+          "source": "RecordOwl (third-party profile citing an SFA licence)",
+          "snapshot": "company-check/evidence/202443226E/2026-12-17-all-recordowl-profile.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-12-10",
+        "what": "posted a business development executive role covering retail expansion and franchising",
+        "snapshot": "company-check/evidence/202443226E/2026-12-17-all-recordowl-profile.md"
+      },
+      {
+        "date": "2026-06-30",
+        "what": "ChaPanda Century Square soft opening (deals listing; unit matches this company's food licence)",
+        "snapshot": "company-check/evidence/202443226E/2026-12-17-all-divedeals-century-square.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 MyCareersFuture posting dated 2026-12-10 (business development executive), as shown on a third-party profile matched by UEN",
+        "source": "MyCareersFuture via RecordOwl",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202443226E/2026-12-17-all-recordowl-profile.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "ChaPanda Century Square",
+        "area": "Tampines",
+        "count": null,
+        "source": "RecordOwl (third-party profile citing an SFA licence)",
+        "snapshot": "company-check/evidence/202443226E/2026-12-17-all-recordowl-profile.md"
+      }
+    ],
+    "uen": "202443226E",
+    "focus": "all",
+    "website": {
+      "url": "https://www.chabaidao.com",
+      "snapshot": "company-check/evidence/202443226E/2026-12-17-all-scape-directory.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "ChaPanda outlet at Century Square #01-36 under an SFA licence listed for this UEN on a third-party profile; the registered United Square office was not independently seen",
+      "snapshot": "company-check/evidence/202443226E/2026-12-17-all-recordowl-profile.md"
+    },
+    "mas_alert": false,
+    "notes": "chabaidao.com is the ChaPanda brand's group site per SCAPE's directory; it did not load (two tries), so whether it names this company is unknown. The ChaPanda link rests on the SFA licence shown on RecordOwl and one blog; RecordOwl's overview and website field describe Chagee, a different brand, which looks like an error. An aggregator lists 9 ChaPanda outlets in Singapore (company-check/evidence/202443226E/2026-12-17-all-divedeals-outlets.md), but only Century Square is tied to this entity; others may be franchised, so they are not counted. An undated store manager listing on JobLeads naming this company is not counted. Global store counts (about 8,700 to 9,000) are group figures. No revenue found. Adverse and MAS checks were web searches by name only, plus the ChaPanda brand name for adverse; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites"
+    ]
+  }
+}

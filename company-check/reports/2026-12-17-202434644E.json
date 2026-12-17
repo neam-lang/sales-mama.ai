@@ -1,0 +1,244 @@
+{
+  "query": "202434644E",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202434644E",
+  "name": "PEARL PLASTIC SURGERY PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2024-08-23",
+  "ssic": "86203 ",
+  "address": "101 IRRAWADDY ROAD #17-08 ROYAL SQUARE MEDICAL CENTRE Singapore 329565",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202434644E by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-02-28 (7 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-02-28",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2024-08-23 (2.3 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 32",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "5 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "clinic at the registered address and unit per the company site",
+      "source": "company-check/evidence/202434644E/2026-12-17-identity-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.pearlplasticsurgery.com.sg/ shows the legal name",
+      "source": "company-check/evidence/202434644E/2026-12-17-identity-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "3 item(s) in 12 months, e.g. published a blog post on liposuction cost",
+      "source": "company-check/evidence/202434644E/2026-12-17-people-blog.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "2 clinics: Novena, Napier Road (company site)",
+      "source": "company-check/evidence/202434644E/2026-12-17-identity-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 2,
+      "multi": true,
+      "text": "2 clinics: Novena, Napier Road (company site)",
+      "items": [
+        {
+          "kind": "clinic",
+          "name": "Pearl Plastic Surgery, Royal Square Medical Centre",
+          "area": "Novena",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202434644E/2026-12-17-identity-website.md"
+        },
+        {
+          "kind": "clinic",
+          "name": "Pearl Plastic Surgery, Gleneagles Medical Centre (consultation only)",
+          "area": "Napier Road",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202434644E/2026-12-17-identity-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-11-18",
+        "what": "published a blog post on liposuction cost",
+        "snapshot": "company-check/evidence/202434644E/2026-12-17-people-blog.md"
+      },
+      {
+        "date": "2026-07-31",
+        "what": "listed a feature in the Expat Living City Guide 2026/27 (company media page)",
+        "snapshot": "company-check/evidence/202434644E/2026-12-17-people-media.md"
+      },
+      {
+        "date": "2026-04-20",
+        "what": "listed a presentation at APS Korea 2026 (company media page)",
+        "snapshot": "company-check/evidence/202434644E/2026-12-17-people-media.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "clinic",
+        "name": "Pearl Plastic Surgery, Royal Square Medical Centre",
+        "area": "Novena",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202434644E/2026-12-17-identity-website.md"
+      },
+      {
+        "kind": "clinic",
+        "name": "Pearl Plastic Surgery, Gleneagles Medical Centre (consultation only)",
+        "area": "Napier Road",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202434644E/2026-12-17-identity-website.md"
+      }
+    ],
+    "uen": "202434644E",
+    "focus": "all",
+    "website": {
+      "url": "https://www.pearlplasticsurgery.com.sg/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202434644E/2026-12-17-identity-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "clinic at the registered address and unit per the company site",
+      "snapshot": "company-check/evidence/202434644E/2026-12-17-identity-website.md"
+    },
+    "mas_alert": false,
+    "notes": "No headcount figure found: the site names one doctor and mentions staff without a number. No job postings or revenue found by web search. Media items are as listed by the company, not checked at the publishers. A separate registration with a near-identical name, Pearl Plastic Surgery, Laser & Scar Clinic (53490592K), is listed at the same unit; the company site uses that name for its practice, but the link between the two registrations is not confirmed. The MOH clinic licence was not checked. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

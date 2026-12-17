@@ -1,0 +1,9 @@
+{"uen": "T24LL1207L", "focus": "all",
+ "website": {"url": "https://surfexa.co", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/T24LL1207L/2026-12-17-all-surfexa-website.md"},
+ "premises": {"seen": true, "detail": "site contact page gives the same Vertex unit as the registered address; the page does not call it a showroom or workshop", "snapshot": "company-check/evidence/T24LL1207L/2026-12-17-all-surfexa-website.md"},
+ "sites": [{"kind": "site", "name": "Surfexa (formerly RhinePro), Vertex", "area": "Ubi", "count": null, "source": "company site", "snapshot": "company-check/evidence/T24LL1207L/2026-12-17-all-surfexa-website.md"}],
+ "activity": [{"date": "2026-11-06", "what": "twelve advice articles on the company blog, all with the same date", "snapshot": "company-check/evidence/T24LL1207L/2026-12-17-all-surfexa-blog.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website footer names Surfexa Pte Ltd, not this LLP; a web search found no registry record for that name, so which entity contracts with customers is unclear. The link to this LLP rests on the RhinePro brand, the matching unit and two directory profiles under the UEN (2026-12-17-all-recordowl-profile.md, 2026-12-17-all-scamsg-profile.md). RecordOwl says the closed Hoe's Solar Film Pte Ltd published the same domain. The site claims service since 2017 while the LLP dates from 2024. Vietnam RhinePro is a separate company and is not counted. No staff, revenue or job postings found. Adverse and MAS checks were web searches by name (adverse also under Surfexa); the live MAS list was not queried.",
+ "suspicious": []}

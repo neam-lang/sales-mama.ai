@@ -1,0 +1,12 @@
+{"uen": "202434644E", "focus": "all",
+ "website": {"url": "https://www.pearlplasticsurgery.com.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202434644E/2026-12-17-identity-website.md"},
+ "premises": {"seen": true, "detail": "clinic at the registered address and unit per the company site", "snapshot": "company-check/evidence/202434644E/2026-12-17-identity-website.md"},
+ "sites": [{"kind": "clinic", "name": "Pearl Plastic Surgery, Royal Square Medical Centre", "area": "Novena", "count": null, "source": "company site", "snapshot": "company-check/evidence/202434644E/2026-12-17-identity-website.md"},
+           {"kind": "clinic", "name": "Pearl Plastic Surgery, Gleneagles Medical Centre (consultation only)", "area": "Napier Road", "count": null, "source": "company site", "snapshot": "company-check/evidence/202434644E/2026-12-17-identity-website.md"}],
+ "activity": [{"date": "2026-11-18", "what": "published a blog post on liposuction cost", "snapshot": "company-check/evidence/202434644E/2026-12-17-people-blog.md"},
+              {"date": "2026-07-31", "what": "listed a feature in the Expat Living City Guide 2026/27 (company media page)", "snapshot": "company-check/evidence/202434644E/2026-12-17-people-media.md"},
+              {"date": "2026-04-20", "what": "listed a presentation at APS Korea 2026 (company media page)", "snapshot": "company-check/evidence/202434644E/2026-12-17-people-media.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No headcount figure found: the site names one doctor and mentions staff without a number. No job postings or revenue found by web search. Media items are as listed by the company, not checked at the publishers. A separate registration with a near-identical name, Pearl Plastic Surgery, Laser & Scar Clinic (53490592K), is listed at the same unit; the company site uses that name for its practice, but the link between the two registrations is not confirmed. The MOH clinic licence was not checked. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

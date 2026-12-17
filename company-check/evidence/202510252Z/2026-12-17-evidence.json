@@ -1,0 +1,8 @@
+{"uen": "202510252Z", "focus": "all",
+ "website": {"url": "https://dainteliving.com/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202510252Z/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "showroom at the registered address, by appointment only, per the brand website", "snapshot": "company-check/evidence/202510252Z/2026-12-17-all-showroom.md"},
+ "sites": [{"kind": "outlet", "name": "Dainté Living showroom", "area": "Tannery Road", "count": null, "source": "brand website", "snapshot": "company-check/evidence/202510252Z/2026-12-17-all-showroom.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The site shows only the brand Dainté Living; the link to this UEN rests on a third-party profile plus the matching unit address and phone. The brand dates itself to 2017, before this entity's 2025 UEN, so an earlier entity may have run it. The site says its factory is in Indonesia with 28 craftsmen; not counted as this entity's headcount or site. No dated activity, job postings or revenue found by web search. Adverse and MAS checks were web searches by name only (adverse also by brand); the MAS list was not queried directly.",
+ "suspicious": []}
