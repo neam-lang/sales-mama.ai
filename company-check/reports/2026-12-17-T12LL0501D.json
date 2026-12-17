@@ -1,0 +1,178 @@
+{
+  "query": "T12LL0501D",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T12LL0501D",
+  "name": "CAKEQUEMBOUCHE LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2012-03-26",
+  "ssic": "10712 MANUFACTURE OF CAKES AND PASTRIES FOR ONLINE RETAILING",
+  "address": "Private residential address, postal sector 67",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T12LL0501D by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-12-01",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2012-03-26 (14.7 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 67",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "3 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "https://cakequembouche.com: identity not checked",
+      "source": "company-check/evidence/T12LL0501D/2026-12-17-all-sethlui-guide.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "T12LL0501D",
+    "focus": "all",
+    "website": {
+      "url": "https://cakequembouche.com",
+      "snapshot": "company-check/evidence/T12LL0501D/2026-12-17-all-sethlui-guide.md"
+    },
+    "mas_alert": false,
+    "notes": "Registered at a private residential address (postal sector 67), not searched. The website comes from a 2017 food guide and its domain did not resolve on 2026-12-17, so name and UEN display are unknown. The same guide lists a shop at Grandlink Square, Guillemard Road; nothing recent confirms it, so it is not counted as a premises or outlet. No job postings, staff number, revenue or activity in the last 12 months found. Adverse and MAS checks were by web search only, name match.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert"
+    ]
+  }
+}

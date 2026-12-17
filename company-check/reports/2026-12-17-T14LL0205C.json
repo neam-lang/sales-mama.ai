@@ -1,0 +1,213 @@
+{
+  "query": "T14LL0205C",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T14LL0205C",
+  "name": "BIKE31 LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2014-02-04",
+  "ssic": "46441 ",
+  "address": "28 KALLANG PLACE #07-07/08 Singapore 339158",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [
+    "Website identity: https://www.bike31.com: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T14LL0205C by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-12-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2014-02-04 (12.9 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 33",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "28 Kallang Place #07-07 (registered address) on the BIKE31 contact page",
+      "source": "company-check/evidence/T14LL0205C/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.bike31.com: name/UEN not shown",
+      "source": "company-check/evidence/T14LL0205C/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Kallang (33) (company site)",
+      "source": "company-check/evidence/T14LL0205C/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Kallang (33) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "BIKE31, 28 Kallang Place",
+          "area": "Kallang (33)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/T14LL0205C/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "BIKE31, 28 Kallang Place",
+        "area": "Kallang (33)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/T14LL0205C/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "T14LL0205C",
+    "focus": "all",
+    "website": {
+      "url": "https://www.bike31.com",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T14LL0205C/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "28 Kallang Place #07-07 (registered address) on the BIKE31 contact page",
+      "snapshot": "company-check/evidence/T14LL0205C/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Site shows the brand only; linked to the LLP by matching address and a third-party profile (by UEN). Separate company BIKE31 SG PTE. LTD. (202206136M) shares the brand, so which entity runs the site is unconfirmed. Dealers and FairPrice Xtra outlets are resellers, not counted. No dated activity, job postings, headcount or revenue found. MAS list checked by web search only.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

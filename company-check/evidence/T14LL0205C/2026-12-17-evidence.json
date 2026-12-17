@@ -1,0 +1,8 @@
+{"uen": "T14LL0205C", "focus": "all",
+ "website": {"url": "https://www.bike31.com", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/T14LL0205C/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "28 Kallang Place #07-07 (registered address) on the BIKE31 contact page", "snapshot": "company-check/evidence/T14LL0205C/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "BIKE31, 28 Kallang Place", "area": "Kallang (33)", "count": null, "source": "company site", "snapshot": "company-check/evidence/T14LL0205C/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site shows the brand only; linked to the LLP by matching address and a third-party profile (by UEN). Separate company BIKE31 SG PTE. LTD. (202206136M) shares the brand, so which entity runs the site is unconfirmed. Dealers and FairPrice Xtra outlets are resellers, not counted. No dated activity, job postings, headcount or revenue found. MAS list checked by web search only.",
+ "suspicious": []}
