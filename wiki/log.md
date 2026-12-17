@@ -852,3 +852,7 @@
 - [2026-12-17 17:08] check | praveen | company-check/202556353R | Caution (60/100)
 - [2026-12-17 17:08] check | praveen | company-check/202557561M | Likely legitimate (65/100)
 - [2026-12-17 17:08] check | praveen | company-check/202600400H | Caution (60/100)
+- [2026-12-17 17:08] check | praveen | company-check/202232372W | Likely legitimate (65/100)
+- [2026-12-17 17:08] check | praveen | company-check/202623232E | Caution (60/100)
+- [2026-12-17 17:08] check | praveen | company-check/202558091N | Likely legitimate (65/100)
+- [2026-12-17 17:08] check | praveen | company-check/202601216N | Caution (60/100)

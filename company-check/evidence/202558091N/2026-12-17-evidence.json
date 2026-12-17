@@ -1,0 +1,8 @@
+{"uen": "202558091N", "focus": "all",
+ "website": {"url": "https://www.atlasmedicalconcierge.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202558091N/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office at the registered building (317 Outram Road, no unit number) per the company's contact details; not confirmed by any independent listing", "snapshot": "company-check/evidence/202558091N/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "Atlas Medical Concierge office", "area": "Outram", "count": null, "source": "company site", "snapshot": "company-check/evidence/202558091N/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website matched by legal name and building, not UEN. Its articles are dated Sep 2024 to Jan 2025, before the company was registered (4 Jan 2026 per Scam.SG), so they are not counted as activity. Scam.SG's timeline mentions a 20 Mar 2026 address change naming 600 North Bridge Road; confirm the current address with ACRA. No job postings, headcount or revenue found. Other Atlas clinics and medical firms in Singapore are separate entities and not counted. Adverse and MAS checks were by name through web search; the MAS list itself was not queried.",
+ "suspicious": []}

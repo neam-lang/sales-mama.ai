@@ -1,0 +1,10 @@
+{"uen": "202232372W", "focus": "all",
+ "website": {"url": "https://www.alphaladder.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202232372W/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office at the registered address per the company website", "snapshot": "company-check/evidence/202232372W/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "Alpha Ladder Group", "area": "Robinson Road (068912)", "count": null, "source": "company site", "snapshot": "company-check/evidence/202232372W/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-07-23", "what": "press release on hosting a forum at LEAP East 2026 in Hong Kong", "snapshot": "company-check/evidence/202232372W/2026-12-17-all-leap-east.md"},
+              {"date": "2026-04-02", "what": "announced a joint venture with Maqam International Holding of Abu Dhabi", "snapshot": "company-check/evidence/202232372W/2026-12-17-all-maqam.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "UEN not seen on the website pages opened. This is the parent company: the MAS licences described in press releases belong to separate entities (MetaComp Pte. Ltd. and Alpha Ladder Finance Pte. Ltd.), and the US$35 million funding round was MetaComp's. No reliable headcount or revenue found; third-party profiles seen in search results conflict (11-50 and 21-50 staff) and may be group figures, so they are not counted. One undated job ad (VP AI) names this company but could not be opened. Adverse and MAS Investor Alert List checks were by name via web search only.",
+ "suspicious": []}

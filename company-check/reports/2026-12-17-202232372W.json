@@ -1,0 +1,226 @@
+{
+  "query": "202232372W",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202232372W",
+  "name": "ALPHA LADDER GROUP PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2022-09-12",
+  "ssic": "70101 ",
+  "address": "168 ROBINSON ROAD #26-02 CAPITAL TOWER Singapore 068912",
+  "verdict": "Likely legitimate",
+  "score": 65,
+  "reasons": [
+    "Accounts due: accounts were due 2026-07-31",
+    "Physical or virtual: 21 live entities share this address: likely a registered-address service"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202232372W by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-04-24 (6 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "warn",
+      "detail": "accounts were due 2026-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2022-09-12 (4.3 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 06",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "21 live entities share this address: likely a registered-address service",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at the registered address per the company website",
+      "source": "company-check/evidence/202232372W/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.alphaladder.com/ shows the legal name",
+      "source": "company-check/evidence/202232372W/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. press release on hosting a forum at LEAP East 2026 in Hong Kong",
+      "source": "company-check/evidence/202232372W/2026-12-17-all-leap-east.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Robinson Road (068912) (company site)",
+      "source": "company-check/evidence/202232372W/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Robinson Road (068912) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Alpha Ladder Group",
+          "area": "Robinson Road (068912)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202232372W/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-07-23",
+        "what": "press release on hosting a forum at LEAP East 2026 in Hong Kong",
+        "snapshot": "company-check/evidence/202232372W/2026-12-17-all-leap-east.md"
+      },
+      {
+        "date": "2026-04-02",
+        "what": "announced a joint venture with Maqam International Holding of Abu Dhabi",
+        "snapshot": "company-check/evidence/202232372W/2026-12-17-all-maqam.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Alpha Ladder Group",
+        "area": "Robinson Road (068912)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202232372W/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "202232372W",
+    "focus": "all",
+    "website": {
+      "url": "https://www.alphaladder.com/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202232372W/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office at the registered address per the company website",
+      "snapshot": "company-check/evidence/202232372W/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "UEN not seen on the website pages opened. This is the parent company: the MAS licences described in press releases belong to separate entities (MetaComp Pte. Ltd. and Alpha Ladder Finance Pte. Ltd.), and the US$35 million funding round was MetaComp's. No reliable headcount or revenue found; third-party profiles seen in search results conflict (11-50 and 21-50 staff) and may be group figures, so they are not counted. One undated job ad (VP AI) names this company but could not be opened. Adverse and MAS Investor Alert List checks were by name via web search only.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}
