@@ -1,0 +1,5 @@
+- URL: http://tristar.sg/about-us
+- Item date: unknown (seen 2026-12-17)
+- Headline: About us, Tristar Management Services Pte Ltd
+- Summary: The company says it was set up in 1987 to provide corporate services, although the registry shows incorporation in 1973. It mentions a bilingual team of professionals and office support staff but gives no number. Logos of ACRA, SAICSA and IRAS are displayed without licence details.
+- Supports: A3 website, E1 employees (no number given)

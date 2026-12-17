@@ -1,0 +1,5 @@
+- URL: http://tristar.sg/events
+- Item date: 2024 (latest year seen on page)
+- Headline: Events page, Tristar Management Services
+- Summary: The page lists staff and company social events by year, from 2015 to 2024, including team outings, festive parties and a company trip. The most recent one seen is a 2024 pottery class. Only part of the page was read. Nothing seen falls within the last 12 months.
+- Supports: A4 activity (older than 12 months)

@@ -1,0 +1,11 @@
+{
+  "uen": "197300745K",
+  "focus": "all",
+  "website": {"url": "http://tristar.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197300745K/2026-12-17-identity-website-contact.md"},
+  "premises": {"seen": true, "detail": "office at the registered address per the company's contact page", "snapshot": "company-check/evidence/197300745K/2026-12-17-identity-website-contact.md"},
+  "sites": [{"kind": "office", "name": "Tristar Management Services office", "area": "Irving Place (postal 369546)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197300745K/2026-12-17-identity-website-contact.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Website tied to the UEN by two directory profiles with the same domain and phone; UEN not seen on the home, about or contact pages. Corporate secretarial job ads naming the company appeared in search results (foundit, JobLeads), but the pages did not load and showed only relative dates, so they were not counted as headcount or activity. A Prospeo search result showed 1-10 employees and estimated revenue at a different (Toa Payoh) address; the page did not load and the match is unsure, so it was not used. The site says established 1987; the registry says 1973. Latest company event seen is from 2024. The MAS result means no entry surfaced in web search; the list itself was not queried.",
+  "suspicious": []
+}

@@ -1,0 +1,5 @@
+- URL: http://tristar.sg/contact-us
+- Item date: unknown (seen 2026-12-17)
+- Headline: Contact page of Tristar Management Services
+- Summary: The company's site gives one office, at 1 Irving Place #07-10, The Commerze @ Irving, matching the registered address, with phone, fax and email. The home page shows the full legal name and describes company formation, corporate secretarial and accounting services. No UEN was seen on the home, about or contact pages.
+- Supports: A3 website, P4 premises, S2 sites

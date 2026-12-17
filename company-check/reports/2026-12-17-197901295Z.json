@@ -1,0 +1,184 @@
+{
+  "query": "197901295Z",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197901295Z",
+  "name": "INTERCONTINENTAL COMMERCIAL HOUSE (PRIVATE) LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1979-05-11",
+  "ssic": "46900 ",
+  "address": "7 TEMASEK BOULEVARD #12-07 SUNTEC TOWER ONE Singapore 038987",
+  "verdict": "Caution",
+  "score": 55,
+  "reasons": [
+    "Physical or virtual: 2746 live entities share this address: corporate secretary or virtual office",
+    "Premises seen: RecordOwl repeats the registered Suntec Tower One unit, which it says is shared by 2,733 live entities. No operating premises confirmed"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197901295Z by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-23 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1979-05-11 (47.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 03",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "2746 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "RecordOwl repeats the registered Suntec Tower One unit, which it says is shared by 2,733 live entities. No operating premises confirmed",
+      "source": "company-check/evidence/197901295Z/2026-12-17-all-recordowl-listing.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "197901295Z",
+    "focus": "all",
+    "date": "2026-12-17",
+    "premises": {
+      "seen": false,
+      "detail": "RecordOwl repeats the registered Suntec Tower One unit, which it says is shared by 2,733 live entities. No operating premises confirmed",
+      "snapshot": "company-check/evidence/197901295Z/2026-12-17-all-recordowl-listing.md"
+    },
+    "mas_alert": false,
+    "notes": "No company website found. RecordOwl's overview text describes the InterContinental Singapore hotel, an apparent mix-up with another business, and was not used. Scam.SG profile, matched by UEN, shows no reviews, flags or scam reports as of 2026-10-07 (company-check/evidence/197901295Z/2026-12-17-all-scamsg-profile.md). No MyCareersFuture postings, headcount, revenue, sites or recent activity found by web search. Adverse check was by name through web search. MAS Investor Alert List search for 'intercontinental commercial' returned 0 results on 2026-12-17 (company-check/evidence/197901295Z/2026-12-17-all-mas-ial-search.md).",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises"
+    ]
+  }
+}

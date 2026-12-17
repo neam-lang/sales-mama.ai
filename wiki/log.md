@@ -1038,3 +1038,6 @@
 - [2026-12-17 17:29] check | praveen | company-check/197901079H | Caution (55/100)
 - [2026-12-17 17:29] check | praveen | company-check/197201285C | Caution (55/100)
 - [2026-12-17 17:29] check | praveen | company-check/197802282G | Likely legitimate (60/100)
+- [2026-12-17 17:30] check | praveen | company-check/197300745K | Likely legitimate (60/100)
+- [2026-12-17 17:30] check | praveen | company-check/197802488C | Caution (55/100)
+- [2026-12-17 17:30] check | praveen | company-check/197901295Z | Caution (55/100)

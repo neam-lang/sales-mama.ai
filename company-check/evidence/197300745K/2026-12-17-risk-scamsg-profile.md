@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/197300745K/tristar-management-services-pte-ltd
+- Item date: 2026-10-07 (last scan shown on page)
+- Headline: Tristar Management Services Pte Ltd, directory profile
+- Summary: Third-party directory profile matched by UEN. It lists tristar.sg and the same phone number as the company's contact page. There are no reviews, flags or scam reports at the scan date. The profile is unclaimed, so the company has not confirmed the details.
+- Supports: A3 website, R1 adverse (none found)

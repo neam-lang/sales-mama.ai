@@ -1,0 +1,213 @@
+{
+  "query": "197300745K",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197300745K",
+  "name": "TRISTAR MANAGEMENT SERVICES PTE LTD",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1973-04-24",
+  "ssic": "70209 ",
+  "address": "1 IRVING PLACE #07-10 THE COMMERZE@IRVING Singapore 369546",
+  "verdict": "Likely legitimate",
+  "score": 60,
+  "reasons": [
+    "Physical or virtual: 34 live entities share this address: likely a registered-address service"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197300745K by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-06 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1973-04-24 (53.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 36",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "34 live entities share this address: likely a registered-address service",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at the registered address per the company's contact page",
+      "source": "company-check/evidence/197300745K/2026-12-17-identity-website-contact.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "http://tristar.sg shows the legal name",
+      "source": "company-check/evidence/197300745K/2026-12-17-identity-website-contact.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "2 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Irving Place (postal 369546) (company site)",
+      "source": "company-check/evidence/197300745K/2026-12-17-identity-website-contact.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Irving Place (postal 369546) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Tristar Management Services office",
+          "area": "Irving Place (postal 369546)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197300745K/2026-12-17-identity-website-contact.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Tristar Management Services office",
+        "area": "Irving Place (postal 369546)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197300745K/2026-12-17-identity-website-contact.md"
+      }
+    ],
+    "uen": "197300745K",
+    "focus": "all",
+    "website": {
+      "url": "http://tristar.sg",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197300745K/2026-12-17-identity-website-contact.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office at the registered address per the company's contact page",
+      "snapshot": "company-check/evidence/197300745K/2026-12-17-identity-website-contact.md"
+    },
+    "mas_alert": false,
+    "notes": "Website tied to the UEN by two directory profiles with the same domain and phone; UEN not seen on the home, about or contact pages. Corporate secretarial job ads naming the company appeared in search results (foundit, JobLeads), but the pages did not load and showed only relative dates, so they were not counted as headcount or activity. A Prospeo search result showed 1-10 employees and estimated revenue at a different (Toa Payoh) address; the page did not load and the match is unsure, so it was not used. The site says established 1987; the registry says 1973. Latest company event seen is from 2024. The MAS result means no entry surfaced in web search; the list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

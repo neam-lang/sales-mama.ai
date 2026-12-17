@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/tristar-management-services-pte-ltd
+- Item date: 2026-10-25 (record last changed)
+- Headline: Tristar Management Services Pte Ltd, RecordOwl profile
+- Summary: Third-party directory profile matched by UEN. It lists tristar.sg, a domain registered in the company's name, and the same main phone number as the company's contact page. It gives a former name, Results Technology. About 35 other entities use the same unit as their registered office.
+- Supports: A3 website
