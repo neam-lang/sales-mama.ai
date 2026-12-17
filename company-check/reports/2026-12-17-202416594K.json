@@ -1,0 +1,208 @@
+{
+  "query": "202416594K",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202416594K",
+  "name": "85 AMOY PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2024-04-26",
+  "ssic": "56111 RESTAURANT FOOD AND BEVERAGES",
+  "address": "85 AMOY STREET #01-88 Singapore 069904",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202416594K by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2025-10-31 (11 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-10-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2024-04-26 (2.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 06",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "a restaurant, cocktail bar and gelato venue named 85 Amoy is listed at the registered street address (matched by name and address; undated, seen in search results only)",
+      "source": "company-check/evidence/202416594K/2026-12-17-all-tagvenue-listing.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "https://85amoy.com/: identity not checked",
+      "source": "company-check/evidence/202416594K/2026-12-17-all-scamsg-profile.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Amoy Street / Telok Ayer (Tagvenue listing (search result))",
+      "source": "company-check/evidence/202416594K/2026-12-17-all-tagvenue-listing.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Amoy Street / Telok Ayer (Tagvenue listing (search result))",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "85 Amoy",
+          "area": "Amoy Street / Telok Ayer",
+          "count": null,
+          "source": "Tagvenue listing (search result)",
+          "snapshot": "company-check/evidence/202416594K/2026-12-17-all-tagvenue-listing.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "85 Amoy",
+        "area": "Amoy Street / Telok Ayer",
+        "count": null,
+        "source": "Tagvenue listing (search result)",
+        "snapshot": "company-check/evidence/202416594K/2026-12-17-all-tagvenue-listing.md"
+      }
+    ],
+    "uen": "202416594K",
+    "focus": "all",
+    "website": {
+      "url": "https://85amoy.com/",
+      "snapshot": "company-check/evidence/202416594K/2026-12-17-all-scamsg-profile.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "a restaurant, cocktail bar and gelato venue named 85 Amoy is listed at the registered street address (matched by name and address; undated, seen in search results only)",
+      "snapshot": "company-check/evidence/202416594K/2026-12-17-all-tagvenue-listing.md"
+    },
+    "mas_alert": false,
+    "notes": "The website comes from a third-party profile; the domain did not resolve on 2026-12-17, so name and UEN on it are unknown. The operating entity is not confirmed: search results say the venue listing is managed by Maison Ikkoku Holding Pte Ltd, and directories give New Maison Ikkoku as this company's former name. Older press on the Maison Ikkoku bar (a 2018 review dispute, closure announced in 2022) predates this company and is not counted as adverse. No dated activity, headcount or revenue found; MyCareersFuture web search returned no postings. Adverse and MAS alert checks were by name through web search, plus one third-party profile by UEN; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{"uen": "202416594K", "focus": "all",
+ "website": {"url": "https://85amoy.com/", "snapshot": "company-check/evidence/202416594K/2026-12-17-all-scamsg-profile.md"},
+ "premises": {"seen": true, "detail": "a restaurant, cocktail bar and gelato venue named 85 Amoy is listed at the registered street address (matched by name and address; undated, seen in search results only)", "snapshot": "company-check/evidence/202416594K/2026-12-17-all-tagvenue-listing.md"},
+ "sites": [{"kind": "outlet", "name": "85 Amoy", "area": "Amoy Street / Telok Ayer", "count": null, "source": "Tagvenue listing (search result)", "snapshot": "company-check/evidence/202416594K/2026-12-17-all-tagvenue-listing.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website comes from a third-party profile; the domain did not resolve on 2026-12-17, so name and UEN on it are unknown. The operating entity is not confirmed: search results say the venue listing is managed by Maison Ikkoku Holding Pte Ltd, and directories give New Maison Ikkoku as this company's former name. Older press on the Maison Ikkoku bar (a 2018 review dispute, closure announced in 2022) predates this company and is not counted as adverse. No dated activity, headcount or revenue found; MyCareersFuture web search returned no postings. Adverse and MAS alert checks were by name through web search, plus one third-party profile by UEN; the MAS list itself was not queried.",
+ "suspicious": []}

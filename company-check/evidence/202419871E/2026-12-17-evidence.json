@@ -1,0 +1,8 @@
+{"uen": "202419871E", "focus": "all",
+ "website": {"url": "https://www.langryndt.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202419871E/2026-12-17-all-website-contact.md"},
+ "premises": {"seen": true, "detail": "Singapore office at 2 Gambas Crescent #09-14, the registered address, per the company's contact page", "snapshot": "company-check/evidence/202419871E/2026-12-17-all-website-contact.md"},
+ "sites": [{"kind": "office", "name": "Langry Singapore office", "area": "Gambas Crescent (postal sector 75)", "count": null, "source": "company site", "snapshot": "company-check/evidence/202419871E/2026-12-17-all-website-contact.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "UEN not seen on the pages read (contact page and parts of the home page). The site is shared with the China-based Langry brand (Jinan), whose history from 2010-2012 and third-party staff and sales claims are not this entity's and are not counted. Newest post on the first blog page is dated 2025-09-22, over 12 months old, so no recent activity is recorded. No MyCareersFuture postings found by search. The MAS check was a web search, not a query of the live list.",
+ "suspicious": []}

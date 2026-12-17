@@ -1,0 +1,193 @@
+{
+  "query": "202424469W",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202424469W",
+  "name": "YM SALON PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2024-06-18",
+  "ssic": "96022 ",
+  "address": "535 GEYLANG ROAD Singapore 389491",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Premises seen: only third-party register profiles repeat the registered address; no map listing, booking page or own contact page seen"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202424469W by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-01-26 (9 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-02-28",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2024-06-18 (2.5 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 38",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "only third-party register profiles repeat the registered address; no map listing, booking page or own contact page seen",
+      "source": "company-check/evidence/202424469W/2026-12-17-all-recordowl-profile.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "https://ymhairsalon.life: identity not checked",
+      "source": "company-check/evidence/202424469W/2026-12-17-all-recordowl-profile.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. renamed from YM Unisex Beauty Spa Salon Pte. Ltd. to YM Salon Pte. Ltd. (third-party profile)",
+      "source": "company-check/evidence/202424469W/2026-12-17-all-recordowl-profile.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-05-10",
+        "what": "renamed from YM Unisex Beauty Spa Salon Pte. Ltd. to YM Salon Pte. Ltd. (third-party profile)",
+        "snapshot": "company-check/evidence/202424469W/2026-12-17-all-recordowl-profile.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "202424469W",
+    "focus": "all",
+    "website": {
+      "url": "https://ymhairsalon.life",
+      "snapshot": "company-check/evidence/202424469W/2026-12-17-all-recordowl-profile.md"
+    },
+    "premises": {
+      "seen": false,
+      "detail": "only third-party register profiles repeat the registered address; no map listing, booking page or own contact page seen",
+      "snapshot": "company-check/evidence/202424469W/2026-12-17-all-recordowl-profile.md"
+    },
+    "mas_alert": false,
+    "notes": "The website is named only by a third-party profile and its domain did not resolve on 2026-12-17, so ownership and content are unconfirmed. Search snippets of that profile mention one salon director vacancy about 11 months old, but the fetched page showed none, so it is not counted. A job ad under YM Hair Salon Pte. Ltd. is a different legal name and not counted. No headcount, revenue or MyCareersFuture postings found. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises"
+    ]
+  }
+}

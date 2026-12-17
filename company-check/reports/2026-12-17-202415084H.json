@@ -1,0 +1,221 @@
+{
+  "query": "202415084H",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202415084H",
+  "name": "NOVACEL SINGAPORE (PTE.) LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2024-04-16",
+  "ssic": "46900 WHOLESALE TRADE IN CHEMICAL PRODUCTS , EG.SYNTHETIC RESIN, POLYMERIZE COMPOUND",
+  "address": "3 FRASER STREET #04-28 DUO TOWER Singapore 189352",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Premises seen: the group site lists no Singapore office; directories repeat the registered address only, which one says 1,133 other entities share",
+    "Website identity: https://www.novacel-solutions.com/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202415084H by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-06-15 (4 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-10-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2024-04-16 (2.7 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 18",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "the group site lists no Singapore office; directories repeat the registered address only, which one says 1,133 other entities share",
+      "source": "company-check/evidence/202415084H/2026-12-17-all-scamsg-profile.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "inconclusive: 1 open Director posting dated 7 December 2026, shown on a directory page matched by UEN; the original advert was not found · RecordOwl",
+      "source": "company-check/evidence/202415084H/2026-12-17-all-recordowl.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.novacel-solutions.com/: name/UEN not shown",
+      "source": "company-check/evidence/202415084H/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. posted a Director vacancy (per a directory matched by UEN)",
+      "source": "company-check/evidence/202415084H/2026-12-17-all-recordowl.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 open Director posting dated 7 December 2026, shown on a directory page matched by UEN; the original advert was not found",
+        "source": "RecordOwl",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202415084H/2026-12-17-all-recordowl.md",
+        "text": "1 open Director posting dated 7 December 2026, shown on a directory page matched by UEN; the original advert was not found · RecordOwl"
+      }
+    ],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-12-07",
+        "what": "posted a Director vacancy (per a directory matched by UEN)",
+        "snapshot": "company-check/evidence/202415084H/2026-12-17-all-recordowl.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 open Director posting dated 7 December 2026, shown on a directory page matched by UEN; the original advert was not found",
+        "source": "RecordOwl",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202415084H/2026-12-17-all-recordowl.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [],
+    "uen": "202415084H",
+    "focus": "all",
+    "website": {
+      "url": "https://www.novacel-solutions.com/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202415084H/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": false,
+      "detail": "the group site lists no Singapore office; directories repeat the registered address only, which one says 1,133 other entities share",
+      "snapshot": "company-check/evidence/202415084H/2026-12-17-all-scamsg-profile.md"
+    },
+    "mas_alert": false,
+    "notes": "The website is the French Novacel group's; only a third-party directory ties it to this UEN, and the two pages read (home, about us) mention no Singapore entity or office. Group context, not counted: about 700 staff worldwide; control of the group passed from Compagnie Chargeurs Invest to KPS Capital Partners on 19 May 2026 (company-check/evidence/202415084H/2026-12-17-all-group-sale.md). Revenue and entity-level sites unknown. Novacel Biotech Pte. Ltd. is a different company. Adverse and MAS checks were by name through web search only; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}
