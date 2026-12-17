@@ -1,0 +1,218 @@
+{
+  "query": "196600289W",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "196600289W",
+  "name": "GETRONICS SOLUTIONS (S) PTE LTD",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1966-08-22",
+  "ssic": "82999 THE SALE, MAINTENANCE & SERVICING OF COMPUTER SYSTEMS & PERIPHERALS",
+  "address": "351 BRADDELL ROAD #03-04 351 ON BRADDELL Singapore 579713",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "196600289W by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-05-08 (5 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1966-08-22 (60.3 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 57",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at the registered 351 Braddell Road #03-04 address per group affiliates and office-locations pages",
+      "source": "company-check/evidence/196600289W/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.getronics.com/policy/affiliates shows the legal name",
+      "source": "company-check/evidence/196600289W/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. Getronics hiring a technical support engineer in Singapore (job board snippet; entity not named)",
+      "source": "company-check/evidence/196600289W/2026-12-17-all-jobs.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "2 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Braddell (579713) (company site)",
+      "source": "company-check/evidence/196600289W/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Braddell (579713) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Getronics Singapore office, 351 On Braddell",
+          "area": "Braddell (579713)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/196600289W/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-05-19",
+        "what": "Getronics hiring a technical support engineer in Singapore (job board snippet; entity not named)",
+        "snapshot": "company-check/evidence/196600289W/2026-12-17-all-jobs.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Getronics Singapore office, 351 On Braddell",
+        "area": "Braddell (579713)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/196600289W/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "196600289W",
+    "focus": "all",
+    "website": {
+      "url": "https://www.getronics.com/policy/affiliates",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/196600289W/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office at the registered 351 Braddell Road #03-04 address per group affiliates and office-locations pages",
+      "snapshot": "company-check/evidence/196600289W/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Singapore unit of the global Getronics group; group figures (4,000+ staff, Indeed band 1,001-5,000) are group-wide and not counted. Job postings under the legal name exist on GrabJobs/foundit but are undated, so no count. A Panjiva Ubi address may be an old or different entity.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

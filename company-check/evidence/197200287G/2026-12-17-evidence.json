@@ -1,0 +1,10 @@
+{"uen": "197200287G", "focus": "all",
+ "website": {"url": "https://liansenghardware.com.sg", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/197200287G/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "Locate Us section on the company site gives 39 Gul Circle, matching the registered address", "snapshot": "company-check/evidence/197200287G/2026-12-17-all-website.md"},
+ "headcount": [{"kind": "job_postings", "min": 2, "max": null, "detail": "2 distinct postings (Sales Manager, Sales Executive) dated 25 Nov 2026 shown on a UEN-matched aggregator; a Sales Coordinator posting of unknown date also seen", "source": "RecordOwl job listings (not verified on MyCareersFuture)", "date": "2026-11", "estimate": false, "snapshot": "company-check/evidence/197200287G/2026-12-17-all-jobs.md"}],
+ "sites": [{"kind": "site", "name": "Lian Seng Hardware Gul Circle", "area": "Gul Circle, Jurong (postal sector 62)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197200287G/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-11-25", "what": "posted Sales Manager and Sales Executive job openings (aggregator)", "snapshot": "company-check/evidence/197200287G/2026-12-17-all-jobs.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website shows 'Lian Seng Hardware Pte Ltd', not the exact legal form, and no UEN; its 'Over 100+ People and Machine' line mixes staff and machines so is not counted; site copyright 2020. Principal activity changed to hardware dealing in 2025 per aggregator. No revenue found. MAS check via web search only.",
+ "suspicious": []}

@@ -1,0 +1,250 @@
+{
+  "query": "196400295Z",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "196400295Z",
+  "name": "AMCOR FLEXIBLES SINGAPORE PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1964-09-12",
+  "ssic": "22213 ",
+  "address": "98 TUAS BAY DRIVE Singapore 636833",
+  "verdict": "Likely legitimate",
+  "score": 85,
+  "reasons": [
+    "Website identity: https://www.amcor.com: name/UEN not shown",
+    "Name changes: 3 former name(s)"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "196400295Z by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-06-16 (4 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1964-09-12 (62.3 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 63",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Tuas healthcare packaging plant (group news 2021); job postings place staff at the Tuas Bay Drive registered address",
+      "source": "company-check/evidence/196400295Z/2026-12-17-all-jobs.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "4 distinct InternSG postings naming the legal entity, Jan-Mar 2026 · InternSG",
+      "source": "company-check/evidence/196400295Z/2026-12-17-all-jobs.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.amcor.com: name/UEN not shown",
+      "source": "company-check/evidence/196400295Z/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. hiring Customer Service Associate at Tuas (InternSG)",
+      "source": "company-check/evidence/196400295Z/2026-12-17-all-jobs.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "warn",
+      "detail": "3 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 factory (single site): Tuas (63) (company site)",
+      "source": "company-check/evidence/196400295Z/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 4,
+        "max": null,
+        "detail": "4 distinct InternSG postings naming the legal entity, Jan-Mar 2026",
+        "source": "InternSG",
+        "date": "2026-03",
+        "estimate": false,
+        "snapshot": "company-check/evidence/196400295Z/2026-12-17-all-jobs.md",
+        "text": "4 distinct InternSG postings naming the legal entity, Jan-Mar 2026 · InternSG"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 factory (single site): Tuas (63) (company site)",
+      "items": [
+        {
+          "kind": "factory",
+          "name": "Amcor healthcare packaging plant, Tuas",
+          "area": "Tuas (63)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/196400295Z/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-03-18",
+        "what": "hiring Customer Service Associate at Tuas (InternSG)",
+        "snapshot": "company-check/evidence/196400295Z/2026-12-17-all-jobs.md"
+      },
+      {
+        "date": "2026-01-20",
+        "what": "hiring QA Inspector at Tuas (InternSG)",
+        "snapshot": "company-check/evidence/196400295Z/2026-12-17-all-jobs.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 4,
+        "max": null,
+        "detail": "4 distinct InternSG postings naming the legal entity, Jan-Mar 2026",
+        "source": "InternSG",
+        "date": "2026-03",
+        "estimate": false,
+        "snapshot": "company-check/evidence/196400295Z/2026-12-17-all-jobs.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "factory",
+        "name": "Amcor healthcare packaging plant, Tuas",
+        "area": "Tuas (63)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/196400295Z/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "196400295Z",
+    "focus": "all",
+    "website": {
+      "url": "https://www.amcor.com",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/196400295Z/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Tuas healthcare packaging plant (group news 2021); job postings place staff at the Tuas Bay Drive registered address",
+      "snapshot": "company-check/evidence/196400295Z/2026-12-17-all-jobs.md"
+    },
+    "mas_alert": false,
+    "notes": "Singapore subsidiary of Amcor plc; group site names only the parent. Group figure of 41,000 staff (FY2023) excluded. Overseas group safety/pollution cases not about this entity. Plant opening dated 2021, outside 12-month window.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

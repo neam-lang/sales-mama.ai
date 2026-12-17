@@ -1,0 +1,221 @@
+{
+  "query": "197000648W",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197000648W",
+  "name": "JOHN CHEN (PRIVATE) LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1970-07-30",
+  "ssic": "46900 IMPORT, SALE, INSTALL & MAINTAIN EQUIPMENT IN LOGISTICS, RETAIL & HORECA FIELD",
+  "address": "6 LITTLE ROAD Singapore 536984",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Premises seen: possibly residential, postal sector 53 (per caller); address not searched or stored. Note: RecordOwl places the registered address in a URA Business 1 (light industry) zone, so it may be a workplace - unverified",
+    "Website identity: https://johnchen.sg: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197000648W by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-09-21 (1 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1970-07-30 (56.4 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 53",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "3 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "possibly residential, postal sector 53 (per caller); address not searched or stored. Note: RecordOwl places the registered address in a URA Business 1 (light industry) zone, so it may be a workplace - unverified",
+      "source": "company-check/evidence/197000648W/2026-12-17-all-profile-jobs.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "inconclusive: 3 MyCareersFuture postings under the legal name, 18 Nov - 9 Dec 2026, as relayed by RecordOwl (not seen directly on MCF; two finance/admin manager titles may overlap) · MyCareersFuture via RecordOwl",
+      "source": "company-check/evidence/197000648W/2026-12-17-all-profile-jobs.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "info",
+      "detail": "registration expired 2026-03-01",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://johnchen.sg: name/UEN not shown",
+      "source": "company-check/evidence/197000648W/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. hiring finance, HR/admin and accounts staff (3 postings Nov-Dec 2026)",
+      "source": "company-check/evidence/197000648W/2026-12-17-all-profile-jobs.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 3,
+        "max": null,
+        "detail": "3 MyCareersFuture postings under the legal name, 18 Nov - 9 Dec 2026, as relayed by RecordOwl (not seen directly on MCF; two finance/admin manager titles may overlap)",
+        "source": "MyCareersFuture via RecordOwl",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197000648W/2026-12-17-all-profile-jobs.md",
+        "text": "3 MyCareersFuture postings under the legal name, 18 Nov - 9 Dec 2026, as relayed by RecordOwl (not seen directly on MCF; two finance/admin manager titles may overlap) · MyCareersFuture via RecordOwl"
+      }
+    ],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-12-09",
+        "what": "hiring finance, HR/admin and accounts staff (3 postings Nov-Dec 2026)",
+        "snapshot": "company-check/evidence/197000648W/2026-12-17-all-profile-jobs.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 3,
+        "max": null,
+        "detail": "3 MyCareersFuture postings under the legal name, 18 Nov - 9 Dec 2026, as relayed by RecordOwl (not seen directly on MCF; two finance/admin manager titles may overlap)",
+        "source": "MyCareersFuture via RecordOwl",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197000648W/2026-12-17-all-profile-jobs.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [],
+    "uen": "197000648W",
+    "focus": "all",
+    "website": {
+      "url": "https://johnchen.sg",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197000648W/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": false,
+      "detail": "possibly residential, postal sector 53 (per caller); address not searched or stored. Note: RecordOwl places the registered address in a URA Business 1 (light industry) zone, so it may be a workplace - unverified",
+      "snapshot": "company-check/evidence/197000648W/2026-12-17-all-profile-jobs.md"
+    },
+    "mas_alert": false,
+    "notes": "Part of John Chen Group with sister John Chen (Singapore) Pte Ltd (197401585M) and John Chen Display Systems - not counted. A directory's 12-14 staff and ZoomInfo's USD 5.7m revenue are modelled/unclear-entity figures, not counted. Website shows only 'John Chen Group'.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}

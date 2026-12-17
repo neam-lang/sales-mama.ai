@@ -1,0 +1,238 @@
+{
+  "query": "197201822Z",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197201822Z",
+  "name": "THE ZION GOSPEL MISSION LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1972-12-23",
+  "ssic": "94919 ",
+  "address": "114 LAVENDER STREET #13-71 CT HUB 2 Singapore 338729",
+  "verdict": "Caution",
+  "score": 80,
+  "reasons": [
+    "Premises seen: registered unit at CT Hub 2, Lavender Street (commercial building); no site or map listing confirms activity there",
+    "Recent activity: nothing found in 12 months"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197201822Z by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-21 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1972-12-23 (54.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 33",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "registered unit at CT Hub 2, Lavender Street (commercial building); no site or map listing confirms activity there",
+      "source": "company-check/evidence/197201822Z/2026-12-17-all-charity-register.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "8 employees in FY2025 charity annual return, as shown by a third-party copy of Charity Portal data · Commissioner of Charities data via recordowl.com",
+      "source": "company-check/evidence/197201822Z/2026-12-17-all-charity-register.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "warn",
+      "detail": "nothing found in 12 months",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "info",
+      "detail": "S$686,432 2025 (Commissioner of Charities data via recordowl.com)",
+      "source": "company-check/evidence/197201822Z/2026-12-17-all-charity-register.md"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 8,
+        "max": 8,
+        "detail": "8 employees in FY2025 charity annual return, as shown by a third-party copy of Charity Portal data",
+        "source": "Commissioner of Charities data via recordowl.com",
+        "date": "2025",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197201822Z/2026-12-17-all-charity-register.md",
+        "text": "8 employees in FY2025 charity annual return, as shown by a third-party copy of Charity Portal data · Commissioner of Charities data via recordowl.com"
+      }
+    ],
+    "revenue": [
+      {
+        "min": 686432,
+        "max": 686432,
+        "currency": "SGD",
+        "year": 2025,
+        "detail": "FY2025 charity income (not trading revenue), per third-party copy of Charity Portal data",
+        "source": "Commissioner of Charities data via recordowl.com",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197201822Z/2026-12-17-all-charity-register.md",
+        "text": "S$686,432 2025 (Commissioner of Charities data via recordowl.com)"
+      }
+    ],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2025",
+        "what": "filed FY2025 charity annual return (income and staff reported); earlier filings marked late",
+        "snapshot": "company-check/evidence/197201822Z/2026-12-17-all-charity-register.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 8,
+        "max": 8,
+        "detail": "8 employees in FY2025 charity annual return, as shown by a third-party copy of Charity Portal data",
+        "source": "Commissioner of Charities data via recordowl.com",
+        "date": "2025",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197201822Z/2026-12-17-all-charity-register.md"
+      }
+    ],
+    "revenue": [
+      {
+        "min": 686432,
+        "max": 686432,
+        "currency": "SGD",
+        "year": 2025,
+        "detail": "FY2025 charity income (not trading revenue), per third-party copy of Charity Portal data",
+        "source": "Commissioner of Charities data via recordowl.com",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197201822Z/2026-12-17-all-charity-register.md"
+      }
+    ],
+    "sites": [],
+    "uen": "197201822Z",
+    "focus": "all",
+    "premises": {
+      "seen": false,
+      "detail": "registered unit at CT Hub 2, Lavender Street (commercial building); no site or map listing confirms activity there",
+      "snapshot": "company-check/evidence/197201822Z/2026-12-17-all-charity-register.md"
+    },
+    "mas_alert": false,
+    "notes": "Non-profit religious charity, not a trading business; figures come from an aggregator of Charity Portal data and FY2025 expenditure of zero looks incomplete; no website found.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "revenue"
+    ]
+  }
+}

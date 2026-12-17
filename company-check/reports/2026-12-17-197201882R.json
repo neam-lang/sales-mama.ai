@@ -1,0 +1,204 @@
+{
+  "query": "197201882R",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197201882R",
+  "name": "WALTEX CORPORATION PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1972-12-30",
+  "ssic": "43301 ",
+  "address": "105A JALAN CHEMPAKA KUNING Singapore 489141",
+  "verdict": "Caution",
+  "score": 80,
+  "reasons": [
+    "Premises seen: possibly residential: registered at a private residential address in postal sector 48; no operating premises seen"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197201882R by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-17 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1972-12-30 (54.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 48",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "5 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "possibly residential: registered at a private residential address in postal sector 48; no operating premises seen",
+      "source": "company-check/evidence/197201882R/2026-12-17-all-directory.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "aggregator shows headcount changed from 5 to 8 on 2025-07-08; underlying source not stated · recordowl.com (search snippet), estimate",
+      "source": "company-check/evidence/197201882R/2026-12-17-all-directory.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 8,
+        "max": 8,
+        "detail": "aggregator shows headcount changed from 5 to 8 on 2025-07-08; underlying source not stated",
+        "source": "recordowl.com (search snippet)",
+        "date": "2025-07",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197201882R/2026-12-17-all-directory.md",
+        "text": "aggregator shows headcount changed from 5 to 8 on 2025-07-08; underlying source not stated · recordowl.com (search snippet), estimate"
+      }
+    ],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 8,
+        "max": 8,
+        "detail": "aggregator shows headcount changed from 5 to 8 on 2025-07-08; underlying source not stated",
+        "source": "recordowl.com (search snippet)",
+        "date": "2025-07",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197201882R/2026-12-17-all-directory.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [],
+    "uen": "197201882R",
+    "focus": "all",
+    "premises": {
+      "seen": false,
+      "detail": "possibly residential: registered at a private residential address in postal sector 48; no operating premises seen",
+      "snapshot": "company-check/evidence/197201882R/2026-12-17-all-directory.md"
+    },
+    "notes": "Home-based registration, so no outlets listed; no own website found (Malaysian Waltex Corporation (M) Sdn Bhd and Waltex Wallcoverings are separate); MAS alert search not run because web search budget ran out.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "headcount",
+      "premises"
+    ]
+  }
+}
