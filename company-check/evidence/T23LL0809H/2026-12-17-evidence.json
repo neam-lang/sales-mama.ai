@@ -1,0 +1,8 @@
+{"uen": "T23LL0809H", "focus": "all",
+ "website": {"url": "https://districtsixtyfive.com/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/T23LL0809H/2026-12-17-all-company-website.md"},
+ "premises": {"seen": false, "detail": "no location on the website pages read; no listing at the registered address seen in search results"},
+ "activity": [{"date": "2026-12", "what": "website carries articles for December 2026 (month from an article title and an image folder)", "snapshot": "company-check/evidence/T23LL0809H/2026-12-17-all-company-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website match is probable, not confirmed: the brand name is the same and it sells advertising, which fits the SSIC, but no page read shows the LLP name, UEN or address. A search result for a third-party venue listing (ma.to, page returned 403) describes District Sixtyfive as an event organiser using a Prinsep Link venue; not counted as this company's premises. No headcount or revenue found; a MyCareersFuture web search returned no postings. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

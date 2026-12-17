@@ -1,0 +1,6 @@
+{"uen": "202224420C", "focus": "all",
+ "premises": {"seen": false, "detail": "only the registered address (Far East Plaza, Scotts Road) appears, in a company directory; no shop listing, mall directory entry or contact page was found", "snapshot": "company-check/evidence/202224420C/2026-12-17-all-directory-profile.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Very thin public footprint: no website, shop listing, dated activity, revenue or MyCareersFuture posting found under this name; the shop may trade under another name. The directory's rising counts (3 to 14 in 2025-2026) are ACRA officer numbers, not employees, so they are not used as headcount. A search snippet mentioned a business development manager opening on the same directory page, but the page itself showed none, so it is not counted. The domain millionsluxury.com returned an empty page and could not be linked to this company. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

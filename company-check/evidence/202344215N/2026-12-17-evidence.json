@@ -1,0 +1,7 @@
+{"uen": "202344215N", "focus": "all",
+ "premises": {"seen": true, "detail": "repair hub at the given address, 12 Woodlands Square #11-69, per an undated Sennheiser contact page seen in search results; a directory says the registered address moved away on 15 December 2026, so this may be out of date", "snapshot": "company-check/evidence/202344215N/2026-12-17-all-sennheiser-repair-hub.md"},
+ "sites": [{"kind": "site", "name": "Sennheiser Singapore Repair Hub (Rayfield)", "area": "Woodlands", "count": null, "source": "Sennheiser contact page (search result text, undated)", "snapshot": "company-check/evidence/202344215N/2026-12-17-all-sennheiser-repair-hub.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Address needs rechecking: a directory reports a registered address change on 15 December 2026 to postal sector 57 (company-check/evidence/202344215N/2026-12-17-all-directory-profile.md), which no second source confirmed. The Sennheiser page now redirects to a support form; other Sennheiser Singapore pages in search results point to a different service centre at Alexandra Technopark, so the current repair arrangement is unclear. No company website, headcount, revenue, MyCareersFuture posting or dated activity found. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

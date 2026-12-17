@@ -1,0 +1,6 @@
+{"uen": "T23LL0837J", "focus": "all",
+ "premises": {"seen": true, "detail": "a third-party directory repeats the registered unit at North Point Bizhub under this UEN; that is registry-derived, and no showroom, map listing or contact page confirming operations there was seen", "snapshot": "company-check/evidence/T23LL0837J/2026-12-17-all-business-directory.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No official website found: the directory lists none, and two guessed domains (sitwork.sg, sitwork.com.sg) did not resolve. A Carousell storefront named Sitwork sells office chairs (company-check/evidence/T23LL0837J/2026-12-17-all-carousell-store.md); it matches by trading name and product, not by UEN, and is undated. The directory reports a November 2026 rename from Sitwork Limited Liability Partnership and an annual return filed 2026-11-29; filings are not counted as activity. No headcount or revenue found; a MyCareersFuture web search returned no postings. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

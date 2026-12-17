@@ -1,0 +1,218 @@
+{
+  "query": "202231513E",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202231513E",
+  "name": "GAMAR FURNITURE PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2022-09-06",
+  "ssic": "46439 RETAIL & WHOLESALE OF FURNITURE",
+  "address": "21 KALLANG AVENUE #05-165 Singapore 339412",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202231513E by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-01-26 (9 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-01-30",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2022-09-06 (4.3 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 33",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "showroom at the registered address, 21 Kallang Avenue #05-165 Mapletree Industrial Building, per the company site",
+      "source": "company-check/evidence/202231513E/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://gamar-furniture.com/ shows the UEN",
+      "source": "company-check/evidence/202231513E/2026-12-17-all-terms-page.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. summer sale to 27 September 2026 at the Kallang showroom (shopping site)",
+      "source": "company-check/evidence/202231513E/2026-12-17-all-summer-sale.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Kallang (Mapletree Industrial Building) (company site)",
+      "source": "company-check/evidence/202231513E/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Kallang (Mapletree Industrial Building) (company site)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "Gamar Furniture showroom",
+          "area": "Kallang (Mapletree Industrial Building)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202231513E/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-09-09",
+        "what": "summer sale to 27 September 2026 at the Kallang showroom (shopping site)",
+        "snapshot": "company-check/evidence/202231513E/2026-12-17-all-summer-sale.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "Gamar Furniture showroom",
+        "area": "Kallang (Mapletree Industrial Building)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202231513E/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "202231513E",
+    "focus": "all",
+    "website": {
+      "url": "https://gamar-furniture.com/",
+      "shows_name": true,
+      "shows_uen": true,
+      "snapshot": "company-check/evidence/202231513E/2026-12-17-all-terms-page.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "showroom at the registered address, 21 Kallang Avenue #05-165 Mapletree Industrial Building, per the company site",
+      "snapshot": "company-check/evidence/202231513E/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "The legal name and UEN appear on the site's terms page. Listings say the store formerly traded as Second Charm (since about 2001-2002); this company dates from 2022, so the earlier history is the brand's, not this entity's. No headcount, revenue or MyCareersFuture posting found. Adverse was checked under both brand names and MAS under the current name, through web search only; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

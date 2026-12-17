@@ -1,0 +1,220 @@
+{
+  "query": "202315969E",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202315969E",
+  "name": "ANJANA RESTAURANT PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2023-04-26",
+  "ssic": "56111 ",
+  "address": "2 VENTURE DRIVE #01-43 VISION EXCHANGE Singapore 608526",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Website identity: https://anjanakitchen.com: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202315969E by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-04-01 (6 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-10-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2023-04-26 (3.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 60",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Anjana Kitchen restaurant at 2 Venture Drive #01-43/44, which includes the registered unit, per its website",
+      "source": "company-check/evidence/202315969E/2026-12-17-all-anjana-kitchen-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://anjanakitchen.com: name/UEN not shown",
+      "source": "company-check/evidence/202315969E/2026-12-17-all-anjana-kitchen-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. Anjana Kitchen website pages published, listing the registered unit as an open outlet with online ordering",
+      "source": "company-check/evidence/202315969E/2026-12-17-all-anjana-kitchen-website.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Jurong East (company site)",
+      "source": "company-check/evidence/202315969E/2026-12-17-all-anjana-kitchen-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Jurong East (company site)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "Anjana Kitchen Vision Exchange",
+          "area": "Jurong East",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202315969E/2026-12-17-all-anjana-kitchen-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-07-28",
+        "what": "Anjana Kitchen website pages published, listing the registered unit as an open outlet with online ordering",
+        "snapshot": "company-check/evidence/202315969E/2026-12-17-all-anjana-kitchen-website.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "Anjana Kitchen Vision Exchange",
+        "area": "Jurong East",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202315969E/2026-12-17-all-anjana-kitchen-website.md"
+      }
+    ],
+    "uen": "202315969E",
+    "focus": "all",
+    "website": {
+      "url": "https://anjanakitchen.com",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202315969E/2026-12-17-all-anjana-kitchen-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Anjana Kitchen restaurant at 2 Venture Drive #01-43/44, which includes the registered unit, per its website",
+      "snapshot": "company-check/evidence/202315969E/2026-12-17-all-anjana-kitchen-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Website matched by the Anjana name plus the registered unit, not by legal name or UEN. The site says it is part of the 'Anjana Group of Companies'; its second outlet (6 Battery Road) may belong to another group company, so it is not counted (company-check/evidence/202315969E/2026-12-17-all-sethlui-feature.md). No headcount, revenue or job postings found. Adverse searches covered both the legal name and Anjana Kitchen. mas_alert is from a web search by legal name with no hit; the live MAS list was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

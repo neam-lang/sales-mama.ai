@@ -1,0 +1,7 @@
+{"uen": "202331793Z", "focus": "all",
+ "premises": {"seen": false, "detail": "only registry-derived directory listings repeat the Peninsula Plaza address; no contact page or map listing seen"},
+ "activity": [{"date": "2026-04-14", "what": "job listing for an engineering role in Tuas posted under the company name (date and text from a search result; page returned 404)", "snapshot": "company-check/evidence/202331793Z/2026-12-17-all-job-listing.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No official website found; one guessed domain (aimrecruit.com.sg) did not resolve. aimrecruit.com appears to be a UK firm and is not this company. Many job listings under this name appear on aggregators, but the business is registered as an employment agency, so they may be client vacancies and are not counted as headcount; a MyCareersFuture web search returned no posting page. No headcount or revenue found. Employment agency licence status is unknown: no licence number was seen and the MOM EA Directory was not queried. Adverse and MAS alert checks were by name through web search, plus one profile matched by UEN (company-check/evidence/202331793Z/2026-12-17-all-scam-sg-profile.md); the MAS list itself was not queried.",
+ "suspicious": []}

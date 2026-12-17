@@ -1,0 +1,9 @@
+{"uen": "202315969E", "focus": "all",
+ "website": {"url": "https://anjanakitchen.com", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202315969E/2026-12-17-all-anjana-kitchen-website.md"},
+ "premises": {"seen": true, "detail": "Anjana Kitchen restaurant at 2 Venture Drive #01-43/44, which includes the registered unit, per its website", "snapshot": "company-check/evidence/202315969E/2026-12-17-all-anjana-kitchen-website.md"},
+ "sites": [{"kind": "outlet", "name": "Anjana Kitchen Vision Exchange", "area": "Jurong East", "count": null, "source": "company site", "snapshot": "company-check/evidence/202315969E/2026-12-17-all-anjana-kitchen-website.md"}],
+ "activity": [{"date": "2026-07-28", "what": "Anjana Kitchen website pages published, listing the registered unit as an open outlet with online ordering", "snapshot": "company-check/evidence/202315969E/2026-12-17-all-anjana-kitchen-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website matched by the Anjana name plus the registered unit, not by legal name or UEN. The site says it is part of the 'Anjana Group of Companies'; its second outlet (6 Battery Road) may belong to another group company, so it is not counted (company-check/evidence/202315969E/2026-12-17-all-sethlui-feature.md). No headcount, revenue or job postings found. Adverse searches covered both the legal name and Anjana Kitchen. mas_alert is from a web search by legal name with no hit; the live MAS list was not queried.",
+ "suspicious": []}

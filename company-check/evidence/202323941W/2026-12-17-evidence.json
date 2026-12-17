@@ -1,0 +1,15 @@
+{
+  "uen": "202323941W",
+  "focus": "all",
+  "website": {"url": "https://shindo.academy/en", "shows_name": true, "shows_uen": true, "snapshot": "company-check/evidence/202323941W/2026-12-17-all-website.md"},
+  "premises": {"seen": false, "detail": "website home, academy and contact pages show no address; a third-party directory repeats the registered address only", "snapshot": "company-check/evidence/202323941W/2026-12-17-all-website.md"},
+  "activity": [
+    {"date": "2026-10-27", "what": "exchange with a business group in Wuxi, China (own website, self-reported)", "snapshot": "company-check/evidence/202323941W/2026-12-17-all-blog.md"},
+    {"date": "2026-04-11", "what": "lecture to business-school alumni in Heyuan, China (own website, self-reported)", "snapshot": "company-check/evidence/202323941W/2026-12-17-all-blog.md"},
+    {"date": "2026-02-09", "what": "course held in Chiang Mai, Thailand (own website, self-reported)", "snapshot": "company-check/evidence/202323941W/2026-12-17-all-blog.md"}
+  ],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Former names Shindo Life Skills Academy and Shindo AI Asia (third-party directory; latest change 10 May 2026). Dated activity in the last 12 months is outside Singapore. No MyCareersFuture postings found; headcount, revenue and sites unknown. Adverse searches covered the current name, one former name and the Chinese name. mas_alert is based on web search only, not a lookup in the MAS list itself.",
+  "suspicious": []
+}
