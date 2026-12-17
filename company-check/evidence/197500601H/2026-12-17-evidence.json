@@ -1,0 +1,11 @@
+{"uen": "197500601H", "focus": "all",
+ "website": {"url": "https://pohseng.com.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197500601H/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "shop at 227/229 New Bridge Road, the registered address, per the company site", "snapshot": "company-check/evidence/197500601H/2026-12-17-all-website.md"},
+ "headcount": [],
+ "revenue": [],
+ "sites": [{"kind": "outlet", "name": "Poh Seng Jewellers, New Bridge Road", "area": "Chinatown", "count": null, "source": "company site", "snapshot": "company-check/evidence/197500601H/2026-12-17-all-website.md"}],
+ "activity": [],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No clearly dated activity within 12 months: latest site posts are 30 Nov 2025 (just outside), and a Roots.gov.sg feature shows 17 Aug 2026 but also a 2020 update date. No staff or revenue figure or job postings found. UEN not seen on the home or about pages. Poh Heng Jewellery is a different company; its adverse news was excluded. MAS check was by web search only, no name hit; the live list was not viewed.",
+ "suspicious": []}
