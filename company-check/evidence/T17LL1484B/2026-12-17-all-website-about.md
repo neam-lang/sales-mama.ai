@@ -1,0 +1,5 @@
+- URL: https://www.primeac.com.sg/about-us
+- Item date: 2026 (latest timeline year)
+- Headline: Prime Accountants about page and timeline
+- Summary: Self-reported timeline gives staff strength of 12 in 2020, 32 in 2021, over 40 in 2022 and over 50 from 2023 to 2026, without saying which offices or entities are counted. It lists a Kuala Lumpur office and a Suzhou presence from 2024, and ACCA approved employer status in 2026.
+- Supports: E1 employees (scope unclear), A4 activity

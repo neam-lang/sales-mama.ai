@@ -1,0 +1,9 @@
+{"uen": "T17LL1484B", "focus": "all",
+ "website": {"url": "https://www.primeac.com.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T17LL1484B/2026-12-17-all-website-contact.md"},
+ "premises": {"seen": true, "detail": "office at the registered address per the contact page and the SME100 2023 listing", "snapshot": "company-check/evidence/T17LL1484B/2026-12-17-all-website-contact.md"},
+ "sites": [{"kind": "office", "name": "Prime Accountants LLP", "area": "Merchant Road", "count": null, "source": "company site", "snapshot": "company-check/evidence/T17LL1484B/2026-12-17-all-website-contact.md"}],
+ "activity": [{"date": "2026", "what": "named an ACCA approved employer (company timeline; month not given)", "snapshot": "company-check/evidence/T17LL1484B/2026-12-17-all-website-about.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Headcount not counted: the about page states staff strength over 50 for 2023 to 2026 but not whether that is this LLP alone or includes the Kuala Lumpur office, Suzhou presence or an acquired company (2026-12-17-all-website-about.md). The timeline puts incorporation in 2020 although the UEN is a 2017 one, and mentions a 2020 merger with another audit LLP; not explained. A Prospeo band of 21-50 staff is left out because it may mix in the unrelated UK firm Prime Accountants. No revenue found. MyCareersFuture search returned no pages from that site. MAS alert checked by web search only.",
+ "suspicious": []}

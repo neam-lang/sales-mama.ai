@@ -1,0 +1,5 @@
+- URL: https://www.primeac.com.sg/contact
+- Item date: unknown (site footer copyright 2023)
+- Headline: Prime Accountants contact page
+- Summary: The contact page gives the legal name Prime Accountants LLP and an office address matching the registered one at Merchant Road. The site's privacy policy, effective April 2022, also uses the legal name. No UEN appears on the pages read.
+- Supports: A3 website, P4 premises, S2 sites

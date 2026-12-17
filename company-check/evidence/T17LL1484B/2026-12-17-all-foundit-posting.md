@@ -1,0 +1,5 @@
+- URL: https://www.foundit.sg/job/senior-audit-associate-prime-accountants-llp-singapore-36520629
+- Item date: 2025-09-29
+- Headline: Senior Audit Associate, Prime Accountants LLP
+- Summary: Job board listing under the legal name for an audit role needing three to five years of experience. Details come from the search result because the page refused the fetch. The date falls outside the last 12 months, so it is not counted towards headcount or recent activity.
+- Supports: A4 activity (older than 12 months)

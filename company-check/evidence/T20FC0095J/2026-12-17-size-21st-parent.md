@@ -1,0 +1,5 @@
+- URL: https://21st.ai/en/companies/384809/no/oslo/travel-agency-tour-operator-and-other-reservation-service-and-related-activities/org-number-912083519-becuriou-as/summary
+- Item date: 2026-06-01 (financials last updated)
+- Headline: BECURIOU AS, Norwegian company profile
+- Summary: Third-party profile of the Norwegian head office company, number 912083519. It links becuriou.com, mentions a Singapore office, and shows 2025 operating income of about NOK 96.1 million and 6 employees. These are head office figures, not figures for the Singapore branch.
+- Supports: A3 website (context only; not E1 or S1 for the branch)

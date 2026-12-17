@@ -1,0 +1,5 @@
+- URL: https://www.becuriou.com/theteam
+- Item date: unknown (seen 2026-12-17)
+- Headline: beCuriou team page
+- Summary: The page states 12 employees for the whole business, across all countries. Among the staff profiles visible, one client relations role is shown as based in Singapore. The page does not give a total for the Singapore branch.
+- Supports: E1 employees

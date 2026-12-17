@@ -1,0 +1,237 @@
+{
+  "query": "T20FC0095J",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T20FC0095J",
+  "name": "BECURIOU AS SINGAPORE BRANCH",
+  "status": "Live Company",
+  "entity_type": "Foreign Company Branch",
+  "registered": "2020-10-05",
+  "ssic": "79102 ",
+  "address": "10 COLLYER QUAY #40-00 OCEAN FINANCIAL CENTRE Singapore 049315",
+  "verdict": "Likely legitimate",
+  "score": 60,
+  "reasons": [
+    "Physical or virtual: 80 live entities share this address: likely a registered-address service"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T20FC0095J by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-05-06 (5 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2020-10-05 (6.2 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 04",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "80 live entities share this address: likely a registered-address service",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at Ocean Financial Centre, 10 Collyer Quay (the registered building), in a serviced office centre, per the company's contact page; no unit number seen",
+      "source": "company-check/evidence/T20FC0095J/2026-12-17-identity-becuriou-site.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "inconclusive: 1 profiled team member shown as based in Singapore; the page gives no branch total · company site",
+      "source": "company-check/evidence/T20FC0095J/2026-12-17-size-becuriou-team.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.becuriou.com/ shows the legal name",
+      "source": "company-check/evidence/T20FC0095J/2026-12-17-identity-becuriou-site.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Collyer Quay (postal sector 04) (company site)",
+      "source": "company-check/evidence/T20FC0095J/2026-12-17-identity-becuriou-site.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 1,
+        "max": null,
+        "detail": "1 profiled team member shown as based in Singapore; the page gives no branch total",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T20FC0095J/2026-12-17-size-becuriou-team.md",
+        "text": "1 profiled team member shown as based in Singapore; the page gives no branch total · company site"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Collyer Quay (postal sector 04) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "beCuriou AS Singapore Branch, Ocean Financial Centre",
+          "area": "Collyer Quay (postal sector 04)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/T20FC0095J/2026-12-17-identity-becuriou-site.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 1,
+        "max": null,
+        "detail": "1 profiled team member shown as based in Singapore; the page gives no branch total",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T20FC0095J/2026-12-17-size-becuriou-team.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "beCuriou AS Singapore Branch, Ocean Financial Centre",
+        "area": "Collyer Quay (postal sector 04)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/T20FC0095J/2026-12-17-identity-becuriou-site.md"
+      }
+    ],
+    "uen": "T20FC0095J",
+    "focus": "all",
+    "website": {
+      "url": "https://www.becuriou.com/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T20FC0095J/2026-12-17-identity-becuriou-site.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office at Ocean Financial Centre, 10 Collyer Quay (the registered building), in a serviced office centre, per the company's contact page; no unit number seen",
+      "snapshot": "company-check/evidence/T20FC0095J/2026-12-17-identity-becuriou-site.md"
+    },
+    "mas_alert": false,
+    "notes": "Branch of Norway's BECURIOU AS (org. no. 912083519). Whole-company figures, not the branch's: the site states 12 employees; a third-party profile shows 6 employees and 2025 operating income of about NOK 96.1m. The site gives travel agent licence TA03416, which was not checked against the STB directory. No dated activity in the last 12 months, branch revenue or MyCareersFuture posting found; the careers page says it is not actively recruiting. The UEN check covers the home and contact pages. The adverse and MAS results mean nothing surfaced in web searches by name; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

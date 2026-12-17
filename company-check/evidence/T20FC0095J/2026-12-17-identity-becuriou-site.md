@@ -1,0 +1,5 @@
+- URL: https://www.becuriou.com/contact
+- Item date: unknown (seen 2026-12-17; home page footer copyright 2026)
+- Headline: beCuriou contact page
+- Summary: The travel company's site names beCuriou AS Singapore Branch and gives travel agent licence TA03416. It lists a Singapore office at Ocean Financial Centre, 10 Collyer Quay, in the Executive Centre (serviced offices). This matches the registered building; no unit number or UEN was seen.
+- Supports: A3 website, P4 premises, S2 sites
