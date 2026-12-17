@@ -1,0 +1,5 @@
+- URL: https://firefish.com/careers/
+- Item date: unknown (seen 2026-12-17)
+- Headline: Firefish careers page
+- Summary: The page advertises three roles: a partner covering Malaysia, Vietnam and Thailand, and brand consultants for Indonesia and Malaysia. None is described as a Singapore market role and none is dated. The page also warns that job scams are circulating and that only the firefish.com domain is genuine. No staff number is given.
+- Supports: A4 activity (undated), R1 adverse (context only)

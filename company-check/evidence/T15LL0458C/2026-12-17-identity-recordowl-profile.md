@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/firefish-branding-llp
+- Item date: unknown (seen 2026-12-17)
+- Headline: RecordOwl profile of Firefish Branding LLP
+- Summary: A third-party directory, matched by UEN, links the LLP to firefish.com and shows it live since March 2015. It says the registered address moved from Raffles Quay in May 2026 to a virtual office operated by Modetti, where 876 live entities are registered. FF Marketing Pte. Ltd. publishes the same website and phone numbers.
+- Supports: A3 website, P4 premises (virtual office)

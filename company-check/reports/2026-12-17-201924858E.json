@@ -1,0 +1,214 @@
+{
+  "query": "201924858E",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "201924858E",
+  "name": "FM ONE INTERNATIONAL PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2019-07-30",
+  "ssic": "71121 GENERAL BUILDING ENGINEERING SERVICES",
+  "address": "2 VENTURE DRIVE #24-01 VISION EXCHANGE Singapore 608526",
+  "verdict": "Likely legitimate",
+  "score": 60,
+  "reasons": [
+    "Physical or virtual: 181 live entities share this address: corporate secretary or virtual office"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "201924858E by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-31 (2 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2019-07-30 (7.4 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 60",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "181 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "The company site gives the registered Vision Exchange address as its headquarters. RecordOwl says 176 live entities share that unit, so it may be a virtual or registered office only",
+      "source": "company-check/evidence/201924858E/2026-12-17-all-fmone-site.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://fmone.ai/ shows the UEN",
+      "source": "company-check/evidence/201924858E/2026-12-17-all-fmone-site.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Jurong East (postal sector 60) (company site)",
+      "source": "company-check/evidence/201924858E/2026-12-17-all-fmone-site.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Jurong East (postal sector 60) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "FM One International headquarters, Vision Exchange",
+          "area": "Jurong East (postal sector 60)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/201924858E/2026-12-17-all-fmone-site.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "FM One International headquarters, Vision Exchange",
+        "area": "Jurong East (postal sector 60)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/201924858E/2026-12-17-all-fmone-site.md"
+      }
+    ],
+    "uen": "201924858E",
+    "focus": "all",
+    "date": "2026-12-17",
+    "website": {
+      "url": "https://fmone.ai/",
+      "shows_name": true,
+      "shows_uen": true,
+      "snapshot": "company-check/evidence/201924858E/2026-12-17-all-fmone-site.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "The company site gives the registered Vision Exchange address as its headquarters. RecordOwl says 176 live entities share that unit, so it may be a virtual or registered office only",
+      "snapshot": "company-check/evidence/201924858E/2026-12-17-all-fmone-site.md"
+    },
+    "mas_alert": false,
+    "notes": "No headcount, revenue, job postings or dated activity in the last 12 months found by name. The registered unit is heavily shared (company-check/evidence/201924858E/2026-12-17-all-recordowl-listing.md), so an operating office is not confirmed. A related company, FM One Management Pte. Ltd. (201100707E), uses the same website; RecordOwl shows it as struck off with conflicting status records, which concerns that company and not this one. Adverse searches were by name; the Scam.SG listing, matched by UEN, shows no reports (company-check/evidence/201924858E/2026-12-17-all-scamsg-listing.md). MAS Investor Alert List search for 'fm one' returned 0 results (company-check/evidence/201924858E/2026-12-17-all-mas-ial-search.md).",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

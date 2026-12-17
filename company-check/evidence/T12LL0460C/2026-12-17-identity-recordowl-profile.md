@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/liba-group-llp
+- Item date: unknown (seen 2026-12-17)
+- Headline: RecordOwl profile of LIBA GROUP LLP
+- Summary: A third-party directory, matched by UEN, shows the LLP live since March 2012, formerly Awong Associates, in art and graphic design. It says the registered Paya Lebar Square unit is a virtual office run by VOffice Singapore, shared by about 12,300 live entities. No jobs or government awards are listed.
+- Supports: P4 premises (virtual office)

@@ -1,8 +1,13 @@
 {
   "uen": "T12LL0460C",
   "focus": "all",
+  "premises": {
+    "seen": false,
+    "detail": "a directory says the registered unit is a virtual office run by VOffice Singapore, shared by about 12,300 live entities; no operating premises found",
+    "snapshot": "company-check/evidence/T12LL0460C/2026-12-17-identity-recordowl-profile.md"
+  },
   "adverse": [],
   "mas_alert": false,
-  "notes": "No website confirmed. Candidate: https://liba.studio/ (LIBA studio, Singapore design studio, founded 2012), which fits the LLP's brand name, 2012 registration and design activity but shows no legal name, UEN or address, so it is not counted (snapshot company-check/evidence/T12LL0460C/2026-12-17-identity-liba-studio-about.md). A third-party directory, read only as a search result, gives a different unit in the same building (#07-54; snapshot company-check/evidence/T12LL0460C/2026-12-17-identity-infoproff-listing.md). Premises not seen. No job posting, headcount, revenue or activity within 12 months found; the latest press found on the studio is from August 2017. Adverse and MAS results mean nothing surfaced in web searches by name; the MAS list itself was not queried. Libra Group Limited is a different company.",
+  "notes": "No website confirmed. Candidate: https://liba.studio/ (LIBA studio, Singapore design studio, founded 2012), which fits the LLP's brand name, 2012 registration and design activity but shows no legal name, UEN or address, so it is not counted (snapshot company-check/evidence/T12LL0460C/2026-12-17-identity-liba-studio-about.md). An older directory entry, read only as a search result, gives unit #07-54 in the same building (snapshot company-check/evidence/T12LL0460C/2026-12-17-identity-infoproff-listing.md). No job posting, headcount, revenue or activity within 12 months found; the latest press found on the studio is from August 2017. Adverse and MAS results mean nothing surfaced in web searches by name; the MAS list itself was not queried. Libra Group Limited is a different company.",
   "suspicious": []
 }

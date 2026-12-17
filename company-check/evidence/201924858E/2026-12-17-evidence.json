@@ -1,0 +1,8 @@
+{"uen": "201924858E", "focus": "all", "date": "2026-12-17",
+ "website": {"url": "https://fmone.ai/", "shows_name": true, "shows_uen": true, "snapshot": "company-check/evidence/201924858E/2026-12-17-all-fmone-site.md"},
+ "premises": {"seen": true, "detail": "The company site gives the registered Vision Exchange address as its headquarters. RecordOwl says 176 live entities share that unit, so it may be a virtual or registered office only", "snapshot": "company-check/evidence/201924858E/2026-12-17-all-fmone-site.md"},
+ "sites": [{"kind": "office", "name": "FM One International headquarters, Vision Exchange", "area": "Jurong East (postal sector 60)", "count": null, "source": "company site", "snapshot": "company-check/evidence/201924858E/2026-12-17-all-fmone-site.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No headcount, revenue, job postings or dated activity in the last 12 months found by name. The registered unit is heavily shared (company-check/evidence/201924858E/2026-12-17-all-recordowl-listing.md), so an operating office is not confirmed. A related company, FM One Management Pte. Ltd. (201100707E), uses the same website; RecordOwl shows it as struck off with conflicting status records, which concerns that company and not this one. Adverse searches were by name; the Scam.SG listing, matched by UEN, shows no reports (company-check/evidence/201924858E/2026-12-17-all-scamsg-listing.md). MAS Investor Alert List search for 'fm one' returned 0 results (company-check/evidence/201924858E/2026-12-17-all-mas-ial-search.md).",
+ "suspicious": []}

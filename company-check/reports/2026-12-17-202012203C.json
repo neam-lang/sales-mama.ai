@@ -1,0 +1,199 @@
+{
+  "query": "202012203C",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202012203C",
+  "name": "YQN LINK INTERNATIONAL LOGISTICS (SG) PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2020-04-24",
+  "ssic": "52291 ",
+  "address": "10 ANSON ROAD #28-01 INTERNATIONAL PLAZA Singapore 079903",
+  "verdict": "Caution",
+  "score": 55,
+  "reasons": [
+    "Physical or virtual: 110 live entities share this address: corporate secretary or virtual office",
+    "Premises seen: No contact page or business listing confirms an office; US shipping records give 390 Havelock Road #07-01, not the registered Anson Road address",
+    "Website identity: https://www.yqn.com/intro/about-us: name/UEN not shown",
+    "Recent activity: nothing found in 12 months"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202012203C by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-31 (2 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2020-04-24 (6.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 07",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "110 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "No contact page or business listing confirms an office; US shipping records give 390 Havelock Road #07-01, not the registered Anson Road address",
+      "source": "company-check/evidence/202012203C/2026-12-17-all-shipments.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.yqn.com/intro/about-us: name/UEN not shown",
+      "source": "company-check/evidence/202012203C/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "warn",
+      "detail": "nothing found in 12 months",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2025-11-20",
+        "what": "Latest visible US-bound shipment with this company as shipper (over 12 months before the check date)",
+        "snapshot": "company-check/evidence/202012203C/2026-12-17-all-shipments.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "202012203C",
+    "focus": "all",
+    "website": {
+      "url": "https://www.yqn.com/intro/about-us",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202012203C/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": false,
+      "detail": "No contact page or business listing confirms an office; US shipping records give 390 Havelock Road #07-01, not the registered Anson Road address",
+      "snapshot": "company-check/evidence/202012203C/2026-12-17-all-shipments.md"
+    },
+    "mas_alert": false,
+    "notes": "Website is the YQN group's; only its About page was read, and the link to this entity is by name. Group claims 1500+ staff worldwide (not counted) and lists a Singapore branch without an address. No MyCareersFuture postings found by web search; JobStreet page returned 403. MAS check was by web search, not a direct list query.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}

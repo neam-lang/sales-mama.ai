@@ -1,0 +1,197 @@
+{
+  "query": "T15LL0458C",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T15LL0458C",
+  "name": "FIREFISH BRANDING LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2015-03-20",
+  "ssic": "70201 BRANDING CONSULTANCY SERVICES",
+  "address": "14 ROBINSON ROAD #08-01A FAR EAST FINANCE BUILDING Singapore 048545",
+  "verdict": "Likely legitimate",
+  "score": 60,
+  "reasons": [
+    "Physical or virtual: 892 live entities share this address: corporate secretary or virtual office",
+    "Website identity: https://firefish.com/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T15LL0458C by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-04-13",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2015-03-20 (11.7 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 04",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "892 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "the company's contact page gives the registered address as its Singapore office; a directory says that unit is a virtual office with 876 live entities registered, so a staffed office is not confirmed",
+      "source": "company-check/evidence/T15LL0458C/2026-12-17-identity-firefish-contact.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://firefish.com/: name/UEN not shown",
+      "source": "company-check/evidence/T15LL0458C/2026-12-17-identity-firefish-contact.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. international trade mark held by the LLP (Class 42) published in the UK Trade Marks Journal",
+      "source": "company-check/evidence/T15LL0458C/2026-12-17-people-uk-trademark-journal.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-06-19",
+        "what": "international trade mark held by the LLP (Class 42) published in the UK Trade Marks Journal",
+        "snapshot": "company-check/evidence/T15LL0458C/2026-12-17-people-uk-trademark-journal.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "T15LL0458C",
+    "focus": "all",
+    "website": {
+      "url": "https://firefish.com/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T15LL0458C/2026-12-17-identity-firefish-contact.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "the company's contact page gives the registered address as its Singapore office; a directory says that unit is a virtual office with 876 live entities registered, so a staffed office is not confirmed",
+      "snapshot": "company-check/evidence/T15LL0458C/2026-12-17-identity-firefish-contact.md"
+    },
+    "mas_alert": false,
+    "notes": "The site shows the brand names Firefish and Firefish Branding but not the legal name or UEN on the pages viewed (home, contact, profile, careers); the link to the LLP rests on the matching registered unit and a directory entry (snapshot company-check/evidence/T15LL0458C/2026-12-17-identity-recordowl-profile.md). FF Marketing Pte. Ltd. (202508782D) uses the same website and phone numbers. Overseas offices and the three overseas-market roles on the careers page are brand-level and not counted. No Singapore headcount or revenue found; Glassdoor shows the size as unknown. The careers page warns of circulating job scams and says only firefish.com is genuine (context, not adverse). Adverse and MAS results mean nothing surfaced in web searches by name; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+- URL: https://firefish.com/contact/
+- Item date: unknown (seen 2026-12-17)
+- Headline: Firefish contact page
+- Summary: The branding consultancy's contact page lists a Singapore office at 14 Robinson Road #08-01A, the same unit as the registered address, with a local phone number and email. It also lists offices in Shanghai, Kuala Lumpur, London, Jakarta and New York. No legal entity name or UEN is shown.
+- Supports: A3 website, P4 premises

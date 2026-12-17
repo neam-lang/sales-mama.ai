@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/kloge-llp
+- Item date: 2026-11-26 (record last changed, per the page)
+- Headline: RecordOwl profile of KLOGE LLP
+- Summary: A third-party directory, matched by UEN, shows the LLP live since July 2012, with online education marketplaces as its main activity. It notes that 84 live entities share the registered Marina Boulevard unit, which may mean a registered-address or virtual office. No jobs or government awards are listed.
+- Supports: P4 premises (shared address)

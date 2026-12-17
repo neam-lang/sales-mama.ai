@@ -1,0 +1,5 @@
+- URL: https://panjiva.com/Yqn-Link-International-Logistics/185304793
+- Item date: 2025-11-20 (latest visible shipment)
+- Headline: US import records with YQN Link International Logistics (SG) as shipper
+- Summary: Trade database shows 78 US shipments in total, with visible records from October and November 2025. The shipper address is 390 Havelock Road #07-01, King's Centre, which differs from the registered Anson Road address. Matched by legal name.
+- Supports: P4 premises, A4 activity

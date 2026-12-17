@@ -1,0 +1,5 @@
+- URL: https://www.ipo.gov.uk/t-tmj/tm-journals/2026-025/WO0000001908298.html
+- Item date: 2026-06-19
+- Headline: UK Trade Marks Journal 2026/025, international registration for FIREFISH BRANDING LLP
+- Summary: The UK journal of 19 June 2026 carries an international trade mark in Class 42 held by Firefish Branding LLP, with Singapore as the office of origin. The registration and UK designation are dated 5 November 2025. Read as a search result, because the page itself returned 403.
+- Supports: A4 activity

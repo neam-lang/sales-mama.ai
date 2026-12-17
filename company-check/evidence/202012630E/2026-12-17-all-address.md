@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/sky-corporate-services-pte-ltd
+- Item date: unknown; read 2026-12-17
+- Headline: Directory entry for Sky Corporate Services, a virtual office provider
+- Summary: The directory's overview text places a different company, which rents out virtual offices, at 10 Anson Road #18-11, the same unit as this company's registered address. It does not mention this company, and no link between the two is stated.
+- Supports: P4 premises (context only)

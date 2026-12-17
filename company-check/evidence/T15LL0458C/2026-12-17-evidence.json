@@ -1,0 +1,26 @@
+{
+  "uen": "T15LL0458C",
+  "focus": "all",
+  "website": {
+    "url": "https://firefish.com/",
+    "shows_name": false,
+    "shows_uen": false,
+    "snapshot": "company-check/evidence/T15LL0458C/2026-12-17-identity-firefish-contact.md"
+  },
+  "premises": {
+    "seen": true,
+    "detail": "the company's contact page gives the registered address as its Singapore office; a directory says that unit is a virtual office with 876 live entities registered, so a staffed office is not confirmed",
+    "snapshot": "company-check/evidence/T15LL0458C/2026-12-17-identity-firefish-contact.md"
+  },
+  "activity": [
+    {
+      "date": "2026-06-19",
+      "what": "international trade mark held by the LLP (Class 42) published in the UK Trade Marks Journal",
+      "snapshot": "company-check/evidence/T15LL0458C/2026-12-17-people-uk-trademark-journal.md"
+    }
+  ],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "The site shows the brand names Firefish and Firefish Branding but not the legal name or UEN on the pages viewed (home, contact, profile, careers); the link to the LLP rests on the matching registered unit and a directory entry (snapshot company-check/evidence/T15LL0458C/2026-12-17-identity-recordowl-profile.md). FF Marketing Pte. Ltd. (202508782D) uses the same website and phone numbers. Overseas offices and the three overseas-market roles on the careers page are brand-level and not counted. No Singapore headcount or revenue found; Glassdoor shows the size as unknown. The careers page warns of circulating job scams and says only firefish.com is genuine (context, not adverse). Adverse and MAS results mean nothing surfaced in web searches by name; the MAS list itself was not queried.",
+  "suspicious": []
+}

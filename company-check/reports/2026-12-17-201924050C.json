@@ -1,0 +1,264 @@
+{
+  "query": "201924050C",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "201924050C",
+  "name": "THE IMMIGRATION PEOPLE PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2019-07-24",
+  "ssic": "70201 CORPORATE SINGAPORE IMMIGRATION LAW",
+  "address": "10 ANSON ROAD #32-01 INTERNATIONAL PLAZA Singapore 079903",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Physical or virtual: 49 live entities share this address: likely a registered-address service"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "201924050C by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-01-12 (9 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-01-30",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2019-07-24 (7.4 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 07",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "49 live entities share this address: likely a registered-address service",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Office at the registered address, 10 Anson Road #32-01 International Plaza, per the company site, with phone and opening hours",
+      "source": "company-check/evidence/201924050C/2026-12-17-all-tip-site.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "16 distinct staff shown on the Our People page; no total stated and the employing entity is not named · company site",
+      "source": "company-check/evidence/201924050C/2026-12-17-all-tip-team-page.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.tip.com.sg/ shows the legal name",
+      "source": "company-check/evidence/201924050C/2026-12-17-all-tip-site.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. Issued a paid press release promoting its permanent residence application services",
+      "source": "company-check/evidence/201924050C/2026-12-17-all-pr-release.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Anson Road (postal sector 07) (company site)",
+      "source": "company-check/evidence/201924050C/2026-12-17-all-tip-site.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 16,
+        "max": null,
+        "detail": "16 distinct staff shown on the Our People page; no total stated and the employing entity is not named",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/201924050C/2026-12-17-all-tip-team-page.md",
+        "text": "16 distinct staff shown on the Our People page; no total stated and the employing entity is not named · company site"
+      },
+      {
+        "kind": "size_band",
+        "min": 11,
+        "max": 50,
+        "detail": "Directory band of 11 to 50 employees, from a search-result summary; matched by name",
+        "source": "SGPGrid",
+        "estimate": true,
+        "snapshot": "company-check/evidence/201924050C/2026-12-17-all-sgpgrid-size.md",
+        "text": "Directory band of 11 to 50 employees, from a search-result summary; matched by name · SGPGrid, estimate"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Anson Road (postal sector 07) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "The Immigration People, International Plaza",
+          "area": "Anson Road (postal sector 07)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/201924050C/2026-12-17-all-tip-site.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-07-19",
+        "what": "Issued a paid press release promoting its permanent residence application services",
+        "snapshot": "company-check/evidence/201924050C/2026-12-17-all-pr-release.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 16,
+        "max": null,
+        "detail": "16 distinct staff shown on the Our People page; no total stated and the employing entity is not named",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/201924050C/2026-12-17-all-tip-team-page.md"
+      },
+      {
+        "kind": "size_band",
+        "min": 11,
+        "max": 50,
+        "detail": "Directory band of 11 to 50 employees, from a search-result summary; matched by name",
+        "source": "SGPGrid",
+        "estimate": true,
+        "snapshot": "company-check/evidence/201924050C/2026-12-17-all-sgpgrid-size.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "The Immigration People, International Plaza",
+        "area": "Anson Road (postal sector 07)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/201924050C/2026-12-17-all-tip-site.md"
+      }
+    ],
+    "uen": "201924050C",
+    "focus": "all",
+    "date": "2026-12-17",
+    "website": {
+      "url": "https://www.tip.com.sg/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/201924050C/2026-12-17-all-tip-site.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Office at the registered address, 10 Anson Road #32-01 International Plaza, per the company site, with phone and opening hours",
+      "snapshot": "company-check/evidence/201924050C/2026-12-17-all-tip-site.md"
+    },
+    "mas_alert": false,
+    "notes": "The site shows the name without 'Pte. Ltd.' and no UEN on the pages read; it is tied to this company by the matching name and registered unit. Search results mention related firms (The Enterprise People, Swift Pass, TIP & Associates), which are not counted, though some team-page staff could work for them. No revenue or MyCareersFuture postings found; the JobStreet page could not be opened. Adverse searches were by name; the Scam.SG listing, matched by UEN, shows no reports. A 2025 CCCS court action against immigration consultancies names other firms, not this one (company-check/evidence/201924050C/2026-12-17-all-cccs-orders.md). MAS Investor Alert List search for 'immigration people' returned 0 results (company-check/evidence/201924050C/2026-12-17-all-mas-ial-search.md).",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

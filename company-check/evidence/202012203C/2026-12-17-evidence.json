@@ -1,0 +1,8 @@
+{"uen": "202012203C", "focus": "all",
+ "website": {"url": "https://www.yqn.com/intro/about-us", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202012203C/2026-12-17-all-website.md"},
+ "premises": {"seen": false, "detail": "No contact page or business listing confirms an office; US shipping records give 390 Havelock Road #07-01, not the registered Anson Road address", "snapshot": "company-check/evidence/202012203C/2026-12-17-all-shipments.md"},
+ "activity": [{"date": "2025-11-20", "what": "Latest visible US-bound shipment with this company as shipper (over 12 months before the check date)", "snapshot": "company-check/evidence/202012203C/2026-12-17-all-shipments.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website is the YQN group's; only its About page was read, and the link to this entity is by name. Group claims 1500+ staff worldwide (not counted) and lists a Singapore branch without an address. No MyCareersFuture postings found by web search; JobStreet page returned 403. MAS check was by web search, not a direct list query.",
+ "suspicious": []}

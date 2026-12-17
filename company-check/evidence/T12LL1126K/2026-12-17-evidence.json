@@ -1,11 +1,26 @@
 {
   "uen": "T12LL1126K",
   "focus": "all",
-  "website": {"url": "https://www.cmfas.com.sg/", "shows_name": true, "shows_uen": true, "snapshot": "company-check/evidence/T12LL1126K/2026-12-17-identity-cmfas-contact.md"},
-  "premises": {"seen": true, "detail": "contact page gives Level 11, 8 Marina Boulevard, matching the registered address; visits by appointment only", "snapshot": "company-check/evidence/T12LL1126K/2026-12-17-identity-cmfas-contact.md"},
-  "activity": [{"date": "2026-09-30", "what": "CMFAS Academy site is maintained: it comments on a regulator action of this date (the date is the event's, not the page edit's)", "snapshot": "company-check/evidence/T12LL1126K/2026-12-17-people-cmfas-home.md"}],
+  "website": {
+    "url": "https://www.cmfas.com.sg/",
+    "shows_name": true,
+    "shows_uen": true,
+    "snapshot": "company-check/evidence/T12LL1126K/2026-12-17-identity-cmfas-contact.md"
+  },
+  "premises": {
+    "seen": true,
+    "detail": "contact page gives Level 11, 8 Marina Boulevard, matching the registered address; visits by appointment only; a directory says 84 live entities share the unit, so it may be a serviced or virtual office",
+    "snapshot": "company-check/evidence/T12LL1126K/2026-12-17-identity-cmfas-contact.md"
+  },
+  "activity": [
+    {
+      "date": "2026-09-30",
+      "what": "CMFAS Academy site is maintained: it comments on a regulator action of this date (the date is the event's, not the page edit's)",
+      "snapshot": "company-check/evidence/T12LL1126K/2026-12-17-people-cmfas-home.md"
+    }
+  ],
   "adverse": [],
   "mas_alert": false,
-  "notes": "The CMFAS Academy brand is owned by CMFAS EDTECH LLC (US); KLOGE LLP handles corporate sales, invoicing, customer service and collections. Legal name and UEN are on the contact page, not the home page. kloge.com redirects to this site. No headcount, job posting or revenue found. The premises evidence is the company's own contact page only. Adverse and MAS results mean nothing surfaced in web searches for Kloge and CMFAS Academy; the MAS list itself was not queried. A 2026 fraudulent CMFAS course reported in the news misused the names of IBF and MAS; the search result did not name this company.",
+  "notes": "The CMFAS Academy brand is owned by CMFAS EDTECH LLC (US); KLOGE LLP handles corporate sales, invoicing, customer service and collections. Legal name and UEN are on the contact page, not the home page. kloge.com redirects to this site. No headcount, job posting or revenue found. Shared-unit count: company-check/evidence/T12LL1126K/2026-12-17-identity-recordowl-profile.md. Adverse and MAS results mean nothing surfaced in web searches for Kloge and CMFAS Academy; the MAS list itself was not queried. A 2026 fraudulent CMFAS course reported in the news misused the names of IBF and MAS; the search result did not name this company.",
   "suspicious": []
 }

@@ -1,0 +1,5 @@
+- URL: https://www.yqn.com/intro/about-us
+- Item date: unknown (page timeline runs to 2025-10); read 2026-12-17
+- Headline: YQN group About Us page
+- Summary: Shanghai-headquartered digital freight forwarder lists Singapore among its global branches, without a local address, legal entity name or UEN. Staff figures are group-wide only. The tie to this Singapore company is by name, not stated on the page.
+- Supports: A3 website
