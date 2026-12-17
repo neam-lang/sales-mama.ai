@@ -1,0 +1,6 @@
+{"uen": "201926508K", "focus": "all",
+ "website": {"url": "https://www.facesec.com/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/201926508K/2026-12-17-all-website.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Registered at a private residence, so no premises or outlets searched. A directory lists facesec.com and physce.com for this UEN, but the pages read name only FaceSec Japan Co., Ltd. (Tokyo) and PHYSCE LLC (California); no page states how they relate to this company. SGPGrid's 'Facesec Singapore' profile shows 51-200 employees in search results, but the page was blocked and no UEN match was seen, so it is not counted. A PHYSCE trademark filed 2024-05-15 is listed under the company's name. No job postings, activity in the last 12 months or revenue found. MAS list checked by web search only.",
+ "suspicious": []}

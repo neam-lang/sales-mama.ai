@@ -1,0 +1,5 @@
+- URL: https://www.raise.sg/directory/alfya-atelier/
+- Item date: unknown (latest reporting year 2026)
+- Headline: Alfya Atelier member profile (raiSE social enterprise directory)
+- Summary: Matched by UEN. Lists the business as an emerging social enterprise and a member since 2020, offering sewing classes, tailoring, embroidery, bag prototyping and upcycling. Links to alfyaatelier.com. The impact summary covers April 2025 to April 2026, but the report itself is not yet published and no staff numbers appear.
+- Supports: A3 website, A4 activity

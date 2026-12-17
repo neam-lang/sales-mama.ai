@@ -1,0 +1,5 @@
+- URL: https://www.jobleads.com/sg/job/ff-e-designer--singapore--e197a68fab711d7504b6ff24afa2b784e
+- Item date: unknown
+- Headline: FF&E Designer, ONA Design Inc Pte Ltd (search excerpt only)
+- Summary: Search excerpt shows a full-time, on-site Singapore role at the company needing seven or more years of hospitality project experience. The page refused access, and the excerpt has no calendar date, so it is not counted as a posting in the last 12 months.
+- Supports: A4 activity (undated), E1 employees (not counted)

@@ -1,0 +1,5 @@
+- URL: https://www.alfyaatelier.com/
+- Item date: unknown (footer copyright 2026)
+- Headline: Alfya Atelier company website
+- Summary: Live site under the Alfya Atelier brand. It shows neither the full legal name with LLP nor the UEN. It gives a location in postal sector 52 and asks visitors to make contact for the full address. No team size is stated. The raiSE directory links this domain to the UEN.
+- Supports: A3 website

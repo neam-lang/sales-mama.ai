@@ -1,0 +1,5 @@
+- URL: https://impactbpo.com/
+- Item date: unknown (2026 copyright year)
+- Headline: Impact BPO Services home page
+- Summary: Shows the legal name Impact BPO Services Pte Ltd and Singapore employment agency licence 21C0571, but no UEN. Says it was set up in 2019 and describes a "service group" of over 200 headcount in manpower augmentation; it does not say whether that covers Malaysia or workers placed with clients.
+- Supports: A3 website, E1 employees (group-level context only)

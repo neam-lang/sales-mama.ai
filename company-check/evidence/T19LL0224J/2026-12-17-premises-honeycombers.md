@@ -1,0 +1,5 @@
+- URL: https://thehoneycombers.com/singapore/sewing-classes-in-singapore/
+- Item date: 2022-06-29
+- Headline: Sewing classes in Singapore (Honeycombers)
+- Summary: A 2022 guide places Alfya Atelier's beginner sewing classes at BizHub 28, #06-08, 28 Senang Crescent. The listing is over four years old and the company's current site does not repeat it, so it is not proof of a present studio there.
+- Supports: P4 premises (historic)

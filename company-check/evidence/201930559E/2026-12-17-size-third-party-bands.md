@@ -1,0 +1,5 @@
+- URL: https://talents.vaia.com/companies/impact-bpo-services-pte-ltd
+- Item date: unknown
+- Headline: Third-party size bands for Impact BPO
+- Summary: Vaia shows 50-100 employees, while ZoomInfo (https://www.zoominfo.com/c/impact-bpo/546791358) shows 1-10. The two conflict, neither explains its basis, and ZoomInfo does not use the full legal name. Read from search-result excerpts only, so not counted as headcount.
+- Supports: E1 employees (context only)

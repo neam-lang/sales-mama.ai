@@ -1,0 +1,5 @@
+- URL: https://www.internsg.com/job/ona-design-inc-ffe-deisgner
+- Item date: 2024-05-13
+- Headline: Ona Design Inc, FF&E Designer (closed listing)
+- Summary: Closed listing for a furniture and fittings design role, again pointing to onadesigninc.com. Profile says the studio covers concept through to management and works with international hotel operators. No UEN, street address or staff number is given. Older than 12 months, so not counted as recent activity.
+- Supports: A3 website, A4 activity (older than 12 months)

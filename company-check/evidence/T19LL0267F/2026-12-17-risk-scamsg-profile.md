@@ -1,0 +1,5 @@
+- URL: https://scam.sg/companies/T19LL0267F/gp-events-llp
+- Item date: 2026-10-07 (last scan shown on the page)
+- Headline: GP EVENTS LLP business review (Scam.SG)
+- Summary: Auto-generated directory profile, matched by UEN. It shows no scam reports, community reviews or flags, and records no website or trading name. The site relies on community submissions, so an empty record is not a clearance.
+- Supports: R1 adverse (none found), A3 website (none listed)

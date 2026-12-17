@@ -1,0 +1,5 @@
+- URL: https://www.impactbpo.com/contact/
+- Item date: unknown
+- Headline: Impact BPO contact page
+- Summary: Gives a Singapore office at 380 Jalan Besar, ARC 380, unit #09-05, and a Malaysian office in Petaling Jaya. The Singapore building matches the registered address, but the registered unit is #07-10.
+- Supports: P4 premises, S2 sites

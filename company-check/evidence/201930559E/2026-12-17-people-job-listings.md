@@ -1,0 +1,5 @@
+- URL: https://www.jobleads.com/sg/job/customer-service-officer--singapore--ed39cfc31e4b2cbd01ff90967990da24e
+- Item date: unknown
+- Headline: Customer Service Officer, Impact BPO Services (JobLeads)
+- Summary: Search results show several roles advertised under the company's name on JobLeads, Foundit and Indeed, including customer service and safety manager posts. No calendar dates are visible and the pages refused the fetch, so they cannot be placed within the last 12 months. As an agency, some roles may be for clients.
+- Supports: A4 activity (undated)

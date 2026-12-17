@@ -1,0 +1,5 @@
+- URL: https://www.internsg.com/job/ona-design-inc-pte-ltd-interior-designer/
+- Item date: 2023-06-13
+- Headline: ONA Design Inc Pte Ltd, Interior Designer (closed listing)
+- Summary: Closed job listing naming the company and the site onadesigninc.com. It describes a Singapore and Seoul design studio for hospitality and high-end homes in Asia-Pacific. The address then given was 85 Club Street, not the current registered unit at Wintech Centre.
+- Supports: A3 website, P4 premises (older address)
