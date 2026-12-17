@@ -1,0 +1,14 @@
+{
+  "uen": "T11LL1320L",
+  "focus": "all",
+  "website": {
+    "url": "https://www.auto101.com.sg/",
+    "shows_name": false,
+    "shows_uen": false,
+    "snapshot": "company-check/evidence/T11LL1320L/2026-12-17-all-website.md"
+  },
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "The website names a different legal entity, Auto 101 (S) Pte Ltd (UEN 202415644E), at the same unit as this LLP's registered address; third-party profiles link the site to this LLP. The trade may now run through the Pte Ltd, so confirm which entity is the buyer. The workshop is visible at the registered unit, but it is not counted as this LLP's premises or site for that reason. No job postings, staff number, revenue or dated activity found for the LLP. Adverse and MAS checks were by web search only, name match.",
+  "suspicious": []
+}

@@ -1,0 +1,43 @@
+{
+  "uen": "T08LL0528B",
+  "focus": "all",
+  "website": {
+    "url": "https://phannee.com",
+    "snapshot": "company-check/evidence/T08LL0528B/2026-12-17-all-licensed-outlets.md"
+  },
+  "premises": {
+    "seen": true,
+    "detail": "Three supermarket outlets licensed to the LLP, per a third-party directory drawing on public licence lists; nothing seen confirming an office at the registered address",
+    "snapshot": "company-check/evidence/T08LL0528B/2026-12-17-all-licensed-outlets.md"
+  },
+  "sites": [
+    {
+      "kind": "outlet",
+      "name": "Supermarket, Westlite Woodlands Dormitory",
+      "area": "Woodlands (737723)",
+      "count": null,
+      "source": "recordowl.com, citing public supermarket licence list",
+      "snapshot": "company-check/evidence/T08LL0528B/2026-12-17-all-licensed-outlets.md"
+    },
+    {
+      "kind": "outlet",
+      "name": "Supermarket, Cochrane Lodge II",
+      "area": "Admiralty Road West (757444)",
+      "count": null,
+      "source": "recordowl.com, citing public supermarket licence list",
+      "snapshot": "company-check/evidence/T08LL0528B/2026-12-17-all-licensed-outlets.md"
+    },
+    {
+      "kind": "outlet",
+      "name": "Supermarket, 2B Yishun Avenue 7",
+      "area": "Yishun (768929)",
+      "count": null,
+      "source": "recordowl.com, citing public supermarket licence list",
+      "snapshot": "company-check/evidence/T08LL0528B/2026-12-17-all-licensed-outlets.md"
+    }
+  ],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "phannee.com returned 404 on two tries on 2026-12-17; it is named as the website only by the directory, so name and UEN on it are unknown. The directory quotes that site as saying Phan Nee Investment manages 4 supermarkets in dormitories; that may mean the separate Phan Nee Investments (S) Pte. Ltd., so the figure was not counted. Outlets come from a third-party copy of licence data, not checked at the licensing agency. The tobacco licence shown ended 2026-05-23; renewal unknown. No headcount, revenue, job postings or dated activity found. mas_alert false means web search surfaced no listing; the list itself was not queried. Not in the MOM demerit list dated 2026-12-17 (snapshot 2026-12-17-all-mom-demerit-list.md).",
+  "suspicious": []
+}

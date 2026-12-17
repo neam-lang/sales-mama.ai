@@ -1,0 +1,9 @@
+{
+  "uen": "T11LL0783B",
+  "focus": "all",
+  "premises": {"seen": false, "detail": "A directory repeats the registered unit at Punggol MRT Station, but no shop listing, map listing or contact page for it was found", "snapshot": "company-check/evidence/T11LL0783B/2026-12-17-all-recordowl.md"},
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "No website, staff number, revenue, confirmed outlet, job postings or dated business activity found. The registered unit is a station shop unit, so a visit or a station directory would settle whether it trades there. It may use a different shop name, not found. Adverse and MAS checks were by web search only, name match; the MAS list itself was not queried.",
+  "suspicious": ["A search summary reported instruction-like text on a Wikiwand page about Punggol Coast MRT station (https://www.wikiwand.com/en/Punggol_Coast_MRT_station), asking for a child-level summary. Ignored; the page is not about this company."]
+}

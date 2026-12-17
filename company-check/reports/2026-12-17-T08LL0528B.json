@@ -1,0 +1,240 @@
+{
+  "query": "T08LL0528B",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T08LL0528B",
+  "name": "PHAN NEE TRADING LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2008-04-30",
+  "ssic": "47102 ",
+  "address": "8B ADMIRALTY STREET #06-01 8B @ ADMIRALTY Singapore 757440",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T08LL0528B by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-09-30",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2008-04-30 (18.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 75",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "9 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Three supermarket outlets licensed to the LLP, per a third-party directory drawing on public licence lists; nothing seen confirming an office at the registered address",
+      "source": "company-check/evidence/T08LL0528B/2026-12-17-all-licensed-outlets.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "https://phannee.com: identity not checked",
+      "source": "company-check/evidence/T08LL0528B/2026-12-17-all-licensed-outlets.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "3 outlets: Woodlands (737723), Admiralty Road West (757444), Yishun (768929) (recordowl.com, citing public supermarket licence list)",
+      "source": "company-check/evidence/T08LL0528B/2026-12-17-all-licensed-outlets.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 3,
+      "multi": true,
+      "text": "3 outlets: Woodlands (737723), Admiralty Road West (757444), Yishun (768929) (recordowl.com, citing public supermarket licence list)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "Supermarket, Westlite Woodlands Dormitory",
+          "area": "Woodlands (737723)",
+          "count": null,
+          "source": "recordowl.com, citing public supermarket licence list",
+          "snapshot": "company-check/evidence/T08LL0528B/2026-12-17-all-licensed-outlets.md"
+        },
+        {
+          "kind": "outlet",
+          "name": "Supermarket, Cochrane Lodge II",
+          "area": "Admiralty Road West (757444)",
+          "count": null,
+          "source": "recordowl.com, citing public supermarket licence list",
+          "snapshot": "company-check/evidence/T08LL0528B/2026-12-17-all-licensed-outlets.md"
+        },
+        {
+          "kind": "outlet",
+          "name": "Supermarket, 2B Yishun Avenue 7",
+          "area": "Yishun (768929)",
+          "count": null,
+          "source": "recordowl.com, citing public supermarket licence list",
+          "snapshot": "company-check/evidence/T08LL0528B/2026-12-17-all-licensed-outlets.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "Supermarket, Westlite Woodlands Dormitory",
+        "area": "Woodlands (737723)",
+        "count": null,
+        "source": "recordowl.com, citing public supermarket licence list",
+        "snapshot": "company-check/evidence/T08LL0528B/2026-12-17-all-licensed-outlets.md"
+      },
+      {
+        "kind": "outlet",
+        "name": "Supermarket, Cochrane Lodge II",
+        "area": "Admiralty Road West (757444)",
+        "count": null,
+        "source": "recordowl.com, citing public supermarket licence list",
+        "snapshot": "company-check/evidence/T08LL0528B/2026-12-17-all-licensed-outlets.md"
+      },
+      {
+        "kind": "outlet",
+        "name": "Supermarket, 2B Yishun Avenue 7",
+        "area": "Yishun (768929)",
+        "count": null,
+        "source": "recordowl.com, citing public supermarket licence list",
+        "snapshot": "company-check/evidence/T08LL0528B/2026-12-17-all-licensed-outlets.md"
+      }
+    ],
+    "uen": "T08LL0528B",
+    "focus": "all",
+    "website": {
+      "url": "https://phannee.com",
+      "snapshot": "company-check/evidence/T08LL0528B/2026-12-17-all-licensed-outlets.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Three supermarket outlets licensed to the LLP, per a third-party directory drawing on public licence lists; nothing seen confirming an office at the registered address",
+      "snapshot": "company-check/evidence/T08LL0528B/2026-12-17-all-licensed-outlets.md"
+    },
+    "mas_alert": false,
+    "notes": "phannee.com returned 404 on two tries on 2026-12-17; it is named as the website only by the directory, so name and UEN on it are unknown. The directory quotes that site as saying Phan Nee Investment manages 4 supermarkets in dormitories; that may mean the separate Phan Nee Investments (S) Pte. Ltd., so the figure was not counted. Outlets come from a third-party copy of licence data, not checked at the licensing agency. The tobacco licence shown ended 2026-05-23; renewal unknown. No headcount, revenue, job postings or dated activity found. mas_alert false means web search surfaced no listing; the list itself was not queried. Not in the MOM demerit list dated 2026-12-17 (snapshot 2026-12-17-all-mom-demerit-list.md).",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites"
+    ]
+  }
+}
