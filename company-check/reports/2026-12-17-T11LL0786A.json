@@ -1,0 +1,225 @@
+{
+  "query": "T11LL0786A",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T11LL0786A",
+  "name": "RHTLAW ASIA LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2011-04-28",
+  "ssic": "69101 ",
+  "address": "16 COLLYER QUAY #08-00 COLLYER QUAY CENTRE Singapore 049318",
+  "verdict": "Likely legitimate",
+  "score": 70,
+  "reasons": [
+    "Physical or virtual: 29 live entities share this address: likely a registered-address service"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T11LL0786A by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-11-27",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2011-04-28 (15.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 04",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "29 live entities share this address: likely a registered-address service",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at the registered address per contact page",
+      "source": "company-check/evidence/T11LL0786A/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "pass",
+      "detail": "1 award(s), last 2024-12-26, S$3,200",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.rhtlawasia.com shows the legal name",
+      "source": "company-check/evidence/T11LL0786A/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. latest of nine news items since 4 November 2026: advised on the Hatten Land reverse takeover",
+      "source": "company-check/evidence/T11LL0786A/2026-12-17-all-news.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "2 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Collyer Quay (049318) (company site)",
+      "source": "company-check/evidence/T11LL0786A/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Collyer Quay (049318) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "RHTLaw Asia LLP",
+          "area": "Collyer Quay (049318)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/T11LL0786A/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-12-16",
+        "what": "latest of nine news items since 4 November 2026: advised on the Hatten Land reverse takeover",
+        "snapshot": "company-check/evidence/T11LL0786A/2026-12-17-all-news.md"
+      },
+      {
+        "date": "2026-12-11",
+        "what": "advised on the acquisition of seven Singapore preschool operators",
+        "snapshot": "company-check/evidence/T11LL0786A/2026-12-17-all-oaks-plus.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "RHTLaw Asia LLP",
+        "area": "Collyer Quay (049318)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/T11LL0786A/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "T11LL0786A",
+    "focus": "all",
+    "website": {
+      "url": "https://www.rhtlawasia.com",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T11LL0786A/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office at the registered address per contact page",
+      "snapshot": "company-check/evidence/T11LL0786A/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "UEN not seen on the website pages opened. No headcount or revenue found for the Singapore LLP; a 2023 press release gives over 2,000 lawyers for the ASEAN Plus Group network, which is not this entity. Search results showed job ads on Foundit naming the firm, but they could not be opened or dated, so no posting count is given. Adverse and MAS Investor Alert List checks were by name via web search only.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

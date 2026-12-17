@@ -1,0 +1,236 @@
+{
+  "query": "197800049K",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197800049K",
+  "name": "UNILITE CHEMICALS PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1978-01-09",
+  "ssic": "46649 ",
+  "address": "10 JOO KOON CIRCLE Singapore 629042",
+  "verdict": "Caution",
+  "score": 75,
+  "reasons": [
+    "Annual return: last filed 2025-07-31; more than 13 months before the 2026-10-14 data",
+    "Accounts due: accounts were due 2026-07-31"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197800049K by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "fail",
+      "detail": "last filed 2025-07-31; more than 13 months before the 2026-10-14 data",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "warn",
+      "detail": "accounts were due 2026-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1978-01-09 (48.9 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 62",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "10 Joo Koon Circle, the registered address, per the site's contact page",
+      "source": "company-check/evidence/197800049K/2026-12-17-all-premises.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "third-party directory band, read from search results; may include staff outside Singapore · sgpgrid.com, estimate",
+      "source": "company-check/evidence/197800049K/2026-12-17-all-size-band.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "pass",
+      "detail": "SY02 grade L4, valid to 2027-04-01",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "pass",
+      "detail": "1 award(s), last 2024-07-10, S$80,325",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.unilite.com.sg shows the legal name",
+      "source": "company-check/evidence/197800049K/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): Joo Koon (company site)",
+      "source": "company-check/evidence/197800049K/2026-12-17-all-premises.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 11,
+        "max": 50,
+        "detail": "third-party directory band, read from search results; may include staff outside Singapore",
+        "source": "sgpgrid.com",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197800049K/2026-12-17-all-size-band.md",
+        "text": "third-party directory band, read from search results; may include staff outside Singapore · sgpgrid.com, estimate"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): Joo Koon (company site)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "Unilite Chemicals, Joo Koon Circle",
+          "area": "Joo Koon",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197800049K/2026-12-17-all-premises.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 11,
+        "max": 50,
+        "detail": "third-party directory band, read from search results; may include staff outside Singapore",
+        "source": "sgpgrid.com",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197800049K/2026-12-17-all-size-band.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "Unilite Chemicals, Joo Koon Circle",
+        "area": "Joo Koon",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197800049K/2026-12-17-all-premises.md"
+      }
+    ],
+    "uen": "197800049K",
+    "focus": "all",
+    "website": {
+      "url": "https://www.unilite.com.sg",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197800049K/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "10 Joo Koon Circle, the registered address, per the site's contact page",
+      "snapshot": "company-check/evidence/197800049K/2026-12-17-all-premises.md"
+    },
+    "mas_alert": false,
+    "notes": "No dated activity found within 12 months; the website's 2026 copyright is the only recent sign, and the latest public tender seen in search results is July 2024 (Sport Singapore pool chemicals). No revenue found and no MyCareersFuture postings surfaced. A directory gives swimmingpools.com.sg as the company's site; not checked. Adverse and MAS Investor Alert List checks were by name via web search; also not on MOM's demerit list dated 2026-12-17 (https://www.mom.gov.sg/orca/list-of-companies-with-demerits).",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

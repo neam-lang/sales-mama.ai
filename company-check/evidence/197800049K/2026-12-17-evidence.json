@@ -1,0 +1,9 @@
+{"uen": "197800049K", "focus": "all",
+ "website": {"url": "https://www.unilite.com.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197800049K/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "10 Joo Koon Circle, the registered address, per the site's contact page", "snapshot": "company-check/evidence/197800049K/2026-12-17-all-premises.md"},
+ "headcount": [{"kind": "size_band", "min": 11, "max": 50, "detail": "third-party directory band, read from search results; may include staff outside Singapore", "source": "sgpgrid.com", "estimate": true, "snapshot": "company-check/evidence/197800049K/2026-12-17-all-size-band.md"}],
+ "sites": [{"kind": "site", "name": "Unilite Chemicals, Joo Koon Circle", "area": "Joo Koon", "count": null, "source": "company site", "snapshot": "company-check/evidence/197800049K/2026-12-17-all-premises.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No dated activity found within 12 months; the website's 2026 copyright is the only recent sign, and the latest public tender seen in search results is July 2024 (Sport Singapore pool chemicals). No revenue found and no MyCareersFuture postings surfaced. A directory gives swimmingpools.com.sg as the company's site; not checked. Adverse and MAS Investor Alert List checks were by name via web search; also not on MOM's demerit list dated 2026-12-17 (https://www.mom.gov.sg/orca/list-of-companies-with-demerits).",
+ "suspicious": []}
