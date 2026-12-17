@@ -1,0 +1,5 @@
+- URL: https://www.cmfas.com.sg/cmfas_contact
+- Item date: unknown (seen 2026-12-17)
+- Headline: CMFAS Academy contact page
+- Summary: The contact page of this exam-preparation site names KLOGE LLP with its UEN as the party handling corporate plan sales, invoicing, customer service and PayNow collection. The brand itself is owned by a separate US company, CMFAS EDTECH LLC. The address is Level 11 of Marina Bay Financial Centre, visits by appointment only.
+- Supports: A3 website, P4 premises

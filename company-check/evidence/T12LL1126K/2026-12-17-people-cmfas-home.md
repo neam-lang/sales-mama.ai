@@ -1,0 +1,5 @@
+- URL: https://www.cmfas.com.sg/
+- Item date: 2026-09-30 (latest dated event mentioned on the page; seen 2026-12-17)
+- Headline: CMFAS Academy home page
+- Summary: The home page is maintained in 2026: it carries a 2026 copyright, links to a July 2026 industry scam advisory about fake job offers and course payments, and comments on a 30 September 2026 competition-regulator action over fake reviews. The site kloge.com redirects here. No staff number or revenue is given.
+- Supports: A4 activity

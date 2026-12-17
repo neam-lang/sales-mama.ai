@@ -1052,3 +1052,7 @@
 - [2026-12-17 17:32] check | praveen | company-check/T10LL0973G | Caution (55/100)
 - [2026-12-17 17:32] check | praveen | company-check/T12LL0460C | Caution (55/100)
 - [2026-12-17 17:32] check | praveen | company-check/T15LL1371H | Caution (55/100)
+- [2026-12-17 17:32] check | praveen | company-check/T05FC6649L | Caution (55/100)
+- [2026-12-17 17:32] check | praveen | company-check/T10LL1381K | Caution (55/100)
+- [2026-12-17 17:32] check | praveen | company-check/T15LL2110B | Caution (55/100)
+- [2026-12-17 17:32] check | praveen | company-check/T16LL0438J | Caution (55/100)

@@ -1,0 +1,192 @@
+{
+  "query": "T05FC6649L",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T05FC6649L",
+  "name": "WORLD HOTELS GMBH (SINGAPORE BRANCH)",
+  "status": "Live Company",
+  "entity_type": "Foreign Company Branch",
+  "registered": "2005-02-21",
+  "ssic": "70203 PERFORMING NATIONAL AND INTERNATIONAL MARKETING AND HOTEL BUSINESS.",
+  "address": "10 ANSON ROAD #16-12 INTERNATIONAL PLAZA Singapore 079903",
+  "verdict": "Caution",
+  "score": 55,
+  "reasons": [
+    "Physical or virtual: 60 live entities share this address: likely a registered-address service",
+    "Premises seen: Scam.SG counts 13,563 entities at the registered International Plaza unit. An undated ANA partner page lists a WorldHotels Singapore office at Aperia Tower 2, 10 Kallang Avenue, with the same phone number as this company's Scam.SG profile, but it is not confirmed as current",
+    "Website identity: https://www.worldhotels.com/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T05FC6649L by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-09-03 (1 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2005-02-21 (21.8 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 07",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "60 live entities share this address: likely a registered-address service",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "Scam.SG counts 13,563 entities at the registered International Plaza unit. An undated ANA partner page lists a WorldHotels Singapore office at Aperia Tower 2, 10 Kallang Avenue, with the same phone number as this company's Scam.SG profile, but it is not confirmed as current",
+      "source": "company-check/evidence/T05FC6649L/2026-12-17-all-ana-partner-listing.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.worldhotels.com/: name/UEN not shown",
+      "source": "company-check/evidence/T05FC6649L/2026-12-17-all-worldhotels-site.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "T05FC6649L",
+    "focus": "all",
+    "date": "2026-12-17",
+    "website": {
+      "url": "https://www.worldhotels.com/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T05FC6649L/2026-12-17-all-worldhotels-site.md"
+    },
+    "premises": {
+      "seen": false,
+      "detail": "Scam.SG counts 13,563 entities at the registered International Plaza unit. An undated ANA partner page lists a WorldHotels Singapore office at Aperia Tower 2, 10 Kallang Avenue, with the same phone number as this company's Scam.SG profile, but it is not confirmed as current",
+      "snapshot": "company-check/evidence/T05FC6649L/2026-12-17-all-ana-partner-listing.md"
+    },
+    "mas_alert": false,
+    "notes": "worldhotels.com is the global brand site, credited to Best Western International, Inc.; only its home page was checked for the name and UEN. It is tied to this UEN by an undated trader directory entry under the earlier name World Hotels Aktiengesellschaft, seen in search results only (company-check/evidence/T05FC6649L/2026-12-17-all-hci-traders-directory.md). Scam.SG profile, matched by UEN, shows no reviews, flags or scam reports as of 2026-09-16 (company-check/evidence/T05FC6649L/2026-12-17-all-scamsg-profile.md). 2026 news found was about the BWH Hotels group and WorldHotels brand, not this branch, so it was not counted as activity. Worldwide Hotels is a different Singapore group and was not counted. No MyCareersFuture postings, headcount or revenue found for the branch by web search. Adverse check was by name through web search. MAS Investor Alert List search for 'world hotels' returned 0 results on 2026-12-17 (company-check/evidence/T05FC6649L/2026-12-17-all-mas-ial-search.md).",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}
