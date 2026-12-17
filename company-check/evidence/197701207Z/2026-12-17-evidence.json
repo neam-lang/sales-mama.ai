@@ -1,0 +1,8 @@
+{"uen": "197701207Z", "focus": "all",
+ "website": {"url": "https://frtconsol.com.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197701207Z/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "head office at the registered unit, 07-08 Cargo Agents' Building C, per contact page", "snapshot": "company-check/evidence/197701207Z/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "Freight Consolidators head office", "area": "Changi Airfreight Centre (819466)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197701207Z/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Domain tied to the UEN via RecordOwl, with matching name, address and phone on the site. Offices in Malaysia, Indonesia and Vietnam belong to separately named companies, not counted. Freight Consol International Singapore (freightconsol.com) is a different company. No headcount or revenue found. Latest dated item is a June 2025 job listing, outside 12 months; blog posts show no dates on the listing page. MAS check was by web search, not the live list.",
+ "suspicious": []}

@@ -1,0 +1,10 @@
+{"uen": "197701362R", "focus": "all",
+ "website": {"url": "https://www.topseller.com.sg/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/197701362R/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "348 Jalan Boon Lay on the company's contact page and on the Health Promotion Board supplier listing; matches the registered address", "snapshot": "company-check/evidence/197701362R/2026-12-17-all-website.md"},
+ "headcount": [{"kind": "size_band", "min": 11, "max": 50, "detail": "ZoomInfo modelled band, seen in search results only", "source": "ZoomInfo", "date": "unknown", "estimate": true, "snapshot": "company-check/evidence/197701362R/2026-12-17-all-zoominfo.md"}],
+ "revenue": [{"min": 8400000, "max": 8400000, "currency": null, "year": null, "detail": "ZoomInfo modelled figure of $8.4 million; currency and year not visible, seen in search results only", "source": "ZoomInfo", "estimate": true, "snapshot": "company-check/evidence/197701362R/2026-12-17-all-zoominfo.md"}],
+ "sites": [{"kind": "site", "name": "Topseller, 348 Jalan Boon Lay", "area": "Jalan Boon Lay (postal sector 61)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197701362R/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website shows the trading name Topseller, not the full legal name; the link to this company rests on the matching address, the HPB listing's email domain and Scam.SG by UEN. Subsidiary of SGX-listed PSC Corporation; group figures not counted. PSC's half-year 2026 statement refused our fetch. No dated activity within 12 months or job postings found. Adverse and MAS checks were by web search on the name only; the MAS list itself was not queried.",
+ "suspicious": []}

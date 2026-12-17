@@ -1,0 +1,261 @@
+{
+  "query": "197701362R",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197701362R",
+  "name": "TOPSELLER PTE LTD",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1977-06-25",
+  "ssic": "46900 ",
+  "address": "348 JALAN BOON LAY Singapore 619529",
+  "verdict": "Caution",
+  "score": 80,
+  "reasons": [
+    "Website identity: https://www.topseller.com.sg/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197701362R by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-06-11 (4 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1977-06-25 (49.5 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 61",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "8 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "348 Jalan Boon Lay on the company's contact page and on the Health Promotion Board supplier listing; matches the registered address",
+      "source": "company-check/evidence/197701362R/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "ZoomInfo modelled band, seen in search results only · ZoomInfo, estimate",
+      "source": "company-check/evidence/197701362R/2026-12-17-all-zoominfo.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.topseller.com.sg/: name/UEN not shown",
+      "source": "company-check/evidence/197701362R/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "info",
+      "detail": "8.4M (currency unknown) (ZoomInfo, estimate)",
+      "source": "company-check/evidence/197701362R/2026-12-17-all-zoominfo.md"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): Jalan Boon Lay (postal sector 61) (company site)",
+      "source": "company-check/evidence/197701362R/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 11,
+        "max": 50,
+        "detail": "ZoomInfo modelled band, seen in search results only",
+        "source": "ZoomInfo",
+        "date": "unknown",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197701362R/2026-12-17-all-zoominfo.md",
+        "text": "ZoomInfo modelled band, seen in search results only · ZoomInfo, estimate"
+      }
+    ],
+    "revenue": [
+      {
+        "min": 8400000,
+        "max": 8400000,
+        "currency": null,
+        "year": null,
+        "detail": "ZoomInfo modelled figure of $8.4 million; currency and year not visible, seen in search results only",
+        "source": "ZoomInfo",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197701362R/2026-12-17-all-zoominfo.md",
+        "text": "8.4M (currency unknown) (ZoomInfo, estimate)"
+      }
+    ],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): Jalan Boon Lay (postal sector 61) (company site)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "Topseller, 348 Jalan Boon Lay",
+          "area": "Jalan Boon Lay (postal sector 61)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197701362R/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 11,
+        "max": 50,
+        "detail": "ZoomInfo modelled band, seen in search results only",
+        "source": "ZoomInfo",
+        "date": "unknown",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197701362R/2026-12-17-all-zoominfo.md"
+      }
+    ],
+    "revenue": [
+      {
+        "min": 8400000,
+        "max": 8400000,
+        "currency": null,
+        "year": null,
+        "detail": "ZoomInfo modelled figure of $8.4 million; currency and year not visible, seen in search results only",
+        "source": "ZoomInfo",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197701362R/2026-12-17-all-zoominfo.md"
+      }
+    ],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "Topseller, 348 Jalan Boon Lay",
+        "area": "Jalan Boon Lay (postal sector 61)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197701362R/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "197701362R",
+    "focus": "all",
+    "website": {
+      "url": "https://www.topseller.com.sg/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197701362R/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "348 Jalan Boon Lay on the company's contact page and on the Health Promotion Board supplier listing; matches the registered address",
+      "snapshot": "company-check/evidence/197701362R/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "The website shows the trading name Topseller, not the full legal name; the link to this company rests on the matching address, the HPB listing's email domain and Scam.SG by UEN. Subsidiary of SGX-listed PSC Corporation; group figures not counted. PSC's half-year 2026 statement refused our fetch. No dated activity within 12 months or job postings found. Adverse and MAS checks were by web search on the name only; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "revenue",
+      "sites",
+      "website"
+    ]
+  }
+}

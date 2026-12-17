@@ -1,0 +1,6 @@
+{"uen": "197701057N", "focus": "all",
+ "premises": {"seen": false, "detail": "registered address appears only in registry-derived data on an aggregator; no contact page or business listing seen", "snapshot": "company-check/evidence/197701057N/2026-12-17-all-profile.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Only a third-party registry profile names this company. No website, headcount, revenue, sites, properties held, job postings or activity found. Similarly named firms (Eastern Development ER, Eastern Holdings) are different entities and not counted. The April 2026 address record change is a filing, not counted as activity. MAS check was by web search, not the live list.",
+ "suspicious": []}

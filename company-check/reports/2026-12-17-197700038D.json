@@ -1,0 +1,213 @@
+{
+  "query": "197700038D",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197700038D",
+  "name": "BAPTIST FELLOWSHIP CHURCH LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1977-01-04",
+  "ssic": "94911 ",
+  "address": "3 LICHFIELD ROAD SERANGOON GARDEN ESTATE Singapore 556823",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Premises seen: registered at a private residential address in postal sector 55; premises deliberately not searched"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197700038D by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-06-24 (4 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1977-01-04 (49.9 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 55",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "registered at a private residential address in postal sector 55; premises deliberately not searched",
+      "source": "company-check/evidence/197700038D/2026-12-17-all-recordowl.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://bfc-sg.org/ shows the legal name",
+      "source": "company-check/evidence/197700038D/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "info",
+      "detail": "S$200,000 (RecordOwl (third-party profile), estimate)",
+      "source": "company-check/evidence/197700038D/2026-12-17-all-recordowl.md"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [
+      {
+        "min": null,
+        "max": 200000,
+        "currency": "SGD",
+        "year": null,
+        "detail": "charity annual receipts band of up to SGD 200,000, year not stated; receipts, not sales",
+        "source": "RecordOwl (third-party profile)",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197700038D/2026-12-17-all-recordowl.md",
+        "text": "S$200,000 (RecordOwl (third-party profile), estimate)"
+      }
+    ],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [
+      {
+        "min": null,
+        "max": 200000,
+        "currency": "SGD",
+        "year": null,
+        "detail": "charity annual receipts band of up to SGD 200,000, year not stated; receipts, not sales",
+        "source": "RecordOwl (third-party profile)",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197700038D/2026-12-17-all-recordowl.md"
+      }
+    ],
+    "sites": [],
+    "uen": "197700038D",
+    "focus": "all",
+    "website": {
+      "url": "https://bfc-sg.org/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197700038D/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": false,
+      "detail": "registered at a private residential address in postal sector 55; premises deliberately not searched",
+      "snapshot": "company-check/evidence/197700038D/2026-12-17-all-recordowl.md"
+    },
+    "mas_alert": false,
+    "notes": "The site shows the church name without 'Limited'; its link to this UEN rests on RecordOwl, not on the site itself. Registered religious charity per RecordOwl, not checked on the Charity Portal. No headcount, job postings, outlets or dated activity within 12 months found. Emmanuel Baptist Fellowship Ltd and Faith Community Baptist Church are different entities and were not counted. Adverse and MAS checks were by web search on the name only.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "revenue",
+      "website"
+    ]
+  }
+}

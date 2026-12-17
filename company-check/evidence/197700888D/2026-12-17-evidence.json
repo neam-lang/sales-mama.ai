@@ -1,0 +1,9 @@
+{"uen": "197700888D", "focus": "all",
+ "website": {"url": "https://www.boschrexroth.com/en/sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197700888D/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office and service contact at the registered address, 16D Tuas Ave 1 #05-60/62, per company site", "snapshot": "company-check/evidence/197700888D/2026-12-17-all-website.md"},
+ "headcount": [{"kind": "size_band", "min": 51, "max": 100, "detail": "JobStreet company size band (search snippet; page returned 403); profile uses brand name only", "source": "JobStreet", "date": "undated", "estimate": true, "snapshot": "company-check/evidence/197700888D/2026-12-17-all-jobs.md"}],
+ "sites": [{"kind": "office", "name": "Bosch Rexroth Pte Ltd", "area": "Tuas (639536)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197700888D/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "UEN checked on the home page only. JobStreet gives a different location (15D Tuas Road), not counted. Jurong Innovation District training centre is a partnership with no operating entity stated, not counted. No MyCareersFuture postings surfaced in web search; one SmartRecruiters posting at the Tuas address is expired and undated. No Singapore revenue and no dated entity-level activity in the last 12 months found; parent results are global only. MAS check was by web search, not the live list.",
+ "suspicious": []}

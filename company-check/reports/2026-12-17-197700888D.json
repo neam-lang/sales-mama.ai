@@ -1,0 +1,237 @@
+{
+  "query": "197700888D",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197700888D",
+  "name": "BOSCH REXROTH PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1977-04-27",
+  "ssic": "71129 DESIGNING, SELLING & SERVICING OF HYDRAULICS & AUTOMATION PRODUCTS & SYSTEMS",
+  "address": "16D TUAS AVENUE 1 #05-60 Singapore 639536",
+  "verdict": "Likely legitimate",
+  "score": 85,
+  "reasons": [
+    "Name changes: 3 former name(s)"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197700888D by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-05-14 (5 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1977-04-27 (49.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 63",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office and service contact at the registered address, 16D Tuas Ave 1 #05-60/62, per company site",
+      "source": "company-check/evidence/197700888D/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "JobStreet company size band (search snippet; page returned 403); profile uses brand name only · JobStreet, estimate",
+      "source": "company-check/evidence/197700888D/2026-12-17-all-jobs.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.boschrexroth.com/en/sg/ shows the legal name",
+      "source": "company-check/evidence/197700888D/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "warn",
+      "detail": "3 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Tuas (639536) (company site)",
+      "source": "company-check/evidence/197700888D/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 51,
+        "max": 100,
+        "detail": "JobStreet company size band (search snippet; page returned 403); profile uses brand name only",
+        "source": "JobStreet",
+        "date": "undated",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197700888D/2026-12-17-all-jobs.md",
+        "text": "JobStreet company size band (search snippet; page returned 403); profile uses brand name only · JobStreet, estimate"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Tuas (639536) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Bosch Rexroth Pte Ltd",
+          "area": "Tuas (639536)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197700888D/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 51,
+        "max": 100,
+        "detail": "JobStreet company size band (search snippet; page returned 403); profile uses brand name only",
+        "source": "JobStreet",
+        "date": "undated",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197700888D/2026-12-17-all-jobs.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Bosch Rexroth Pte Ltd",
+        "area": "Tuas (639536)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197700888D/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "197700888D",
+    "focus": "all",
+    "website": {
+      "url": "https://www.boschrexroth.com/en/sg/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197700888D/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office and service contact at the registered address, 16D Tuas Ave 1 #05-60/62, per company site",
+      "snapshot": "company-check/evidence/197700888D/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "UEN checked on the home page only. JobStreet gives a different location (15D Tuas Road), not counted. Jurong Innovation District training centre is a partnership with no operating entity stated, not counted. No MyCareersFuture postings surfaced in web search; one SmartRecruiters posting at the Tuas address is expired and undated. No Singapore revenue and no dated entity-level activity in the last 12 months found; parent results are global only. MAS check was by web search, not the live list.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "query": "197501192W",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197501192W",
+  "name": "SCIENTIFIC & INDUSTRIAL INSTRUMENTATION PTE LTD",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1975-07-10",
+  "ssic": "46592 ",
+  "address": "51 BUKIT BATOK CRESCENT #03-26/27 UNITY CENTRE Singapore 658077",
+  "verdict": "Red flag",
+  "score": 90,
+  "reasons": [
+    "Adverse media / MAS alert: High Court judgment records that UOB had blocked access to this company's bank accounts during its parent's judicial management; application allowed 25 June 2025 under an agreement to release the money (match by name only)"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197501192W by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-03-31 (6 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-10-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1975-07-10 (51.4 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 65",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "4 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Singapore office at Unity Centre, the registered address, per the company contact page",
+      "source": "company-check/evidence/197501192W/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "9 people on the team page, 7 with this company's email domain and 2 with a sister brand's; may not be the full staff list · company site",
+      "source": "company-check/evidence/197501192W/2026-12-17-all-team.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://sii.asia shows the legal name",
+      "source": "company-check/evidence/197501192W/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "3 item(s) in 12 months, e.g. reported as Singapore distributor for International Gas Detectors, agreement signed 29 September 2026 (search result)",
+      "source": "company-check/evidence/197501192W/2026-12-17-all-igd.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "fail",
+      "detail": "High Court judgment records that UOB had blocked access to this company's bank accounts during its parent's judicial management; application allowed 25 June 2025 under an agreement to release the money (match by name only)",
+      "source": "company-check/evidence/197501192W/2026-12-17-all-court.md"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Bukit Batok (company site)",
+      "source": "company-check/evidence/197501192W/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 7,
+        "max": null,
+        "detail": "9 people on the team page, 7 with this company's email domain and 2 with a sister brand's; may not be the full staff list",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197501192W/2026-12-17-all-team.md",
+        "text": "9 people on the team page, 7 with this company's email domain and 2 with a sister brand's; may not be the full staff list · company site"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Bukit Batok (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "SII Singapore office, Unity Centre",
+          "area": "Bukit Batok",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197501192W/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-12-04",
+        "what": "reported as Singapore distributor for International Gas Detectors, agreement signed 29 September 2026 (search result)",
+        "snapshot": "company-check/evidence/197501192W/2026-12-17-all-igd.md"
+      },
+      {
+        "date": "2026-11-02",
+        "what": "ISO 9001 and bizSAFE Level 3 certificates published on the company site",
+        "snapshot": "company-check/evidence/197501192W/2026-12-17-all-certificates.md"
+      },
+      {
+        "date": "2026-08-26",
+        "what": "joint venture signed with Kimera Health Group",
+        "snapshot": "company-check/evidence/197501192W/2026-12-17-all-kimera.md"
+      }
+    ],
+    "adverse": [
+      {
+        "what": "High Court judgment records that UOB had blocked access to this company's bank accounts during its parent's judicial management; application allowed 25 June 2025 under an agreement to release the money (match by name only)",
+        "date": "2025-07-09",
+        "about": "company",
+        "snapshot": "company-check/evidence/197501192W/2026-12-17-all-court.md"
+      }
+    ],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 7,
+        "max": null,
+        "detail": "9 people on the team page, 7 with this company's email domain and 2 with a sister brand's; may not be the full staff list",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197501192W/2026-12-17-all-team.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "SII Singapore office, Unity Centre",
+        "area": "Bukit Batok",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197501192W/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "197501192W",
+    "focus": "all",
+    "website": {
+      "url": "https://sii.asia",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197501192W/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Singapore office at Unity Centre, the registered address, per the company contact page",
+      "snapshot": "company-check/evidence/197501192W/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Parent context, not this entity: USP Group Limited was in judicial management until 18 July 2026 and its shares have been suspended from trading since 23 February 2024 (RecordOwl, 26 Aug 2026). The company site also lists a Jakarta office, not counted as a Singapore site. No company-level revenue found. UEN not seen on the site pages read. MAS check was by web search only, no name hit; the live list was not viewed.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "revenue",
+      "sites",
+      "website"
+    ]
+  }
+}

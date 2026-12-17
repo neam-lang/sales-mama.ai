@@ -1,0 +1,14 @@
+{"uen": "197501192W", "focus": "all",
+ "website": {"url": "https://sii.asia", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197501192W/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "Singapore office at Unity Centre, the registered address, per the company contact page", "snapshot": "company-check/evidence/197501192W/2026-12-17-all-website.md"},
+ "headcount": [{"kind": "team_page", "min": 7, "max": null, "detail": "9 people on the team page, 7 with this company's email domain and 2 with a sister brand's; may not be the full staff list", "source": "company site", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/197501192W/2026-12-17-all-team.md"}],
+ "revenue": [],
+ "sites": [{"kind": "office", "name": "SII Singapore office, Unity Centre", "area": "Bukit Batok", "count": null, "source": "company site", "snapshot": "company-check/evidence/197501192W/2026-12-17-all-website.md"}],
+ "activity": [
+  {"date": "2026-12-04", "what": "reported as Singapore distributor for International Gas Detectors, agreement signed 29 September 2026 (search result)", "snapshot": "company-check/evidence/197501192W/2026-12-17-all-igd.md"},
+  {"date": "2026-11-02", "what": "ISO 9001 and bizSAFE Level 3 certificates published on the company site", "snapshot": "company-check/evidence/197501192W/2026-12-17-all-certificates.md"},
+  {"date": "2026-08-26", "what": "joint venture signed with Kimera Health Group", "snapshot": "company-check/evidence/197501192W/2026-12-17-all-kimera.md"}],
+ "adverse": [{"what": "High Court judgment records that UOB had blocked access to this company's bank accounts during its parent's judicial management; application allowed 25 June 2025 under an agreement to release the money (match by name only)", "date": "2025-07-09", "about": "company", "snapshot": "company-check/evidence/197501192W/2026-12-17-all-court.md"}],
+ "mas_alert": false,
+ "notes": "Parent context, not this entity: USP Group Limited was in judicial management until 18 July 2026 and its shares have been suspended from trading since 23 February 2024 (RecordOwl, 26 Aug 2026). The company site also lists a Jakarta office, not counted as a Singapore site. No company-level revenue found. UEN not seen on the site pages read. MAS check was by web search only, no name hit; the live list was not viewed.",
+ "suspicious": []}
