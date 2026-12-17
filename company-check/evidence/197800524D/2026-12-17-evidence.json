@@ -1,0 +1,6 @@
+{"uen": "197800524D", "focus": "all",
+ "website": {"url": "https://www.rubygroup.com.sg", "snapshot": "company-check/evidence/197800524D/2026-12-17-all-recordowl.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website is named only by a third-party profile matched by UEN; the domain did not resolve on 2026-12-17, so name and UEN display are unknown. Registry-type profiles repeat the Alfa Centre registered address, but no independent sign of an operating office was found. Several other Ruby-named companies share that unit and are not counted. The same profile mentions a 1989 High Court judgment naming the company; it was not opened, so its nature is unknown. Ruby 2 to 5 Investment Pte. Ltd., in voluntary liquidation, have different UENs. EMIS shows only growth percentages publicly; staff and revenue figures are paywalled. No headcount, revenue, sites or activity found. Adverse and MAS checks were web searches by name; the MAS list itself was not queried, and no separate look-alike site search was run.",
+ "suspicious": []}

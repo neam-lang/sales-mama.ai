@@ -1,0 +1,9 @@
+{"uen": "197702707H", "focus": "all",
+ "website": {"url": "https://longkuanhungcrocodilefarmpteltd.take.app", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197702707H/2026-12-17-all-storefront.md"},
+ "premises": {"seen": true, "detail": "farm at 321 Neo Tiew Crescent, the registered address, on its online store page and in a visitor guide", "snapshot": "company-check/evidence/197702707H/2026-12-17-all-storefront.md"},
+ "sites": [{"kind": "site", "name": "Long Kuan Hung Crocodile Farm, 321 Neo Tiew Crescent", "area": "Lim Chu Kang / Kranji", "count": null, "source": "company online store", "snapshot": "company-check/evidence/197702707H/2026-12-17-all-storefront.md"}],
+ "activity": [{"date": "2026-09-26", "what": "community tour of the farm listed on the People's Association events site", "snapshot": "company-check/evidence/197702707H/2026-12-17-all-onepa.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website is a store page on a hosted platform (take.app), not the company's own domain; its ISO 22000 and food licence claims were not verified. The tour listing was read from search results only; three similar event pages no longer load. No headcount, revenue or job postings were found. Adverse and MAS checks were by web search on the name; the MAS list itself was not queried.",
+ "suspicious": []}

@@ -1,0 +1,218 @@
+{
+  "query": "197702707H",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197702707H",
+  "name": "LONG KUAN HUNG CROCODILE FARM PTE LTD",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1977-12-12",
+  "ssic": "3209 REARING OF CROCODILES",
+  "address": "321 NEO TIEW CRESCENT Singapore 718914",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197702707H by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-07 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1977-12-12 (49.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 71",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "farm at 321 Neo Tiew Crescent, the registered address, on its online store page and in a visitor guide",
+      "source": "company-check/evidence/197702707H/2026-12-17-all-storefront.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://longkuanhungcrocodilefarmpteltd.take.app shows the legal name",
+      "source": "company-check/evidence/197702707H/2026-12-17-all-storefront.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. community tour of the farm listed on the People's Association events site",
+      "source": "company-check/evidence/197702707H/2026-12-17-all-onepa.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): Lim Chu Kang / Kranji (company online store)",
+      "source": "company-check/evidence/197702707H/2026-12-17-all-storefront.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): Lim Chu Kang / Kranji (company online store)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "Long Kuan Hung Crocodile Farm, 321 Neo Tiew Crescent",
+          "area": "Lim Chu Kang / Kranji",
+          "count": null,
+          "source": "company online store",
+          "snapshot": "company-check/evidence/197702707H/2026-12-17-all-storefront.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-09-26",
+        "what": "community tour of the farm listed on the People's Association events site",
+        "snapshot": "company-check/evidence/197702707H/2026-12-17-all-onepa.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "Long Kuan Hung Crocodile Farm, 321 Neo Tiew Crescent",
+        "area": "Lim Chu Kang / Kranji",
+        "count": null,
+        "source": "company online store",
+        "snapshot": "company-check/evidence/197702707H/2026-12-17-all-storefront.md"
+      }
+    ],
+    "uen": "197702707H",
+    "focus": "all",
+    "website": {
+      "url": "https://longkuanhungcrocodilefarmpteltd.take.app",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197702707H/2026-12-17-all-storefront.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "farm at 321 Neo Tiew Crescent, the registered address, on its online store page and in a visitor guide",
+      "snapshot": "company-check/evidence/197702707H/2026-12-17-all-storefront.md"
+    },
+    "mas_alert": false,
+    "notes": "The website is a store page on a hosted platform (take.app), not the company's own domain; its ISO 22000 and food licence claims were not verified. The tour listing was read from search results only; three similar event pages no longer load. No headcount, revenue or job postings were found. Adverse and MAS checks were by web search on the name; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

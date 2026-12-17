@@ -1,0 +1,265 @@
+{
+  "query": "197800704G",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197800704G",
+  "name": "CROWN EQUIPMENT (SINGAPORE) PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1978-04-01",
+  "ssic": "77392 RENTAL/LEASING OF INDUSTRIAL & AGRICULTURAL MACHINERY/EQUIPMENT",
+  "address": "15 TUAS AVENUE 8 Singapore 639230",
+  "verdict": "Verified",
+  "score": 90,
+  "reasons": [
+    "Name changes: 4 former name(s)"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197800704G by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-09-16 (1 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-10-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1978-04-01 (48.7 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 63",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "4 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "branch office at 15 Tuas Avenue 8 per a July 2026 job posting (search excerpt); Crown's Singapore legal page gives the same postal code",
+      "source": "company-check/evidence/197800704G/2026-12-17-all-job-posting.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "JobStreet size band, matched by trade name only, seen in search results · JobStreet, estimate",
+      "source": "company-check/evidence/197800704G/2026-12-17-all-jobstreet.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.crown.com/en-sg/legal-policies.html shows the legal name",
+      "source": "company-check/evidence/197800704G/2026-12-17-all-crown-legal.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. advertised an aftermarket sales role at the Tuas branch",
+      "source": "company-check/evidence/197800704G/2026-12-17-all-job-posting.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "warn",
+      "detail": "4 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 branch (single site): Tuas (postal sector 63) (job posting and company site)",
+      "source": "company-check/evidence/197800704G/2026-12-17-all-job-posting.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 posting on Crown's Singapore Workable board, July 2026",
+        "source": "Workable (company careers board)",
+        "date": "2026-07",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197800704G/2026-12-17-all-job-posting.md",
+        "text": "1 posting on Crown's Singapore Workable board, July 2026 · Workable (company careers board)"
+      },
+      {
+        "kind": "size_band",
+        "min": 51,
+        "max": 100,
+        "detail": "JobStreet size band, matched by trade name only, seen in search results",
+        "source": "JobStreet",
+        "date": "2026-12",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197800704G/2026-12-17-all-jobstreet.md",
+        "text": "JobStreet size band, matched by trade name only, seen in search results · JobStreet, estimate"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 branch (single site): Tuas (postal sector 63) (job posting and company site)",
+      "items": [
+        {
+          "kind": "branch",
+          "name": "Crown Equipment Singapore branch",
+          "area": "Tuas (postal sector 63)",
+          "count": null,
+          "source": "job posting and company site",
+          "snapshot": "company-check/evidence/197800704G/2026-12-17-all-job-posting.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-07",
+        "what": "advertised an aftermarket sales role at the Tuas branch",
+        "snapshot": "company-check/evidence/197800704G/2026-12-17-all-job-posting.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 51,
+        "max": 100,
+        "detail": "JobStreet size band, matched by trade name only, seen in search results",
+        "source": "JobStreet",
+        "date": "2026-12",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197800704G/2026-12-17-all-jobstreet.md"
+      },
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 posting on Crown's Singapore Workable board, July 2026",
+        "source": "Workable (company careers board)",
+        "date": "2026-07",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197800704G/2026-12-17-all-job-posting.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "branch",
+        "name": "Crown Equipment Singapore branch",
+        "area": "Tuas (postal sector 63)",
+        "count": null,
+        "source": "job posting and company site",
+        "snapshot": "company-check/evidence/197800704G/2026-12-17-all-job-posting.md"
+      }
+    ],
+    "uen": "197800704G",
+    "focus": "all",
+    "website": {
+      "url": "https://www.crown.com/en-sg/legal-policies.html",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197800704G/2026-12-17-all-crown-legal.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "branch office at 15 Tuas Avenue 8 per a July 2026 job posting (search excerpt); Crown's Singapore legal page gives the same postal code",
+      "snapshot": "company-check/evidence/197800704G/2026-12-17-all-job-posting.md"
+    },
+    "mas_alert": false,
+    "notes": "JobStreet gives 146 Gul Circle as the location; not counted as a second site because it may be an old address. The size band date is the date seen, not the date set. The careers board showed no openings on 2026-12-17. Worldwide group staff and site figures are not Singapore figures and are left out; no Singapore revenue found. US court cases found concern the US parent. Adverse, impersonation and MAS checks were web searches by name; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

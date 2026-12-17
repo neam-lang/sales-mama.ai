@@ -1,0 +1,6 @@
+{"uen": "197702501N", "focus": "all",
+ "premises": {"seen": true, "detail": "directory description places a motorcycle repair shop at 566 Sims Avenue, the registered address; single weak source that conflicts with the registered activity (letting of shop premises)", "snapshot": "company-check/evidence/197702501N/2026-12-17-all-recordowl.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Only third-party directories were found: no website, revenue, job postings or activity within 12 months. What operates at the address is unconfirmed: a motorcycle shop search found no second source. A search summary said RecordOwl shows staff going from 12 to 13 in October 2025, but the page opened lists no staff number, so no headcount was recorded. Adverse and MAS checks were by web search on the name; the MAS list itself was not queried.",
+ "suspicious": []}

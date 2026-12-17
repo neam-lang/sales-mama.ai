@@ -1,0 +1,11 @@
+{"uen": "197800704G", "focus": "all",
+ "website": {"url": "https://www.crown.com/en-sg/legal-policies.html", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197800704G/2026-12-17-all-crown-legal.md"},
+ "premises": {"seen": true, "detail": "branch office at 15 Tuas Avenue 8 per a July 2026 job posting (search excerpt); Crown's Singapore legal page gives the same postal code", "snapshot": "company-check/evidence/197800704G/2026-12-17-all-job-posting.md"},
+ "headcount": [{"kind": "size_band", "min": 51, "max": 100, "detail": "JobStreet size band, matched by trade name only, seen in search results", "source": "JobStreet", "date": "2026-12", "estimate": true, "snapshot": "company-check/evidence/197800704G/2026-12-17-all-jobstreet.md"},
+               {"kind": "job_postings", "min": 1, "max": null, "detail": "1 posting on Crown's Singapore Workable board, July 2026", "source": "Workable (company careers board)", "date": "2026-07", "estimate": false, "snapshot": "company-check/evidence/197800704G/2026-12-17-all-job-posting.md"}],
+ "sites": [{"kind": "branch", "name": "Crown Equipment Singapore branch", "area": "Tuas (postal sector 63)", "count": null, "source": "job posting and company site", "snapshot": "company-check/evidence/197800704G/2026-12-17-all-job-posting.md"}],
+ "activity": [{"date": "2026-07", "what": "advertised an aftermarket sales role at the Tuas branch", "snapshot": "company-check/evidence/197800704G/2026-12-17-all-job-posting.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "JobStreet gives 146 Gul Circle as the location; not counted as a second site because it may be an old address. The size band date is the date seen, not the date set. The careers board showed no openings on 2026-12-17. Worldwide group staff and site figures are not Singapore figures and are left out; no Singapore revenue found. US court cases found concern the US parent. Adverse, impersonation and MAS checks were web searches by name; the MAS list itself was not queried.",
+ "suspicious": []}

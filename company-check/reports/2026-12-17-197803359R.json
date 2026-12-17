@@ -1,0 +1,272 @@
+{
+  "query": "197803359R",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197803359R",
+  "name": "LEUNG KAI FOOK MEDICAL CO PTE LTD",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1978-12-26",
+  "ssic": "21012 MANUFACTURERS OF AND DEALERS IN PHARMACEUTICAL AND MEDICINAL PRODUCTS",
+  "address": "84 SOUTH BRIDGE ROAD #03-00 LEUNG KAI FOOK BUILDING Singapore 058714",
+  "verdict": "Likely legitimate",
+  "score": 85,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197803359R by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-09-29 (0 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1978-12-26 (48.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 05",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "4 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at the registered South Bridge Road address per the company's contact page",
+      "source": "company-check/evidence/197803359R/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "about 200 at the Singapore HQ and factory, per Wikipedia citing a CEO Magazine interview (interview not readable; year of figure unknown) · Wikipedia, citing The CEO Magazine, estimate",
+      "source": "company-check/evidence/197803359R/2026-12-17-all-headcount-wikipedia.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://axebrand.com.sg/ shows the legal name",
+      "source": "company-check/evidence/197803359R/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "2 factory/offices: South Bridge Road (postal sector 05), unknown on company site; Macpherson (1970 move) per Wikipedia (company site)",
+      "source": "company-check/evidence/197803359R/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "news",
+        "min": 200,
+        "max": 200,
+        "detail": "about 200 at the Singapore HQ and factory, per Wikipedia citing a CEO Magazine interview (interview not readable; year of figure unknown)",
+        "source": "Wikipedia, citing The CEO Magazine",
+        "date": "unknown",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197803359R/2026-12-17-all-headcount-wikipedia.md",
+        "text": "about 200 at the Singapore HQ and factory, per Wikipedia citing a CEO Magazine interview (interview not readable; year of figure unknown) · Wikipedia, citing The CEO Magazine, estimate"
+      },
+      {
+        "kind": "size_band",
+        "min": 51,
+        "max": 200,
+        "detail": "directory size band seen in a search snippet only",
+        "source": "sgpgrid.com",
+        "date": "unknown",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197803359R/2026-12-17-all-jobs.md",
+        "text": "directory size band seen in a search snippet only · sgpgrid.com, estimate"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 2,
+      "multi": true,
+      "text": "2 factory/offices: South Bridge Road (postal sector 05), unknown on company site; Macpherson (1970 move) per Wikipedia (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Leung Kai Fook Building",
+          "area": "South Bridge Road (postal sector 05)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197803359R/2026-12-17-all-website.md"
+        },
+        {
+          "kind": "factory",
+          "name": "Singapore factory",
+          "area": "unknown on company site; Macpherson (1970 move) per Wikipedia",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197803359R/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "news",
+        "min": 200,
+        "max": 200,
+        "detail": "about 200 at the Singapore HQ and factory, per Wikipedia citing a CEO Magazine interview (interview not readable; year of figure unknown)",
+        "source": "Wikipedia, citing The CEO Magazine",
+        "date": "unknown",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197803359R/2026-12-17-all-headcount-wikipedia.md"
+      },
+      {
+        "kind": "size_band",
+        "min": 51,
+        "max": 200,
+        "detail": "directory size band seen in a search snippet only",
+        "source": "sgpgrid.com",
+        "date": "unknown",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197803359R/2026-12-17-all-jobs.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Leung Kai Fook Building",
+        "area": "South Bridge Road (postal sector 05)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197803359R/2026-12-17-all-website.md"
+      },
+      {
+        "kind": "factory",
+        "name": "Singapore factory",
+        "area": "unknown on company site; Macpherson (1970 move) per Wikipedia",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197803359R/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "197803359R",
+    "focus": "all",
+    "website": {
+      "url": "https://axebrand.com.sg/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197803359R/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office at the registered South Bridge Road address per the company's contact page",
+      "snapshot": "company-check/evidence/197803359R/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Group figures not counted: about 600 staff worldwide and factories in Malaysia, China, Indonesia and Vietnam. A directory snippet shows a 1 to 10 million revenue band with no currency, year or source, so it is not listed as revenue. Job vacancies at Tai Seng were seen in snippets without dates, so recent activity is unconfirmed; a May 2026 Marketing-Interactive item is about Axe Brand Malaysia. No MyCareersFuture posting found. MAS check is by web search, list not opened.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{"uen": "197802034R", "focus": "all",
+ "website": {"url": "https://www.chuencheong.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197802034R/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "Singapore office at the registered address per contact page; same address on HPB supplier list", "snapshot": "company-check/evidence/197802034R/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "Chuen Cheong Singapore office, 23 Senoko South Road #01-06", "area": "Senoko (75)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197802034R/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The Johor (Senai) factory is listed beside the separate Chuen Cheong Food Industries (M) Sdn Bhd, so not counted as a site here. On HPB's school-meal supplier list and EnterpriseSG's Tasty Singapore page, both without a listing date, so not counted as activity. No headcount, revenue, job postings or dated 2026 news found.",
+ "suspicious": []}

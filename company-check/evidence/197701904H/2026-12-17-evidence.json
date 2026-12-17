@@ -1,0 +1,9 @@
+{"uen": "197701904H", "focus": "all",
+ "website": {"url": "https://luzerne.com", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197701904H/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "70 Bendemeer Road #05-01, the registered address, on the company's office and store pages", "snapshot": "company-check/evidence/197701904H/2026-12-17-all-website.md"},
+ "sites": [{"kind": "outlet", "name": "Luzerne, 70 Bendemeer Road #05-01 (office and store)", "area": "Bendemeer", "count": null, "source": "company site", "snapshot": "company-check/evidence/197701904H/2026-12-17-all-storefinder.md"}],
+ "activity": [{"date": "2026-12", "what": "listed as an exhibitor at Ambiente Frankfurt, 29 January to 2 February 2027 (listing undated; month is when it was seen)", "snapshot": "company-check/evidence/197701904H/2026-12-17-all-ambiente.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The legal name is on the office page, not the home page; UEN not seen on the pages opened. No Singapore headcount or revenue was found: a press profile's 600 craftsmen are at the group's factory in Dehua, China, and an aggregator's band of 21-50 staff and USD 20m revenue is for 'Luzerne Global', an unclear entity, so neither was counted. Newsroom items are dated 2025 only. Job posts on other portals were undated, and no MyCareersFuture postings surfaced. Luzerne Holdings and Luzerne Partners are separate companies. Adverse and MAS checks were by web search on the name; the MAS list itself was not queried.",
+ "suspicious": []}

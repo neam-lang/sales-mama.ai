@@ -1,0 +1,13 @@
+{"uen": "197803359R", "focus": "all",
+ "website": {"url": "https://axebrand.com.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197803359R/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office at the registered South Bridge Road address per the company's contact page", "snapshot": "company-check/evidence/197803359R/2026-12-17-all-website.md"},
+ "headcount": [
+  {"kind": "news", "min": 200, "max": 200, "detail": "about 200 at the Singapore HQ and factory, per Wikipedia citing a CEO Magazine interview (interview not readable; year of figure unknown)", "source": "Wikipedia, citing The CEO Magazine", "date": "unknown", "estimate": true, "snapshot": "company-check/evidence/197803359R/2026-12-17-all-headcount-wikipedia.md"},
+  {"kind": "size_band", "min": 51, "max": 200, "detail": "directory size band seen in a search snippet only", "source": "sgpgrid.com", "date": "unknown", "estimate": true, "snapshot": "company-check/evidence/197803359R/2026-12-17-all-jobs.md"}],
+ "sites": [
+  {"kind": "office", "name": "Leung Kai Fook Building", "area": "South Bridge Road (postal sector 05)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197803359R/2026-12-17-all-website.md"},
+  {"kind": "factory", "name": "Singapore factory", "area": "unknown on company site; Macpherson (1970 move) per Wikipedia", "count": null, "source": "company site", "snapshot": "company-check/evidence/197803359R/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Group figures not counted: about 600 staff worldwide and factories in Malaysia, China, Indonesia and Vietnam. A directory snippet shows a 1 to 10 million revenue band with no currency, year or source, so it is not listed as revenue. Job vacancies at Tai Seng were seen in snippets without dates, so recent activity is unconfirmed; a May 2026 Marketing-Interactive item is about Axe Brand Malaysia. No MyCareersFuture posting found. MAS check is by web search, list not opened.",
+ "suspicious": []}

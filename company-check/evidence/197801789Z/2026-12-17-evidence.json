@@ -1,0 +1,8 @@
+{"uen": "197801789Z", "focus": "all",
+ "website": {"url": "https://silverstar.mystrikingly.com", "snapshot": "company-check/evidence/197801789Z/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "NEA-licensed eating establishment at the registered address, per third-party directory (data as of Aug 2026)", "snapshot": "company-check/evidence/197801789Z/2026-12-17-all-premises.md"},
+ "sites": [{"kind": "outlet", "name": "Silver Star, 78 Circuit Road #01-476", "area": "Balam Gardens / MacPherson (37)", "count": null, "source": "RecordOwl (NEA licence record)", "snapshot": "company-check/evidence/197801789Z/2026-12-17-all-premises.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website is listed by a directory only and returned 403, so ownership, name and UEN on it are unconfirmed. Silver Star Confectionery (Aljunied Rd) Pte Ltd (199500860N) is a separate company; its site is not counted. A search summary mentioned supervisor openings but the page showed no postings, so not counted. No headcount, revenue or dated activity found.",
+ "suspicious": []}
