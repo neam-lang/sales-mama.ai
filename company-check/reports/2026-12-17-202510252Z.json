@@ -1,0 +1,213 @@
+{
+  "query": "202510252Z",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202510252Z",
+  "name": "DAINTE INTERIORS PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2025-03-08",
+  "ssic": "46431 ",
+  "address": "35 TANNERY ROAD #06-01 RUBY INDUSTRIAL COMPLEX Singapore 347740",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [
+    "Website identity: https://dainteliving.com/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202510252Z by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-04-14 (6 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-07",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2025-03-08 (1.8 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 34",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "4 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "showroom at the registered address, by appointment only, per the brand website",
+      "source": "company-check/evidence/202510252Z/2026-12-17-all-showroom.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://dainteliving.com/: name/UEN not shown",
+      "source": "company-check/evidence/202510252Z/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Tannery Road (brand website)",
+      "source": "company-check/evidence/202510252Z/2026-12-17-all-showroom.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Tannery Road (brand website)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "Dainté Living showroom",
+          "area": "Tannery Road",
+          "count": null,
+          "source": "brand website",
+          "snapshot": "company-check/evidence/202510252Z/2026-12-17-all-showroom.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "Dainté Living showroom",
+        "area": "Tannery Road",
+        "count": null,
+        "source": "brand website",
+        "snapshot": "company-check/evidence/202510252Z/2026-12-17-all-showroom.md"
+      }
+    ],
+    "uen": "202510252Z",
+    "focus": "all",
+    "website": {
+      "url": "https://dainteliving.com/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202510252Z/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "showroom at the registered address, by appointment only, per the brand website",
+      "snapshot": "company-check/evidence/202510252Z/2026-12-17-all-showroom.md"
+    },
+    "mas_alert": false,
+    "notes": "The site shows only the brand Dainté Living; the link to this UEN rests on a third-party profile plus the matching unit address and phone. The brand dates itself to 2017, before this entity's 2025 UEN, so an earlier entity may have run it. The site says its factory is in Indonesia with 28 craftsmen; not counted as this entity's headcount or site. No dated activity, job postings or revenue found by web search. Adverse and MAS checks were web searches by name only (adverse also by brand); the MAS list was not queried directly.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

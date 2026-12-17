@@ -1,0 +1,8 @@
+{"uen": "202447275D", "focus": "all",
+ "website": {"url": "https://amythllp.com", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202447275D/2026-12-17-all-amyth-website.md"},
+ "premises": {"seen": true, "detail": "showroom at the registered Oxley Bizhub unit per the brand website; the unit is also registered to Amyth Aircon Services Pte Ltd", "snapshot": "company-check/evidence/202447275D/2026-12-17-all-amyth-website.md"},
+ "sites": [{"kind": "site", "name": "Amyth Aircon showroom, Oxley Bizhub", "area": "Ubi", "count": null, "source": "brand website", "snapshot": "company-check/evidence/202447275D/2026-12-17-all-amyth-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website shows only the brand Amyth Aircon, which at least three registrations appear to use: this company, Amyth Aircon Services Pte Ltd (2016) and Amyth Holdings LLP (2009); how they are related is not confirmed. Brand-level staff figures on the site (25 trained technicians on the home page, 16 team members on the about page) conflict and are not tied to this entity, so no headcount is given. A job ad for an installation supervisor seen in search names Amyth Aircon Services, not this company, and is not counted. One directory shows revenue under S$1 million as its own estimate; not used. No dated activity found. Adverse and MAS checks were web searches by name; the live MAS list was not queried.",
+ "suspicious": []}

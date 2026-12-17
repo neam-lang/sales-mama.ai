@@ -1,0 +1,6 @@
+{"uen": "202525114R", "focus": "all",
+ "premises": {"seen": false, "detail": "only a registry aggregator shows the registered address; no clinic, map or business listing found by web search", "snapshot": "company-check/evidence/202525114R/2026-12-17-identity-registry-listing.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No official website, job postings, headcount, revenue, operating site or recent activity found by web search. Sunshine TCM Clinic Pte. Ltd. (202222376D) is a separate registration with a similar name; no link found. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

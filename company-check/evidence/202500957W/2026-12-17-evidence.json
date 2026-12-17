@@ -1,0 +1,8 @@
+{"uen": "202500957W", "focus": "all",
+ "website": {"url": "https://labivf.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202500957W/2026-12-17-identity-website.md"},
+ "premises": {"seen": true, "detail": "Singapore head office at the registered address (#03-13/14) per the site's contact page", "snapshot": "company-check/evidence/202500957W/2026-12-17-identity-website.md"},
+ "sites": [{"kind": "office", "name": "LabIVF APAC Singapore head office", "area": "Bukit Batok", "count": null, "source": "company site", "snapshot": "company-check/evidence/202500957W/2026-12-17-identity-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The LabIVF brand predates this 2025 company. A separate company, UEN 199407600Z, was LabIVF Asia Pte. Ltd. until it became Chun Asiatic Pte. Ltd. on 2026-05-10 (recordowl, third party); its records and JobStreet page are not counted here, and no source read states how the two are related. Offices in Malaysia, Indonesia, Taiwan, Thailand and the Philippines belong to other legal entities. No headcount, revenue, MyCareersFuture postings or dated activity in the last 12 months found. Adverse and MAS alert checks were by the name LabIVF through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

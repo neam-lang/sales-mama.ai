@@ -1,0 +1,211 @@
+{
+  "query": "202500957W",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202500957W",
+  "name": "LABIVF APAC PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2025-01-08",
+  "ssic": "46592 ",
+  "address": "1 BUKIT BATOK CRESCENT #03-13 WCEGA PLAZA Singapore 658064",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202500957W by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-21 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2025-01-08 (1.9 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 65",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Singapore head office at the registered address (#03-13/14) per the site's contact page",
+      "source": "company-check/evidence/202500957W/2026-12-17-identity-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://labivf.com/ shows the legal name",
+      "source": "company-check/evidence/202500957W/2026-12-17-identity-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Bukit Batok (company site)",
+      "source": "company-check/evidence/202500957W/2026-12-17-identity-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Bukit Batok (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "LabIVF APAC Singapore head office",
+          "area": "Bukit Batok",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202500957W/2026-12-17-identity-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "LabIVF APAC Singapore head office",
+        "area": "Bukit Batok",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202500957W/2026-12-17-identity-website.md"
+      }
+    ],
+    "uen": "202500957W",
+    "focus": "all",
+    "website": {
+      "url": "https://labivf.com/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202500957W/2026-12-17-identity-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Singapore head office at the registered address (#03-13/14) per the site's contact page",
+      "snapshot": "company-check/evidence/202500957W/2026-12-17-identity-website.md"
+    },
+    "mas_alert": false,
+    "notes": "The LabIVF brand predates this 2025 company. A separate company, UEN 199407600Z, was LabIVF Asia Pte. Ltd. until it became Chun Asiatic Pte. Ltd. on 2026-05-10 (recordowl, third party); its records and JobStreet page are not counted here, and no source read states how the two are related. Offices in Malaysia, Indonesia, Taiwan, Thailand and the Philippines belong to other legal entities. No headcount, revenue, MyCareersFuture postings or dated activity in the last 12 months found. Adverse and MAS alert checks were by the name LabIVF through web search only; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{"uen": "202447505W", "focus": "all",
+ "website": {"url": "https://bskh.com.my", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202447505W/2026-12-17-all-bskh-contact.md"},
+ "premises": {"seen": true, "detail": "group contact page lists this company as the Singapore office at the registered UB Point unit", "snapshot": "company-check/evidence/202447505W/2026-12-17-all-bskh-contact.md"},
+ "sites": [{"kind": "office", "name": "Bahtera Sri Kandi Singapore office", "area": "Ubi", "count": null, "source": "group website", "snapshot": "company-check/evidence/202447505W/2026-12-17-all-bskh-contact.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website belongs to the Malaysian group, not only this company. Group claims (set up 2007, eleven offshore support vessels; see 2026-12-17-all-bskh-overview.md) are not this entity's figures. Offices in Kuala Lumpur and Johor belong to other group companies. Search results also show Bahtera Sri Kandi Asset Ltd and Offshore Ltd as vessel owners; separate entities, not counted. No Singapore headcount, revenue, job postings or dated activity beyond registry filings found. Adverse and MAS checks were web searches by name; the live MAS list was not queried.",
+ "suspicious": []}

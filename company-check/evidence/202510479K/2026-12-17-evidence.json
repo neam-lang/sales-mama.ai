@@ -1,0 +1,10 @@
+{"uen": "202510479K", "focus": "all",
+ "website": {"url": "https://everpet.com.sg/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202510479K/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "studio at 10 Kaki Bukit Road 1 #01-03 per the brand's contact page, not the registered Sin Ming Lane address; nothing seen at the registered address", "snapshot": "company-check/evidence/202510479K/2026-12-17-all-contact.md"},
+ "sites": [{"kind": "site", "name": "Everpet studio", "area": "Kaki Bukit", "count": null, "source": "company site", "snapshot": "company-check/evidence/202510479K/2026-12-17-all-contact.md"}],
+ "activity": [{"date": "2026-06-09", "what": "featured in a Wonderwall article on its pet funeral services", "snapshot": "company-check/evidence/202510479K/2026-12-17-all-wonderwall-feature.md"},
+  {"date": "2025-12-17", "what": "press release announcing the launch of Everpet by the team behind Casket Fairprice", "snapshot": "company-check/evidence/202510479K/2026-12-17-all-launch-release.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The site shows only the brand Everpet; the link to this UEN rests on the same name and the funeral services activity, not on a UEN or legal name on the site. Job adverts naming Everpet Pte. Ltd. appeared in search results, but the only firm posting date was September 2025 (over 12 months ago) and the pages did not load, so none are counted. Casket Fairprice is a separate business and its sites are not counted. No headcount or revenue found. Adverse and MAS checks were web searches by name only; the MAS list was not queried directly.",
+ "suspicious": []}
