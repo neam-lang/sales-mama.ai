@@ -1,0 +1,8 @@
+{"uen": "202607439Z", "focus": "all",
+ "website": {"url": "https://empireinteriorr.pages.dev/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202607439Z/2026-12-17-identity-website.md"},
+ "premises": {"seen": true, "detail": "the company's own contact page gives the registered Ubi Crescent unit and opening hours; no independent business or map listing seen", "snapshot": "company-check/evidence/202607439Z/2026-12-17-identity-website.md"},
+ "sites": [{"kind": "office", "name": "Empire Interiors, Ubi Techpark", "area": "Ubi", "count": null, "source": "company site", "snapshot": "company-check/evidence/202607439Z/2026-12-17-identity-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website matched by legal name plus address and unit. It sits on a free pages.dev subdomain and its registration number field shows the placeholder 12345678X, not the UEN. It claims to be established in 2021, while the UEN is a 2026 registration; the site pages read do not explain the gap. The domain in its contact email, empiresgwrap.com, did not load. Similarly named firms (Interior Empire, Empire Works) are different companies and were not used. No job postings, headcount, revenue or dated activity found. Adverse and MAS alert checks were by name through web search; the MAS list itself was not queried.",
+ "suspicious": []}

@@ -1,0 +1,6 @@
+{"uen": "T26LL0193A", "focus": "all",
+ "premises": {"seen": false, "detail": "no business or map listing for this LLP at the registered unit in web search; only a registry copy shows the address", "snapshot": "company-check/evidence/T26LL0193A/2026-12-17-identity-acrawatch.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Registered February 2026. No website, job postings, headcount, revenue, outlets or dated activity found. The only page naming the LLP is a third-party registry copy, which returned an error when opened and was read through search results only. Adverse and MAS alert checks were by name through web search; the MAS list itself was not queried.",
+ "suspicious": []}

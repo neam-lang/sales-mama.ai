@@ -1,8 +1,16 @@
 {
   "uen": "202604566K",
   "focus": "all",
+  "website": {"url": "https://www.valve-matic.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202604566K/2026-12-17-all-website.md"},
+  "premises": {"seen": true, "detail": "office at the registered address per the company's contact page", "snapshot": "company-check/evidence/202604566K/2026-12-17-all-contact.md"},
+  "headcount": [{"kind": "job_postings", "min": 1, "max": null, "detail": "1 open role (Regional Sales Director) listed by RecordOwl against this UEN; not seen directly on MyCareersFuture", "source": "RecordOwl", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/202604566K/2026-12-17-all-directory.md"}],
+  "sites": [{"kind": "office", "name": "Valve-Matic office, E-Centre @ Redhill", "area": "Redhill", "count": null, "source": "company site", "snapshot": "company-check/evidence/202604566K/2026-12-17-all-contact.md"}],
+  "activity": [
+    {"date": "2026-12-17", "what": "posted a Regional Sales Director role (per RecordOwl)", "snapshot": "company-check/evidence/202604566K/2026-12-17-all-directory.md"},
+    {"date": "2026-08-11", "what": "registered on the Peppol e-invoicing network (per RecordOwl)", "snapshot": "company-check/evidence/202604566K/2026-12-17-all-directory.md"}
+  ],
   "adverse": [],
   "mas_alert": false,
-  "notes": "Nothing found about this company in public search: no website, premises listing, MyCareersFuture posting, revenue figure or news. Similar names (A G S Flow Solution, Val-Matic valve brand) are different parties and were not counted. MAS check was a web search of mas.gov.sg for the name with no hit; the list page itself loaded without its entries.",
+  "notes": "Site shows the name without Pte Ltd; the office address matches the registered one. UEN not seen on the home, about or contact pages. The site calls itself a global supplier, but the company was registered in January 2026. No revenue found. MAS check was a web search of mas.gov.sg with no hit; the list page loaded without its entries.",
   "suspicious": []
 }

@@ -1,0 +1,5 @@
+- URL: https://acrawatch.sg/company/interlic-hardware-engineering-pte-ltd
+- Item date: unknown (seen in search results 2026-12-17; the page itself returned an error)
+- Headline: Interlic Hardware Engineering Pte Ltd listing on ACRA Watch
+- Summary: Unofficial directory built on registry data. The search result shows the company as active, registered 9 February 2026, at its Mandai Estate unit, retailing hardware, paint and glass. It repeats the registered address only, so it does not show that the unit is operating.
+- Supports: P4 premises (not confirmed)

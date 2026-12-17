@@ -11,8 +11,8 @@
   "registered": "2026-01-26",
   "ssic": "46441 ",
   "address": "51 TANNERY LANE #03-01 SHARELY WAREHOUSE Singapore 347798",
-  "verdict": "Caution",
-  "score": 60,
+  "verdict": "Likely legitimate",
+  "score": 70,
   "reasons": [
     "Age: new company: registered 2026-01-26 (11 months)"
   ],
@@ -104,16 +104,16 @@
     {
       "id": "A3",
       "check": "Website identity",
-      "result": "unknown",
-      "detail": "no web evidence yet",
-      "source": "web"
+      "result": "pass",
+      "detail": "https://www.jokersbilliards.com/ shows the legal name",
+      "source": "company-check/evidence/T26LL0120L/2026-12-17-all-website.md"
     },
     {
       "id": "A4",
       "check": "Recent activity",
-      "result": "unknown",
-      "detail": "not searched yet",
-      "source": "web"
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. three blog posts about billiards cues published on the company site",
+      "source": "company-check/evidence/T26LL0120L/2026-12-17-all-website.md"
     },
     {
       "id": "R1",
@@ -157,7 +157,13 @@
     "sites": {}
   },
   "evidence": {
-    "activity": [],
+    "activity": [
+      {
+        "date": "2026-04-18",
+        "what": "three blog posts about billiards cues published on the company site",
+        "snapshot": "company-check/evidence/T26LL0120L/2026-12-17-all-website.md"
+      }
+    ],
     "adverse": [],
     "vendor": [],
     "headcount": [],
@@ -165,12 +171,20 @@
     "sites": [],
     "uen": "T26LL0120L",
     "focus": "all",
+    "website": {
+      "url": "https://www.jokersbilliards.com/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T26LL0120L/2026-12-17-all-website.md"
+    },
     "mas_alert": false,
-    "notes": "Nothing found about this LLP in public search: no website, premises listing, MyCareersFuture posting, revenue figure or news. Searched by legal name, UEN and address. MAS check was a web search of mas.gov.sg for the name with no hit, not a lookup in the list itself.",
+    "notes": "Site shows the trading name Jokers Billiards without LLP, UEN or address; the link to this UEN comes from the RecordOwl directory. Site still has placeholder phone, email and demo products, so it looks unfinished. No premises listing, headcount or revenue found. MAS check was a web search of mas.gov.sg with no hit; the list page loaded without its entries.",
     "suspicious": [],
     "searched": [
+      "activity",
       "adverse",
-      "mas_alert"
+      "mas_alert",
+      "website"
     ]
   }
 }
