@@ -1,0 +1,197 @@
+{
+  "query": "197903468R",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197903468R",
+  "name": "ENNOVI TECHNOLOGY PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1979-11-17",
+  "ssic": "64202 ",
+  "address": "298 TIONG BAHRU ROAD #17-01 CENTRAL PLAZA Singapore 168730",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Website identity: https://ennovi.com/: name/UEN not shown",
+    "Name changes: 3 former name(s)"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197903468R by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-01-13 (9 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-01-30",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1979-11-17 (47.1 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 16",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "13 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "the group's locations page (seen in search results) gives its Singapore global head office at the registered address; this entity is not named there",
+      "source": "company-check/evidence/197903468R/2026-12-17-all-premises.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://ennovi.com/: name/UEN not shown",
+      "source": "company-check/evidence/197903468R/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. ENNOVI group announced US$17 million investment in China and India (group press release from Singapore; entity not named)",
+      "source": "company-check/evidence/197903468R/2026-12-17-all-activity.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "warn",
+      "detail": "3 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-12-03",
+        "what": "ENNOVI group announced US$17 million investment in China and India (group press release from Singapore; entity not named)",
+        "snapshot": "company-check/evidence/197903468R/2026-12-17-all-activity.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "197903468R",
+    "focus": "all",
+    "website": {
+      "url": "https://ennovi.com/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197903468R/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "the group's locations page (seen in search results) gives its Singapore global head office at the registered address; this entity is not named there",
+      "snapshot": "company-check/evidence/197903468R/2026-12-17-all-premises.md"
+    },
+    "mas_alert": false,
+    "notes": "Group website only; shows_name/shows_uen cover the home and contact page text retrieved, not the whole site. Group states over 8,000 staff, 12 countries and 21 manufacturing sites: group figures, not this entity's. Several sister ENNOVI companies share the address. No headcount, revenue or sites found for this entity. Adverse and MAS checks were web searches by name (2026-12-17-all-risk.md); the MAS list was not opened.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}
