@@ -1,0 +1,6 @@
+{"uen": "202602522D", "focus": "all",
+ "website": {"url": "https://www.fursclass.com/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202602522D/2026-12-17-identity-website.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website is the Fursclass brand site (homepage only read): it shows the brand but no legal name or UEN, so the link to this entity is by brand name. It lists salons in the Owen Road area and Kembangan (postal sector 41); KBG probably means Kembangan, but this is an inference, so neither salon is counted as this entity's site. FURSCLASS PTE. LTD. is a separate company with a similar name; its Indeed pay data was not counted. MyCareersFuture has an employer page for this exact name and UEN, with no current openings per the search result (company-check/evidence/202602522D/2026-12-17-size-mycareersfuture.md). No headcount, revenue or dated activity found. The MAS list itself was not queried, only searched by name.",
+ "suspicious": []}

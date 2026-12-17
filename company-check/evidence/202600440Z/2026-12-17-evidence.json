@@ -1,0 +1,10 @@
+{"uen": "202600440Z", "focus": "all",
+ "website": {"url": "https://www.hightidestattoo.com.sg/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202600440Z/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "studio at the registered building (33 Ubi Avenue 3, no unit number) per a studio guide updated April 2026 and a tattoo directory", "snapshot": "company-check/evidence/202600440Z/2026-12-17-all-studio-guide.md"},
+ "headcount": [{"kind": "team_page", "min": 6, "max": null, "detail": "6 artists on the team page (a founder and 5 residents); the page does not say whether residents are employees", "source": "company site", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/202600440Z/2026-12-17-all-website.md"}],
+ "sites": [{"kind": "outlet", "name": "High Tides Tattoo, Ubi", "area": "Ubi", "count": null, "source": "Seth Lui studio guide", "snapshot": "company-check/evidence/202600440Z/2026-12-17-all-studio-guide.md"}],
+ "activity": [{"date": "2026-04-23", "what": "listed in a Singapore tattoo studio guide (date is the guide's last update)", "snapshot": "company-check/evidence/202600440Z/2026-12-17-all-studio-guide.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "shows_name is false because the pages read show only the brand 'High Tides Tattoo', without 'Pte Ltd'; the match rests on the distinctive name and the registered building, not a UEN. Headcount date is when the page was read. No MyCareersFuture postings or revenue found. Scam.SG profile matched by UEN shows no reports (company-check/evidence/202600440Z/2026-12-17-all-scamsg-profile.md). Adverse and MAS checks were by name through web search; the MAS list itself was not queried.",
+ "suspicious": []}
