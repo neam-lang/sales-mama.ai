@@ -1,0 +1,7 @@
+{"uen": "202410390Z", "focus": "all",
+ "website": {"url": null, "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202410390Z/2026-12-17-all-no-web-presence.md"},
+ "premises": {"seen": false, "detail": "no contact page or business/map listing found for the exact legal name", "snapshot": "company-check/evidence/202410390Z/2026-12-17-all-no-web-presence.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No web footprint for exact name or UEN. A separate entity, Infinity Electric Pte. Ltd. (201908572K), at 11 Woodlands Close is listed in compulsory winding up per directory snippets; relationship unconfirmed, not counted.",
+ "suspicious": []}

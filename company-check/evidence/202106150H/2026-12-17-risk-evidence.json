@@ -1,0 +1,8 @@
+{"uen": "202106150H", "focus": "risk",
+ "activity": [{"date": "2025-03", "what": "pre-approved PSG vendor (Digital Retail Ecommerce Solutions) on GoBusiness", "snapshot": "company-check/evidence/202106150H/2026-12-17-risk-psg-vendor.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "mas_snapshot": "company-check/evidence/202106150H/2026-12-17-risk-mas-ial.md",
+ "adverse_snapshot": "company-check/evidence/202106150H/2026-12-17-risk-adverse-search.md",
+ "notes": "unpaid-influencer news is about Partipost, a different firm; the scam.sg page is a directory profile, not a complaint; PSG activity is older than 12 months",
+ "suspicious": []}

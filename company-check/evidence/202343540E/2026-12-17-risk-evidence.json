@@ -1,0 +1,9 @@
+{"uen": "202343540E", "focus": "risk",
+ "activity": [{"date": "2026-07-24", "what": "listed as a licensed vet centre at 678 Hougang Ave 8 on the AVS list", "snapshot": "company-check/evidence/202343540E/2026-12-17-risk-avs-list.md"},
+              {"date": "unknown", "what": "job ad for full-time and part-time vet nurses and technicians in Hougang", "snapshot": "company-check/evidence/202343540E/2026-12-17-risk-job-ad.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "mas_snapshot": "company-check/evidence/202343540E/2026-12-17-risk-mas-ial.md",
+ "adverse_snapshot": "company-check/evidence/202343540E/2026-12-17-risk-adverse-search.md",
+ "notes": "adverse search found only unrelated vet clinics (Ohana VetCare, ZumVet); job ad date unknown",
+ "suspicious": []}
