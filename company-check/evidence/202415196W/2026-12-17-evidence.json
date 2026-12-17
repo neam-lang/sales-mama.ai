@@ -1,0 +1,8 @@
+{"uen": "202415196W", "focus": "all",
+ "website": {"url": null, "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202415196W/2026-12-17-all-registry-profile.md"},
+ "premises": {"seen": false, "detail": "no contact page or map listing found; directory shows only the registered address at Kitchener Complex", "snapshot": "company-check/evidence/202415196W/2026-12-17-all-registry-profile.md"},
+ "activity": [{"date": "2026-12", "what": "directory lists BCA CR01 minor construction works registration and bizSAFE Level 3 (undated, third-party)", "snapshot": "company-check/evidence/202415196W/2026-12-17-all-registry-profile.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No own website or job postings; BCA and bizSAFE facts come from a third-party directory and were not verified on BCA's site. ADA Builders (on MOM demerit list) is a different company.",
+ "suspicious": []}
