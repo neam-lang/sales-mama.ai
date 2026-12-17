@@ -1,0 +1,10 @@
+{"uen": "197500015W", "focus": "all",
+ "website": {"url": "https://sg.tcacoustic.asia", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/197500015W/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "TC Acoustic brand site lists an experience centre at the registered Hafary Centre unit, Eunos (postal sector 40); the site does not name this legal entity", "snapshot": "company-check/evidence/197500015W/2026-12-17-all-website.md"},
+ "headcount": [],
+ "sites": [],
+ "activity": [],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website attributed to this UEN only by an aggregator; site names 'TC Acoustic' and may be run by sister Tat Chuan Acoustic Pte Ltd (197701686H), so its SG stores (Adelphi, Orchard Sonos flagship) and regional stores (KL, HK, Bangkok) are not counted as this entity's sites; 8 ACRA officers, not staff; no news within 12 months about this entity.",
+ "suspicious": []}

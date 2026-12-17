@@ -1,0 +1,10 @@
+{"uen": "197401219D", "focus": "all",
+ "website": {"url": "https://www.enghuafm.com", "snapshot": "company-check/evidence/197401219D/2026-12-17-all-website-directory.md"},
+ "premises": {"seen": true, "detail": "business directory (search snippet) lists an office at Sungei Kadut Drive and a main factory in Singapore; registered address is at Jalan Papan (sector 61); neither confirmed on a company page", "snapshot": "company-check/evidence/197401219D/2026-12-17-all-website-directory.md"},
+ "headcount": [],
+ "sites": [{"kind": "office", "name": "Eng Hua office (directory listing)", "area": "Sungei Kadut", "count": null, "source": "asiabuilders.com.sg directory (search snippet)", "snapshot": "company-check/evidence/197401219D/2026-12-17-all-website-directory.md"}],
+ "activity": [],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website certificate expired so shows_name/shows_uen unknown. Directory says factories in Singapore and Malaysia; the Malaysia factory may belong to another entity and is not counted; the Singapore factory location is not stated separately from the Sungei Kadut office. Address history conflicts (Jalan Papan current vs 2024 Sungei Kadut entry). No dated activity within 12 months found.",
+ "suspicious": []}

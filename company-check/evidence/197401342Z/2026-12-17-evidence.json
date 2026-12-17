@@ -1,0 +1,14 @@
+{"uen": "197401342Z", "focus": "all",
+ "website": {"url": "https://www.maersk.com/local-information/asia-pacific/singapore", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197401342Z/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office at the registered Paya Lebar Quarter address per the company's Singapore page, with documentation counter on the floor above", "snapshot": "company-check/evidence/197401342Z/2026-12-17-all-website.md"},
+ "headcount": [],
+ "sites": [
+  {"kind": "office", "name": "Maersk Singapore office, Paya Lebar Quarter", "area": "Paya Lebar", "count": null, "source": "company site", "snapshot": "company-check/evidence/197401342Z/2026-12-17-all-website.md"},
+  {"kind": "office", "name": "Maersk port office, PSA Building", "area": "Alexandra Road", "count": null, "source": "company site", "snapshot": "company-check/evidence/197401342Z/2026-12-17-all-website.md"}],
+ "activity": [
+  {"date": "2026-11", "what": "Singapore customer advisory on switch bill of lading requirements on the company's Singapore page", "snapshot": "company-check/evidence/197401342Z/2026-12-17-all-website.md"},
+  {"date": "2026-03-18", "what": "Maersk group opened World Gateway II automated distribution centre in Singapore (operating entity not named)", "snapshot": "company-check/evidence/197401342Z/2026-12-17-all-news-world-gateway.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Group-level: World Gateway II (1.1m sq ft, >S$200m, ~500 jobs expected) and World Gateway warehouses are not attributed to this entity because the release names no operating entity; sister entities A.P. Moller Singapore, Maersk Tankers Singapore and Maersk Logistics & Services Singapore are separate. No entity-level headcount or revenue found (EMIS financials paywalled; HR Asia award page blocked). PSA Building port office may belong to a sister entity. Scam.sg lists 60 ACRA officers, not headcount.",
+ "suspicious": []}
