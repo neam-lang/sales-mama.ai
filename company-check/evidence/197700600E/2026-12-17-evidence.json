@@ -1,0 +1,7 @@
+{"uen": "197700600E", "focus": "all",
+ "premises": {"seen": false, "detail": "only a third-party business database shows the registered address at Bugis Junction Towers; not confirmed by a company page or map listing", "snapshot": "company-check/evidence/197700600E/2026-12-17-all-emis-profile.md"},
+ "headcount": [{"kind": "size_band", "min": 20, "max": 20, "detail": "about 20 employees, EMIS estimate seen in search summaries only; year not stated", "source": "EMIS", "date": "2026-11", "estimate": true, "snapshot": "company-check/evidence/197700600E/2026-12-17-all-emis-profile.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "EMIS matched by exact name, registered address and 1977 incorporation, not by UEN. The fetched EMIS page did not show the headcount, so treat it as weak. Its free text calls the firm an industrial services company, which conflicts with its own wholesale classification. EMIS gives only revenue growth rates without amounts, so no revenue is recorded. No official website, parent, job postings, sites or recent activity found. Adverse and MAS alert list checked by name through web search only.",
+ "suspicious": []}

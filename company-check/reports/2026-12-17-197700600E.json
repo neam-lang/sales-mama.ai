@@ -1,0 +1,207 @@
+{
+  "query": "197700600E",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197700600E",
+  "name": "SMET SINGAPORE PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1977-03-23",
+  "ssic": "46900 TRADING OF ELECTRONIC COMPONENTS AND ELECTRICAL GOODS",
+  "address": "230 VICTORIA STREET #15-01/08 BUGIS JUNCTION TOWERS Singapore 188024",
+  "verdict": "Caution",
+  "score": 65,
+  "reasons": [
+    "Physical or virtual: 35 live entities share this address: likely a registered-address service",
+    "Premises seen: only a third-party business database shows the registered address at Bugis Junction Towers; not confirmed by a company page or map listing"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197700600E by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2025-11-12 (11 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-12-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1977-03-23 (49.7 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 18",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "35 live entities share this address: likely a registered-address service",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "only a third-party business database shows the registered address at Bugis Junction Towers; not confirmed by a company page or map listing",
+      "source": "company-check/evidence/197700600E/2026-12-17-all-emis-profile.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "about 20 employees, EMIS estimate seen in search summaries only; year not stated · EMIS, estimate",
+      "source": "company-check/evidence/197700600E/2026-12-17-all-emis-profile.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 20,
+        "max": 20,
+        "detail": "about 20 employees, EMIS estimate seen in search summaries only; year not stated",
+        "source": "EMIS",
+        "date": "2026-11",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197700600E/2026-12-17-all-emis-profile.md",
+        "text": "about 20 employees, EMIS estimate seen in search summaries only; year not stated · EMIS, estimate"
+      }
+    ],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 20,
+        "max": 20,
+        "detail": "about 20 employees, EMIS estimate seen in search summaries only; year not stated",
+        "source": "EMIS",
+        "date": "2026-11",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197700600E/2026-12-17-all-emis-profile.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [],
+    "uen": "197700600E",
+    "focus": "all",
+    "premises": {
+      "seen": false,
+      "detail": "only a third-party business database shows the registered address at Bugis Junction Towers; not confirmed by a company page or map listing",
+      "snapshot": "company-check/evidence/197700600E/2026-12-17-all-emis-profile.md"
+    },
+    "mas_alert": false,
+    "notes": "EMIS matched by exact name, registered address and 1977 incorporation, not by UEN. The fetched EMIS page did not show the headcount, so treat it as weak. Its free text calls the firm an industrial services company, which conflicts with its own wholesale classification. EMIS gives only revenue growth rates without amounts, so no revenue is recorded. No official website, parent, job postings, sites or recent activity found. Adverse and MAS alert list checked by name through web search only.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises"
+    ]
+  }
+}

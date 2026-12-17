@@ -1,0 +1,9 @@
+{
+  "uen": "197300267E",
+  "focus": "all",
+  "website": {"url": "https://haggai-international.org", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/197300267E/2026-12-17-identity-haggai-international-contact.md"},
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "The website is the international ministry's, attached by a UEN-matched RecordOwl profile; only its home and contact pages were read, and neither names the Singapore company or any Singapore office. No operating premises confirmed: about 130 live entities share the registered unit per RecordOwl. No headcount, revenue, Singapore site, job posting or activity within 12 months found. A 2010 blog post calls Haggai Institute Singapore-based but does not name the legal entity. Haggai Institute Asia Limited (201608110D) is a separate company and was not counted. The MAS result means no entry surfaced in web search; the list itself was not queried.",
+  "suspicious": []
+}

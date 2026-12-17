@@ -1,0 +1,7 @@
+{"uen": "197802282G", "focus": "all", "date": "2026-12-17",
+ "website": {"url": "http://www.egtools.com.sg/", "shows_name": true, "shows_uen": true, "snapshot": "company-check/evidence/197802282G/2026-12-17-all-egtools-profile.md"},
+ "premises": {"seen": false, "detail": "The registered International Plaza unit is described by RecordOwl as a virtual office with 477 live entities. The company's own contact page gives a Singapore phone number but no Singapore address; the only address shown is for the Malaysian company E & G Tools Sdn Bhd", "snapshot": "company-check/evidence/197802282G/2026-12-17-all-egtools-contact.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The UEN appears in the profile PDF on the company's site, not on the home page (company-check/evidence/197802282G/2026-12-17-all-egtools-site.md). The undated profile, whose latest event is from 2014, says there is a shop, warehouse and office in Singapore but gives no address, so no site is counted. RecordOwl listing: company-check/evidence/197802282G/2026-12-17-all-recordowl-listing.md. Group offices in Malaysia, Indonesia and Thailand are not counted. The contact image was last modified 2024-07-03; no activity within 12 months found. No MyCareersFuture postings, headcount or revenue found. Adverse check was by name through web search. MAS Investor Alert List search for 'G Tools' returned 0 results on 2026-12-17 (company-check/evidence/197802282G/2026-12-17-all-mas-ial-search.md).",
+ "suspicious": []}

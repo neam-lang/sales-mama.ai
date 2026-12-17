@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/haggai-institute-for-advanced-leadership-training-limited
+- Item date: 2026-11-26 (record last changed)
+- Headline: Haggai Institute for Advanced Leadership Training Limited, RecordOwl profile
+- Summary: Third-party directory profile matched by UEN. It links the company, limited by guarantee, to haggai-international.org and lists a Singapore phone number. The same site is attached to Haggai Institute Asia Limited. About 130 live entities share the registered unit, suggesting a registered-office address. No employee count, jobs or news.
+- Supports: A3 website, P4 premises (not confirmed)

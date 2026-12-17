@@ -1,0 +1,5 @@
+- URL: https://www.valuemax.com.sg/contact-us/
+- Item date: unknown (seen 2026-12-17)
+- Headline: ValueMax contact page
+- Summary: The parent group's contact page shows its pawnbroking enquiries office at Waterloo Centre #01-33 and its vehicle finance arm at #01-35, the unit of Heng Leong's registered address. Heng Leong is not named on this page or in the group's list of about 50 outlets.
+- Supports: P4 premises, S2 sites (none confirmed)

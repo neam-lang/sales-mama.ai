@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/197201285C/heng-leong-pawnshop-pte-ltd
+- Item date: 2026-10-07 (last scan shown on page)
+- Headline: Heng Leong Pawnshop (Pte.) Ltd, directory profile
+- Summary: Third-party directory profile matched by UEN, built from public registry data. It shows a live pawnbroker registered in 1972 at Waterloo Centre. There are no reviews, flags or scam reports at the scan date. No website or phone is listed, and the profile is unclaimed.
+- Supports: R1 adverse (none found)

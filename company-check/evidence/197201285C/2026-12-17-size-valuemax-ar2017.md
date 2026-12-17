@@ -1,0 +1,5 @@
+- URL: https://www.valuemax.com.sg/wp-content/uploads/2018/04/ValueMax-AR-2017.pdf
+- Item date: 2017-12-31 (financial year end; file uploaded April 2018)
+- Headline: ValueMax Group annual report 2017, acquisition of Heng Leong Pawnshop
+- Summary: ValueMax bought all of Heng Leong Pawnshop on 4 August 2017 for S$5.352 million. The pawnshop added S$369,000 of revenue and S$33,000 profit from then to year end. Had it been owned all year, group revenue would have been S$1.837 million higher. Net assets acquired were S$5.391 million.
+- Supports: S1 revenue, A3 website (group link)

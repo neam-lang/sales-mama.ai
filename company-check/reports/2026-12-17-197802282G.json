@@ -1,0 +1,191 @@
+{
+  "query": "197802282G",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197802282G",
+  "name": "E & G TOOLS PTE LTD",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1978-09-07",
+  "ssic": "46632 ",
+  "address": "10 ANSON ROAD #20-05 INTERNATIONAL PLAZA Singapore 079903",
+  "verdict": "Likely legitimate",
+  "score": 60,
+  "reasons": [
+    "Physical or virtual: 487 live entities share this address: corporate secretary or virtual office",
+    "Premises seen: The registered International Plaza unit is described by RecordOwl as a virtual office with 477 live entities. The company's own contact page gives a Singapore phone number but no Singapore address; the only address shown is for the Malaysian company E & G Tools Sdn Bhd"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197802282G by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-20 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1978-09-07 (48.3 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 07",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "487 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "The registered International Plaza unit is described by RecordOwl as a virtual office with 477 live entities. The company's own contact page gives a Singapore phone number but no Singapore address; the only address shown is for the Malaysian company E & G Tools Sdn Bhd",
+      "source": "company-check/evidence/197802282G/2026-12-17-all-egtools-contact.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "http://www.egtools.com.sg/ shows the UEN",
+      "source": "company-check/evidence/197802282G/2026-12-17-all-egtools-profile.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "197802282G",
+    "focus": "all",
+    "date": "2026-12-17",
+    "website": {
+      "url": "http://www.egtools.com.sg/",
+      "shows_name": true,
+      "shows_uen": true,
+      "snapshot": "company-check/evidence/197802282G/2026-12-17-all-egtools-profile.md"
+    },
+    "premises": {
+      "seen": false,
+      "detail": "The registered International Plaza unit is described by RecordOwl as a virtual office with 477 live entities. The company's own contact page gives a Singapore phone number but no Singapore address; the only address shown is for the Malaysian company E & G Tools Sdn Bhd",
+      "snapshot": "company-check/evidence/197802282G/2026-12-17-all-egtools-contact.md"
+    },
+    "mas_alert": false,
+    "notes": "The UEN appears in the profile PDF on the company's site, not on the home page (company-check/evidence/197802282G/2026-12-17-all-egtools-site.md). The undated profile, whose latest event is from 2014, says there is a shop, warehouse and office in Singapore but gives no address, so no site is counted. RecordOwl listing: company-check/evidence/197802282G/2026-12-17-all-recordowl-listing.md. Group offices in Malaysia, Indonesia and Thailand are not counted. The contact image was last modified 2024-07-03; no activity within 12 months found. No MyCareersFuture postings, headcount or revenue found. Adverse check was by name through web search. MAS Investor Alert List search for 'G Tools' returned 0 results on 2026-12-17 (company-check/evidence/197802282G/2026-12-17-all-mas-ial-search.md).",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}

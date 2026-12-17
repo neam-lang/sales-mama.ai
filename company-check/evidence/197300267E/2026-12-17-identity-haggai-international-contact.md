@@ -1,0 +1,5 @@
+- URL: https://haggai-international.org/contact/
+- Item date: unknown (seen 2026-12-17)
+- Headline: Haggai International contact page
+- Summary: The international Christian leadership ministry lists contact offices in the United States, Australia and the United Kingdom, and none in Singapore. The contact and home pages do not show the Singapore company's legal name or UEN. The link to this company comes from a directory, not from the site.
+- Supports: A3 website, P4 premises (none shown)

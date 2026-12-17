@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/heng-leong-pawnshop-pte-ltd
+- Item date: 2026-10-26 (record last changed)
+- Headline: Heng Leong Pawnshop (Pte.) Ltd, RecordOwl profile
+- Summary: Third-party directory profile matched by UEN. It lists no official website, only a phone number and a Facebook link. It describes a pawnbroker that became a wholly owned ValueMax Group subsidiary in 2017, and shows Singapore Business Federation membership. No employee count, jobs or news are shown.
+- Supports: A3 website (none listed)

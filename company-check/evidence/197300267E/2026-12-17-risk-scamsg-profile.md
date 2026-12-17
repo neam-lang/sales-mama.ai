@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/197300267E/haggai-institute-for-advanced-leadership-training-limited
+- Item date: 2026-10-07 (last scan shown on page)
+- Headline: Haggai Institute for Advanced Leadership Training Limited, directory profile
+- Summary: Third-party directory profile matched by UEN, built from public registry data. It shows a live company registered in 1973 and a Singapore phone number from public records. There are no reviews, flags or scam reports at the scan date. The profile is unclaimed.
+- Supports: R1 adverse (none found)

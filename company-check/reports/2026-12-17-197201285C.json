@@ -1,0 +1,206 @@
+{
+  "query": "197201285C",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197201285C",
+  "name": "HENG LEONG PAWNSHOP (PTE.) LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1972-09-20",
+  "ssic": "64925 ",
+  "address": "261 WATERLOO STREET #01-35 WATERLOO CENTRE Singapore 180261",
+  "verdict": "Caution",
+  "score": 55,
+  "reasons": [
+    "Physical or virtual: 30 live entities share this address: likely a registered-address service"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197201285C by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-06-18 (4 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1972-09-20 (54.2 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 18",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "30 live entities share this address: likely a registered-address service",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "the registered unit (#01-35 Waterloo Centre) is in use by the parent group per ValueMax's contact page, which lists its vehicle finance arm there; Heng Leong is not named and no pawnshop counter of its own was confirmed",
+      "source": "company-check/evidence/197201285C/2026-12-17-identity-valuemax-contact.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "info",
+      "detail": "S$1.837M 2017 (ValueMax Group annual report 2017, estimate)",
+      "source": "company-check/evidence/197201285C/2026-12-17-size-valuemax-ar2017.md"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [
+      {
+        "min": 1837000,
+        "max": null,
+        "currency": "SGD",
+        "year": 2017,
+        "detail": "pro forma: ValueMax's 2017 annual report says group revenue would have been S$1.837 million higher had this company been owned all year; actual contribution from 4 Aug to 31 Dec 2017 was S$369,000",
+        "source": "ValueMax Group annual report 2017",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197201285C/2026-12-17-size-valuemax-ar2017.md",
+        "text": "S$1.837M 2017 (ValueMax Group annual report 2017, estimate)"
+      }
+    ],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [
+      {
+        "min": 1837000,
+        "max": null,
+        "currency": "SGD",
+        "year": 2017,
+        "detail": "pro forma: ValueMax's 2017 annual report says group revenue would have been S$1.837 million higher had this company been owned all year; actual contribution from 4 Aug to 31 Dec 2017 was S$369,000",
+        "source": "ValueMax Group annual report 2017",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197201285C/2026-12-17-size-valuemax-ar2017.md"
+      }
+    ],
+    "sites": [],
+    "uen": "197201285C",
+    "focus": "all",
+    "premises": {
+      "seen": true,
+      "detail": "the registered unit (#01-35 Waterloo Centre) is in use by the parent group per ValueMax's contact page, which lists its vehicle finance arm there; Heng Leong is not named and no pawnshop counter of its own was confirmed",
+      "snapshot": "company-check/evidence/197201285C/2026-12-17-identity-valuemax-contact.md"
+    },
+    "mas_alert": false,
+    "notes": "Wholly owned by SGX-listed ValueMax Group since 2017-08-04 per its 2017 annual report (matched by exact legal name); later annual reports did not load, so current ownership rests on a UEN-matched RecordOwl profile. No website of its own found. Revenue is nine years old. Group outlets (about 50) were not counted: the store list does not name Heng Leong. Ministry of Law pawnshop lists did not load, so its licence status and trading address are unconfirmed. No headcount, job posting or activity within 12 months found. The MAS result means no entry surfaced in web search; the list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "revenue"
+    ]
+  }
+}

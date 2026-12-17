@@ -1,0 +1,5 @@
+- URL: https://impactmagazineonline.blogspot.com/2010/07/singapore-based-haggai-institute-now.html
+- Item date: 2010-07-04
+- Headline: Magazine blog post on the Singapore-based Haggai Institute
+- Summary: A magazine blog described Haggai Institute as based in Singapore and reported on a leadership training session it ran in Maui, with participants from several countries. It gives no Singapore address and does not state the legal entity. Sixteen years old, so it is background only.
+- Supports: A4 activity (background only)

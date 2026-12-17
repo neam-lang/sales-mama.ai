@@ -1,0 +1,6 @@
+{"uen": "197702845M", "focus": "all",
+ "premises": {"seen": false, "detail": "no own operating premises confirmed; RecordOwl shows 149 live entities registered at the same Far East Plaza unit", "snapshot": "company-check/evidence/197702845M/2026-12-17-all-recordowl-listing.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No own website confirmed. RecordOwl links this UEN to sincere.properties, but that site names only UK and Hong Kong companies and no Singapore entity, so it was not counted (snapshot 2026-12-17-all-sincere-properties-site.md). Named as developer of Villas Laguna, completed 1993 (search snippet, name only: snapshot 2026-12-17-all-villas-laguna-snippet.md). No headcount, job postings, revenue, sites or recent news found. News on the bankruptcy suit against Sincere Property Group of Chongqing is about a different company. Adverse and MAS alert list checked by name through web search; the MAS list page was also opened but displayed no entries.",
+ "suspicious": []}
