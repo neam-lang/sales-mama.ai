@@ -1,0 +1,8 @@
+{"uen": "202416919C", "focus": "all",
+ "website": {"url": "https://yewaikhunghardware.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202416919C/2026-12-17-all-official-site.md"},
+ "premises": {"seen": true, "detail": "the registered Veerasamy Road unit is the contact address on the company's own site", "snapshot": "company-check/evidence/202416919C/2026-12-17-all-official-site.md"},
+ "sites": [{"kind": "site", "name": "Yew Aik Hung Hardware, Veerasamy Road", "area": "Veerasamy Road / Jalan Besar", "count": null, "source": "company site", "snapshot": "company-check/evidence/202416919C/2026-12-17-all-official-site.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "UEN checked on the home, contact and about pages only; RecordOwl links the site to this UEN. The site claims over 80 years of trading under an earlier name, while this company was registered in 2024. Yew Aik Hung (Private) Limited (197901523M) shares the website and is a separate company, as are Titans Hardware & Supplies and Yew Aik (S) Pte Ltd; none counted here. A third-party profile says 17 other entities share the registered address. No dated activity in the last 12 months, headcount or revenue found; MyCareersFuture web search returned no postings. Adverse and MAS alert checks were by name through web search, plus one third-party profile by UEN; the MAS list itself was not queried.",
+ "suspicious": []}

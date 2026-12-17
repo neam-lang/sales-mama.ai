@@ -750,3 +750,8 @@
 - [2026-12-17 16:54] check | praveen | company-check/202424469W | Likely legitimate (75/100)
 - [2026-12-17 16:54] check | praveen | company-check/202428586K | Caution (70/100)
 - [2026-12-17 16:54] check | praveen | company-check/202428915H | Caution (70/100)
+- [2026-12-17 16:54] check | praveen | company-check/202416919C | Likely legitimate (75/100)
+- [2026-12-17 16:54] check | praveen | company-check/T24LL0613E | Caution (70/100)
+- [2026-12-17 16:54] check | praveen | company-check/202426188C | Caution (70/100)
+- [2026-12-17 16:54] check | praveen | company-check/202426484C | Caution (70/100)
+- [2026-12-17 16:54] check | praveen | company-check/202430497G | Caution (70/100)

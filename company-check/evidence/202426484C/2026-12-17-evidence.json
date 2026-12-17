@@ -1,0 +1,8 @@
+{"uen": "202426484C", "focus": "all",
+ "website": {"url": "https://geylangfood.com.sg", "snapshot": "company-check/evidence/202426484C/2026-12-17-all-recordowl-profile.md"},
+ "premises": {"seen": true, "detail": "24-hour Indian Muslim eatery at the registered address, with an SFA eating-house licence, per a third-party profile; not confirmed on SFA's own site", "snapshot": "company-check/evidence/202426484C/2026-12-17-all-recordowl-profile.md"},
+ "sites": [{"kind": "outlet", "name": "Geylang Food Corner, 269 Geylang Road", "area": "Geylang", "count": null, "source": "RecordOwl (third-party profile)", "snapshot": "company-check/evidence/202426484C/2026-12-17-all-recordowl-profile.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Premises and outlet rest on one third-party profile. The website is named only there and its domain did not resolve on 2026-12-17, so it is unconfirmed. Search snippets mention cook and assistant cook vacancies with no dates, and the fetched page showed none, so they are not counted. An SFA suspension in October 2021 concerns B&S Food Corner at 304 Geylang Road, a different business. No dated activity, headcount or revenue found. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

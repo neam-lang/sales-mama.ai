@@ -1,0 +1,211 @@
+{
+  "query": "202416919C",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202416919C",
+  "name": "YEW AIK HUNG HARDWARE PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2024-04-29",
+  "ssic": "46632 WHOLESALE AND RETAIL OF GENERAL HARDWARE INCLUDING WORKSHOP MACHINERIES",
+  "address": "635 VEERASAMY ROAD #01-174 Singapore 200635",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202416919C by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2025-10-30 (11 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-10-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2024-04-29 (2.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 20",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "the registered Veerasamy Road unit is the contact address on the company's own site",
+      "source": "company-check/evidence/202416919C/2026-12-17-all-official-site.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://yewaikhunghardware.com/ shows the legal name",
+      "source": "company-check/evidence/202416919C/2026-12-17-all-official-site.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): Veerasamy Road / Jalan Besar (company site)",
+      "source": "company-check/evidence/202416919C/2026-12-17-all-official-site.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): Veerasamy Road / Jalan Besar (company site)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "Yew Aik Hung Hardware, Veerasamy Road",
+          "area": "Veerasamy Road / Jalan Besar",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202416919C/2026-12-17-all-official-site.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "Yew Aik Hung Hardware, Veerasamy Road",
+        "area": "Veerasamy Road / Jalan Besar",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202416919C/2026-12-17-all-official-site.md"
+      }
+    ],
+    "uen": "202416919C",
+    "focus": "all",
+    "website": {
+      "url": "https://yewaikhunghardware.com/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202416919C/2026-12-17-all-official-site.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "the registered Veerasamy Road unit is the contact address on the company's own site",
+      "snapshot": "company-check/evidence/202416919C/2026-12-17-all-official-site.md"
+    },
+    "mas_alert": false,
+    "notes": "UEN checked on the home, contact and about pages only; RecordOwl links the site to this UEN. The site claims over 80 years of trading under an earlier name, while this company was registered in 2024. Yew Aik Hung (Private) Limited (197901523M) shares the website and is a separate company, as are Titans Hardware & Supplies and Yew Aik (S) Pte Ltd; none counted here. A third-party profile says 17 other entities share the registered address. No dated activity in the last 12 months, headcount or revenue found; MyCareersFuture web search returned no postings. Adverse and MAS alert checks were by name through web search, plus one third-party profile by UEN; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}
