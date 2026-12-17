@@ -1,0 +1,6 @@
+{"uen": "202620394H", "focus": "all",
+ "premises": {"seen": false, "detail": "No contact page or business listing found. Scam.SG records an address change to 10 Kaki Bukit Avenue 4 on 2026-08-21, but both directory pages still display a People's Park Centre unit used by many other entities", "snapshot": "company-check/evidence/202620394H/2026-12-17-all-scamsg-profile.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No website, MyCareersFuture posting, headcount, revenue, site or business activity found. Registered 2026-05-07. Directory pages disagree with the Kaki Bukit address supplied (company-check/evidence/202620394H/2026-12-17-all-recordowl-listing.md); confirm the current registered address. Similarly named Premier companies were not counted. Scam.SG profile matched by UEN shows no reports as of 2026-09-17. Adverse and MAS checks were by web search; the MAS list itself was not queried.",
+ "suspicious": []}

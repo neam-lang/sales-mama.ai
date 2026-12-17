@@ -1,0 +1,7 @@
+{"uen": "202616926H", "focus": "all",
+ "headcount": [{"kind": "job_postings", "min": 1, "max": null, "detail": "1 MyCareersFuture posting (Construction Manager, posted 2026-12-05), seen through a directory page matched by UEN; that page shows only the newest posting, so there may be more", "source": "MyCareersFuture via RecordOwl", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/202616926H/2026-12-17-all-recordowl-listing.md"}],
+ "activity": [{"date": "2026-12-05", "what": "posted a full-time Construction Manager job on MyCareersFuture (seen through a directory page)", "snapshot": "company-check/evidence/202616926H/2026-12-17-all-recordowl-listing.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Registered address given as private residential, postal sector 42, so no address or premises search was done. Directory pages show an address change in 2026 but differ on the date (21 Aug on Scam.SG, 20 Sep on RecordOwl), so the registered address should be rechecked with ACRA. The MyCareersFuture posting itself was not opened. No website, revenue or sites found. Registered 2026-04-16. Hong Tai Construction & Engineering and Hong Tai Development are different companies and are not used. Scam.SG profile matched by UEN shows no reports as of 2026-09-17 (company-check/evidence/202616926H/2026-12-17-all-scamsg-profile.md). Adverse and MAS checks were by web search; the MAS list itself was not queried.",
+ "suspicious": []}

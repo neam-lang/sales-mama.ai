@@ -1,0 +1,8 @@
+{"uen": "202618006E", "focus": "all",
+ "premises": {"seen": true, "detail": "Aureffle dessert shop reviewed at 26 Kandahar Street, the registered address; matched by brand name and address", "snapshot": "company-check/evidence/202618006E/2026-12-17-all-eatbook-review.md"},
+ "sites": [{"kind": "outlet", "name": "Aureffle", "area": "Kampong Glam", "count": null, "source": "Eatbook", "snapshot": "company-check/evidence/202618006E/2026-12-17-all-eatbook-review.md"}],
+ "activity": [{"date": "2026-07-30", "what": "Eatbook reviewed the Aureffle shop at 26 Kandahar Street", "snapshot": "company-check/evidence/202618006E/2026-12-17-all-eatbook-review.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The review names the brand, not the legal name; the match is by brand name and registered address. No own website found; the review gives an Instagram page. An undated cafe crew job advert under the brand name was seen in search results only and is not counted as headcount (company-check/evidence/202618006E/2026-12-17-all-foundit-job.md). No MyCareersFuture posting, headcount or revenue found. Registered 2026-04-22 (company-check/evidence/202618006E/2026-12-17-all-recordowl-listing.md). Scam.SG shows no reports as of 2026-09-16 (company-check/evidence/202618006E/2026-12-17-all-scamsg-profile.md). Adverse and MAS checks were by web search; the MAS list itself was not queried.",
+ "suspicious": []}

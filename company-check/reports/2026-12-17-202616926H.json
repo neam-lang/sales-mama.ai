@@ -1,0 +1,207 @@
+{
+  "query": "202616926H",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202616926H",
+  "name": "HONGTAI UNITED CONSTRUCTION & INSTALLATION ENGINEERING PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2026-04-16",
+  "ssic": "42200 ",
+  "address": "Private residential address, postal sector 42",
+  "verdict": "Likely legitimate",
+  "score": 65,
+  "reasons": [
+    "Age: new company: registered 2026-04-16 (8 months)"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202616926H by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "incorporated 2026-04-16 (8 months): first annual return not due",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "warn",
+      "detail": "new company: registered 2026-04-16 (8 months)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 42",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "inconclusive: 1 MyCareersFuture posting (Construction Manager, posted 2026-12-05), seen through a directory page matched by UEN; that page shows only the newest posting, so there may be more · MyCareersFuture via RecordOwl",
+      "source": "company-check/evidence/202616926H/2026-12-17-all-recordowl-listing.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. posted a full-time Construction Manager job on MyCareersFuture (seen through a directory page)",
+      "source": "company-check/evidence/202616926H/2026-12-17-all-recordowl-listing.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 MyCareersFuture posting (Construction Manager, posted 2026-12-05), seen through a directory page matched by UEN; that page shows only the newest posting, so there may be more",
+        "source": "MyCareersFuture via RecordOwl",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202616926H/2026-12-17-all-recordowl-listing.md",
+        "text": "1 MyCareersFuture posting (Construction Manager, posted 2026-12-05), seen through a directory page matched by UEN; that page shows only the newest posting, so there may be more · MyCareersFuture via RecordOwl"
+      }
+    ],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-12-05",
+        "what": "posted a full-time Construction Manager job on MyCareersFuture (seen through a directory page)",
+        "snapshot": "company-check/evidence/202616926H/2026-12-17-all-recordowl-listing.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 MyCareersFuture posting (Construction Manager, posted 2026-12-05), seen through a directory page matched by UEN; that page shows only the newest posting, so there may be more",
+        "source": "MyCareersFuture via RecordOwl",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202616926H/2026-12-17-all-recordowl-listing.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [],
+    "uen": "202616926H",
+    "focus": "all",
+    "mas_alert": false,
+    "notes": "Registered address given as private residential, postal sector 42, so no address or premises search was done. Directory pages show an address change in 2026 but differ on the date (21 Aug on Scam.SG, 20 Sep on RecordOwl), so the registered address should be rechecked with ACRA. The MyCareersFuture posting itself was not opened. No website, revenue or sites found. Registered 2026-04-16. Hong Tai Construction & Engineering and Hong Tai Development are different companies and are not used. Scam.SG profile matched by UEN shows no reports as of 2026-09-17 (company-check/evidence/202616926H/2026-12-17-all-scamsg-profile.md). Adverse and MAS checks were by web search; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert"
+    ]
+  }
+}

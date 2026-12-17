@@ -1,0 +1,7 @@
+{"uen": "202616767C", "focus": "all",
+ "website": {"url": "https://thynkcore.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202616767C/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "the company's contact page gives the registered Beach Road unit as headquarters; 17 other live entities are registered at that unit, so a staffed office is not confirmed", "snapshot": "company-check/evidence/202616767C/2026-12-17-all-website.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website matched by legal name and registered address. It sells payment infrastructure to banks and fintechs and takes investor applications, while the registered activities are IT consultancy and software; whether any MAS licence is needed or held was not checked. Contact phone has an Azerbaijan country code (+994). Privacy and terms pages are dated 2026-02-01, before registration on 2026-04-15. Careers page lists no openings and the blog is empty. No MyCareersFuture posting, headcount, revenue or dated activity found. The headquarters is recorded under premises only, not as a separate site. 2,702 entities share the building address (company-check/evidence/202616767C/2026-12-17-all-scamsg-profile.md); unit sharing is from company-check/evidence/202616767C/2026-12-17-all-recordowl-listing.md. Adverse and MAS checks were by web search; the MAS list itself was not queried.",
+ "suspicious": []}
