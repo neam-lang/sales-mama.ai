@@ -1,0 +1,5 @@
+- URL: https://www.openpr.com/news/4589478/karpo-crosses-half-a-million-personalized-recommendations
+- Item date: 2026-07-28
+- Headline: Karpo Crosses Half a Million Personalized Recommendations in Under 80 Days
+- Summary: Company press release naming MachinePulse as the developer of Karpo. It reports over 520,000 recommendations since a public launch on 9 March 2026 and a brand tie-up in Singapore. Figures are self-reported. The media contact country is the United States, and the legal entity is not named.
+- Supports: A4 activity

@@ -1,0 +1,11 @@
+{"uen": "202557041N", "focus": "all",
+ "website": {"url": "https://www.machinepulse.ai/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202557041N/2026-12-17-all-website.md"},
+ "premises": {"seen": false, "detail": "website gives no address, and no business or map listing was found for the Bencoolen Street registered address", "snapshot": "company-check/evidence/202557041N/2026-12-17-all-website.md"},
+ "activity": [
+  {"date": "2026-11-21", "what": "released open-source Karpo decision models and a browser agent tool (third-party profile)", "snapshot": "company-check/evidence/202557041N/2026-12-17-all-profile.md"},
+  {"date": "2026-10-30", "what": "latest update to its public World2Agent code repository", "snapshot": "company-check/evidence/202557041N/2026-12-17-all-github.md"},
+  {"date": "2026-07-28", "what": "press release: Karpo app passed 520,000 recommendations since its March 2026 launch (self-reported)", "snapshot": "company-check/evidence/202557041N/2026-12-17-all-karpo-release.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website matched by exact legal name (no UEN shown). A third-party profile gives a 101-500 staff band and an August 2026 angel round, but covers the whole business with engineering concentrated in Shanghai, so it is not counted as Singapore headcount. The near US$100M valuation is the company's own claim. No MyCareersFuture postings or revenue found. An older Indian industrial IoT business also called MachinePulse is a different company. MAS alert check was by web search, not a direct list query.",
+ "suspicious": []}

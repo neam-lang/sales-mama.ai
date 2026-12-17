@@ -1,0 +1,5 @@
+- URL: https://www.ai-market-watch.com/company/machinepulse-ai
+- Item date: unknown; read 2026-12-17
+- Headline: MachinePulse AI profile
+- Summary: Third-party profile linking the brand to Machinepulse Pte. Ltd. through trademark filings. It gives Singapore as registered headquarters, with engineering concentrated in Shanghai, a 101-500 staff band, an August 2026 angel round, and open-source model releases on 21 November 2026. Revenue is undisclosed. The staff band is not specific to the Singapore entity.
+- Supports: E1 employees (group context only), A4 activity

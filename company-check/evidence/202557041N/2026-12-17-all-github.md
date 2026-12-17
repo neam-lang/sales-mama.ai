@@ -1,0 +1,5 @@
+- URL: https://github.com/machinepulse-ai/world2agent
+- Item date: 2026-10-30 (latest code push; repository created 2026-04-23)
+- Headline: World2Agent open protocol repository
+- Summary: Public code repository, linked from the company website, for a protocol that lets AI agents receive real-world signals. Repository data shows it was created in April 2026 and last updated in late October 2026.
+- Supports: A4 activity

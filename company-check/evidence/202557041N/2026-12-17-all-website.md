@@ -1,0 +1,5 @@
+- URL: https://www.machinepulse.ai/ (also https://join.machinepulse.ai/)
+- Item date: unknown (footer copyright 2026); read 2026-12-17
+- Headline: MachinePulse company website and jobs page
+- Summary: The footer carries the exact legal name, with no UEN or address. The site presents two products, the Karpo assistant and the World2Agent protocol, and says it is hiring. The jobs page describes a venture-backed global AI startup and claims a valuation near US$100 million; no headcount, office location or number of openings was visible.
+- Supports: A3 website, P4 premises (none shown), A4 activity

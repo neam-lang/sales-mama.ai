@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/fact-solutions-global-pte-ltd
+- Item date: 2026-11-26 (page last updated); read 2026-12-17
+- Headline: Directory entry for Fact Solutions Global Pte. Ltd.
+- Summary: Matched by UEN. Shows a live accounting company incorporated 27 January 2026, with no website or job listings mentioned. Says 596 live entities are registered at the same unit, so it may be a registered-office or virtual address.
+- Supports: P4 premises

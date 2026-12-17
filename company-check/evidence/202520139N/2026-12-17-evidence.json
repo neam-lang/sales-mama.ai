@@ -1,0 +1,7 @@
+{"uen": "202520139N", "focus": "all",
+ "premises": {"seen": true, "detail": "a directory lists an outpatient medical clinic licence, 25M0506(L), for MyDoctor@CCK at the registered unit in Choa Chu Kang MRT station; not confirmed on an MOH or HealthHub page", "snapshot": "company-check/evidence/202520139N/2026-12-17-all-recordowl-clinic-licence.md"},
+ "sites": [{"kind": "clinic", "name": "MyDoctor@CCK", "area": "Choa Chu Kang", "count": null, "source": "RecordOwl licence listing (outlet data as of Aug 2026)", "snapshot": "company-check/evidence/202520139N/2026-12-17-all-recordowl-clinic-licence.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The clinic rests on one third-party directory; the MOH lists that surfaced in searches predate the company's May 2025 incorporation. No website found (three guessed addresses did not load). Other MyDoctor-branded clinics (Admiralty, Canberra) and MyDoctor@HQ Pte. Ltd. are separate names and are not counted; an undated MyDoctor@HQ job listing reportedly names Choa Chu Kang as a work location (snapshot company-check/evidence/202520139N/2026-12-17-all-jooble-mydoctor-hq.md). No headcount, revenue or dated activity found for this entity. Adverse and MAS results mean nothing surfaced in web searches by name; the MAS list itself was not queried.",
+ "suspicious": []}
