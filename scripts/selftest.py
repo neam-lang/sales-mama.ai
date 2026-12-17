@@ -1410,11 +1410,16 @@ def t_company_check(r: Runner) -> None:
              x.get("R1") == "unknown" and x.get("A4") == "unknown" and x.get("P4") == "unknown"
              and x.get("E1") == "pass" and d.get("verdict") == plain.get("verdict")
              and d.get("score") == plain.get("score") + 10, str(x) + str(d.get("verdict")) + str(d.get("score")))
+    twice = check("201900002D", "--evidence", str(hc), "--evidence", str(hc))
+    r.record("company_check: merging the same evidence twice does not duplicate items",
+             len((twice.get("size") or {}).get("headcount") or []) == len((d.get("size") or {}).get("headcount") or [])
+             == 1, json.dumps(twice.get("size"))[:400])
     extra = root.parent / "extra.csv"
     mc.write_text(extra, "uen,acra_entity_type_description,acra_no_of_officers,mcf_snapshot_date,"
                          "mcf_employee_count_declared,mcf_jobs,mcf_jobs_new_30d,web_domain,web_uen_verified\n"
                          "201900002D,Local Company,4,2026-11-12,25,3,1,example.com,false\n"
-                         "202599999B,Local Company,1,2026-11-12,,,,,\n")
+                         "202599999B,Local Company,1,2026-11-12,,,,,\n"
+                         "202012345K,Local Company,5,2026-11-12,40,2,0,,\n")
     code, out, err = r.py("company_check.py", "batch", "--file", str(bulk), "--extra", str(extra), "--json", email=MEI)
     rows = _json(out) if out.strip().startswith("[") else []
     by = {x.get("uen"): x for x in rows}
@@ -1424,6 +1429,11 @@ def t_company_check(r: Runner) -> None:
              and "MyCareersFuture" in a.get("employees_source", "") and a.get("evidence_level") == "data"
              and a.get("mcf_jobs") == "3" and not b.get("employees") and b.get("evidence_level") == "registry"
              and b.get("acra_entity_type_description") == "Local Company", json.dumps([a, b])[:700] + err)
+    w = by.get("202012345K") or {}
+    r.record("company_check: --extra data is applied on top of a saved web report (level, date, link kept)",
+             w.get("evidence_level") == "web" and w.get("employees") == "40"
+             and "MyCareersFuture" in w.get("employees_source", "") and w.get("report", "").endswith(rep_md.name)
+             and w.get("acra_no_of_officers") == "5", json.dumps(w)[:700])
     code, out, err = r.py("company_check.py", "batch", "--file", str(bulk), "--extra", str(extra), "--queue",
                           "--order", "score", email=MEI)
     allq = _json(out) if out.strip().startswith("[") else []

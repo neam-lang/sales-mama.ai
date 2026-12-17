@@ -137,8 +137,9 @@ def merge_evidence(paths: list) -> dict:
                     searched.add(k)
                 elif k == "website" and isinstance(v, dict) and ("shows_name" in v or "shows_uen" in v):
                     searched.add(k)
-                if k in ("activity", "adverse", "vendor", "headcount", "revenue", "sites"):
-                    ev[k] += list(v or [])
+                if k in LIST_KEYS:  # skip items already merged, so re-merging saved evidence is idempotent
+                    have = {json.dumps(i, sort_keys=True, default=str) for i in ev[k]}
+                    ev[k] += [i for i in (v or []) if json.dumps(i, sort_keys=True, default=str) not in have]
                 elif k == "mas_alert":
                     ev[k] = bool(ev.get(k)) or bool(v)
                 elif isinstance(v, dict) and isinstance(ev.get(k), dict):
@@ -687,10 +688,13 @@ def batch_rows(root: Path, con, cfg: dict, args) -> list[dict]:
         uen = q.upper() if UEN_RE.fullmatch(q.upper()) else (lookup(con, q, cfg).get("match") or {}).get("uen", "")
         saved = latest_report(root, uen) if uen else None
         x = extra.get(uen) or {}
+        xe = extra_evidence(x, src) if x else {}
         if saved and str(saved.get("checked", "")) >= cutoff:
             res = saved
+            if xe:  # add the bulk data on top of the saved evidence; keep the saved check's date and report
+                res = run_check(root, con, cfg, q, [saved.get("evidence") or {}, xe]) | {
+                    k: saved[k] for k in ("checked", "report_file") if k in saved}
         else:
-            xe = extra_evidence(x, src) if x else {}
             res = run_check(root, con, cfg, q, [xe] if xe else None)
         if res.get("uen") and res["uen"] in seen:
             continue
