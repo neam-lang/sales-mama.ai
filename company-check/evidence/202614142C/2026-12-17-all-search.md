@@ -1,0 +1,5 @@
+- URL: none (web searches run 2026-12-17)
+- Item date: unknown
+- Headline: No adverse or job-posting result for THE SINGAPORE MARTINI CLUB PTE. LTD.
+- Summary: Searches pairing the name with scam, fraud, police, court, complaint and MAS alert list terms returned no page about this company. A job-posting search returned only other employers' bartender roles.
+- Supports: E1 employees (none seen), R1 adverse (none found)

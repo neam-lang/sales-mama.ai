@@ -1,0 +1,5 @@
+- URL: https://www.thesingaporemartiniclub.sg/
+- Item date: unknown (footer copyright 2026; read 2026-12-17)
+- Headline: The Singapore Martini Club official website
+- Summary: Cocktail bar at Orchard Rendezvous Hotel, 1 Tanglin Road, open Tuesday to Saturday evenings, with menu, events and Chope booking links. Shows the name without "Pte. Ltd." and no UEN. Names The Backdrop as a sister outlet under the same founder.
+- Supports: A3 website, P4 premises, S2 sites

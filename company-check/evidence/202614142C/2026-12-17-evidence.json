@@ -1,0 +1,10 @@
+{"uen": "202614142C", "focus": "all",
+ "website": {"url": "https://www.thesingaporemartiniclub.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202614142C/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "bar at Orchard Rendezvous Hotel, 1 Tanglin Road #01-01, per company site and Chope listing; differs from the registered Venture Drive address", "snapshot": "company-check/evidence/202614142C/2026-12-17-all-chope.md"},
+ "sites": [{"kind": "outlet", "name": "The Singapore Martini Club", "area": "Orchard / Tanglin", "count": null, "source": "company site", "snapshot": "company-check/evidence/202614142C/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-08-25", "what": "new bar reported open at Orchard Rendezvous Hotel (HungryGoWhere)", "snapshot": "company-check/evidence/202614142C/2026-12-17-all-hungrygowhere.md"},
+              {"date": "2026-08-26", "what": "new bar featured by FACT Magazine", "snapshot": "company-check/evidence/202614142C/2026-12-17-all-fact.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Bar matched to this entity by its distinctive name only; the site shows the name without 'Pte. Ltd.' and no source names the operating company or UEN. The Backdrop is described as a sister outlet; not counted as this entity's site. No headcount or revenue found. MAS alert check was by web search only; the full list was not read.",
+ "suspicious": []}

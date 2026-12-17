@@ -1,0 +1,5 @@
+- URL: https://hungrygowhere.com/food-news/singapore-martini-club-orchard/
+- Item date: 2026-08-25
+- Headline: Singapore Martini Club now open in Orchard
+- Summary: Food news site reports the martini bar is open at Orchard Rendezvous Hotel, led by the bar operator behind The Backdrop at Voco Orchard. No exact opening date, operating company or staff number is given.
+- Supports: A4 activity, P4 premises
