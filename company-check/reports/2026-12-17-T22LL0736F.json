@@ -1,0 +1,197 @@
+{
+  "query": "T22LL0736F",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T22LL0736F",
+  "name": "FRAAHS FOOD LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2022-07-21",
+  "ssic": "46309 ",
+  "address": "9 RAFFLES PLACE #24-01 REPUBLIC PLAZA Singapore 048619",
+  "verdict": "Likely legitimate",
+  "score": 65,
+  "reasons": [
+    "Physical or virtual: 484 live entities share this address: corporate secretary or virtual office",
+    "Premises seen: A directory flags the registered Republic Plaza unit as a possible virtual office with 487 live entities; the website page read shows no address"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T22LL0736F by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-10-22",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2022-07-21 (4.4 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 04",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "484 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "A directory flags the registered Republic Plaza unit as a possible virtual office with 487 live entities; the website page read shows no address",
+      "source": "company-check/evidence/T22LL0736F/2026-12-17-all-address.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://fraahsfood.com shows the legal name",
+      "source": "company-check/evidence/T22LL0736F/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. listed as an exhibitor at Gulfood 2026 in Dubai, German Pavilion (26 to 30 January 2026)",
+      "source": "company-check/evidence/T22LL0736F/2026-12-17-all-gulfood-2026.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-01-26",
+        "what": "listed as an exhibitor at Gulfood 2026 in Dubai, German Pavilion (26 to 30 January 2026)",
+        "snapshot": "company-check/evidence/T22LL0736F/2026-12-17-all-gulfood-2026.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "T22LL0736F",
+    "focus": "all",
+    "website": {
+      "url": "https://fraahsfood.com",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T22LL0736F/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": false,
+      "detail": "A directory flags the registered Republic Plaza unit as a possible virtual office with 487 live entities; the website page read shows no address",
+      "snapshot": "company-check/evidence/T22LL0736F/2026-12-17-all-address.md"
+    },
+    "mas_alert": false,
+    "notes": "Site shows 'Fraahs Food' without 'LLP'; the Gulfood listing ties the full legal name to the site. The directory mentions production and filling plants in Malaysia, but ownership is not confirmed, so none is counted as a site. A similarly named closed company, Fraahs Holding Pte. Ltd., exists; connection not established. No headcount, revenue or job postings found. MAS check was by web search, not a direct list query.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}

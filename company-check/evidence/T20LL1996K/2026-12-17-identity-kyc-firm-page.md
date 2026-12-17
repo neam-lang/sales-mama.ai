@@ -1,0 +1,5 @@
+- URL: https://www.kyc.com.sg/ky-chiang-and-co
+- Item date: unknown (seen 2026-12-17)
+- Headline: K Y Chiang LLP page on the KYC Group site
+- Summary: The page presents K Y Chiang LLP as the group's audit and assurance firm and dates its founding to 1994, before the 2020 partnership registration. No staff number is given here; elsewhere the group calls itself mid-size. The site's news page shows no dated item, and the latest year mentioned is 2016.
+- Supports: A3 website, E1 employees (no figure), A4 activity (none recent)

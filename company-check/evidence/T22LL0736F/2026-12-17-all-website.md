@@ -1,0 +1,5 @@
+- URL: https://fraahsfood.com/
+- Item date: unknown; read 2026-12-17
+- Headline: Fraahs Food website
+- Summary: One-page style site under the name Fraahs Food, without "LLP" or a UEN. It says the business supplies refined vegetable cooking oil and food products to West African markets. No address, staff number or sales figure appeared on the page read.
+- Supports: A3 website

@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/T20LL1996K/k-y-chiang-llp
+- Item date: 2026-12-15 (last scan shown on page)
+- Headline: K Y Chiang LLP, directory profile
+- Summary: Third-party directory profile matched by UEN. It shows a live partnership with no former names, no flags and no scam reports at the scan date. It says 840 other registered entities use the address. The profile is unclaimed and lists no website.
+- Supports: R1 adverse (none found)

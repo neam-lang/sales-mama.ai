@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/k-y-chiang-llp
+- Item date: 2026-12-15 (record last changed)
+- Headline: K Y Chiang LLP, RecordOwl profile
+- Summary: Third-party directory profile matched by UEN. It shows a live partnership and links it to kyc.com.sg. The Cecil Court unit is shared with 79 other live entities, so the page says it may be a registered-office address. No company news is listed.
+- Supports: A3 website (link to UEN), P4 premises

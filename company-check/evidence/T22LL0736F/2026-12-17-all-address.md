@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/fraahs-food-llp
+- Item date: 2026-10-25 (record last changed, per page); read 2026-12-17
+- Headline: Directory entry for Fraahs Food LLP
+- Summary: Matched by UEN. Links the firm to fraahsfood.com and describes it as an exporter of food, mainly to West Africa. Flags the Republic Plaza unit as a possible virtual office with 487 live entities. Says the registered address changed in April 2026.
+- Supports: P4 premises, A3 website

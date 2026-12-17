@@ -1,0 +1,214 @@
+{
+  "query": "T21LL1351C",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T21LL1351C",
+  "name": "ASCENDAS REIT (SINGAPORE SUB 1) LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2021-09-14",
+  "ssic": "68103 ",
+  "address": "168 ROBINSON ROAD #30-01 CAPITAL TOWER Singapore 068912",
+  "verdict": "Likely legitimate",
+  "score": 60,
+  "reasons": [
+    "Physical or virtual: 743 live entities share this address: corporate secretary or virtual office",
+    "Premises seen: registered unit in Capital Tower is shared by 748 live entities, many likely group companies; no separate operating office found for this property-holding LLP"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T21LL1351C by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-12-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2021-09-14 (5.3 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 06",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "743 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "registered unit in Capital Tower is shared by 748 live entities, many likely group companies; no separate operating office found for this property-holding LLP",
+      "source": "company-check/evidence/T21LL1351C/2026-12-17-identity-recordowl-profile.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. parent REIT reported 87.9% occupancy at Galaxis, the LLP's building, as of 31 December 2025 (LLP not named in the part seen)",
+      "source": "company-check/evidence/T21LL1351C/2026-12-17-people-sgx-fy2025-supplementary.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): one-north / Fusionopolis (SGX announcement, October 2021 (search result))",
+      "source": "company-check/evidence/T21LL1351C/2026-12-17-size-sgx-llp-conversion.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): one-north / Fusionopolis (SGX announcement, October 2021 (search result))",
+      "items": [
+        {
+          "kind": "site",
+          "name": "Galaxis (building owned by the LLP and leased to tenants)",
+          "area": "one-north / Fusionopolis",
+          "count": null,
+          "source": "SGX announcement, October 2021 (search result)",
+          "snapshot": "company-check/evidence/T21LL1351C/2026-12-17-size-sgx-llp-conversion.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-02-05",
+        "what": "parent REIT reported 87.9% occupancy at Galaxis, the LLP's building, as of 31 December 2025 (LLP not named in the part seen)",
+        "snapshot": "company-check/evidence/T21LL1351C/2026-12-17-people-sgx-fy2025-supplementary.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "Galaxis (building owned by the LLP and leased to tenants)",
+        "area": "one-north / Fusionopolis",
+        "count": null,
+        "source": "SGX announcement, October 2021 (search result)",
+        "snapshot": "company-check/evidence/T21LL1351C/2026-12-17-size-sgx-llp-conversion.md"
+      }
+    ],
+    "uen": "T21LL1351C",
+    "focus": "all",
+    "premises": {
+      "seen": false,
+      "detail": "registered unit in Capital Tower is shared by 748 live entities, many likely group companies; no separate operating office found for this property-holding LLP",
+      "snapshot": "company-check/evidence/T21LL1351C/2026-12-17-identity-recordowl-profile.md"
+    },
+    "mas_alert": false,
+    "notes": "A property-holding LLP, 99.9% owned by SGX-listed CapitaLand Ascendas REIT per 2021 filings. No website of its own; the parent's home page, https://www.capitaland-ascendasreit.com/, does not name the LLP. SGX documents were read only as search results because the site refused fetches, and ownership of Galaxis was confirmed only as of 2021. The CapitaLand property page shows Galaxis as operating (snapshot company-check/evidence/T21LL1351C/2026-12-17-size-capitaland-galaxis-page.md). No headcount, entity-level revenue or jobs found. Disputes found in searches concern the parent REIT or other group companies, not this LLP, and are not counted. Adverse and MAS results mean nothing surfaced in web searches by name (the MAS search used the name Ascendas REIT); the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites"
+    ]
+  }
+}

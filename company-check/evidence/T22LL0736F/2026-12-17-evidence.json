@@ -1,0 +1,8 @@
+{"uen": "T22LL0736F", "focus": "all",
+ "website": {"url": "https://fraahsfood.com", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T22LL0736F/2026-12-17-all-website.md"},
+ "premises": {"seen": false, "detail": "A directory flags the registered Republic Plaza unit as a possible virtual office with 487 live entities; the website page read shows no address", "snapshot": "company-check/evidence/T22LL0736F/2026-12-17-all-address.md"},
+ "activity": [{"date": "2026-01-26", "what": "listed as an exhibitor at Gulfood 2026 in Dubai, German Pavilion (26 to 30 January 2026)", "snapshot": "company-check/evidence/T22LL0736F/2026-12-17-all-gulfood-2026.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site shows 'Fraahs Food' without 'LLP'; the Gulfood listing ties the full legal name to the site. The directory mentions production and filling plants in Malaysia, but ownership is not confirmed, so none is counted as a site. A similarly named closed company, Fraahs Holding Pte. Ltd., exists; connection not established. No headcount, revenue or job postings found. MAS check was by web search, not a direct list query.",
+ "suspicious": []}

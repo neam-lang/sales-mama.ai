@@ -1,0 +1,213 @@
+{
+  "query": "T20LL1996K",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T20LL1996K",
+  "name": "K Y CHIANG LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2020-12-15",
+  "ssic": "69201 ACCOUNTING AND AUDITING SERVICES (INCLUDING TAXATION ADVISORY SERVICES)",
+  "address": "138 CECIL STREET #06-01 CECIL COURT Singapore 069538",
+  "verdict": "Likely legitimate",
+  "score": 60,
+  "reasons": [
+    "Physical or virtual: 82 live entities share this address: likely a registered-address service"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T20LL1996K by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-12-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2020-12-15 (6.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 06",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "82 live entities share this address: likely a registered-address service",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at the registered address (138 Cecil Street #06-01, Cecil Court) per the group's contact page; shared with three sister companies",
+      "source": "company-check/evidence/T20LL1996K/2026-12-17-identity-kyc-site.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.kyc.com.sg/ shows the legal name",
+      "source": "company-check/evidence/T20LL1996K/2026-12-17-identity-kyc-site.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Cecil Street (postal sector 06) (company site)",
+      "source": "company-check/evidence/T20LL1996K/2026-12-17-identity-kyc-site.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Cecil Street (postal sector 06) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "K Y Chiang LLP, Cecil Court",
+          "area": "Cecil Street (postal sector 06)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/T20LL1996K/2026-12-17-identity-kyc-site.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "K Y Chiang LLP, Cecil Court",
+        "area": "Cecil Street (postal sector 06)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/T20LL1996K/2026-12-17-identity-kyc-site.md"
+      }
+    ],
+    "uen": "T20LL1996K",
+    "focus": "all",
+    "website": {
+      "url": "https://www.kyc.com.sg/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T20LL1996K/2026-12-17-identity-kyc-site.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office at the registered address (138 Cecil Street #06-01, Cecil Court) per the group's contact page; shared with three sister companies",
+      "snapshot": "company-check/evidence/T20LL1996K/2026-12-17-identity-kyc-site.md"
+    },
+    "mas_alert": false,
+    "notes": "The website is shared by the KYC Group (this LLP and three sister companies). It dates the firm to 1994; the LLP was registered in December 2020, and a directory seen in search results lists an earlier K Y Chiang & Co at the same address. The group calls itself mid-size but gives no staff number. No headcount, revenue, MyCareersFuture posting or activity in the last 12 months found; the site's news page is undated and mentions nothing later than 2016. The UEN check covers the pages read. The adverse and MAS results mean nothing surfaced in web searches by name; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

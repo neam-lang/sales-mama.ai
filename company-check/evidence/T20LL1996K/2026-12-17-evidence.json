@@ -1,0 +1,11 @@
+{
+  "uen": "T20LL1996K",
+  "focus": "all",
+  "website": {"url": "https://www.kyc.com.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T20LL1996K/2026-12-17-identity-kyc-site.md"},
+  "premises": {"seen": true, "detail": "office at the registered address (138 Cecil Street #06-01, Cecil Court) per the group's contact page; shared with three sister companies", "snapshot": "company-check/evidence/T20LL1996K/2026-12-17-identity-kyc-site.md"},
+  "sites": [{"kind": "office", "name": "K Y Chiang LLP, Cecil Court", "area": "Cecil Street (postal sector 06)", "count": null, "source": "company site", "snapshot": "company-check/evidence/T20LL1996K/2026-12-17-identity-kyc-site.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "The website is shared by the KYC Group (this LLP and three sister companies). It dates the firm to 1994; the LLP was registered in December 2020, and a directory seen in search results lists an earlier K Y Chiang & Co at the same address. The group calls itself mid-size but gives no staff number. No headcount, revenue, MyCareersFuture posting or activity in the last 12 months found; the site's news page is undated and mentions nothing later than 2016. The UEN check covers the pages read. The adverse and MAS results mean nothing surfaced in web searches by name; the MAS list itself was not queried.",
+  "suspicious": []
+}

@@ -1,0 +1,5 @@
+- URL: https://www.kyc.com.sg/contact
+- Item date: unknown (seen 2026-12-17; site footer copyright 2026)
+- Headline: KYC Group contact page
+- Summary: The accounting group's site lists K Y Chiang LLP among its firms and gives one office at 138 Cecil Street, #06-01 Cecil Court, which matches the registered address. Three sister companies share the page and the office. No UEN is shown.
+- Supports: A3 website, P4 premises, S2 sites
