@@ -1,0 +1,8 @@
+{"uen": "202019652G", "focus": "all",
+ "website": {"url": "https://moam.sg/", "snapshot": "company-check/evidence/202019652G/2026-12-17-all-directory.md"},
+ "premises": {"seen": true, "detail": "MOAM Poke and Acai listed at the registered unit (138 Robinson Road #01-01, Oxley Tower) by FoodLine and Eatbook; legal name not shown, matched by name and unit", "snapshot": "company-check/evidence/202019652G/2026-12-17-all-foodline-listing.md"},
+ "sites": [{"kind": "outlet", "name": "MOAM Poke and Acai, Oxley Tower", "area": "Robinson Road", "count": null, "source": "FoodLine", "snapshot": "company-check/evidence/202019652G/2026-12-17-all-foodline-listing.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "moam.sg (from a third-party profile) did not resolve, so whether it shows the name or UEN is unknown. An earlier City Gate, Beach Road outlet appears only in 2021 coverage seen in search results and is not counted. No dated activity within 12 months, job postings, headcount or revenue found; the undated FoodLine calendar suggests the outlet still trades. MAS list checked by web search only.",
+ "suspicious": []}

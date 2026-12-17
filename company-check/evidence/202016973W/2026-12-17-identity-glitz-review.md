@@ -1,0 +1,5 @@
+- URL: https://glitz.beautyinsider.sg/mizume-review/
+- Item date: 2022-01-11 (updated 2025-04-24)
+- Headline: Mizume Japanese Dining Concept review (Glitz)
+- Summary: Lifestyle site review using the name Mizume Japanese Dining Concept, which matches the company's name apart from Pte. Ltd. Gives the same 41 Hongkong Street unit and says the restaurant began in 2020.
+- Supports: P4 premises (historic), S2 sites (historic)

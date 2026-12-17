@@ -1,0 +1,5 @@
+- URL: https://asapmedia.com.sg/
+- Item date: unknown (footer copyright 2026)
+- Headline: ASAP Media homepage
+- Summary: Company website showing the full legal name, ASAP MEDIA PTE. LTD., with UEN 202016822H. It gives a phone number and a general sales email. No team size, clients or dated news were seen.
+- Supports: A3 website

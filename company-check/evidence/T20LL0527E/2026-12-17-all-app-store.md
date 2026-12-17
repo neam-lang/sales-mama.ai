@@ -1,0 +1,5 @@
+- URL: https://apps.apple.com/us/app/kopirun/id1512434287
+- Item date: unknown
+- Headline: KopiRun app on the App Store
+- Summary: Search results show the group-buy app with KopiRun LLP as the seller, which ties the brand to the legal name. The US and Swedish listing pages returned not found when opened, so current availability is unconfirmed.
+- Supports: A3 website, A4 activity

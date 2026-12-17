@@ -1,0 +1,5 @@
+- URL: https://ordinarypatrons.com/2023/01/07/mizume-japanese-dining-cosy-omakase-sushi-restaurant-at-clarke-quay/
+- Item date: 2023-01-07 (page last modified 2026-10-01)
+- Headline: Mizume Japanese Dining review (Ordinary Patrons)
+- Summary: Food blog review of a lunch visit to an omakase and sushi counter at 41 Hong Kong Street #01-01, inside Hotel NuVe Elements. Links a Facebook page, names no website or other outlet, and does not give the operating company's legal name.
+- Supports: P4 premises (historic), S2 sites (historic)

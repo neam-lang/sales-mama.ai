@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/mode-hair-styling-team-llp
+- Item date: unknown
+- Headline: Mode Hair-Styling Team LLP profile (RecordOwl)
+- Summary: Third-party directory, matched by UEN. Classes the partnership as a cosmetics wholesaler with a hairdressing salon as secondary activity, at its registered Roxy Square unit. Two earlier companies with similar names at the same unit are closed. No official website is listed.
+- Supports: A3 website, P4 premises

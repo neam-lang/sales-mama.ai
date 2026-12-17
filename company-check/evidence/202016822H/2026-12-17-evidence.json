@@ -1,0 +1,8 @@
+{"uen": "202016822H", "focus": "all",
+ "website": {"url": "https://asapmedia.com.sg/", "shows_name": true, "shows_uen": true, "snapshot": "company-check/evidence/202016822H/2026-12-17-identity-website.md"},
+ "premises": {"seen": true, "detail": "headquarters office at 6 Woodlands Square #07-03 per the company's contact page; two directories now show the registered address as 60 Macpherson Road #09-01", "snapshot": "company-check/evidence/202016822H/2026-12-17-identity-contact-page.md"},
+ "sites": [{"kind": "office", "name": "ASAP Media headquarters", "area": "Woodlands", "count": null, "source": "company site", "snapshot": "company-check/evidence/202016822H/2026-12-17-identity-contact-page.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Check the current address: RecordOwl dates a move to 60 Macpherson Road #09-01 to 2026-11-19 and Scam.SG shows the same address, shared with 61 other entities; the company site still lists Woods Square. A JobLeads script writer ad in Kallang names 'ASAP Media' in search results, but the page refused access and its date is unknown, so it is not counted. AP Media Pte Ltd is a different company. No headcount, revenue or dated activity found. Adverse search was by name. MAS alert list checked by web search only, not the live list.",
+ "suspicious": []}

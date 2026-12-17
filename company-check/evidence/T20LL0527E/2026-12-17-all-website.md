@@ -1,0 +1,5 @@
+- URL: https://kopirun.com/
+- Item date: unknown (copyright year 2022)
+- Headline: KopiRun group-buy app website
+- Summary: Product site for an app that lets neighbours organise group buys, share delivery costs and earn by collecting orders for others. Uses the brand KopiRun only, with no legal name or UEN on the page. No dated items; the copyright year suggests it has not been refreshed recently.
+- Supports: A3 website

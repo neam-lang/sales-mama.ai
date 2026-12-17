@@ -1,0 +1,6 @@
+{"uen": "T20LL0527E", "focus": "all",
+ "website": {"url": "https://kopirun.com/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/T20LL0527E/2026-12-17-all-website.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Home-based (postal sector 64), so there are no outlets to list and premises were not searched. The website shows the brand KopiRun but not the legal name or UEN; the App Store listing in search results names KopiRun LLP as seller of the same app, so the match is by name. Site copyright is 2022 and two App Store country pages returned not found, so the app may no longer be offered; not confirmed. No activity in the last 12 months, headcount, revenue or job postings found. MAS alert list checked by web search only, not the live list.",
+ "suspicious": []}

@@ -1,0 +1,5 @@
+- URL: https://asapmedia.com.sg/contact-us/
+- Item date: unknown (footer copyright 2026)
+- Headline: ASAP Media contact page
+- Summary: Lists a headquarters office at 6 Woodlands Square #07-03, Woods Square Tower 2, and repeats the legal name and UEN. No opening hours are given and no other office is listed.
+- Supports: P4 premises, S2 sites

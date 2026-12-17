@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/T20LL0527E/kopirun-llp
+- Item date: 2026-10-07 (last scanned, per the page)
+- Headline: KopiRun LLP profile (Scam.SG)
+- Summary: Third-party directory, matched by UEN. Classes the partnership as an online goods marketplace. Lists no website, jobs or projects, and records no reviews, flags or scam reports.
+- Supports: A3 website, R1 adverse (none found)

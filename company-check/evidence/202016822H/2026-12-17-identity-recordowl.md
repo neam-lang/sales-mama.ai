@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/asap-media-pte-ltd
+- Item date: 2026-11-19 (latest address change shown)
+- Headline: ASAP MEDIA PTE. LTD. profile (RecordOwl)
+- Summary: Directory profile matched by UEN. Its timeline shows the registered address moving from Woods Square to The Siemens Centre, 60 Macpherson Road #09-01, on 19 November 2026, though its overview still shows Woodlands Square. Links the company to asapmedia.com.sg.
+- Supports: P4 premises, A3 website

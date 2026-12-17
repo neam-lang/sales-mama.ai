@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/202016822H/asap-media-pte-ltd
+- Item date: 2026-12-04 (last scan shown on the page)
+- Headline: ASAP MEDIA PTE. LTD. business review (Scam.SG)
+- Summary: Directory profile matched by UEN with no scam reports or flags. Gives the registered address as 60 Macpherson Road #09-01, shared with 61 other registered entities. The site relies on submitted reports, so an empty record is not a clearance.
+- Supports: R1 adverse (none found), P4 premises

@@ -1,0 +1,5 @@
+- URL: https://scam.sg/companies/202016973W/mizume-japanese-dining-concept-pte-ltd
+- Item date: 2026-10-07 (last scan shown on the page)
+- Headline: MIZUME JAPANESE DINING CONCEPT PTE. LTD. business review (Scam.SG)
+- Summary: Directory profile at a URL carrying the UEN. Shows the company as live, with no scam reports or flags and no website or contact details. Parts of the page give LCH Dining Concept as a former name. An empty record is not a clearance.
+- Supports: R1 adverse (none found), A3 website (none listed)

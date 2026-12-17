@@ -1,0 +1,208 @@
+{
+  "query": "202019652G",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202019652G",
+  "name": "MOAM PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2020-07-09",
+  "ssic": "56111 DINE IN FOOD AND DRINKS",
+  "address": "138 ROBINSON ROAD #01-01 OXLEY TOWER Singapore 068906",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202019652G by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-08-24 (2 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-01-30",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2020-07-09 (6.4 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 06",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "MOAM Poke and Acai listed at the registered unit (138 Robinson Road #01-01, Oxley Tower) by FoodLine and Eatbook; legal name not shown, matched by name and unit",
+      "source": "company-check/evidence/202019652G/2026-12-17-all-foodline-listing.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "https://moam.sg/: identity not checked",
+      "source": "company-check/evidence/202019652G/2026-12-17-all-directory.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Robinson Road (FoodLine)",
+      "source": "company-check/evidence/202019652G/2026-12-17-all-foodline-listing.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Robinson Road (FoodLine)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "MOAM Poke and Acai, Oxley Tower",
+          "area": "Robinson Road",
+          "count": null,
+          "source": "FoodLine",
+          "snapshot": "company-check/evidence/202019652G/2026-12-17-all-foodline-listing.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "MOAM Poke and Acai, Oxley Tower",
+        "area": "Robinson Road",
+        "count": null,
+        "source": "FoodLine",
+        "snapshot": "company-check/evidence/202019652G/2026-12-17-all-foodline-listing.md"
+      }
+    ],
+    "uen": "202019652G",
+    "focus": "all",
+    "website": {
+      "url": "https://moam.sg/",
+      "snapshot": "company-check/evidence/202019652G/2026-12-17-all-directory.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "MOAM Poke and Acai listed at the registered unit (138 Robinson Road #01-01, Oxley Tower) by FoodLine and Eatbook; legal name not shown, matched by name and unit",
+      "snapshot": "company-check/evidence/202019652G/2026-12-17-all-foodline-listing.md"
+    },
+    "mas_alert": false,
+    "notes": "moam.sg (from a third-party profile) did not resolve, so whether it shows the name or UEN is unknown. An earlier City Gate, Beach Road outlet appears only in 2021 coverage seen in search results and is not counted. No dated activity within 12 months, job postings, headcount or revenue found; the undated FoodLine calendar suggests the outlet still trades. MAS list checked by web search only.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites"
+    ]
+  }
+}

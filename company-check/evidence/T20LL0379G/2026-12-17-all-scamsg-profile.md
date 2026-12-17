@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/T20LL0379G/mode-hair-styling-team-llp
+- Item date: 2026-10-07 (community data date, per the page)
+- Headline: Mode Hair-Styling Team LLP profile (Scam.SG)
+- Summary: Third-party directory, matched by UEN. Repeats the registered Roxy Square unit, and says the business has a profile on major search engines without showing it. No reviews, flags, scam reports or concerns recorded.
+- Supports: P4 premises, R1 adverse (none found)
