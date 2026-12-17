@@ -1,0 +1,221 @@
+{
+  "query": "196900111W",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "196900111W",
+  "name": "MAMMOET (S) PTE LTD",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1969-02-28",
+  "ssic": "49233 RENTAL OF CRANES HEAVY HAULAGE CONTRACTING RIGGING & INSTALLATION OF PLANT",
+  "address": "9 NORTH BUONA VISTA DRIVE #02-01 THE METROPOLIS Singapore 138588",
+  "verdict": "Likely legitimate",
+  "score": 65,
+  "reasons": [
+    "Physical or virtual: 75 live entities share this address: likely a registered-address service",
+    "Website identity: https://www.mammoet.com: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "196900111W by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-08 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1969-02-28 (57.8 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 13",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "75 live entities share this address: likely a registered-address service",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at the registered unit (The Metropolis, #02-01) per a trade association member listing under the Mammoet name",
+      "source": "company-check/evidence/196900111W/2026-12-17-all-premises.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "pass",
+      "detail": "SY08 grade L4, valid to 2027-03-01",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.mammoet.com: name/UEN not shown",
+      "source": "company-check/evidence/196900111W/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. Seatrium contracted Mammoet for offshore platform load-outs (trade news; group name only, contracting entity not seen)",
+      "source": "company-check/evidence/196900111W/2026-12-17-all-seatrium.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "2 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Buona Vista (Asia wind industry association listing)",
+      "source": "company-check/evidence/196900111W/2026-12-17-all-premises.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Buona Vista (Asia wind industry association listing)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Mammoet, The Metropolis",
+          "area": "Buona Vista",
+          "count": null,
+          "source": "Asia wind industry association listing",
+          "snapshot": "company-check/evidence/196900111W/2026-12-17-all-premises.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-02-04",
+        "what": "Seatrium contracted Mammoet for offshore platform load-outs (trade news; group name only, contracting entity not seen)",
+        "snapshot": "company-check/evidence/196900111W/2026-12-17-all-seatrium.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Mammoet, The Metropolis",
+        "area": "Buona Vista",
+        "count": null,
+        "source": "Asia wind industry association listing",
+        "snapshot": "company-check/evidence/196900111W/2026-12-17-all-premises.md"
+      }
+    ],
+    "uen": "196900111W",
+    "focus": "all",
+    "website": {
+      "url": "https://www.mammoet.com",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/196900111W/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office at the registered unit (The Metropolis, #02-01) per a trade association member listing under the Mammoet name",
+      "snapshot": "company-check/evidence/196900111W/2026-12-17-all-premises.md"
+    },
+    "mas_alert": false,
+    "notes": "mammoet.com is the global group site; only its contact page and one case page were read, and neither shows this entity's legal name or UEN. A directory says about 199 other entities share the registered address. Older directories list 7 Clementi Loop; not counted, as current use is unconfirmed. No current Singapore headcount or revenue found; a job board's 5,000+ staff figure is worldwide. Adverse and MAS Investor Alert List checks were by name via web search; also not on MOM's demerit list dated 2026-12-17.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

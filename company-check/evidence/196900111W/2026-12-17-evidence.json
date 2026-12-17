@@ -1,0 +1,9 @@
+{"uen": "196900111W", "focus": "all",
+ "website": {"url": "https://www.mammoet.com", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/196900111W/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office at the registered unit (The Metropolis, #02-01) per a trade association member listing under the Mammoet name", "snapshot": "company-check/evidence/196900111W/2026-12-17-all-premises.md"},
+ "sites": [{"kind": "office", "name": "Mammoet, The Metropolis", "area": "Buona Vista", "count": null, "source": "Asia wind industry association listing", "snapshot": "company-check/evidence/196900111W/2026-12-17-all-premises.md"}],
+ "activity": [{"date": "2026-02-04", "what": "Seatrium contracted Mammoet for offshore platform load-outs (trade news; group name only, contracting entity not seen)", "snapshot": "company-check/evidence/196900111W/2026-12-17-all-seatrium.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "mammoet.com is the global group site; only its contact page and one case page were read, and neither shows this entity's legal name or UEN. A directory says about 199 other entities share the registered address. Older directories list 7 Clementi Loop; not counted, as current use is unconfirmed. No current Singapore headcount or revenue found; a job board's 5,000+ staff figure is worldwide. Adverse and MAS Investor Alert List checks were by name via web search; also not on MOM's demerit list dated 2026-12-17.",
+ "suspicious": []}
