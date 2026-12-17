@@ -1,0 +1,12 @@
+{"uen": "197601006R", "focus": "all",
+ "website": {"url": "https://www.ngochewhong.com", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197601006R/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "231 Pandan Loop per the Health Promotion Board supplier list and JobStreet; differs from the registered address at International Business Park", "snapshot": "company-check/evidence/197601006R/2026-12-17-all-hpb-supplier.md"},
+ "headcount": [{"kind": "size_band", "min": 101, "max": 1000, "detail": "JobStreet company size band, seen in a search result", "source": "JobStreet", "date": null, "estimate": true, "snapshot": "company-check/evidence/197601006R/2026-12-17-all-jobstreet.md"}],
+ "sites": [{"kind": "site", "name": "Ngo Chew Hong Edible Oil, 231 Pandan Loop", "area": "Pandan Loop", "count": null, "source": "Health Promotion Board supplier list", "snapshot": "company-check/evidence/197601006R/2026-12-17-all-hpb-supplier.md"}],
+ "activity": [
+  {"date": "2026-12-16", "what": "listed as a supplier on the Health Promotion Board healthy meals page (page update date)", "snapshot": "company-check/evidence/197601006R/2026-12-17-all-hpb-supplier.md"},
+  {"date": "2026", "what": "newsroom posts on the Gulfood 2026 and SIAL Paris 2026 trade shows (posts undated)", "snapshot": "company-check/evidence/197601006R/2026-12-17-all-newsroom.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Group-level only: 14 manufacturing facilities belong to the Mewah group, not this entity. SGPGrid gives another size band, 51-200. No entity revenue found; the Mewah FY2024 annual report would not load. No MyCareersFuture postings found. UEN not seen on the home, about, contact or newsroom pages. MAS alert checked by web search only.",
+ "suspicious": ["The home page of www.ngochewhong.com contains unrelated gambling and casino text with external links, which may mean the site was tampered with; the links were not followed."]}

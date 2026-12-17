@@ -1,0 +1,249 @@
+{
+  "query": "197601006R",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197601006R",
+  "name": "NGO CHEW HONG EDIBLE OIL PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1976-05-15",
+  "ssic": "10401 PACKAGING AND TRADING IN EDIBLE OIL",
+  "address": "5 INTERNATIONAL BUSINESS PARK #05-00 MEWAH BUILDING Singapore 609914",
+  "verdict": "Verified",
+  "score": 90,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197601006R by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-06-30 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1976-05-15 (50.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 60",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "18 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "231 Pandan Loop per the Health Promotion Board supplier list and JobStreet; differs from the registered address at International Business Park",
+      "source": "company-check/evidence/197601006R/2026-12-17-all-hpb-supplier.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "JobStreet company size band, seen in a search result · JobStreet, estimate",
+      "source": "company-check/evidence/197601006R/2026-12-17-all-jobstreet.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.ngochewhong.com shows the legal name",
+      "source": "company-check/evidence/197601006R/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. listed as a supplier on the Health Promotion Board healthy meals page (page update date)",
+      "source": "company-check/evidence/197601006R/2026-12-17-all-hpb-supplier.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): Pandan Loop (Health Promotion Board supplier list)",
+      "source": "company-check/evidence/197601006R/2026-12-17-all-hpb-supplier.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 101,
+        "max": 1000,
+        "detail": "JobStreet company size band, seen in a search result",
+        "source": "JobStreet",
+        "date": null,
+        "estimate": true,
+        "snapshot": "company-check/evidence/197601006R/2026-12-17-all-jobstreet.md",
+        "text": "JobStreet company size band, seen in a search result · JobStreet, estimate"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): Pandan Loop (Health Promotion Board supplier list)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "Ngo Chew Hong Edible Oil, 231 Pandan Loop",
+          "area": "Pandan Loop",
+          "count": null,
+          "source": "Health Promotion Board supplier list",
+          "snapshot": "company-check/evidence/197601006R/2026-12-17-all-hpb-supplier.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-12-16",
+        "what": "listed as a supplier on the Health Promotion Board healthy meals page (page update date)",
+        "snapshot": "company-check/evidence/197601006R/2026-12-17-all-hpb-supplier.md"
+      },
+      {
+        "date": "2026",
+        "what": "newsroom posts on the Gulfood 2026 and SIAL Paris 2026 trade shows (posts undated)",
+        "snapshot": "company-check/evidence/197601006R/2026-12-17-all-newsroom.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 101,
+        "max": 1000,
+        "detail": "JobStreet company size band, seen in a search result",
+        "source": "JobStreet",
+        "date": null,
+        "estimate": true,
+        "snapshot": "company-check/evidence/197601006R/2026-12-17-all-jobstreet.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "Ngo Chew Hong Edible Oil, 231 Pandan Loop",
+        "area": "Pandan Loop",
+        "count": null,
+        "source": "Health Promotion Board supplier list",
+        "snapshot": "company-check/evidence/197601006R/2026-12-17-all-hpb-supplier.md"
+      }
+    ],
+    "uen": "197601006R",
+    "focus": "all",
+    "website": {
+      "url": "https://www.ngochewhong.com",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197601006R/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "231 Pandan Loop per the Health Promotion Board supplier list and JobStreet; differs from the registered address at International Business Park",
+      "snapshot": "company-check/evidence/197601006R/2026-12-17-all-hpb-supplier.md"
+    },
+    "mas_alert": false,
+    "notes": "Group-level only: 14 manufacturing facilities belong to the Mewah group, not this entity. SGPGrid gives another size band, 51-200. No entity revenue found; the Mewah FY2024 annual report would not load. No MyCareersFuture postings found. UEN not seen on the home, about, contact or newsroom pages. MAS alert checked by web search only.",
+    "suspicious": [
+      "The home page of www.ngochewhong.com contains unrelated gambling and casino text with external links, which may mean the site was tampered with; the links were not followed."
+    ],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

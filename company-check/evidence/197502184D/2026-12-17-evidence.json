@@ -1,0 +1,8 @@
+{"uen": "197502184D", "focus": "all",
+ "website": {"url": "https://www.brigadecleaning.com/", "shows_name": true, "shows_uen": true, "snapshot": "company-check/evidence/197502184D/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "registered French Road address shown on the company's own site; no separate map or business listing seen", "snapshot": "company-check/evidence/197502184D/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "Brigade Cleaning & Supplies Services, French Road", "area": "French Road (postal sector 20)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197502184D/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Searches were by name and by UEN; the MAS check was a web search only, not a lookup on the list itself. No MyCareersFuture postings surfaced, and no headcount or revenue found (site says only a small team). No dated activity within 12 months found; the site's copyright runs to 2026. Site says established 1986 while the UEN prefix is 1975. Also on an undated NEA list of disinfection companies.",
+ "suspicious": []}

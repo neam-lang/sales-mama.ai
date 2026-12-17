@@ -1,0 +1,11 @@
+{"uen": "197602249E", "focus": "all",
+ "website": {"url": "https://www.trim-systems.com.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197602249E/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "facility at the registered Tuas South Link address per the company contact page", "snapshot": "company-check/evidence/197602249E/2026-12-17-all-website.md"},
+ "headcount": [
+  {"kind": "size_band", "min": null, "max": 50, "detail": "EMIS estimate of below 50 employees, seen in a search result only", "source": "EMIS", "date": "2026-09", "estimate": true, "snapshot": "company-check/evidence/197602249E/2026-12-17-all-emis.md"}],
+ "sites": [
+  {"kind": "site", "name": "Trim Systems, Shine@Tuas South", "area": "Tuas", "count": null, "source": "company site", "snapshot": "company-check/evidence/197602249E/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The site describes a 22,000 sq ft facility without giving its address, so it may predate the current Tuas unit. EMIS shows latest-year sales down about 28% but no absolute revenue or year. No job postings or dated activity within 12 months found. The site says the business began in 1981; incorporation was 1976. Adverse and MAS checks were by web search on the name only.",
+ "suspicious": []}

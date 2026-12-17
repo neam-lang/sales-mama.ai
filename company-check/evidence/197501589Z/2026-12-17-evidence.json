@@ -1,0 +1,8 @@
+{"uen": "197501589Z", "focus": "all",
+ "website": {"url": "https://www.airdynamics.com.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197501589Z/2026-12-17-all-company-contact-page.md"},
+ "premises": {"seen": true, "detail": "Singapore office at the registered address, per the company's contact page", "snapshot": "company-check/evidence/197501589Z/2026-12-17-all-company-contact-page.md"},
+ "sites": [{"kind": "office", "name": "Air Dynamics Pte Ltd, Singapore", "area": "Paya Lebar", "count": null, "source": "company site", "snapshot": "company-check/evidence/197501589Z/2026-12-17-all-company-contact-page.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "UEN not seen on the home, about or contact pages; a third-party directory links the domain to this UEN. Group offices in Malaysia (3), the Philippines (2) and Indonesia (2) sit under separate companies and are not counted. Latest dated post on the site is Oct 2021; no activity within 12 months, headcount, revenue or job postings found. MAS alert checked by web search only.",
+ "suspicious": []}

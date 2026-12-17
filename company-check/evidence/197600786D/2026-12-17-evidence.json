@@ -1,0 +1,7 @@
+{"uen": "197600786D", "focus": "all",
+ "website": {"url": "https://brownssalonsingapo5.wixsite.com/brownssalon", "snapshot": "company-check/evidence/197600786D/2026-12-17-all-profile-risk.md"},
+ "premises": {"seen": false, "detail": "the hotel at the registered address lists a hair and beauty salon, but no source seen names its operator", "snapshot": "company-check/evidence/197600786D/2026-12-17-all-hotel-salon.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The Wix website is listed by Scam.sg only and returned 404 on 2026-12-17, so whether it shows the name or UEN is unknown. No headcount, revenue, recent activity or MyCareersFuture postings found. MAS alert checked by web search only, not in the list itself.",
+ "suspicious": []}

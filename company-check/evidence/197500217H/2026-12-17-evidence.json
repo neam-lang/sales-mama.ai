@@ -1,0 +1,11 @@
+{"uen": "197500217H", "focus": "all",
+ "website": {"url": "https://www.joolong.com", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197500217H/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "company site lists units #02-03/04/05 at Mapletree Joo Koon Logistics Hub, the registered building (registered unit #02-05)", "snapshot": "company-check/evidence/197500217H/2026-12-17-all-website.md"},
+ "headcount": [],
+ "revenue": [],
+ "sites": [{"kind": "warehouse", "name": "Joo Long, Mapletree Joo Koon Logistics Hub", "area": "Joo Koon", "count": null, "source": "company site", "snapshot": "company-check/evidence/197500217H/2026-12-17-all-website.md"}],
+ "activity": [{"what": "warehouse general worker job ad on Foundit, posting date not visible (undated)", "snapshot": "company-check/evidence/197500217H/2026-12-17-all-job-ad.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No dated activity confirmed within 12 months. Move from Jurong Port Road to Joo Koon is dated 28 Nov 2025 or 6 Apr 2026 in different readings of the same directory page. Job ads also seen on JobLeads but undated, so not counted as headcount; no MyCareersFuture postings surfaced. No staff or revenue figure found. UEN not seen on the home page (only page read). MAS check was by web search only, no name hit; the live list was not viewed.",
+ "suspicious": []}

@@ -1,0 +1,9 @@
+{"uen": "197602212K", "focus": "all",
+ "website": {"url": "https://kenweld.com.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197602212K/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office at the registered Bukit Batok Crescent address per the company site", "snapshot": "company-check/evidence/197602212K/2026-12-17-all-website.md"},
+ "sites": [
+  {"kind": "office", "name": "Kenweld Singapore, Enterprise Centre", "area": "Bukit Batok", "count": null, "source": "company site", "snapshot": "company-check/evidence/197602212K/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The Puchong, Malaysia office and warehouse belongs to the Malaysian side of the group (Kenweld Malaysia Sdn Bhd), so it is not counted. No headcount, revenue, job postings or dated activity within 12 months found. Adverse and MAS checks were by web search on the name only.",
+ "suspicious": []}

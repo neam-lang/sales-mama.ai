@@ -1,0 +1,211 @@
+{
+  "query": "197502184D",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197502184D",
+  "name": "BRIGADE CLEANING & SUPPLIES SERVICES PTE LTD",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1975-12-16",
+  "ssic": "81211 CONTRACT CLEANING AND MAINTENANCE SERVICES",
+  "address": "801 FRENCH ROAD #02-35 Singapore 200801",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197502184D by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2025-12-16 (10 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-01-30",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1975-12-16 (51.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 20",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "registered French Road address shown on the company's own site; no separate map or business listing seen",
+      "source": "company-check/evidence/197502184D/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.brigadecleaning.com/ shows the UEN",
+      "source": "company-check/evidence/197502184D/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): French Road (postal sector 20) (company site)",
+      "source": "company-check/evidence/197502184D/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): French Road (postal sector 20) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Brigade Cleaning & Supplies Services, French Road",
+          "area": "French Road (postal sector 20)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197502184D/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Brigade Cleaning & Supplies Services, French Road",
+        "area": "French Road (postal sector 20)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197502184D/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "197502184D",
+    "focus": "all",
+    "website": {
+      "url": "https://www.brigadecleaning.com/",
+      "shows_name": true,
+      "shows_uen": true,
+      "snapshot": "company-check/evidence/197502184D/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "registered French Road address shown on the company's own site; no separate map or business listing seen",
+      "snapshot": "company-check/evidence/197502184D/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Searches were by name and by UEN; the MAS check was a web search only, not a lookup on the list itself. No MyCareersFuture postings surfaced, and no headcount or revenue found (site says only a small team). No dated activity within 12 months found; the site's copyright runs to 2026. Site says established 1986 while the UEN prefix is 1975. Also on an undated NEA list of disinfection companies.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

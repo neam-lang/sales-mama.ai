@@ -1,0 +1,6 @@
+{"uen": "197501427G", "focus": "all",
+ "website": {"url": "https://www.scotts.com.sg", "snapshot": "company-check/evidence/197501427G/2026-12-17-all-recordowl-listing.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website comes from a third-party directory (matched by UEN) and is unconfirmed: it returned HTTP 500 on 2026-12-17, so whether it shows the name or UEN is unknown. Directories repeat the registered address, but no independent sign of operating premises was seen. A search summary of the directory mentioned an employee figure changing from 5 to 10 in Oct 2025; the fetched page did not show it, so it is not counted. No revenue, job postings or activity within 12 months found. MAS alert checked by web search only.",
+ "suspicious": []}

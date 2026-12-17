@@ -1,0 +1,7 @@
+{"uen": "197501350N", "focus": "all",
+ "premises": {"seen": true, "detail": "Singapore Airlines agent list (search result; PDF did not load) shows an office at 91 Bencoolen Street #11-02 Sunshine Plaza, not the registered Peninsula Plaza unit; matched by exact legal name", "snapshot": "company-check/evidence/197501350N/2026-12-17-all-sia-appointed-agents.md"},
+ "sites": [{"kind": "office", "name": "Crest Travel & Tours, Sunshine Plaza", "area": "Bencoolen", "count": null, "source": "Singapore Airlines appointed agents list (search result)", "snapshot": "company-check/evidence/197501350N/2026-12-17-all-sia-appointed-agents.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No official website, job postings, headcount, revenue or activity within 12 months found. Nothing was seen at the registered address; the Sunshine Plaza address may be older or newer than the registration. An STB list (undated, search result only) shows licence TA00177; current status not confirmed. One search summary mentioned a possible second address, 20A Temple Street, in garbled text; not counted. MAS alert checked by web search only, not a direct query of the list.",
+ "suspicious": []}

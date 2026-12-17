@@ -1,0 +1,235 @@
+{
+  "query": "197602249E",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197602249E",
+  "name": "TRIM SYSTEMS PTE LTD",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1976-11-11",
+  "ssic": "28112 COMMERCIAL DIVING EQUIPMENT AND MARINE EQUIPMENT TRADE",
+  "address": "11 TUAS SOUTH LINK 1 #03-12 SHINE@TUAS SOUTH Singapore 636901",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197602249E by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-09-01 (1 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1976-11-11 (50.1 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 63",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "facility at the registered Tuas South Link address per the company contact page",
+      "source": "company-check/evidence/197602249E/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "inconclusive: EMIS estimate of below 50 employees, seen in a search result only · EMIS, estimate",
+      "source": "company-check/evidence/197602249E/2026-12-17-all-emis.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.trim-systems.com.sg/ shows the legal name",
+      "source": "company-check/evidence/197602249E/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): Tuas (company site)",
+      "source": "company-check/evidence/197602249E/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": null,
+        "max": 50,
+        "detail": "EMIS estimate of below 50 employees, seen in a search result only",
+        "source": "EMIS",
+        "date": "2026-09",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197602249E/2026-12-17-all-emis.md",
+        "text": "EMIS estimate of below 50 employees, seen in a search result only · EMIS, estimate"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): Tuas (company site)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "Trim Systems, Shine@Tuas South",
+          "area": "Tuas",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197602249E/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": null,
+        "max": 50,
+        "detail": "EMIS estimate of below 50 employees, seen in a search result only",
+        "source": "EMIS",
+        "date": "2026-09",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197602249E/2026-12-17-all-emis.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "Trim Systems, Shine@Tuas South",
+        "area": "Tuas",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197602249E/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "197602249E",
+    "focus": "all",
+    "website": {
+      "url": "https://www.trim-systems.com.sg/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197602249E/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "facility at the registered Tuas South Link address per the company contact page",
+      "snapshot": "company-check/evidence/197602249E/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "The site describes a 22,000 sq ft facility without giving its address, so it may predate the current Tuas unit. EMIS shows latest-year sales down about 28% but no absolute revenue or year. No job postings or dated activity within 12 months found. The site says the business began in 1981; incorporation was 1976. Adverse and MAS checks were by web search on the name only.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

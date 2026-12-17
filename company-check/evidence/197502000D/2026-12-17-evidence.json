@@ -1,0 +1,7 @@
+{"uen": "197502000D", "focus": "all",
+ "premises": {"seen": true, "detail": "Office at the registered address per a third-party airline directory, which names the company as Myanmar Airways' Singapore sales agent", "snapshot": "company-check/evidence/197502000D/2026-12-17-all-airlineshq-listing.md"},
+ "sites": [{"kind": "office", "name": "Deks Air (Singapore), The Concourse", "area": "Beach Road", "count": null, "source": "AirlinesHQ directory", "snapshot": "company-check/evidence/197502000D/2026-12-17-all-airlineshq-listing.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No official website, headcount, revenue or dated activity within 12 months found. One undated Cargo Sales Manager posting on JobLeads (search result only; snapshot 2026-12-17-all-jobleads-posting.md) describes an airline general sales agent; not counted as headcount or activity because its date is unknown. 2011 trade news about Deks Air in Malaysia and Deks Air Travel & Tours concerns other or unconfirmed entities. MAS alert checked by web search only.",
+ "suspicious": []}

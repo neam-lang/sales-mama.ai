@@ -1,0 +1,213 @@
+{
+  "query": "197501589Z",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197501589Z",
+  "name": "AIR DYNAMICS PTE. LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1975-09-09",
+  "ssic": "46541 HOLDING COMPANIES",
+  "address": "180 PAYA LEBAR ROAD #03-03 YI GUANG FACTORY BUILDING Singapore 409032",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Accounts due: accounts were due 2026-07-31"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197501589Z by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-04-13 (6 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "warn",
+      "detail": "accounts were due 2026-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1975-09-09 (51.3 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 40",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Singapore office at the registered address, per the company's contact page",
+      "source": "company-check/evidence/197501589Z/2026-12-17-all-company-contact-page.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.airdynamics.com.sg shows the legal name",
+      "source": "company-check/evidence/197501589Z/2026-12-17-all-company-contact-page.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Paya Lebar (company site)",
+      "source": "company-check/evidence/197501589Z/2026-12-17-all-company-contact-page.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Paya Lebar (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Air Dynamics Pte Ltd, Singapore",
+          "area": "Paya Lebar",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197501589Z/2026-12-17-all-company-contact-page.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Air Dynamics Pte Ltd, Singapore",
+        "area": "Paya Lebar",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197501589Z/2026-12-17-all-company-contact-page.md"
+      }
+    ],
+    "uen": "197501589Z",
+    "focus": "all",
+    "website": {
+      "url": "https://www.airdynamics.com.sg",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197501589Z/2026-12-17-all-company-contact-page.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Singapore office at the registered address, per the company's contact page",
+      "snapshot": "company-check/evidence/197501589Z/2026-12-17-all-company-contact-page.md"
+    },
+    "mas_alert": false,
+    "notes": "UEN not seen on the home, about or contact pages; a third-party directory links the domain to this UEN. Group offices in Malaysia (3), the Philippines (2) and Indonesia (2) sit under separate companies and are not counted. Latest dated post on the site is Oct 2021; no activity within 12 months, headcount, revenue or job postings found. MAS alert checked by web search only.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{"uen": "197500111H", "focus": "all",
+ "website": {"url": "https://www.kbeco.com.sg", "snapshot": "company-check/evidence/197500111H/2026-12-17-all-profile.md"},
+ "premises": {"seen": true, "detail": "registered office at 15 Genting Road per the SGX corporate record (search result) and a market data profile; company site not viewable", "snapshot": "company-check/evidence/197500111H/2026-12-17-all-sgx-profile.md"},
+ "headcount": [],
+ "revenue": [],
+ "sites": [{"kind": "office", "name": "Koh Brothers Eco Engineering registered office", "area": "Genting Road (postal sector 34)", "count": null, "source": "SGX corporate information (search result)", "snapshot": "company-check/evidence/197500111H/2026-12-17-all-sgx-profile.md"}],
+ "activity": [
+  {"date": "2026-10-22", "what": "transfer from Catalist to SGX Mainboard reported as scheduled for 29 October 2026 (UEN match)", "snapshot": "company-check/evidence/197500111H/2026-12-17-all-mainboard.md"},
+  {"date": "2026-08", "what": "group half-year results to 30 June 2026 published on SGX", "snapshot": "company-check/evidence/197500111H/2026-12-17-all-half-year.md"}],
+ "adverse": [{"what": "three legal disputes disclosed with combined potential exposure of about S$57.6m; the named party is subsidiary Koh Brothers Building & Civil Engineering Contractor; pending or partly decided (match by listed company name, not UEN)", "date": "2026-08-18", "about": "subsidiary", "snapshot": "company-check/evidence/197500111H/2026-12-17-all-legal-disputes.md"}],
+ "mas_alert": false,
+ "notes": "Group-level only: FY2025 revenue S$245.91m and 663 employees (StockAnalysis, third-party, basis not stated), 1H2026 revenue S$144.1m. SGX filings refused direct fetch (403), so no entity-level figures. Listed website kbeco.com.sg failed on a certificate mismatch; ownership unconfirmed. MAS check was by web search only, no name hit; the live list was not viewed. A December 2023 cyber attack on the company's servers was also reported (context, not counted as adverse).",
+ "suspicious": ["kohbrotherseco.com, listed for this company by one directory (EMIS), now redirects to an unrelated site; not followed"]}

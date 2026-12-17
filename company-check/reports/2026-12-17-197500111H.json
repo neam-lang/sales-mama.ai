@@ -1,0 +1,233 @@
+{
+  "query": "197500111H",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197500111H",
+  "name": "KOH BROTHERS ECO ENGINEERING LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1975-01-20",
+  "ssic": "64202 INVESTMENT HOLDING AND MANAGEMENT SERVICES",
+  "address": "15 GENTING ROAD Singapore 349493",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Adverse media / MAS alert: historic, subsidiary or undated: three legal disputes disclosed with combined potential exposure of about S$57.6m; the named party is subsidiary Koh Brot"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197500111H by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-05-29 (5 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-05-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1975-01-20 (51.9 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 34",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "info",
+      "detail": "no unit number in ACRA; 29 live entities list this building without a unit",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "registered office at 15 Genting Road per the SGX corporate record (search result) and a market data profile; company site not viewable",
+      "source": "company-check/evidence/197500111H/2026-12-17-all-sgx-profile.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "https://www.kbeco.com.sg: identity not checked",
+      "source": "company-check/evidence/197500111H/2026-12-17-all-profile.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. transfer from Catalist to SGX Mainboard reported as scheduled for 29 October 2026 (UEN match)",
+      "source": "company-check/evidence/197500111H/2026-12-17-all-mainboard.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "warn",
+      "detail": "historic, subsidiary or undated: three legal disputes disclosed with combined potential exposure of about S$57.6m; the named party is subsidiary Koh Brot",
+      "source": "company-check/evidence/197500111H/2026-12-17-all-legal-disputes.md"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "2 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Genting Road (postal sector 34) (SGX corporate information (search result))",
+      "source": "company-check/evidence/197500111H/2026-12-17-all-sgx-profile.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Genting Road (postal sector 34) (SGX corporate information (search result))",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Koh Brothers Eco Engineering registered office",
+          "area": "Genting Road (postal sector 34)",
+          "count": null,
+          "source": "SGX corporate information (search result)",
+          "snapshot": "company-check/evidence/197500111H/2026-12-17-all-sgx-profile.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-10-22",
+        "what": "transfer from Catalist to SGX Mainboard reported as scheduled for 29 October 2026 (UEN match)",
+        "snapshot": "company-check/evidence/197500111H/2026-12-17-all-mainboard.md"
+      },
+      {
+        "date": "2026-08",
+        "what": "group half-year results to 30 June 2026 published on SGX",
+        "snapshot": "company-check/evidence/197500111H/2026-12-17-all-half-year.md"
+      }
+    ],
+    "adverse": [
+      {
+        "what": "three legal disputes disclosed with combined potential exposure of about S$57.6m; the named party is subsidiary Koh Brothers Building & Civil Engineering Contractor; pending or partly decided (match by listed company name, not UEN)",
+        "date": "2026-08-18",
+        "about": "subsidiary",
+        "snapshot": "company-check/evidence/197500111H/2026-12-17-all-legal-disputes.md"
+      }
+    ],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Koh Brothers Eco Engineering registered office",
+        "area": "Genting Road (postal sector 34)",
+        "count": null,
+        "source": "SGX corporate information (search result)",
+        "snapshot": "company-check/evidence/197500111H/2026-12-17-all-sgx-profile.md"
+      }
+    ],
+    "uen": "197500111H",
+    "focus": "all",
+    "website": {
+      "url": "https://www.kbeco.com.sg",
+      "snapshot": "company-check/evidence/197500111H/2026-12-17-all-profile.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "registered office at 15 Genting Road per the SGX corporate record (search result) and a market data profile; company site not viewable",
+      "snapshot": "company-check/evidence/197500111H/2026-12-17-all-sgx-profile.md"
+    },
+    "mas_alert": false,
+    "notes": "Group-level only: FY2025 revenue S$245.91m and 663 employees (StockAnalysis, third-party, basis not stated), 1H2026 revenue S$144.1m. SGX filings refused direct fetch (403), so no entity-level figures. Listed website kbeco.com.sg failed on a certificate mismatch; ownership unconfirmed. MAS check was by web search only, no name hit; the live list was not viewed. A December 2023 cyber attack on the company's servers was also reported (context, not counted as adverse).",
+    "suspicious": [
+      "kohbrotherseco.com, listed for this company by one directory (EMIS), now redirects to an unrelated site; not followed"
+    ],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "revenue",
+      "sites"
+    ]
+  }
+}

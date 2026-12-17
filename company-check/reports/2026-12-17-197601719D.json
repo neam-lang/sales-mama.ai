@@ -1,0 +1,204 @@
+{
+  "query": "197601719D",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197601719D",
+  "name": "PARAMOUNT TRADERS (S) PRIVATE LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1976-08-23",
+  "ssic": "46411 ",
+  "address": "88 ARAB STREET Singapore 199784",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197601719D by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2025-10-21 (12 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-10-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1976-08-23 (50.3 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 19",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "4 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at the registered 88 Arab Street address per a job posting (undated, seen in search results); the 2020 heritage page shows the earlier shophouse at 83 Arab Street",
+      "source": "company-check/evidence/197601719D/2026-12-17-all-foundit-job.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Kampong Gelam (Foundit job posting)",
+      "source": "company-check/evidence/197601719D/2026-12-17-all-foundit-job.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Kampong Gelam (Foundit job posting)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Paramount Traders, 88 Arab Street",
+          "area": "Kampong Gelam",
+          "count": null,
+          "source": "Foundit job posting",
+          "snapshot": "company-check/evidence/197601719D/2026-12-17-all-foundit-job.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Paramount Traders, 88 Arab Street",
+        "area": "Kampong Gelam",
+        "count": null,
+        "source": "Foundit job posting",
+        "snapshot": "company-check/evidence/197601719D/2026-12-17-all-foundit-job.md"
+      }
+    ],
+    "uen": "197601719D",
+    "focus": "all",
+    "premises": {
+      "seen": true,
+      "detail": "office at the registered 88 Arab Street address per a job posting (undated, seen in search results); the 2020 heritage page shows the earlier shophouse at 83 Arab Street",
+      "snapshot": "company-check/evidence/197601719D/2026-12-17-all-foundit-job.md"
+    },
+    "mas_alert": false,
+    "notes": "No official website found. One internship posting on Foundit, but its date could not be confirmed, so it is not counted as activity or headcount; no MyCareersFuture postings surfaced in search. No headcount or revenue found. Retail names Liberty Silk House and Rania Silk House come from a 2020 page with no separate addresses, so not counted as sites. MAS check was by web search only. Spain's CNMV warned about an unrelated online entity 'Paramount Traders' (paramountraders.com, IOSCO I-SCAN); nothing links it to this company.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites"
+    ]
+  }
+}

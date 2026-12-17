@@ -1,0 +1,7 @@
+{"uen": "197600985C", "focus": "all",
+ "website": {"url": "https://www.sshcorp.com", "snapshot": "company-check/evidence/197600985C/2026-12-17-all-directory-profile.md"},
+ "premises": {"seen": false, "detail": "19 Jurong Port Road appears only as the registered address in a registry profile; no contact page or business listing seen", "snapshot": "company-check/evidence/197600985C/2026-12-17-all-registry-profile.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website comes from a third-party directory; it failed to load on 2026-12-17 (certificate does not match the domain), so name and UEN display are unknown. Directory staff figures conflict (ZoomInfo 201-500, PitchBook 198, Prospeo 101-200 and also 21), and may cover the group, so none is counted. ZoomInfo revenue of $22.4m is modelled, undated and not counted. Directories link the firm to the AT&S group but disagree on the year (2010 or 2015). Latest dated news found is from 2007. No MyCareersFuture postings found. MAS alert checked by web search only.",
+ "suspicious": []}

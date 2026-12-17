@@ -1,0 +1,187 @@
+{
+  "query": "197600985C",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197600985C",
+  "name": "SSH CORPORATION PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1976-05-11",
+  "ssic": "46549 GENERAL IMPORTER & EXPORTER/TRADING OF GOODS AND CARRYING OUT ASSEMBLY OPS",
+  "address": "19 JURONG PORT ROAD Singapore 619093",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [
+    "Premises seen: 19 Jurong Port Road appears only as the registered address in a registry profile; no contact page or business listing seen",
+    "Name changes: 3 former name(s)"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197600985C by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-30 (2 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1976-05-11 (50.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 61",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "14 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "19 Jurong Port Road appears only as the registered address in a registry profile; no contact page or business listing seen",
+      "source": "company-check/evidence/197600985C/2026-12-17-all-registry-profile.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "https://www.sshcorp.com: identity not checked",
+      "source": "company-check/evidence/197600985C/2026-12-17-all-directory-profile.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "warn",
+      "detail": "3 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "197600985C",
+    "focus": "all",
+    "website": {
+      "url": "https://www.sshcorp.com",
+      "snapshot": "company-check/evidence/197600985C/2026-12-17-all-directory-profile.md"
+    },
+    "premises": {
+      "seen": false,
+      "detail": "19 Jurong Port Road appears only as the registered address in a registry profile; no contact page or business listing seen",
+      "snapshot": "company-check/evidence/197600985C/2026-12-17-all-registry-profile.md"
+    },
+    "mas_alert": false,
+    "notes": "Website comes from a third-party directory; it failed to load on 2026-12-17 (certificate does not match the domain), so name and UEN display are unknown. Directory staff figures conflict (ZoomInfo 201-500, PitchBook 198, Prospeo 101-200 and also 21), and may cover the group, so none is counted. ZoomInfo revenue of $22.4m is modelled, undated and not counted. Directories link the firm to the AT&S group but disagree on the year (2010 or 2015). Latest dated news found is from 2007. No MyCareersFuture postings found. MAS alert checked by web search only.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises"
+    ]
+  }
+}

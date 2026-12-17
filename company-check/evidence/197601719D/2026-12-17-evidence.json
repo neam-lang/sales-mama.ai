@@ -1,0 +1,8 @@
+{"uen": "197601719D", "focus": "all",
+ "premises": {"seen": true, "detail": "office at the registered 88 Arab Street address per a job posting (undated, seen in search results); the 2020 heritage page shows the earlier shophouse at 83 Arab Street", "snapshot": "company-check/evidence/197601719D/2026-12-17-all-foundit-job.md"},
+ "sites": [
+  {"kind": "office", "name": "Paramount Traders, 88 Arab Street", "area": "Kampong Gelam", "count": null, "source": "Foundit job posting", "snapshot": "company-check/evidence/197601719D/2026-12-17-all-foundit-job.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No official website found. One internship posting on Foundit, but its date could not be confirmed, so it is not counted as activity or headcount; no MyCareersFuture postings surfaced in search. No headcount or revenue found. Retail names Liberty Silk House and Rania Silk House come from a 2020 page with no separate addresses, so not counted as sites. MAS check was by web search only. Spain's CNMV warned about an unrelated online entity 'Paramount Traders' (paramountraders.com, IOSCO I-SCAN); nothing links it to this company.",
+ "suspicious": []}

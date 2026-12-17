@@ -1,0 +1,7 @@
+{"uen": "197600299R", "focus": "all",
+ "website": {"url": "http://www.hiapshing.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197600299R/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "the group contact page shows the registered Tuas South address, but names only Hiap Shing Group, not this entity", "snapshot": "company-check/evidence/197600299R/2026-12-17-all-contact.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website is a shared group site, not this entity's own; it names the company on the associates page only (written 'and' for '&') and dates from 2009-2010. UEN was not seen on the four site pages read. Sister companies Hiap Shing Construction, Hiap Shing Shipping and the Hiap Shing partnership are separate and not counted. No headcount, revenue, job postings or activity within 12 months found for this entity. MAS check was a web search only, not a lookup on the list itself.",
+ "suspicious": []}
