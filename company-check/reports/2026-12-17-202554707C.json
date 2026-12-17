@@ -1,0 +1,196 @@
+{
+  "query": "202554707C",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202554707C",
+  "name": "ZAIKA SOLUTIONS PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2025-12-10",
+  "ssic": "46900 ",
+  "address": "5 MANDAI LINK #08-02 MANDAI FOODLINK Singapore 728654",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202554707C by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "incorporated 2025-12-10 (12 months): first annual return not due",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2025-12-10 (1.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 72",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "8 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "inconclusive: 1 posting (General Manager) on Jooble, linking to MyCareersFuture; matched by exact legal name, posting date not shown · Jooble",
+      "source": "company-check/evidence/202554707C/2026-12-17-all-jooble-general-manager.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 posting (General Manager) on Jooble, linking to MyCareersFuture; matched by exact legal name, posting date not shown",
+        "source": "Jooble",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202554707C/2026-12-17-all-jooble-general-manager.md",
+        "text": "1 posting (General Manager) on Jooble, linking to MyCareersFuture; matched by exact legal name, posting date not shown · Jooble"
+      }
+    ],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 1,
+        "max": null,
+        "detail": "1 posting (General Manager) on Jooble, linking to MyCareersFuture; matched by exact legal name, posting date not shown",
+        "source": "Jooble",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202554707C/2026-12-17-all-jooble-general-manager.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [],
+    "uen": "202554707C",
+    "focus": "all",
+    "mas_alert": false,
+    "notes": "No website, premises listing, revenue, outlet or news item found. The job posting has no absolute date, so it is not listed as dated activity; the company was only incorporated on 2025-12-10. Similar names (Best Zaika Pte Ltd, Zaika by Sheetal, Zaika Cuisine on Foodline) were not shown to be this company and are not counted. Scam.SG profile matched by UEN shows no reports as of 2026-09-17: company-check/evidence/202554707C/2026-12-17-all-scamsg-profile.md. MAS alert status is from web search, not a lookup in the list itself.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "headcount",
+      "mas_alert"
+    ]
+  }
+}

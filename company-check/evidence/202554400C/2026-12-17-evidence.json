@@ -1,0 +1,6 @@
+{"uen": "202554400C", "focus": "all",
+ "premises": {"seen": false, "detail": "no business or map listing for this company found in search; a third-party directory counts 1,517 entities at the registered address", "snapshot": "company-check/evidence/202554400C/2026-12-17-all-scamsg-profile.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No website, job postings, headcount, revenue, sites, fleet or activity found. The directory profile records a February 2026 address change to 80 Raffles Place while still showing Phillip Street, so check the current address on BizFile. Similar names (Venture Ship Management, Spring Venture Shipping, Ocean Venture Shipping, Venture Maritime in Hong Kong) have no confirmed link and were not counted. Adverse and MAS checks were web searches by name; the live MAS list was not queried.",
+ "suspicious": []}

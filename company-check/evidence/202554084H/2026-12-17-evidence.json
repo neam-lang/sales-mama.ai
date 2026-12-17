@@ -1,0 +1,6 @@
+{"uen": "202554084H", "focus": "all",
+ "premises": {"seen": false, "detail": "no shop, business or map listing found in search for this company or the registered unit; a third-party directory counts 10 other entities at the address", "snapshot": "company-check/evidence/202554084H/2026-12-17-all-scamsg-profile.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No website, job postings, headcount, revenue, sites or activity found. The name is generic: 'Wagyu Beef Singapore by Fieldseas' is run by differently named companies (The Wagyu Company Pte Ltd, Fieldseas Pte Ltd) and was not counted; no link was found. The shop at the unit may trade under another name; not confirmed. Adverse and MAS checks were web searches by name; the live MAS list was not queried.",
+ "suspicious": []}
