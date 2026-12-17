@@ -1,0 +1,213 @@
+{
+  "query": "202401424G",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202401424G",
+  "name": "THE WEI-WEI CLINIC FOR WOMEN PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2024-01-09",
+  "ssic": "86201 OBSTETRICS AND GYNAECOLOGY PRACTICE",
+  "address": "6A NAPIER ROAD #05-35A GLENEAGLES HOSPITAL Singapore 258500",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [
+    "Website identity: https://weiweiclinic.com/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202401424G by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-03-30 (7 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2024-01-09 (2.9 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 25",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "clinic at the given address, 6A Napier Road #05-35A Gleneagles Hospital, per its own contact page",
+      "source": "company-check/evidence/202401424G/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://weiweiclinic.com/: name/UEN not shown",
+      "source": "company-check/evidence/202401424G/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 clinic (single site): Napier Road (Gleneagles Hospital) (company site)",
+      "source": "company-check/evidence/202401424G/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 clinic (single site): Napier Road (Gleneagles Hospital) (company site)",
+      "items": [
+        {
+          "kind": "clinic",
+          "name": "The Wei-Wei Clinic for Women",
+          "area": "Napier Road (Gleneagles Hospital)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202401424G/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "clinic",
+        "name": "The Wei-Wei Clinic for Women",
+        "area": "Napier Road (Gleneagles Hospital)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202401424G/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "202401424G",
+    "focus": "all",
+    "website": {
+      "url": "https://weiweiclinic.com/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202401424G/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "clinic at the given address, 6A Napier Road #05-35A Gleneagles Hospital, per its own contact page",
+      "snapshot": "company-check/evidence/202401424G/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "The website shows the trading name 'The Wei-Wei Clinic for Women' but not 'Pte. Ltd.' or the UEN; it was matched by the identical unit number and by a directory that lists it under this UEN (company-check/evidence/202401424G/2026-12-17-all-directory-profile.md). The licence number comes from the directory, not checked with MOH. A foundit.sg clinic nurse posting under the legal name appears in search results, but the page could not be opened and its date is unknown, so it is not counted as headcount or recent activity. Blog posts carry no visible dates. No revenue or MyCareersFuture posting found. Adverse and MAS checks were by name through web search only; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{"uen": "202348319W", "focus": "all",
+ "website": {"url": "https://www.wottonkearney.com/", "shows_name": true, "shows_uen": true, "snapshot": "company-check/evidence/202348319W/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "Singapore office at the registered address, 138 Market Street #07-03 CapitaGreen, per the firm's contact page", "snapshot": "company-check/evidence/202348319W/2026-12-17-all-contact.md"},
+ "headcount": [
+  {"kind": "team_page", "min": 16, "max": null, "detail": "16 lawyers listed as located in Singapore on the firm's Asia page; support staff and junior associates may not be shown", "source": "company site", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/202348319W/2026-12-17-all-asia-team.md"},
+  {"kind": "news", "min": 8, "max": null, "detail": "two partners and six associates in the Singapore office as of May 2025; predates the 2026 team hires", "source": "law.asia", "date": "2025-05", "estimate": false, "snapshot": "company-check/evidence/202348319W/2026-12-17-all-bangkok-launch-news.md"}],
+ "sites": [{"kind": "office", "name": "Wotton Kearney Singapore", "area": "Market Street / CBD", "count": null, "source": "company site", "snapshot": "company-check/evidence/202348319W/2026-12-17-all-contact.md"}],
+ "activity": [
+  {"date": "2026-09", "what": "started a marine, trade and commodities practice in Singapore with a newly hired team (company site; trade news dated 2026-10-01)", "snapshot": "company-check/evidence/202348319W/2026-12-17-all-marine-hires-news.md"},
+  {"date": "2026-01", "what": "added a financial lines and cyber team in Singapore (company site)", "snapshot": "company-check/evidence/202348319W/2026-12-17-all-asia-team.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Singapore entity of an Australian law firm. Firm-wide figures, not counted here: over 100 partners and 550 legal professionals across Australia, New Zealand, Singapore and Thailand. No Singapore revenue or MyCareersFuture posting found. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

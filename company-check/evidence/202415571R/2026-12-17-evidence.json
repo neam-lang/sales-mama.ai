@@ -1,0 +1,9 @@
+{"uen": "202415571R", "focus": "all",
+ "website": {"url": "https://www.altuscloud.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202415571R/2026-12-17-all-official-site.md"},
+ "premises": {"seen": true, "detail": "the company's own site gives 111 Somerset Road, the registered building, as its Singapore headquarters; no unit number shown", "snapshot": "company-check/evidence/202415571R/2026-12-17-all-official-site.md"},
+ "sites": [{"kind": "office", "name": "AltusCloud Singapore HQ", "area": "Somerset", "count": null, "source": "company site", "snapshot": "company-check/evidence/202415571R/2026-12-17-all-official-site.md"}],
+ "activity": [{"date": "2026-07-20", "what": "profiled by BTW Media (third-party article date, not a company event)", "snapshot": "company-check/evidence/202415571R/2026-12-17-all-btw-media-profile.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Second site altuscloud.ai shows the same name, address and phone. Only the two home pages were checked for the UEN. Two roles on job aggregators (snapshot 2026-12-17-all-job-listings.md) are undated, so not counted as headcount; MyCareersFuture web search returned no postings. The regions, zones and edge points claimed on the .ai site are infrastructure, not company sites. No revenue or staff count found. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

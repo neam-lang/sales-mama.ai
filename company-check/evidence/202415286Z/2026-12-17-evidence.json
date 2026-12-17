@@ -1,0 +1,7 @@
+{"uen": "202415286Z", "focus": "all",
+ "premises": {"seen": true, "detail": "The Moments Hair Salon listed on ClassPass at the registered Tampines One unit (matched by brand name and unit, not UEN; undated, seen in search results only)", "snapshot": "company-check/evidence/202415286Z/2026-12-17-all-classpass-listing.md"},
+ "sites": [{"kind": "outlet", "name": "The Moments Hair Salon, Tampines One", "area": "Tampines", "count": null, "source": "ClassPass listing (search result)", "snapshot": "company-check/evidence/202415286Z/2026-12-17-all-classpass-listing.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No official website found. Current tenancy of the unit is uncertain: search results also showed other salon names at #05-26 (M+ on a Singmalls directory, a Vintage Studio X VS Monsoon listing on Fresha). One JobLeads posting under the exact legal name (snapshot 2026-12-17-all-jobleads-posting.md) is undated, so it is not counted as headcount or recent activity. MyCareersFuture web search returned no postings. No revenue found. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

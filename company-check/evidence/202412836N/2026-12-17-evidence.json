@@ -1,0 +1,8 @@
+{"uen": "202412836N", "focus": "all",
+ "website": {"url": "https://simplicityid.sg/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202412836N/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "the website gives 2 Gambas Crescent, Nordcom II, #09-28 as its address; the registered unit is the adjacent #09-27", "snapshot": "company-check/evidence/202412836N/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "Simplicity ID & Reno, Nordcom II", "area": "Sembawang (postal sector 75)", "count": null, "source": "company site", "snapshot": "company-check/evidence/202412836N/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The home page shows the trading name 'Simplicity ID & Reno' but not the full legal name. A directory ties the site to this UEN and also to an older business, Simplicity ID & Reno (UEN 52882604B), so the site, its 1998 history and its projects may belong to either (company-check/evidence/202412836N/2026-12-17-all-recordowl.md). Only the home page was read. Headcount and revenue unknown; no job postings and no dated activity in the last 12 months found. Simplicity Interior LLP and Simplicity Design Pte Ltd are not linked to this company by anything seen. Adverse and MAS checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

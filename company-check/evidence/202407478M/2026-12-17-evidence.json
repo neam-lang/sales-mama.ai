@@ -1,0 +1,6 @@
+{"uen": "202407478M", "focus": "all",
+ "premises": {"seen": false, "detail": "a third-party profile repeats the registered One Pemimpin unit under this UEN; no company contact page or map listing confirming operations there was seen", "snapshot": "company-check/evidence/202407478M/2026-12-17-all-scamsg-profile.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No official website found: two guessed domains (radiantlife.sg, radiantlife.com.sg) did not resolve, and searches for senior events or transport under this name returned nothing about this company. The name is generic, so a web presence under another brand may have been missed. The Scam.SG profile lists software development as a second activity. No headcount, revenue, operating sites or dated activity found; a MyCareersFuture web search returned no postings. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

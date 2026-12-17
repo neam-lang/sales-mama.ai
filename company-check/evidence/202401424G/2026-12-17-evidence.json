@@ -1,0 +1,8 @@
+{"uen": "202401424G", "focus": "all",
+ "website": {"url": "https://weiweiclinic.com/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202401424G/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "clinic at the given address, 6A Napier Road #05-35A Gleneagles Hospital, per its own contact page", "snapshot": "company-check/evidence/202401424G/2026-12-17-all-website.md"},
+ "sites": [{"kind": "clinic", "name": "The Wei-Wei Clinic for Women", "area": "Napier Road (Gleneagles Hospital)", "count": null, "source": "company site", "snapshot": "company-check/evidence/202401424G/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website shows the trading name 'The Wei-Wei Clinic for Women' but not 'Pte. Ltd.' or the UEN; it was matched by the identical unit number and by a directory that lists it under this UEN (company-check/evidence/202401424G/2026-12-17-all-directory-profile.md). The licence number comes from the directory, not checked with MOH. A foundit.sg clinic nurse posting under the legal name appears in search results, but the page could not be opened and its date is unknown, so it is not counted as headcount or recent activity. Blog posts carry no visible dates. No revenue or MyCareersFuture posting found. Adverse and MAS checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

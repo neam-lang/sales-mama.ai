@@ -1,0 +1,8 @@
+{"uen": "202401965C", "focus": "all",
+ "website": {"url": "https://www.verveoffices.com/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202401965C/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "the Verve Offices brand site lists level 23 of The Octagon, the floor in the given address (105 Cecil Street #23-00), as one of its whole-floor office locations; it does not name this company as the operator", "snapshot": "company-check/evidence/202401965C/2026-12-17-all-website.md"},
+ "sites": [{"kind": "site", "name": "Verve Offices, The Octagon level 23", "area": "Cecil Street", "count": null, "source": "brand site; linked to this company by its name and registered floor", "snapshot": "company-check/evidence/202401965C/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website is shared by the Verve Offices brand and the home page does not name this company; a directory links it to this UEN (company-check/evidence/202401965C/2026-12-17-all-directory-profile.md). Only level 23 is counted, inferred from the company name and registered address. Other Verve floors and buildings belong to the wider brand, and Verve Offices (Octagon), (GB) and (Cecil) Pte. Ltd. are separate companies. No headcount, revenue, MyCareersFuture posting or dated activity found. Adverse and MAS checks used the brand name 'Verve Offices' through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

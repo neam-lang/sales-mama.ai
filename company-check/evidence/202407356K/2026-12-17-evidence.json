@@ -1,0 +1,8 @@
+{"uen": "202407356K", "focus": "all",
+ "website": {"url": "https://www.oaktreecaregivers.com.sg", "shows_name": false, "shows_uen": true, "snapshot": "company-check/evidence/202407356K/2026-12-17-all-company-website.md"},
+ "premises": {"seen": true, "detail": "the company's site gives its office at the registered Toa Payoh Central unit, with opening hours", "snapshot": "company-check/evidence/202407356K/2026-12-17-all-company-website.md"},
+ "sites": [{"kind": "office", "name": "Oaktree Caregivers, Toa Payoh Central", "area": "Toa Payoh", "count": null, "source": "company site", "snapshot": "company-check/evidence/202407356K/2026-12-17-all-company-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The site shows the UEN and the brand Oaktree Caregivers, but not the full legal name with its suffix. Licence 25C2661 (live, issued 2025-02-02), 62 placements, 4.7 rating and 0 demerit points come from a third-party directory (company-check/evidence/202407356K/2026-12-17-all-business-directory.md), not checked on the MOM directory. No headcount, revenue or dated activity in the last 12 months found; a MyCareersFuture web search returned no postings. UK firms with Oaktree names are unrelated and were excluded. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

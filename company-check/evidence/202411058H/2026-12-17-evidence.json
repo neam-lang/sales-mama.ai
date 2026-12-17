@@ -1,0 +1,5 @@
+{"uen": "202411058H", "focus": "all",
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No confirmed website, premises, headcount, revenue, sites or activity in the last 12 months. axcron.com (AI advisory and enterprise software) is a possible match only: it returned just a page title, and 2026 press releases naming it use 'Axcron Pte Ltd' at Suntec Tower One, a different legal name and address, with no UEN seen (company-check/evidence/202411058H/2026-12-17-all-axcron-press-release.md). One foundit.sg job posting under the exact legal name dates from September 2025, outside the 12-month window, so it is not counted (company-check/evidence/202411058H/2026-12-17-all-foundit-job.md). A directory says 65 other entities share the registered address (company-check/evidence/202411058H/2026-12-17-all-scamsg-profile.md). Acexon Technologies and Acxtron are different companies. Adverse and MAS checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

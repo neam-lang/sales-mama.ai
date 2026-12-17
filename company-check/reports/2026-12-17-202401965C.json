@@ -1,0 +1,213 @@
+{
+  "query": "202401965C",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202401965C",
+  "name": "VERVE OFFICES (L23) PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2024-01-12",
+  "ssic": "82199 ",
+  "address": "105 CECIL STREET #23-00 THE OCTAGON Singapore 069534",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [
+    "Website identity: https://www.verveoffices.com/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202401965C by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-30 (2 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2024-01-12 (2.9 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 06",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "8 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "the Verve Offices brand site lists level 23 of The Octagon, the floor in the given address (105 Cecil Street #23-00), as one of its whole-floor office locations; it does not name this company as the operator",
+      "source": "company-check/evidence/202401965C/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.verveoffices.com/: name/UEN not shown",
+      "source": "company-check/evidence/202401965C/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): Cecil Street (brand site; linked to this company by its name and registere)",
+      "source": "company-check/evidence/202401965C/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): Cecil Street (brand site; linked to this company by its name and registere)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "Verve Offices, The Octagon level 23",
+          "area": "Cecil Street",
+          "count": null,
+          "source": "brand site; linked to this company by its name and registered floor",
+          "snapshot": "company-check/evidence/202401965C/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "Verve Offices, The Octagon level 23",
+        "area": "Cecil Street",
+        "count": null,
+        "source": "brand site; linked to this company by its name and registered floor",
+        "snapshot": "company-check/evidence/202401965C/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "202401965C",
+    "focus": "all",
+    "website": {
+      "url": "https://www.verveoffices.com/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202401965C/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "the Verve Offices brand site lists level 23 of The Octagon, the floor in the given address (105 Cecil Street #23-00), as one of its whole-floor office locations; it does not name this company as the operator",
+      "snapshot": "company-check/evidence/202401965C/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "The website is shared by the Verve Offices brand and the home page does not name this company; a directory links it to this UEN (company-check/evidence/202401965C/2026-12-17-all-directory-profile.md). Only level 23 is counted, inferred from the company name and registered address. Other Verve floors and buildings belong to the wider brand, and Verve Offices (Octagon), (GB) and (Cecil) Pte. Ltd. are separate companies. No headcount, revenue, MyCareersFuture posting or dated activity found. Adverse and MAS checks used the brand name 'Verve Offices' through web search only; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}
