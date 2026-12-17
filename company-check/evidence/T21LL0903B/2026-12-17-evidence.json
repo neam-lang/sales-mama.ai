@@ -1,0 +1,9 @@
+{"uen": "T21LL0903B", "focus": "all",
+ "website": {"url": "https://easepc.org/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/T21LL0903B/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "Centre at the registered address, 22 Eng Hoon Street, per the site's contact page; by appointment", "snapshot": "company-check/evidence/T21LL0903B/2026-12-17-all-website.md"},
+ "headcount": [{"kind": "team_page", "min": 2, "max": null, "detail": "3 people on the team page, one of them an external clinical supervisor, so 2 counted; support staff not shown", "source": "company site", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/T21LL0903B/2026-12-17-all-team.md"}],
+ "sites": [{"kind": "clinic", "name": "EASE Psychotherapy & Coaching Center", "area": "Tiong Bahru", "count": null, "source": "company site", "snapshot": "company-check/evidence/T21LL0903B/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The site shows the trading name EASE Psychotherapy & Coaching Center, not the LLP name; a registry mirror links easepc.org to this UEN and the address matches. No dated activity in the last 12 months, revenue figure or MyCareersFuture posting found. EASE Counselling Services has a different website and no confirmed link, so it was not counted. MAS list checked by web search only.",
+ "suspicious": []}

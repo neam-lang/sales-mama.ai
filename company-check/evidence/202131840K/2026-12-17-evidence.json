@@ -1,0 +1,7 @@
+{"uen": "202131840K", "focus": "all",
+ "premises": {"seen": true, "detail": "Robothink centre at the registered unit (HarbourFront Centre #03-58) per an undated third-party mall directory; not confirmed as open now", "snapshot": "company-check/evidence/202131840K/2026-12-17-all-mall-listing.md"},
+ "sites": [{"kind": "outlet", "name": "Robothink, HarbourFront Centre #03-58", "area": "HarbourFront", "count": null, "source": "SingMalls directory (undated)", "snapshot": "company-check/evidence/202131840K/2026-12-17-all-mall-listing.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No website confirmed for this entity. The brand site robothink.sg names RoboThink Pte Ltd and lists four other centres but not HarbourFront (company-check/evidence/202131840K/2026-12-17-all-brand-website.md); those centres are not counted here, and the omission may mean the unit has closed or the page is out of date. No headcount, revenue, job postings or activity in the last 12 months found. Adverse and MAS alert checks were by name through web search only; the MAS list itself could not be queried.",
+ "suspicious": []}

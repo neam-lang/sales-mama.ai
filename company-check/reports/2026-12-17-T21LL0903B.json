@@ -1,0 +1,237 @@
+{
+  "query": "T21LL0903B",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T21LL0903B",
+  "name": "EASE PSYCHOTHERAPY AND COACHING LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2021-06-17",
+  "ssic": "70202 MANAGEMENT CONSULTANCY SERVICES FOR HEALTHCARE ORGANISATIONS",
+  "address": "22 ENG HOON STREET Singapore 169772",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [
+    "Website identity: https://easepc.org/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T21LL0903B by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-12-28",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2021-06-17 (5.5 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 16",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "6 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Centre at the registered address, 22 Eng Hoon Street, per the site's contact page; by appointment",
+      "source": "company-check/evidence/T21LL0903B/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "inconclusive: 3 people on the team page, one of them an external clinical supervisor, so 2 counted; support staff not shown · company site",
+      "source": "company-check/evidence/T21LL0903B/2026-12-17-all-team.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://easepc.org/: name/UEN not shown",
+      "source": "company-check/evidence/T21LL0903B/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 clinic (single site): Tiong Bahru (company site)",
+      "source": "company-check/evidence/T21LL0903B/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 2,
+        "max": null,
+        "detail": "3 people on the team page, one of them an external clinical supervisor, so 2 counted; support staff not shown",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T21LL0903B/2026-12-17-all-team.md",
+        "text": "3 people on the team page, one of them an external clinical supervisor, so 2 counted; support staff not shown · company site"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 clinic (single site): Tiong Bahru (company site)",
+      "items": [
+        {
+          "kind": "clinic",
+          "name": "EASE Psychotherapy & Coaching Center",
+          "area": "Tiong Bahru",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/T21LL0903B/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 2,
+        "max": null,
+        "detail": "3 people on the team page, one of them an external clinical supervisor, so 2 counted; support staff not shown",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T21LL0903B/2026-12-17-all-team.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "clinic",
+        "name": "EASE Psychotherapy & Coaching Center",
+        "area": "Tiong Bahru",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/T21LL0903B/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "T21LL0903B",
+    "focus": "all",
+    "website": {
+      "url": "https://easepc.org/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T21LL0903B/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Centre at the registered address, 22 Eng Hoon Street, per the site's contact page; by appointment",
+      "snapshot": "company-check/evidence/T21LL0903B/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "The site shows the trading name EASE Psychotherapy & Coaching Center, not the LLP name; a registry mirror links easepc.org to this UEN and the address matches. No dated activity in the last 12 months, revenue figure or MyCareersFuture posting found. EASE Counselling Services has a different website and no confirmed link, so it was not counted. MAS list checked by web search only.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}
