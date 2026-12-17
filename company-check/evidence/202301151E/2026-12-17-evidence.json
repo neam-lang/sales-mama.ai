@@ -1,0 +1,8 @@
+{"uen": "202301151E", "focus": "all",
+ "website": {"url": "https://www.carchoice.com.sg/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202301151E/2026-12-17-all-group-website.md"},
+ "premises": {"seen": true, "detail": "used car showroom at the registered unit, 3 Ang Mo Kio Street 62 #01-14 Link@AMK, per a Motorist merchant profile in this company's name", "snapshot": "company-check/evidence/202301151E/2026-12-17-all-motorist-listing.md"},
+ "sites": [{"kind": "outlet", "name": "Car Choice Pre-Owned, Link@AMK", "area": "Ang Mo Kio", "count": null, "source": "Motorist merchant profile", "snapshot": "company-check/evidence/202301151E/2026-12-17-all-motorist-listing.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website is the Car Choice brand site, whose copyright line names SG Car Choice Pte Ltd, a different entity; it is linked to this company only by the brand and the shared Link@AMK address. Its other showrooms (Macpherson, Bukit Batok) are not counted. Motorist also lists 30 Ubi Road 4 for this company, but the brand site does not and the same address appears for SG Car Choices 2, so it is not counted. Job adverts describe the wider group as having 4, 5 or 10 showrooms, which conflict and are group figures. One undated job advert names this company as employer (company-check/evidence/202301151E/2026-12-17-all-job-posting.md); no headcount, revenue or dated activity found for this entity, and MyCareersFuture is poorly covered by the search tool. Adverse and MAS alert checks were by name and brand through web search only.",
+ "suspicious": []}

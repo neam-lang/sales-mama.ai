@@ -1,0 +1,213 @@
+{
+  "query": "202301151E",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202301151E",
+  "name": "CAR CHOICE PRE-OWNED PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2023-01-09",
+  "ssic": "47311 RETAIL SALES OF MOTOR VEHICLES EXCEPT MOTORCYCLES AND SCOOTERS",
+  "address": "3 ANG MO KIO STREET 62 #01-14 LINK@AMK Singapore 569139",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [
+    "Website identity: https://www.carchoice.com.sg/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202301151E by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-29 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2023-01-09 (3.9 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 56",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "10 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "used car showroom at the registered unit, 3 Ang Mo Kio Street 62 #01-14 Link@AMK, per a Motorist merchant profile in this company's name",
+      "source": "company-check/evidence/202301151E/2026-12-17-all-motorist-listing.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.carchoice.com.sg/: name/UEN not shown",
+      "source": "company-check/evidence/202301151E/2026-12-17-all-group-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Ang Mo Kio (Motorist merchant profile)",
+      "source": "company-check/evidence/202301151E/2026-12-17-all-motorist-listing.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Ang Mo Kio (Motorist merchant profile)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "Car Choice Pre-Owned, Link@AMK",
+          "area": "Ang Mo Kio",
+          "count": null,
+          "source": "Motorist merchant profile",
+          "snapshot": "company-check/evidence/202301151E/2026-12-17-all-motorist-listing.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "Car Choice Pre-Owned, Link@AMK",
+        "area": "Ang Mo Kio",
+        "count": null,
+        "source": "Motorist merchant profile",
+        "snapshot": "company-check/evidence/202301151E/2026-12-17-all-motorist-listing.md"
+      }
+    ],
+    "uen": "202301151E",
+    "focus": "all",
+    "website": {
+      "url": "https://www.carchoice.com.sg/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202301151E/2026-12-17-all-group-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "used car showroom at the registered unit, 3 Ang Mo Kio Street 62 #01-14 Link@AMK, per a Motorist merchant profile in this company's name",
+      "snapshot": "company-check/evidence/202301151E/2026-12-17-all-motorist-listing.md"
+    },
+    "mas_alert": false,
+    "notes": "The website is the Car Choice brand site, whose copyright line names SG Car Choice Pte Ltd, a different entity; it is linked to this company only by the brand and the shared Link@AMK address. Its other showrooms (Macpherson, Bukit Batok) are not counted. Motorist also lists 30 Ubi Road 4 for this company, but the brand site does not and the same address appears for SG Car Choices 2, so it is not counted. Job adverts describe the wider group as having 4, 5 or 10 showrooms, which conflict and are group figures. One undated job advert names this company as employer (company-check/evidence/202301151E/2026-12-17-all-job-posting.md); no headcount, revenue or dated activity found for this entity, and MyCareersFuture is poorly covered by the search tool. Adverse and MAS alert checks were by name and brand through web search only.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{"uen": "202224010K", "focus": "all",
+ "website": {"url": "https://archeacademy.com.sg/", "shows_name": false, "shows_uen": true, "snapshot": "company-check/evidence/202224010K/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "Hougang branch at the registered address, Blk 208 Hougang Street 21 #04-215, per the company site", "snapshot": "company-check/evidence/202224010K/2026-12-17-all-website.md"},
+ "sites": [{"kind": "branch", "name": "Arche Academy Hougang Branch", "area": "Hougang Street 21 / Kovan", "count": null, "source": "company site", "snapshot": "company-check/evidence/202224010K/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-12-17", "what": "new post on the company blog; ten posts since 17 November 2026", "snapshot": "company-check/evidence/202224010K/2026-12-17-all-blog.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The site shows the exact UEN but the name without Pte. Ltd. A directory says the registered address moved to this unit in September 2026 and that several other companies share it (company-check/evidence/202224010K/2026-12-17-all-directory-profile.md). A search snippet of an undated third-party listing mentions Arche Academy classes at Hillview, Bukit Panjang and Serangoon; the page could not be opened and the company site lists only Hougang, so those are not counted. No headcount, revenue or MyCareersFuture posting found. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}
