@@ -1,0 +1,9 @@
+{"uen": "197300800Z", "focus": "all",
+ "premises": {"seen": false, "detail": "no website, contact page or listing found confirming the Ubi Road 2 (Zervex) unit", "snapshot": "company-check/evidence/197300800Z/2026-12-17-all-risk.md"},
+ "adverse": [
+  {"what": "UN expert panel report linked Pan Systems Pyongyang, described as a branch of Singapore-based Pan Systems, to Glocom, a North Korean front selling military radios against sanctions; Singapore firm's MD denied running it; no prosecution found", "date": "2017-03-09", "about": "company", "snapshot": "company-check/evidence/197300800Z/2026-12-17-all-un-panel-glocom.md"},
+  {"what": "Non-official OpenSanctions/RUSI DPRK dataset lists Pan Systems (S) Pte Ltd as an intermediary in the Glocom network (not itself sanctioned); 2025 Defense News also ties Glocom to a same-name Singapore firm", "date": "2023-08", "about": "company", "snapshot": "company-check/evidence/197300800Z/2026-12-17-all-opensanctions.md"}
+ ],
+ "mas_alert": false,
+ "notes": "Adverse items match by name only (Pan Systems (S) Pte Ltd); no source shows UEN 197300800Z, though name, Singapore base and age make a match likely. Related sanctioned entity is Pan Systems Pyongyang, not this company. No website, jobs, headcount, revenue or sites found.",
+ "suspicious": []}
