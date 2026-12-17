@@ -1,0 +1,220 @@
+{
+  "query": "T10LL0001F",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T10LL0001F",
+  "name": "BDO LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2010-01-01",
+  "ssic": "69201 ",
+  "address": "600 NORTH BRIDGE ROAD #23-01 PARKVIEW SQUARE Singapore 188778",
+  "verdict": "Likely legitimate",
+  "score": 70,
+  "reasons": [
+    "Physical or virtual: 212 live entities share this address: corporate secretary or virtual office"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T10LL0001F by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-12-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2010-01-01 (17.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 18",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "212 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at the registered address per the site's location page",
+      "source": "company-check/evidence/T10LL0001F/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "pass",
+      "detail": "1 award(s), last 2025-01-13, S$25,640",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.bdo.com.sg/en-gb/home shows the UEN",
+      "source": "company-check/evidence/T10LL0001F/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. listed under the brand name BDO in the Association of Banks in Singapore's auditor contact list",
+      "source": "company-check/evidence/T10LL0001F/2026-12-17-all-abs-list.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): North Bridge Road (188778) (company site)",
+      "source": "company-check/evidence/T10LL0001F/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): North Bridge Road (188778) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "BDO LLP",
+          "area": "North Bridge Road (188778)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/T10LL0001F/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-04-15",
+        "what": "listed under the brand name BDO in the Association of Banks in Singapore's auditor contact list",
+        "snapshot": "company-check/evidence/T10LL0001F/2026-12-17-all-abs-list.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "BDO LLP",
+        "area": "North Bridge Road (188778)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/T10LL0001F/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "T10LL0001F",
+    "focus": "all",
+    "website": {
+      "url": "https://www.bdo.com.sg/en-gb/home",
+      "shows_name": true,
+      "shows_uen": true,
+      "snapshot": "company-check/evidence/T10LL0001F/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office at the registered address per the site's location page",
+      "snapshot": "company-check/evidence/T10LL0001F/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "An undated GoBusiness profile, read from search results only, says BDO Singapore has over 620 employees; this is a brand figure that may include sister companies, so it is not counted as headcount. No Singapore revenue from a reliable source; BDO's global network reports US$12bn. No dated MyCareersFuture postings found. ACRA's disciplinary proceedings page does not name BDO, but it lists individuals and the linked orders were not opened. Other adverse and MAS Investor Alert List checks were by name via web search only.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

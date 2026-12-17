@@ -1,0 +1,9 @@
+{"uen": "T10LL0001F", "focus": "all",
+ "website": {"url": "https://www.bdo.com.sg/en-gb/home", "shows_name": true, "shows_uen": true, "snapshot": "company-check/evidence/T10LL0001F/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office at the registered address per the site's location page", "snapshot": "company-check/evidence/T10LL0001F/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "BDO LLP", "area": "North Bridge Road (188778)", "count": null, "source": "company site", "snapshot": "company-check/evidence/T10LL0001F/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-04-15", "what": "listed under the brand name BDO in the Association of Banks in Singapore's auditor contact list", "snapshot": "company-check/evidence/T10LL0001F/2026-12-17-all-abs-list.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "An undated GoBusiness profile, read from search results only, says BDO Singapore has over 620 employees; this is a brand figure that may include sister companies, so it is not counted as headcount. No Singapore revenue from a reliable source; BDO's global network reports US$12bn. No dated MyCareersFuture postings found. ACRA's disciplinary proceedings page does not name BDO, but it lists individuals and the linked orders were not opened. Other adverse and MAS Investor Alert List checks were by name via web search only.",
+ "suspicious": []}

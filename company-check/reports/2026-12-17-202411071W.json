@@ -1,0 +1,242 @@
+{
+  "query": "202411071W",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202411071W",
+  "name": "INFERNO GAMING PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2024-03-20",
+  "ssic": "47742 ",
+  "address": "8 LORONG 7 TOA PAYOH #01-287 TOA PAYOH COURT Singapore 310008",
+  "verdict": "Likely legitimate",
+  "score": 65,
+  "reasons": [
+    "Annual return: last filed 2025-08-31; next was due 2026-09-28, 16 days before the 2026-10-14 data: may be filed but not yet in this month's data",
+    "Website identity: https://infernogamingsg.com/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202411071W by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "warn",
+      "detail": "last filed 2025-08-31; next was due 2026-09-28, 16 days before the 2026-10-14 data: may be filed but not yet in this month's data",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-09-28",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2024-03-20 (2.7 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 31",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "3 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "shop and event venue at the registered Toa Payoh address per the official Pokemon card event page and a shop directory",
+      "source": "company-check/evidence/202411071W/2026-12-17-people-pokemon-event.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://infernogamingsg.com/: name/UEN not shown",
+      "source": "company-check/evidence/202411071W/2026-12-17-identity-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. grand opening of a new trading card centre at GR.iD Mall announced (event listing, search snippet)",
+      "source": "company-check/evidence/202411071W/2026-12-17-size-grid-opening.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "2 outlets: Toa Payoh, Selegie (GR.iD Mall) (TCGTalk shop directory (April 2026), event listing seen in s)",
+      "source": "company-check/evidence/202411071W/2026-12-17-identity-tcgtalk-directory.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 2,
+      "multi": true,
+      "text": "2 outlets: Toa Payoh, Selegie (GR.iD Mall) (TCGTalk shop directory (April 2026), event listing seen in s)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "Inferno Gaming Toa Payoh",
+          "area": "Toa Payoh",
+          "count": null,
+          "source": "TCGTalk shop directory (April 2026)",
+          "snapshot": "company-check/evidence/202411071W/2026-12-17-identity-tcgtalk-directory.md"
+        },
+        {
+          "kind": "outlet",
+          "name": "Inferno Gaming GR.iD",
+          "area": "Selegie (GR.iD Mall)",
+          "count": null,
+          "source": "event listing seen in search results; address also on the Pokemon event page",
+          "snapshot": "company-check/evidence/202411071W/2026-12-17-size-grid-opening.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-07-24",
+        "what": "grand opening of a new trading card centre at GR.iD Mall announced (event listing, search snippet)",
+        "snapshot": "company-check/evidence/202411071W/2026-12-17-size-grid-opening.md"
+      },
+      {
+        "date": "2026-03-27",
+        "what": "organised a Pokemon card league tournament at the Toa Payoh shop",
+        "snapshot": "company-check/evidence/202411071W/2026-12-17-people-pokemon-event.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "Inferno Gaming Toa Payoh",
+        "area": "Toa Payoh",
+        "count": null,
+        "source": "TCGTalk shop directory (April 2026)",
+        "snapshot": "company-check/evidence/202411071W/2026-12-17-identity-tcgtalk-directory.md"
+      },
+      {
+        "kind": "outlet",
+        "name": "Inferno Gaming GR.iD",
+        "area": "Selegie (GR.iD Mall)",
+        "count": null,
+        "source": "event listing seen in search results; address also on the Pokemon event page",
+        "snapshot": "company-check/evidence/202411071W/2026-12-17-size-grid-opening.md"
+      }
+    ],
+    "uen": "202411071W",
+    "focus": "all",
+    "website": {
+      "url": "https://infernogamingsg.com/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202411071W/2026-12-17-identity-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "shop and event venue at the registered Toa Payoh address per the official Pokemon card event page and a shop directory",
+      "snapshot": "company-check/evidence/202411071W/2026-12-17-people-pokemon-event.md"
+    },
+    "mas_alert": false,
+    "notes": "The website shows the brand only (home, contact and terms pages read); it is tied to this company by brand and registered address through a shop directory, not by UEN. The Toa Payoh shop was listed in April 2026; whether it stayed open after the GR.iD opening is unconfirmed. No headcount, job postings or revenue found. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

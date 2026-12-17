@@ -1,0 +1,10 @@
+{"uen": "196500319Z", "focus": "all",
+ "website": {"url": "https://oconnors.co", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/196500319Z/2026-12-17-identity-website.md"},
+ "premises": {"seen": true, "detail": "office in the WBL Building annex block, same building as the registered address, per the company contact page", "snapshot": "company-check/evidence/196500319Z/2026-12-17-identity-contact.md"},
+ "headcount": [{"kind": "size_band", "min": 51, "max": 200, "detail": "51-200 employee band in a third-party directory, read from a search snippet; page date unknown",
+                "source": "SGP Grid", "estimate": true, "snapshot": "company-check/evidence/196500319Z/2026-12-17-size-sgpgrid.md"}],
+ "sites": [{"kind": "office", "name": "O'Connor's Singapore, WBL Building annex block", "area": "Toa Payoh", "count": null, "source": "company site", "snapshot": "company-check/evidence/196500319Z/2026-12-17-identity-contact.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website footer is dated 2013, so it may be out of date; UEN not seen on the home, about, careers or contact pages (the UEN-to-domain link comes from Scam.sg). Search snippets only, pages not opened: EMIS estimates above 50 employees; RocketReach shows a modelled 16.5 million annual revenue for 2026 with currency unclear, so it is not counted; JobStreet and foundit show engineering roles but none could be dated within 12 months (one foundit role was last updated 2025-09-28), so no postings or activity are counted; a 2025 collective agreement for its employees appears in a September 2025 gazette notice. Last dated project found is the 2013 Safe City award with AGT International. O'Connor's companies in Malaysia and Thailand are separate and not counted. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

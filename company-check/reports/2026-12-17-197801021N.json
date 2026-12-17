@@ -1,0 +1,221 @@
+{
+  "query": "197801021N",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197801021N",
+  "name": "RELX (SINGAPORE) PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1978-05-05",
+  "ssic": "82301 PROMOTION AND ORGANIZATION OF TRADE FAIRS AND EXHIBITIONS",
+  "address": "9 RAFFLES PLACE #26-01 REPUBLIC PLAZA Singapore 048619",
+  "verdict": "Likely legitimate",
+  "score": 65,
+  "reasons": [
+    "Physical or virtual: 2450 live entities share this address: corporate secretary or virtual office",
+    "Name changes: 4 former name(s)"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197801021N by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-06-08 (4 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1978-05-05 (48.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 04",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "2450 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "LexisNexis Singapore (a division of this company) lists an office at Winsland House 1, Killiney Road; not the registered address",
+      "source": "company-check/evidence/197801021N/2026-12-17-all-office.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.lexisnexis.com/en-sg shows the legal name",
+      "source": "company-check/evidence/197801021N/2026-12-17-all-website-terms.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. issued a press release for the Asia Pacific Maritime 2026 trade show, held 25-27 March 2026 at Marina Bay Sands",
+      "source": "company-check/evidence/197801021N/2026-12-17-all-apm2026.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "warn",
+      "detail": "4 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Killiney Road (239519) (company site)",
+      "source": "company-check/evidence/197801021N/2026-12-17-all-office.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Killiney Road (239519) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "LexisNexis Singapore",
+          "area": "Killiney Road (239519)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197801021N/2026-12-17-all-office.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-03-05",
+        "what": "issued a press release for the Asia Pacific Maritime 2026 trade show, held 25-27 March 2026 at Marina Bay Sands",
+        "snapshot": "company-check/evidence/197801021N/2026-12-17-all-apm2026.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "LexisNexis Singapore",
+        "area": "Killiney Road (239519)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197801021N/2026-12-17-all-office.md"
+      }
+    ],
+    "uen": "197801021N",
+    "focus": "all",
+    "website": {
+      "url": "https://www.lexisnexis.com/en-sg",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197801021N/2026-12-17-all-website-terms.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "LexisNexis Singapore (a division of this company) lists an office at Winsland House 1, Killiney Road; not the registered address",
+      "snapshot": "company-check/evidence/197801021N/2026-12-17-all-office.md"
+    },
+    "mas_alert": false,
+    "notes": "UEN not seen on the website pages opened. Search results also showed an RX Singapore (exhibitions) office at Changi Business Park, but the page did not load and the entity link was not confirmed, so it is not counted. Search results showed job ads naming this company on Jooble, JobLeads and ZipRecruiter; none could be opened or dated, so no posting count is given. No Singapore-only headcount or revenue found; the RELX group states more than 37,000 staff worldwide. Adverse and MAS Investor Alert List checks were by name via web search only.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "query": "196500319Z",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "196500319Z",
+  "name": "O'CONNOR'S SINGAPORE PTE LTD",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1965-12-24",
+  "ssic": "41009 INSTLN OF SECURITY AND SURVEILLANCE SYSTEMS",
+  "address": "801 LORONG 7 TOA PAYOH #03-01 WBL BUILDING Singapore 319319",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Physical or virtual: 30 live entities share this address: likely a registered-address service"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "196500319Z by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-27 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1965-12-24 (61.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 31",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "30 live entities share this address: likely a registered-address service",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office in the WBL Building annex block, same building as the registered address, per the company contact page",
+      "source": "company-check/evidence/196500319Z/2026-12-17-identity-contact.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "51-200 employee band in a third-party directory, read from a search snippet; page date unknown · SGP Grid, estimate",
+      "source": "company-check/evidence/196500319Z/2026-12-17-size-sgpgrid.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "pass",
+      "detail": "ME04 grade L6, valid to 2028-07-01",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://oconnors.co shows the legal name",
+      "source": "company-check/evidence/196500319Z/2026-12-17-identity-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Toa Payoh (company site)",
+      "source": "company-check/evidence/196500319Z/2026-12-17-identity-contact.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 51,
+        "max": 200,
+        "detail": "51-200 employee band in a third-party directory, read from a search snippet; page date unknown",
+        "source": "SGP Grid",
+        "estimate": true,
+        "snapshot": "company-check/evidence/196500319Z/2026-12-17-size-sgpgrid.md",
+        "text": "51-200 employee band in a third-party directory, read from a search snippet; page date unknown · SGP Grid, estimate"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Toa Payoh (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "O'Connor's Singapore, WBL Building annex block",
+          "area": "Toa Payoh",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/196500319Z/2026-12-17-identity-contact.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 51,
+        "max": 200,
+        "detail": "51-200 employee band in a third-party directory, read from a search snippet; page date unknown",
+        "source": "SGP Grid",
+        "estimate": true,
+        "snapshot": "company-check/evidence/196500319Z/2026-12-17-size-sgpgrid.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "O'Connor's Singapore, WBL Building annex block",
+        "area": "Toa Payoh",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/196500319Z/2026-12-17-identity-contact.md"
+      }
+    ],
+    "uen": "196500319Z",
+    "focus": "all",
+    "website": {
+      "url": "https://oconnors.co",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/196500319Z/2026-12-17-identity-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office in the WBL Building annex block, same building as the registered address, per the company contact page",
+      "snapshot": "company-check/evidence/196500319Z/2026-12-17-identity-contact.md"
+    },
+    "mas_alert": false,
+    "notes": "Website footer is dated 2013, so it may be out of date; UEN not seen on the home, about, careers or contact pages (the UEN-to-domain link comes from Scam.sg). Search snippets only, pages not opened: EMIS estimates above 50 employees; RocketReach shows a modelled 16.5 million annual revenue for 2026 with currency unclear, so it is not counted; JobStreet and foundit show engineering roles but none could be dated within 12 months (one foundit role was last updated 2025-09-28), so no postings or activity are counted; a 2025 collective agreement for its employees appears in a September 2025 gazette notice. Last dated project found is the 2013 Safe City award with AGT International. O'Connor's companies in Malaysia and Thailand are separate and not counted. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

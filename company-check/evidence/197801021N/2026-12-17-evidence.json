@@ -1,0 +1,9 @@
+{"uen": "197801021N", "focus": "all",
+ "website": {"url": "https://www.lexisnexis.com/en-sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197801021N/2026-12-17-all-website-terms.md"},
+ "premises": {"seen": true, "detail": "LexisNexis Singapore (a division of this company) lists an office at Winsland House 1, Killiney Road; not the registered address", "snapshot": "company-check/evidence/197801021N/2026-12-17-all-office.md"},
+ "sites": [{"kind": "office", "name": "LexisNexis Singapore", "area": "Killiney Road (239519)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197801021N/2026-12-17-all-office.md"}],
+ "activity": [{"date": "2026-03-05", "what": "issued a press release for the Asia Pacific Maritime 2026 trade show, held 25-27 March 2026 at Marina Bay Sands", "snapshot": "company-check/evidence/197801021N/2026-12-17-all-apm2026.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "UEN not seen on the website pages opened. Search results also showed an RX Singapore (exhibitions) office at Changi Business Park, but the page did not load and the entity link was not confirmed, so it is not counted. Search results showed job ads naming this company on Jooble, JobLeads and ZipRecruiter; none could be opened or dated, so no posting count is given. No Singapore-only headcount or revenue found; the RELX group states more than 37,000 staff worldwide. Adverse and MAS Investor Alert List checks were by name via web search only.",
+ "suspicious": []}

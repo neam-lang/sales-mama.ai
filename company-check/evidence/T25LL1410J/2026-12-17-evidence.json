@@ -1,0 +1,8 @@
+{"uen": "T25LL1410J", "focus": "all",
+ "website": {"url": "https://www.artathearts.com/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/T25LL1410J/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "UPlay workshop listing places the Art At Hearts studio at the registered unit (seen in search results only; the page could not be opened)", "snapshot": "company-check/evidence/T25LL1410J/2026-12-17-all-uplay-workshop-listing.md"},
+ "sites": [{"kind": "site", "name": "Art At Hearts studio", "area": "Yishun", "count": null, "source": "UPlay listing (search result)", "snapshot": "company-check/evidence/T25LL1410J/2026-12-17-all-uplay-workshop-listing.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website is linked to this LLP by brand name, matching services and the UPlay address, not by a legal name or UEN: the home and about pages show the brand 'Art At Hearts' only (no 'LLP'), and other pages were not read. The site says the brand dates from 2006, while the LLP was registered on 2025-12-11. No job posting, headcount, revenue or dated activity found. Scam.SG profile matched by UEN shows no reports as of 2026-09-17. MAS alert status is from web search, not a lookup in the list itself.",
+ "suspicious": []}

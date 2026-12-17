@@ -1,0 +1,213 @@
+{
+  "query": "T25LL1410J",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T25LL1410J",
+  "name": "ART AT HEARTS LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2025-12-11",
+  "ssic": "85509 ",
+  "address": "1 YISHUN INDUSTRIAL STREET 1 #05-02 A'POSH BIZHUB Singapore 768160",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [
+    "Website identity: https://www.artathearts.com/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T25LL1410J by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-03-11",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2025-12-11 (1.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 76",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "5 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "UPlay workshop listing places the Art At Hearts studio at the registered unit (seen in search results only; the page could not be opened)",
+      "source": "company-check/evidence/T25LL1410J/2026-12-17-all-uplay-workshop-listing.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.artathearts.com/: name/UEN not shown",
+      "source": "company-check/evidence/T25LL1410J/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): Yishun (UPlay listing (search result))",
+      "source": "company-check/evidence/T25LL1410J/2026-12-17-all-uplay-workshop-listing.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): Yishun (UPlay listing (search result))",
+      "items": [
+        {
+          "kind": "site",
+          "name": "Art At Hearts studio",
+          "area": "Yishun",
+          "count": null,
+          "source": "UPlay listing (search result)",
+          "snapshot": "company-check/evidence/T25LL1410J/2026-12-17-all-uplay-workshop-listing.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "Art At Hearts studio",
+        "area": "Yishun",
+        "count": null,
+        "source": "UPlay listing (search result)",
+        "snapshot": "company-check/evidence/T25LL1410J/2026-12-17-all-uplay-workshop-listing.md"
+      }
+    ],
+    "uen": "T25LL1410J",
+    "focus": "all",
+    "website": {
+      "url": "https://www.artathearts.com/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T25LL1410J/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "UPlay workshop listing places the Art At Hearts studio at the registered unit (seen in search results only; the page could not be opened)",
+      "snapshot": "company-check/evidence/T25LL1410J/2026-12-17-all-uplay-workshop-listing.md"
+    },
+    "mas_alert": false,
+    "notes": "The website is linked to this LLP by brand name, matching services and the UPlay address, not by a legal name or UEN: the home and about pages show the brand 'Art At Hearts' only (no 'LLP'), and other pages were not read. The site says the brand dates from 2006, while the LLP was registered on 2025-12-11. No job posting, headcount, revenue or dated activity found. Scam.SG profile matched by UEN shows no reports as of 2026-09-17. MAS alert status is from web search, not a lookup in the list itself.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

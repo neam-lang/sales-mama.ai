@@ -1,0 +1,11 @@
+{"uen": "T26LL0301A", "focus": "all",
+ "website": {"url": "https://prolearn.com.sg/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/T26LL0301A/2026-12-17-identity-website.md"},
+ "premises": {"seen": true, "detail": "Tampines East tuition centre at the registered address and unit, per the brand website and a tuition directory", "snapshot": "company-check/evidence/T26LL0301A/2026-12-17-identity-website.md"},
+ "headcount": [{"kind": "job_postings", "min": 1, "max": null, "detail": "1 MyCareersFuture posting (part-time flyer distribution) dated 2026-11-26, seen through RecordOwl and matched by UEN",
+                "source": "MyCareersFuture via RecordOwl", "date": "2026-11", "estimate": false, "snapshot": "company-check/evidence/T26LL0301A/2026-12-17-people-recordowl.md"}],
+ "sites": [{"kind": "outlet", "name": "ProLearn Tampines East", "area": "Tampines", "count": null, "source": "company site", "snapshot": "company-check/evidence/T26LL0301A/2026-12-17-identity-website.md"}],
+ "activity": [{"date": "2026-11-26", "what": "posted a part-time flyer distribution job on MyCareersFuture (seen through RecordOwl)", "snapshot": "company-check/evidence/T26LL0301A/2026-12-17-people-recordowl.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website is a shared ProLearn brand site; its home page (the only page read) shows the brand but not the legal name or UEN, and the match rests on the identical address and unit. The Jurong East centre matches the address of a separate entity, Prolearn LLP (T17LL2248H), and the operator of the Bishan centre is not stated, so neither is counted. A part-time tutor posting naming this LLP appears in search snippets from job aggregators, but those pages did not open and show no posting date, so it is not counted. No revenue found. Adverse and MAS alert checks were by the brand name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

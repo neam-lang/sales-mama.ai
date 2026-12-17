@@ -1,0 +1,9 @@
+{"uen": "196800531W", "focus": "all",
+ "website": {"url": "https://www.boardroomlimited.com", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/196800531W/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office at 1 Harbourfront Avenue #14-07 Keppel Bay Tower, per the website contact page and a July 2026 listed-company proxy form", "snapshot": "company-check/evidence/196800531W/2026-12-17-all-registrar.md"},
+ "sites": [{"kind": "office", "name": "BoardRoom, Keppel Bay Tower", "area": "HarbourFront", "count": null, "source": "company site", "snapshot": "company-check/evidence/196800531W/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-07-08", "what": "named as share registrar on Boustead Singapore Limited's AGM proxy form", "snapshot": "company-check/evidence/196800531W/2026-12-17-all-registrar.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "shows_name rests on a search excerpt of the site's history page (the page itself returned 404); no UEN on the two pages read (contact, careers). No headcount or revenue found for this entity: third-party bands seen (501-1,000 staff, about USD 125-150 million) are for the group and conflict. Careers page lists two Singapore roles, undated and with no entity named, so not counted. Context, not this entity: Bank Negara Malaysia compound of RM46,000 on Boardroom Corporate Services Sdn Bhd (2025-11-17); group owners reported weighing a sale (2026-08-05). Adverse and MAS Investor Alert List checks were by name via web search only.",
+ "suspicious": []}
