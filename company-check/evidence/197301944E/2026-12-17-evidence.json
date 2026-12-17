@@ -1,0 +1,10 @@
+{"uen": "197301944E", "focus": "all",
+ "website": {"url": "https://www.emmbee.com.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197301944E/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "website contact gives an Ang Mo Kio address, consistent with the registered Techplace I industrial unit", "snapshot": "company-check/evidence/197301944E/2026-12-17-all-website.md"},
+ "headcount": [],
+ "sites": [{"kind": "office", "name": "Emmbee Pacific Ang Mo Kio office", "area": "Ang Mo Kio (Techplace I, postal sector 56)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197301944E/2026-12-17-all-website.md"}],
+ "activity": [],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site image uploads dated Nov-Dec 2025 and 2026 copyright suggest a recent refresh, but no dated news; site statistics show placeholder zeros; no MyCareersFuture postings, staff or revenue found; search engines barely index the company.",
+ "suspicious": []}

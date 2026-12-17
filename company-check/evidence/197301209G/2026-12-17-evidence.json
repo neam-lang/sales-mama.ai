@@ -1,0 +1,10 @@
+{"uen": "197301209G", "focus": "all",
+ "website": {"url": "https://tecksangonline.com", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197301209G/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "retail shop and head office at the registered Hongkong Street address per Lazada brand profile and The Peak (10 & 11 Hong Kong Street)", "snapshot": "company-check/evidence/197301209G/2026-12-17-all-premises.md"},
+ "headcount": [],
+ "sites": [{"kind": "outlet", "name": "Teck Sang Hongkong Street shop", "area": "Hongkong Street / Boat Quay (postal sector 05)", "count": null, "source": "Lazada brand wiki; The Peak", "snapshot": "company-check/evidence/197301209G/2026-12-17-all-premises.md"}],
+ "activity": [{"date": "2026-01", "what": "listed 2026 Chinese New Year (Year of the Horse) abalone gift boxes on its online store", "snapshot": "company-check/evidence/197301209G/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Online store footer shows 'Teck Sang Pte Ltd' (copyright 2018), no UEN; association with Ideal Food and house brands not legally confirmed; Panjiva shows US shipments up to Oct 2024; no MyCareersFuture postings, staff or revenue found; activity month approximate (CNY 2026 listings).",
+ "suspicious": []}

@@ -1,0 +1,10 @@
+{"uen": "197301155M", "focus": "all",
+ "website": {"url": "http://www.yeoteckseng.com.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197301155M/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "Google business listing (16 reviews) cited by Scam.SG; site gives Singapore phone and office hours but no address; listing location not confirmed against the registered address", "snapshot": "company-check/evidence/197301155M/2026-12-17-all-directories.md"},
+ "headcount": [],
+ "sites": [],
+ "activity": [],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site footer shows abbreviated name 'Yeo Teck Seng (S) Pte Ltd' (2026 copyright), no UEN; a Malaysian mall tenant listing citing the same site is likely a Malaysian outlet or sister and not counted; no MyCareersFuture postings, staff, revenue or dated news found.",
+ "suspicious": []}
