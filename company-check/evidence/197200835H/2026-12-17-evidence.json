@@ -1,0 +1,10 @@
+{
+  "uen": "197200835H",
+  "focus": "all",
+  "website": {"url": "https://www.pilship.com", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/197200835H/2026-12-17-identity-pilship-contact.md"},
+  "premises": {"seen": true, "detail": "registered address is the same unit as the Pacific International Lines headquarters on the group's contact page; PIL Realty itself is not named there", "snapshot": "company-check/evidence/197200835H/2026-12-17-identity-pilship-contact.md"},
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "pilship.com is the shipping group's site, not PIL Realty's own; only the contact page was read, so the name and UEN result covers that page. A property news site says PIL Realty owned the PIL Building on Cecil Street and belonged to the PIL Holdings group; the building was sold for S$323.8 million (reported 2022-02-15, with PIL named as seller). That is a past property sale, not revenue, and group ownership may have changed since. No headcount, revenue, current property list, job posting or activity within 12 months found for this entity. The MAS result means no entry surfaced in web search; the list itself was not queried.",
+  "suspicious": []
+}

@@ -1,0 +1,7 @@
+{"uen": "197700690Z", "focus": "all",
+ "website": {"url": "https://timeplus.com.sg/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/197700690Z/2026-12-17-all-timeplus-site.md"},
+ "premises": {"seen": false, "detail": "no own operating premises seen; RecordOwl says the registered unit is also the registered office of corporate-services firm Timeplus Business Concepts, with 46 live entities there", "snapshot": "company-check/evidence/197700690Z/2026-12-17-all-recordowl-listing.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website link comes from RecordOwl only; the domain shows a 'coming soon' placeholder and its name suggests Timeplus, whose companies share the phone number (RecordOwl says this does not show common ownership). No headcount, job postings, revenue, sites or recent news found. RecordOwl notes Peppol e-invoicing registration on 2026-03-06, a registration rather than trading activity. Adverse and MAS alert list checked by name through web search only; the MAS list itself was not opened.",
+ "suspicious": []}

@@ -1,0 +1,5 @@
+- URL: https://www.mingtiandi.com/real-estate/finance/te-capital-lasalle-close-on-singapores-pil-buildin/
+- Item date: 2022-02-15
+- Headline: TE Capital, LaSalle close on Singapore's PIL Building
+- Summary: A TE Capital Partners and LaSalle joint venture bought the PIL Building for S$323.8 million, with a short leaseback to the shipping group. The article names Pacific International Lines as seller and does not mention PIL Realty. Older than 12 months, so it is background, not recent activity.
+- Supports: A4 activity (background only)

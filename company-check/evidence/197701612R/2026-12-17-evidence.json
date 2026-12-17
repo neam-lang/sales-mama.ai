@@ -1,0 +1,9 @@
+{"uen": "197701612R", "focus": "all",
+ "premises": {"seen": false, "detail": "no own operating premises confirmed; RecordOwl shows 116 live entities registered at the same UOB Plaza unit", "snapshot": "company-check/evidence/197701612R/2026-12-17-all-recordowl-listing.md"},
+ "headcount": [{"kind": "job_postings", "min": 1, "max": null, "detail": "1 open posting (sous chef, full time) dated 2026-11-20, shown on the RecordOwl page for this UEN",
+                "source": "RecordOwl", "date": "2026-11", "estimate": false, "snapshot": "company-check/evidence/197701612R/2026-12-17-all-recordowl-listing.md"}],
+ "activity": [{"date": "2026-11-20", "what": "posted a full-time sous chef job (RecordOwl listing)", "snapshot": "company-check/evidence/197701612R/2026-12-17-all-recordowl-listing.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No own website found. RGE job postings describe 'Forindo' as the procurement arm of the Royal Golden Eagle group (search snippet, September 2025, name only: snapshot 2026-12-17-all-foundit-posting-snippet.md). Forindo International Pte Ltd (dissolved) and 'Forindo Pte' shipment records at Kaki Bukit on Panjiva are not confirmed as this company and were not counted. EMIS shows only growth rates publicly, no revenue amount or headcount. No MyCareersFuture page surfaced in search. Adverse and MAS alert list checked by name through web search only; the MAS list itself was not opened.",
+ "suspicious": []}

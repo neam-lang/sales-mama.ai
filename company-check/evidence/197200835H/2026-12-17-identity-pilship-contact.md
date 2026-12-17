@@ -1,0 +1,5 @@
+- URL: https://www.pilship.com/contact-us/
+- Item date: unknown (footer says 2024; seen 2026-12-17)
+- Headline: PIL headquarters contact page
+- Summary: Pacific International Lines gives its headquarters as 128 Beach Road #15-01, Guoco Midtown, the same unit as PIL Realty's registered address. The page names only the shipping company and does not mention PIL Realty or a UEN. It shows a working group office there, not a separate PIL Realty office.
+- Supports: A3 website, P4 premises

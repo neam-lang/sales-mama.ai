@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/197200835H/pil-realty-private-limited
+- Item date: 2026-12-04 (last scan shown on page)
+- Headline: PIL Realty (Private) Limited, directory profile
+- Summary: Third-party directory profile matched by UEN, built from public registry data. It shows a live real estate developer and lessor registered in 1972. There are no reviews, flags or scam reports at the scan date. No website or phone is listed, and the profile is unclaimed.
+- Supports: R1 adverse (none found)

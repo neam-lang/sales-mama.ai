@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/pil-realty-private-limited
+- Item date: 2026-11-19 (record last changed)
+- Headline: PIL Realty (Private) Limited, RecordOwl profile
+- Summary: Third-party directory profile matched by UEN. It lists pilship.com, the shipping group's site, as the website and gives a fixed-line number. The address moved from the PIL Building on Cecil Street to Guoco Midtown in August 2024. It notes Singapore Chinese Chamber of Commerce membership. No employee count, jobs or news.
+- Supports: A3 website (group site)

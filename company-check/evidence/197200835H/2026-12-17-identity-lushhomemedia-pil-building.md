@@ -1,0 +1,5 @@
+- URL: https://www.lushhomemedia.com/?p=72016
+- Item date: unknown (no date shown; covers the mid-2020 sale exercise)
+- Headline: PIL Building put on the market with S$350m guide price
+- Summary: Property news site says PIL Realty owned the PIL Building on Cecil Street. It describes PIL Realty as wholly owned by PIL Enterprises, itself wholly owned by PIL Holdings, which also owned the shipping line PIL. This was the position when the building was offered for sale.
+- Supports: A3 website (group link), S2 sites (former property)
