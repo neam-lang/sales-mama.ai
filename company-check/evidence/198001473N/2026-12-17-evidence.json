@@ -1,0 +1,6 @@
+{"uen": "198001473N", "focus": "all",
+ "premises": {"seen": false, "detail": "a third-party profile updated 2026-07-14 repeats the registered Capital Tower address; no company contact page or independent listing confirming an office there was found", "snapshot": "company-check/evidence/198001473N/2026-12-17-all-emis.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No Singapore-specific website page found; mscsoftware.com is the global product site and was not seen to name this entity. EMIS shows net sales down about 8% in 2025, with no absolute figure. An EMIS search excerpt suggested under 50 staff, but the page itself hides headcount, so it is not counted. A JobStreet company profile exists but refused access; no job postings found. Cadence completed its purchase of the Hexagon business that includes MSC Software on 2026-02-23; what happened to this Singapore entity is not stated. MAS check is by web search, list not opened.",
+ "suspicious": []}
