@@ -1,0 +1,5 @@
+- URL: https://acrawatch.sg/company/qiaoyue-logistics-pte-ltd
+- Item date: unknown; seen 2026-12-17 in search results only
+- Headline: Directory entry for Qiaoyue Logistics Pte. Ltd.
+- Summary: A registry-copy entry shows a different logistics company registered at the same Vision Exchange unit, 09-12G. This suggests a shared or serviced address; nothing read confirms that or links the two companies.
+- Supports: P4 premises (context only)

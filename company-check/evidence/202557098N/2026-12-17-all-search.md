@@ -1,0 +1,5 @@
+- URL: none (web searches run 2026-12-17; no page about this company was returned)
+- Item date: unknown
+- Headline: No public web result for YONG YI SERVICES PTE. LTD.
+- Summary: Searches by legal name, UEN, building, job postings and adverse terms returned no page naming this company. Similar names seen (YS Yong Services, Yong Yi Pte. Ltd., Yong Jie Services) have different legal names, so none was counted.
+- Supports: P4 premises (none seen), A4 activity (none seen), R1 adverse (none found)

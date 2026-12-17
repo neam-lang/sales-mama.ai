@@ -1,0 +1,207 @@
+{
+  "query": "202520139N",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202520139N",
+  "name": "MYDOCTOR@CCK PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2025-05-09",
+  "ssic": "86201 ",
+  "address": "10 CHOA CHU KANG AVENUE 4 #01-04 CHOA CHU KANG MRT STATION Singapore 689810",
+  "verdict": "Caution",
+  "score": 50,
+  "reasons": [
+    "Annual return: last filed never; more than 13 months before the 2026-10-14 data",
+    "Accounts due: accounts were due 2026-07-31"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202520139N by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "fail",
+      "detail": "last filed never; more than 13 months before the 2026-10-14 data",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "warn",
+      "detail": "accounts were due 2026-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2025-05-09 (1.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 68",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "a directory lists an outpatient medical clinic licence, 25M0506(L), for MyDoctor@CCK at the registered unit in Choa Chu Kang MRT station; not confirmed on an MOH or HealthHub page",
+      "source": "company-check/evidence/202520139N/2026-12-17-all-recordowl-clinic-licence.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 clinic (single site): Choa Chu Kang (RecordOwl licence listing (outlet data as of Aug 2026))",
+      "source": "company-check/evidence/202520139N/2026-12-17-all-recordowl-clinic-licence.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 clinic (single site): Choa Chu Kang (RecordOwl licence listing (outlet data as of Aug 2026))",
+      "items": [
+        {
+          "kind": "clinic",
+          "name": "MyDoctor@CCK",
+          "area": "Choa Chu Kang",
+          "count": null,
+          "source": "RecordOwl licence listing (outlet data as of Aug 2026)",
+          "snapshot": "company-check/evidence/202520139N/2026-12-17-all-recordowl-clinic-licence.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "clinic",
+        "name": "MyDoctor@CCK",
+        "area": "Choa Chu Kang",
+        "count": null,
+        "source": "RecordOwl licence listing (outlet data as of Aug 2026)",
+        "snapshot": "company-check/evidence/202520139N/2026-12-17-all-recordowl-clinic-licence.md"
+      }
+    ],
+    "uen": "202520139N",
+    "focus": "all",
+    "premises": {
+      "seen": true,
+      "detail": "a directory lists an outpatient medical clinic licence, 25M0506(L), for MyDoctor@CCK at the registered unit in Choa Chu Kang MRT station; not confirmed on an MOH or HealthHub page",
+      "snapshot": "company-check/evidence/202520139N/2026-12-17-all-recordowl-clinic-licence.md"
+    },
+    "mas_alert": false,
+    "notes": "The clinic rests on one third-party directory; the MOH lists that surfaced in searches predate the company's May 2025 incorporation. No website found (three guessed addresses did not load). Other MyDoctor-branded clinics (Admiralty, Canberra) and MyDoctor@HQ Pte. Ltd. are separate names and are not counted; an undated MyDoctor@HQ job listing reportedly names Choa Chu Kang as a work location (snapshot company-check/evidence/202520139N/2026-12-17-all-jooble-mydoctor-hq.md). No headcount, revenue or dated activity found for this entity. Adverse and MAS results mean nothing surfaced in web searches by name; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites"
+    ]
+  }
+}

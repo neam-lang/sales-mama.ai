@@ -1,0 +1,208 @@
+{
+  "query": "202557041N",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202557041N",
+  "name": "MACHINEPULSE PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2025-12-24",
+  "ssic": "58202 ",
+  "address": "91 BENCOOLEN STREET #12-03 SUNSHINE PLAZA Singapore 189652",
+  "verdict": "Likely legitimate",
+  "score": 55,
+  "reasons": [
+    "Age: new company: registered 2025-12-24 (12 months)",
+    "Physical or virtual: 1621 live entities share this address: corporate secretary or virtual office",
+    "Premises seen: website gives no address, and no business or map listing was found for the Bencoolen Street registered address"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202557041N by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "incorporated 2025-12-24 (12 months): first annual return not due",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-06-30",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "warn",
+      "detail": "new company: registered 2025-12-24 (12 months)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 18",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "1621 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "website gives no address, and no business or map listing was found for the Bencoolen Street registered address",
+      "source": "company-check/evidence/202557041N/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.machinepulse.ai/ shows the legal name",
+      "source": "company-check/evidence/202557041N/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "3 item(s) in 12 months, e.g. released open-source Karpo decision models and a browser agent tool (third-party profile)",
+      "source": "company-check/evidence/202557041N/2026-12-17-all-profile.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-11-21",
+        "what": "released open-source Karpo decision models and a browser agent tool (third-party profile)",
+        "snapshot": "company-check/evidence/202557041N/2026-12-17-all-profile.md"
+      },
+      {
+        "date": "2026-10-30",
+        "what": "latest update to its public World2Agent code repository",
+        "snapshot": "company-check/evidence/202557041N/2026-12-17-all-github.md"
+      },
+      {
+        "date": "2026-07-28",
+        "what": "press release: Karpo app passed 520,000 recommendations since its March 2026 launch (self-reported)",
+        "snapshot": "company-check/evidence/202557041N/2026-12-17-all-karpo-release.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "202557041N",
+    "focus": "all",
+    "website": {
+      "url": "https://www.machinepulse.ai/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202557041N/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": false,
+      "detail": "website gives no address, and no business or map listing was found for the Bencoolen Street registered address",
+      "snapshot": "company-check/evidence/202557041N/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Website matched by exact legal name (no UEN shown). A third-party profile gives a 101-500 staff band and an August 2026 angel round, but covers the whole business with engineering concentrated in Shanghai, so it is not counted as Singapore headcount. The near US$100M valuation is the company's own claim. No MyCareersFuture postings or revenue found. An older Indian industrial IoT business also called MachinePulse is a different company. MAS alert check was by web search, not a direct list query.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}
