@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/202038478H/sra-solar-pte-ltd
+- Item date: 2026-12-04 (last scan shown on page)
+- Headline: SRA Solar Pte. Ltd., directory profile
+- Summary: Third-party directory profile matched by UEN. It shows a live company with no flags at the scan date and links the older saferay.com site. Its timeline mentions a former name, Saferay Asia, though its FAQ says there is none. Over 4,500 registered entities share the address.
+- Supports: R1 adverse (none found), P4 premises

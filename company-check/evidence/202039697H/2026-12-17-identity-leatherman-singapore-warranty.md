@@ -1,0 +1,5 @@
+- URL: https://leatherman.com.au/pages/singapore-warranty
+- Item date: unknown (search result seen 2026-12-17; the page itself returned 404)
+- Headline: Leatherman Singapore warranty page
+- Summary: Read only through search results. It named Zen Distribution Singapore as the warranty contact at Shaw Centre, 1 Scotts Road #24-10, and said tools cannot be dropped off at its Singapore office or warehouse. The match is by name only, and the page may have been withdrawn.
+- Supports: P4 premises (unconfirmed)

@@ -1,0 +1,190 @@
+{
+  "query": "202213184D",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202213184D",
+  "name": "MIND CONNECT CONSULTING PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2022-04-16",
+  "ssic": "70201 ",
+  "address": "7 TEMASEK BOULEVARD #12-07 SUNTEC TOWER ONE Singapore 038987",
+  "verdict": "Likely legitimate",
+  "score": 60,
+  "reasons": [
+    "Physical or virtual: 2746 live entities share this address: corporate secretary or virtual office",
+    "Premises seen: Contact page gives the registered Suntec Tower One unit, but a directory flags that unit as a possible virtual office with 2,733 live entities; no separate operating premises found"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202213184D by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-08-03 (2 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2022-04-16 (4.7 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 03",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "2746 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "Contact page gives the registered Suntec Tower One unit, but a directory flags that unit as a possible virtual office with 2,733 live entities; no separate operating premises found",
+      "source": "company-check/evidence/202213184D/2026-12-17-all-address.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://mindconnectconsulting.sg shows the legal name",
+      "source": "company-check/evidence/202213184D/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "202213184D",
+    "focus": "all",
+    "website": {
+      "url": "https://mindconnectconsulting.sg",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202213184D/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": false,
+      "detail": "Contact page gives the registered Suntec Tower One unit, but a directory flags that unit as a possible virtual office with 2,733 live entities; no separate operating premises found",
+      "snapshot": "company-check/evidence/202213184D/2026-12-17-all-address.md"
+    },
+    "mas_alert": false,
+    "notes": "Site shows the name without 'Pte. Ltd.'; the link to this UEN comes from a directory plus the matching address. The same directory says a closed company, Mindconnect Pte. Ltd. (201510427Z), used the same website; common ownership not established. Site claims of 15+ years and S$800 million in funding for clients are self-reported, predate this company's 2022 incorporation in part, and are not its revenue. No headcount, revenue, job postings or activity within 12 months found (latest posts 2025-07-10). MAS check was by web search, not a direct list query.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+- URL: https://srasolar.com/about-us/
+- Item date: unknown (seen 2026-12-17)
+- Headline: SRA Solar about page
+- Summary: The business began in 2012 as the Asian arm of Germany's saferay group and became independent under its current brand in 2020. Singapore is called the headquarters, with four offices abroad. It describes its team as small and senior, without a number, and reports over 420 MWp delivered.
+- Supports: A3 website, E1 employees (no figure)

@@ -1,0 +1,8 @@
+{"uen": "202201666C", "focus": "all",
+ "website": {"url": "https://www.sgcarex.com", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202201666C/2026-12-17-all-website-contact.md"},
+ "premises": {"seen": true, "detail": "the site's contact page and a Motorist.sg merchant listing both give the registered unit at 53 Ubi Avenue 3 #01-01", "snapshot": "company-check/evidence/202201666C/2026-12-17-all-motorist-listing.md"},
+ "sites": [{"kind": "outlet", "name": "The Car Exchange", "area": "Ubi", "count": null, "source": "company site, Motorist.sg", "snapshot": "company-check/evidence/202201666C/2026-12-17-all-website-contact.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site matched by brand name, the registered unit and the directory page's website field; it shows The Car Exchange but not Pte. Ltd. or the UEN on the pages read (home, about, contact). The directory page says The Car Xchange Pte. Ltd. and Singapore Car Exchange publish the same website; any link between them is not confirmed. Registered main activity is credit, but the site describes used car sales, consignment and valuation. No dated activity in the last 12 months, job postings, headcount or revenue found. Adverse checked by company and website name, MAS alert list by company name, through web search only; police and ministry items on unnamed car dealers were not linked to this company.",
+ "suspicious": []}

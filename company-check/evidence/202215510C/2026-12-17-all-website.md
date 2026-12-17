@@ -1,0 +1,5 @@
+- URL: https://modinity.com/
+- Item date: unknown (footer copyright 2026); read 2026-12-17
+- Headline: Modinity Group website
+- Summary: Group site for a set of fashion and beauty brands including Buttonscarves. It names Modinity Group and an Indonesian distribution company, PT Alia Modinity Global. It does not mention the Singapore company, a UEN, or any Singapore address.
+- Supports: A3 website

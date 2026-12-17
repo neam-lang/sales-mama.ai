@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/ascendas-reit-singapore-sub-1-llp
+- Item date: unknown (seen 2026-12-17)
+- Headline: RecordOwl profile of ASCENDAS REIT (SINGAPORE SUB 1) LLP
+- Summary: A third-party directory, matched by UEN, shows a live partnership registered in September 2021 that lets its own or leased property. It links to the website of CapitaLand Ascendas REIT, the parent. The registered Capital Tower unit is shared by 748 live entities, many of them likely group companies.
+- Supports: A3 website (parent's site), P4 premises (shared registered address)

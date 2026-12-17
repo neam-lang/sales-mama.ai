@@ -1,0 +1,5 @@
+- URL: https://www.srasolar.com/
+- Item date: unknown (seen 2026-12-17)
+- Headline: SRA Solar company website
+- Summary: The solar developer's site names SRA Solar Pte. Ltd. as its Singapore company and gives 2 Venture Drive #11-03, matching the registered address. Separate companies are listed for Spain, the Philippines, Japan and Portugal. No UEN, staff count or dated news was seen.
+- Supports: A3 website, P4 premises, S2 sites

@@ -1,0 +1,30 @@
+{
+  "uen": "T21LL1351C",
+  "focus": "all",
+  "premises": {
+    "seen": false,
+    "detail": "registered unit in Capital Tower is shared by 748 live entities, many likely group companies; no separate operating office found for this property-holding LLP",
+    "snapshot": "company-check/evidence/T21LL1351C/2026-12-17-identity-recordowl-profile.md"
+  },
+  "sites": [
+    {
+      "kind": "site",
+      "name": "Galaxis (building owned by the LLP and leased to tenants)",
+      "area": "one-north / Fusionopolis",
+      "count": null,
+      "source": "SGX announcement, October 2021 (search result)",
+      "snapshot": "company-check/evidence/T21LL1351C/2026-12-17-size-sgx-llp-conversion.md"
+    }
+  ],
+  "activity": [
+    {
+      "date": "2026-02-05",
+      "what": "parent REIT reported 87.9% occupancy at Galaxis, the LLP's building, as of 31 December 2025 (LLP not named in the part seen)",
+      "snapshot": "company-check/evidence/T21LL1351C/2026-12-17-people-sgx-fy2025-supplementary.md"
+    }
+  ],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "A property-holding LLP, 99.9% owned by SGX-listed CapitaLand Ascendas REIT per 2021 filings. No website of its own; the parent's home page, https://www.capitaland-ascendasreit.com/, does not name the LLP. SGX documents were read only as search results because the site refused fetches, and ownership of Galaxis was confirmed only as of 2021. The CapitaLand property page shows Galaxis as operating (snapshot company-check/evidence/T21LL1351C/2026-12-17-size-capitaland-galaxis-page.md). No headcount, entity-level revenue or jobs found. Disputes found in searches concern the parent REIT or other group companies, not this LLP, and are not counted. Adverse and MAS results mean nothing surfaced in web searches by name (the MAS search used the name Ascendas REIT); the MAS list itself was not queried.",
+  "suspicious": []
+}

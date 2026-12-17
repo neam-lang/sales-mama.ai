@@ -1,0 +1,5 @@
+- URL: https://www.capitaland.com/sg/en/lease/businesspark-industrial-logistics-listing/galaxis.html
+- Item date: unknown (seen 2026-12-17)
+- Headline: Galaxis property page, CapitaLand
+- Summary: The group's leasing page lists Galaxis at 1 and 3 Fusionopolis Place as completed and operating, under CapitaLand Ascendas REIT. It does not name the LLP; the link comes from the REIT's 2021 announcements.
+- Supports: S2 sites

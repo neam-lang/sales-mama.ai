@@ -1,0 +1,11 @@
+{
+  "uen": "202038478H",
+  "focus": "all",
+  "website": {"url": "https://www.srasolar.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202038478H/2026-12-17-identity-srasolar-site.md"},
+  "premises": {"seen": true, "detail": "office at the registered address (2 Venture Drive #11-03) per the company site; the unit is shared with many registered entities, so it may be a serviced office", "snapshot": "company-check/evidence/202038478H/2026-12-17-identity-srasolar-site.md"},
+  "sites": [{"kind": "office", "name": "SRA Solar Pte. Ltd., Vision Exchange", "area": "Venture Drive, Jurong East (postal sector 60)", "count": null, "source": "company site", "snapshot": "company-check/evidence/202038478H/2026-12-17-identity-srasolar-site.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Group figures, not the Singapore company's: Solarplaza gives a band of 51-200 employees, while the company's own about page describes a small, senior team. Delivered capacity also differs (over 420 MWp on the company site, over 800 MW on Solarplaza). Overseas offices belong to separate companies and were not counted. No Singapore headcount, revenue, dated activity or MyCareersFuture posting found; the projects page shows no dates. The UEN check covers the pages read. The adverse and MAS results mean nothing surfaced in web searches by name; the MAS list itself was not queried.",
+  "suspicious": []
+}

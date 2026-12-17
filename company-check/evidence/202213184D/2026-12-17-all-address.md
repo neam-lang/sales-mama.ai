@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/mind-connect-consulting-pte-ltd
+- Item date: 2026-10-28 (record last changed, per page); read 2026-12-17
+- Headline: Directory entry for Mind Connect Consulting Pte. Ltd.
+- Summary: Matched by UEN. Links the company to mindconnectconsulting.sg and flags the registered unit as a possible virtual office, with 2,733 live entities registered there. Says a separate, closed company, Mindconnect Pte. Ltd., published the same website.
+- Supports: A3 website, P4 premises

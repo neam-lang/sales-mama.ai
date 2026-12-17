@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/modinity-pte-ltd
+- Item date: 2026-10-25 (record last changed, per page); read 2026-12-17
+- Headline: Directory entry for Modinity Pte. Ltd.
+- Summary: Matched by UEN. Links the company to modinity.com. Says the registered Robinson Road unit is the office of a corporate secretarial firm, InCorp Global, with 2,466 live entities registered there. No job listings shown.
+- Supports: A3 website, P4 premises

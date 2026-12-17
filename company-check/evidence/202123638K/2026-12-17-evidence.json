@@ -1,0 +1,13 @@
+{
+  "uen": "202123638K",
+  "focus": "all",
+  "premises": {
+    "seen": false,
+    "detail": "a directory says 43 live entities share the registered unit, which suggests a shared or virtual office; no operating premises or shop found",
+    "snapshot": "company-check/evidence/202123638K/2026-12-17-identity-recordowl-profile.md"
+  },
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "No website found. No headcount, revenue, job postings, operating sites or activity within 12 months found. Directories disagree on the trade: RecordOwl shows general retail (SSIC 47109) and health supplement wholesale, while the code given for this check (47412), and an AcraWatch entry seen only as a search result, is computer hardware and software retail. Adverse and MAS results mean nothing surfaced in web searches by name; the MAS list itself was not queried.",
+  "suspicious": []
+}

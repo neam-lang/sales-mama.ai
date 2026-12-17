@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/202039697H/zen-distribution-singapore-pte-ltd
+- Item date: 2026-10-07 (last scan shown on page)
+- Headline: Zen Distribution Singapore Pte. Ltd., directory profile
+- Summary: Third-party directory profile matched by UEN. It shows a live company incorporated on 7 December 2020 with no former names, no website and no flags or scam reports at the scan date. It says 310 other registered entities list the same address.
+- Supports: R1 adverse (none found), P4 premises

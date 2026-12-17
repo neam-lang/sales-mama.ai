@@ -1,0 +1,5 @@
+- URL: https://moversly.com/
+- Item date: unknown (seen 2026-12-17)
+- Headline: Moversly home page
+- Summary: The site answers, but only the Moversly brand and a tagline about an app for international moving could be read. The rest may need a browser to load. No legal name, UEN, address, team, customers or dates were readable, so whether the site shows them is unknown.
+- Supports: A3 website (linked to the company by a directory and the brand name)

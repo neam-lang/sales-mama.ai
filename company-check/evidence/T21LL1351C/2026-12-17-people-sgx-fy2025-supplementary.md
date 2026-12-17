@@ -1,0 +1,5 @@
+- URL: https://links.sgx.com/1.0.0/corporate-announcements/P4M9ZGPTK68KY0Z5/874267_4.%20Supplementary%20Information_5Feb2026.pdf
+- Item date: 2026-02-05 (read as a search result; the SGX site refused direct fetches)
+- Headline: CapitaLand Ascendas REIT FY2025 supplementary information
+- Summary: The parent REIT's property table shows Galaxis, the building this LLP was reported to own in 2021, at 87.9% occupancy on 31 December 2025, down from 99.8% six months earlier, over 60,926 sqm of lettable space. The LLP itself is not named in the part seen.
+- Supports: A4 activity, S2 sites

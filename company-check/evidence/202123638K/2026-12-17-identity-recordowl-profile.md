@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/rose-land-pte-ltd
+- Item date: unknown (seen 2026-12-17)
+- Headline: RecordOwl profile of ROSE LAND PTE. LTD.
+- Summary: A third-party directory, matched by UEN, shows a live company incorporated in July 2021 in general retail, with health supplement wholesale as a second activity. It says 43 live entities share the registered Peninsula Plaza unit, which suggests a shared or virtual office. No website, jobs or awards were seen on the page.
+- Supports: P4 premises (possible shared or virtual office)

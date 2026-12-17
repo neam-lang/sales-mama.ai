@@ -1,0 +1,5 @@
+- URL: https://issuu.com/zenimportsau/docs/zen_magazine_-_volume_32
+- Item date: unknown (search result seen 2026-12-17; the page itself returned 404)
+- Headline: Zen Magazine, published by the Australian Zen business
+- Summary: Read only through search results. The Australian outdoor brand distributor's magazines list a Singapore company, Zen Distribution (Singapore) Pte Ltd, at 1 Goldhill Plaza #03-39. This matches the registered name and address and ties the company to the group that handles Leatherman in the region.
+- Supports: A3 website (group link only), P4 premises

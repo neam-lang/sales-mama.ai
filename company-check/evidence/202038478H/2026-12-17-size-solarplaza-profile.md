@@ -1,0 +1,5 @@
+- URL: https://www.solarplaza.com/organization/925/sra-solar/
+- Item date: unknown (seen 2026-12-17)
+- Headline: SRA Solar, Solarplaza organisation profile
+- Summary: An industry directory gives a band of 51 to 200 employees for the whole business, with Singapore as headquarters and offices in Tokyo, Valencia and Manila. It links to srasolar.com. The band is not split by country, so it is not a figure for the Singapore company.
+- Supports: E1 employees (group context only)

@@ -1,0 +1,5 @@
+- URL: https://links.sgx.com/1.0.0/corporate-announcements/AR5CDI7YK9F2EIR4/687285_Conversion%20of%20Ascendas%20Fusion%205%20into%20a%20Limited%20Liability%20Partnership_19Oct21.pdf
+- Item date: 2021-10-19 (read as a search result; the SGX site refused direct fetches)
+- Headline: Conversion of Ascendas Fusion 5 into a limited liability partnership
+- Summary: The REIT announced that Ascendas Fusion 5 Pte Ltd, sole owner of the Galaxis land and buildings at 1 and 3 Fusionopolis Place, became a limited liability partnership. Its FY2021 results, also seen in search, name that partnership as this LLP, converted 14 September 2021 and 99.9% held by the REIT.
+- Supports: S2 sites, A3 website (identity context)

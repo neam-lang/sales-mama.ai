@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/zen-distribution-singapore-pte-ltd
+- Item date: 2026-10-28 (record last changed)
+- Headline: Zen Distribution Singapore Pte. Ltd., RecordOwl profile
+- Summary: Third-party directory profile matched by UEN. It shows a live company founded in December 2020, with leatherman.com.sg registered in its name. The Goldhill Plaza unit is shared by 230 live entities, so it may be a virtual or registered-office address. No company website or news is listed.
+- Supports: A3 website (domain link only), P4 premises

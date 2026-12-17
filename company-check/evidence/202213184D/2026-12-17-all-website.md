@@ -1,0 +1,5 @@
+- URL: https://mindconnectconsulting.sg/contact/
+- Item date: unknown (footer copyright 2025; blog posts dated 2025-07-10); read 2026-12-17
+- Headline: Mind Connect Consulting website and contact page
+- Summary: Grant consulting site using the brand Mind Connect Consulting, without "Pte. Ltd." or a UEN. Its contact page gives the same Temasek Boulevard unit as the registered address. It states no staff number and names no clients. The only dated posts are from July 2025.
+- Supports: A3 website, P4 premises

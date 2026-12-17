@@ -1,0 +1,7 @@
+{"uen": "202312501N", "focus": "all",
+ "website": {"url": "https://rgccsea.com/", "shows_name": false, "shows_uen": true, "snapshot": "company-check/evidence/202312501N/2026-12-17-all-website.md"},
+ "premises": {"seen": false, "detail": "main site gives only a Hong Kong address; an older copy of the site, seen in search results, gives 2 Venture Drive #09-27 Vision Exchange; a directory says the registered address is possibly virtual (80 live entities at the unit)", "snapshot": "company-check/evidence/202312501N/2026-12-17-all-website-older-copy.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site footer pairs this UEN with the name RGCC Global Ltd and a Hong Kong address. Latest blog post seen is 2024-12-20. One undated job listing is attributed to the company by name; not counted. No MyCareersFuture postings, headcount, revenue or sites found. MAS alert check was by web search only.",
+ "suspicious": []}

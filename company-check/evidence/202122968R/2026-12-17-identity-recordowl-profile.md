@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/moversly-pte-ltd
+- Item date: unknown (seen 2026-12-17)
+- Headline: RecordOwl profile of MOVERSLY PTE. LTD.
+- Summary: A third-party directory, matched by UEN, shows a live company incorporated in July 2021 and names moversly.com as its website. It describes software for running moving companies; the registered activity changed to moving and relocation in July 2025. The registered unit is shared by 79 live entities, so it may be only a registered-office address.
+- Supports: A3 website, P4 premises (possible virtual office)

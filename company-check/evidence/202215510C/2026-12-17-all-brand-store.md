@@ -1,0 +1,5 @@
+- URL: https://www.marketing-interactive.com/buttonscarves-makes-landmark-entry-into-sg-with-jewel-changi-airport-store-vogue-debut
+- Item date: 2025-10-30
+- Headline: Buttonscarves opens its first Singapore store at Jewel Changi Airport
+- Summary: Trade news on the brand's first Singapore shop, at B1-256 in Jewel. Buttonscarves is listed as a brand on the Modinity Group site. The article names no Singapore legal entity as operator, so the store is context only and is not counted for this company.
+- Supports: S2 sites (context only, not counted)
