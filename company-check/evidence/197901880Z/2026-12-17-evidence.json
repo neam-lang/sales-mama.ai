@@ -1,0 +1,9 @@
+{"uen": "197901880Z", "focus": "all",
+ "website": {"url": "https://www.ngs.com.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197901880Z/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "company site and NParks list both show the registered Sungei Kadut Street 4 address", "snapshot": "company-check/evidence/197901880Z/2026-12-17-all-website.md"},
+ "sites": [{"kind": "factory", "name": "28 Sungei Kadut Street 4", "area": "Sungei Kadut (72)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197901880Z/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-05", "what": "on the NParks list of accredited wood packaging treatment providers", "snapshot": "company-check/evidence/197901880Z/2026-12-17-all-nparks.md"}],
+ "adverse": [{"what": "1 demerit point, no debarment, on MOM's list of companies with demerit points as at 2026-12-17 (match by UEN); breach and its date not stated; debarment starts at 25 points", "about": "company", "snapshot": "company-check/evidence/197901880Z/2026-12-17-all-mom-demerit.md"}],
+ "mas_alert": false,
+ "notes": "The adverse date is the list date, not the breach date. Ng's Packaging Pte Ltd shares the address but is a separate company, not counted. Operations executive and lorry driver vacancies seen only in undated snippets, so not counted. A directory figure of about 20 is registry officers, not employees. No headcount or revenue found. MAS check is by web search, list not opened.",
+ "suspicious": []}

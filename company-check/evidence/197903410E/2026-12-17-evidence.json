@@ -1,0 +1,8 @@
+{"uen": "197903410E", "focus": "all",
+ "website": {"url": "https://shintaiyo-sin.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197903410E/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "the company's about page gives the registered North Point Bizhub unit in Yishun, with an office phone number", "snapshot": "company-check/evidence/197903410E/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "Shin-Taiyo, North Point Bizhub", "area": "Yishun", "count": null, "source": "company site", "snapshot": "company-check/evidence/197903410E/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "shows_uen covers the home, about and contact pages only. No staff figure, revenue, job posting or dated activity in the last 12 months found; the website footer is dated 2026. RecordOwl mentions Tuas without an address, so it is not counted as a site. Reported bizSAFE Level 3 was not confirmed at source. The MAS list was not opened; checks rest on search results.",
+ "suspicious": []}

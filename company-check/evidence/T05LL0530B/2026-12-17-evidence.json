@@ -1,0 +1,39 @@
+{
+  "uen": "T05LL0530B",
+  "focus": "all",
+  "website": {
+    "url": "http://www.octant.com.sg",
+    "snapshot": "company-check/evidence/T05LL0530B/2026-12-17-all-website.md"
+  },
+  "premises": {
+    "seen": true,
+    "detail": "Office at The Plaza, Beach Road per an unclaimed, undated Clutch listing (third party; differs from the registered address)",
+    "snapshot": "company-check/evidence/T05LL0530B/2026-12-17-all-clutch-profile.md"
+  },
+  "headcount": [
+    {
+      "kind": "size_band",
+      "min": 2,
+      "max": 9,
+      "detail": "2 to 9 employees per unclaimed Clutch profile, matched by name, activity and founding year",
+      "source": "Clutch",
+      "date": "undated",
+      "estimate": true,
+      "snapshot": "company-check/evidence/T05LL0530B/2026-12-17-all-clutch-profile.md"
+    }
+  ],
+  "sites": [
+    {
+      "kind": "office",
+      "name": "Octant Consulting",
+      "area": "Beach Road (199591)",
+      "count": null,
+      "source": "Clutch",
+      "snapshot": "company-check/evidence/T05LL0530B/2026-12-17-all-clutch-profile.md"
+    }
+  ],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Website did not load (certificate belongs to another domain), so name and UEN display are unknown. Clutch match is by name, activity and 2005 founding, not UEN. No activity in the last 12 months, job postings or revenue found. MAS alert and adverse checks were by web search only.",
+  "suspicious": []
+}

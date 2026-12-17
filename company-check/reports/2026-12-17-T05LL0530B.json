@@ -1,0 +1,232 @@
+{
+  "query": "T05LL0530B",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T05LL0530B",
+  "name": "OCTANT CONSULTING LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2005-07-28",
+  "ssic": "70201 INVESTOR RELATIONS CONSULTANCY",
+  "address": "49 EASTWOOD GREEN Singapore 486431",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T05LL0530B by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-12-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2005-07-28 (21.4 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 48",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Office at The Plaza, Beach Road per an unclaimed, undated Clutch listing (third party; differs from the registered address)",
+      "source": "company-check/evidence/T05LL0530B/2026-12-17-all-clutch-profile.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "inconclusive: 2 to 9 employees per unclaimed Clutch profile, matched by name, activity and founding year · Clutch, estimate",
+      "source": "company-check/evidence/T05LL0530B/2026-12-17-all-clutch-profile.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "http://www.octant.com.sg: identity not checked",
+      "source": "company-check/evidence/T05LL0530B/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Beach Road (199591) (Clutch)",
+      "source": "company-check/evidence/T05LL0530B/2026-12-17-all-clutch-profile.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 2,
+        "max": 9,
+        "detail": "2 to 9 employees per unclaimed Clutch profile, matched by name, activity and founding year",
+        "source": "Clutch",
+        "date": "undated",
+        "estimate": true,
+        "snapshot": "company-check/evidence/T05LL0530B/2026-12-17-all-clutch-profile.md",
+        "text": "2 to 9 employees per unclaimed Clutch profile, matched by name, activity and founding year · Clutch, estimate"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Beach Road (199591) (Clutch)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Octant Consulting",
+          "area": "Beach Road (199591)",
+          "count": null,
+          "source": "Clutch",
+          "snapshot": "company-check/evidence/T05LL0530B/2026-12-17-all-clutch-profile.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 2,
+        "max": 9,
+        "detail": "2 to 9 employees per unclaimed Clutch profile, matched by name, activity and founding year",
+        "source": "Clutch",
+        "date": "undated",
+        "estimate": true,
+        "snapshot": "company-check/evidence/T05LL0530B/2026-12-17-all-clutch-profile.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Octant Consulting",
+        "area": "Beach Road (199591)",
+        "count": null,
+        "source": "Clutch",
+        "snapshot": "company-check/evidence/T05LL0530B/2026-12-17-all-clutch-profile.md"
+      }
+    ],
+    "uen": "T05LL0530B",
+    "focus": "all",
+    "website": {
+      "url": "http://www.octant.com.sg",
+      "snapshot": "company-check/evidence/T05LL0530B/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Office at The Plaza, Beach Road per an unclaimed, undated Clutch listing (third party; differs from the registered address)",
+      "snapshot": "company-check/evidence/T05LL0530B/2026-12-17-all-clutch-profile.md"
+    },
+    "mas_alert": false,
+    "notes": "Website did not load (certificate belongs to another domain), so name and UEN display are unknown. Clutch match is by name, activity and 2005 founding, not UEN. No activity in the last 12 months, job postings or revenue found. MAS alert and adverse checks were by web search only.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{"uen": "198000098Z", "focus": "all",
+ "website": {"url": "https://www.sg.lambda.tdk.com/", "snapshot": "company-check/evidence/198000098Z/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "sales, service and R&D office at 1008 Toa Payoh North #06-04, the registered address, per a search excerpt of the company's regional offices page", "snapshot": "company-check/evidence/198000098Z/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "TDK-Lambda Singapore office", "area": "Toa Payoh North", "count": null, "source": "company site (search excerpt)", "snapshot": "company-check/evidence/198000098Z/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-09-30", "what": "product post in the AC-DC news category of the Singapore site (group product news)", "snapshot": "company-check/evidence/198000098Z/2026-12-17-all-news.md"},
+  {"date": "2026-01-07", "what": "announcement of the TPS4500 power supply carried on the Singapore site (group product news)", "snapshot": "company-check/evidence/198000098Z/2026-12-17-all-news.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site returned 403 to direct fetches, so shows_name and shows_uen are left out; search excerpts of its pages do use the name TDK-Lambda Singapore Pte Ltd. EMIS excerpt says net sales fell about 28% in 2025, with no absolute figure. No headcount found: the only job postings seen date from 2021, and a ZoomInfo band for a Singapore TDK entry could not be matched to this entity. Group staff (about 107,000) not counted. A TDK US site warns of fake job offers using the TDK name (context, not adverse). MAS check is by web search, list not opened.",
+ "suspicious": []}

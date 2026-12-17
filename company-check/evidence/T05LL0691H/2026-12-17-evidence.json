@@ -1,0 +1,24 @@
+{
+  "uen": "T05LL0691H",
+  "focus": "all",
+  "website": {
+    "url": "http://utterlyart.com.sg",
+    "snapshot": "company-check/evidence/T05LL0691H/2026-12-17-all-website.md"
+  },
+  "premises": {
+    "seen": false,
+    "detail": "No current premises found; the Mosque Street gallery was occupied from 2012 to 2024 and is now run by Visual Arts Centre",
+    "snapshot": "company-check/evidence/T05LL0691H/2026-12-17-all-mosque-street-show.md"
+  },
+  "activity": [
+    {
+      "date": "2026-03-06",
+      "what": "Co-presented a group exhibition with Visual Arts Centre at 20B Mosque Street, 6 March to 5 April 2026",
+      "snapshot": "company-check/evidence/T05LL0691H/2026-12-17-all-mosque-street-show.md"
+    }
+  ],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Listed website did not resolve, so name and UEN display are unknown; the art fair profile links to Facebook instead (not opened). Gallery matched by trading name; the pages opened do not show the LLP suffix or UEN. No headcount, job postings, revenue or current site found. MAS alert and adverse checks were by web search only.",
+  "suspicious": []
+}

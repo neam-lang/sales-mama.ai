@@ -1,0 +1,6 @@
+{"uen": "197903194G", "focus": "all",
+ "premises": {"seen": false, "detail": "only register-derived listings show the Thong Chai Building address, which scam.sg says 471 other entities share; no independent listing confirms an operating office", "snapshot": "company-check/evidence/197903194G/2026-12-17-all-risk.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No website, job posting, staff figure, revenue or recent activity found. RecordOwl describes company formation services, but that overview also shows a wrong incorporation date, so treat it as unconfirmed (snapshot 2026-12-17-all-profile.md). TMI Management Services, named in an IOSCO alert, is a different company. The MAS list was not opened; checks rest on search results.",
+ "suspicious": []}

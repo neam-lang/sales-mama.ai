@@ -1,0 +1,6 @@
+{"uen": "197903141K", "focus": "all",
+ "premises": {"seen": false, "detail": "only register-derived directory listings show The Mill, 5 Jalan Kilang (since Nov 2025, previously New Industrial Road); no company page or independent listing confirms it", "snapshot": "company-check/evidence/197903141K/2026-12-17-all-profile.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "EMIS (third party) shows 2025 net sales down about 79%, a net loss and equity down about 53%, but no amounts, so revenue is left out (snapshot 2026-12-17-all-financials.md). A search excerpt said EMIS estimates under 50 staff; the opened page did not show it, so it is not counted. No website, job posting or recent project found. Former name The I.D. Dept. International; a design firm called The I.D. Dept exists, but its link to this UEN is unconfirmed, so it is not used. Progressive Builders is a different company. MAS list was not opened; checks rest on search results.",
+ "suspicious": []}

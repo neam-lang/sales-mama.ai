@@ -1,0 +1,7 @@
+{"uen": "197903397H", "focus": "all",
+ "website": {"url": "https://www.dynavest.com.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197903397H/2026-12-17-all-website.md"},
+ "premises": {"seen": false, "detail": "the two website pages read give no street address and the contact page did not load (HTTP 409); the registered Tanjong Pagar Road address is shared with 229 other entities per scam.sg", "snapshot": "company-check/evidence/197903397H/2026-12-17-all-risk.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website shows 'Dynavest Pte Ltd' and the 1979 incorporation, and RecordOwl links the domain to this UEN; shows_uen covers only the home and about pages. Footer is dated 2012 and no activity in the last 12 months was found. Group operations named in Thailand, Malaysia, the Philippines and Suzhou are not counted as this entity's sites. No staff figure, revenue or job posting found. The MAS list was not opened; checks rest on search results.",
+ "suspicious": []}
