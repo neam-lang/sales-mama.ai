@@ -164,7 +164,7 @@
     "uen": "T24LL0613E",
     "focus": "all",
     "mas_alert": false,
-    "notes": "No public page naming Moore SG LLP or its UEN was found. Its registered unit is also the listed office of Moore Stephens LLP (trading as Moore Singapore, mooresingapore.com), a different legal entity; a link is likely from the name and address but no source read states it. That firm's website, office, staff figures, job ads and 2026 articles are therefore not counted here (snapshots 2026-12-17-all-moore-singapore-about.md and 2026-12-17-all-moore-global-location.md). Worth asking the contact which LLP would contract. Adverse and MAS checks were web searches by name; the live MAS list was not queried.",
+    "notes": "Website not confirmed: RecordOwl (snapshot 2026-12-17-all-recordowl-profile.md) attributes mooresingapore.com to this UEN, but the four pages read there do not name Moore SG LLP, and its about and privacy pages name Moore Stephens LLP, a different entity (snapshot 2026-12-17-all-moore-singapore-about.md). Moore Stephens LLP is also listed at the same unit (snapshot 2026-12-17-all-moore-global-location.md). A link is likely from the name and address, but no source read states it, so that firm's office, staff figures, job ads and 2026 articles are not counted here. Worth asking which LLP would contract. Adverse and MAS checks were web searches by name; the live MAS list was not queried.",
     "suspicious": [],
     "searched": [
       "adverse",

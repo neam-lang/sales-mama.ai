@@ -164,7 +164,7 @@
     "uen": "202451606D",
     "focus": "all",
     "mas_alert": false,
-    "notes": "Nothing found about this company: web searches by legal name with UEN, by name and area, by registered unit, and for MyCareersFuture postings returned only other entities (e.g. ZHIXIN, UEN 53417160E, not counted). No website, premises listing, headcount, revenue, sites or activity found. Adverse and MAS alert checks were by name through web search only; the MAS list entries did not load when queried.",
+    "notes": "No website confirmed. A directory matched by UEN lists zhixinedu.com.sg, but the site's home and about pages name only Zhi Xin Education Consulting, a separately listed entity, and show no legal name, UEN or address for this company (snapshots: 2026-12-17-identity-recordowl.md, 2026-12-17-identity-website.md). No premises listing, headcount, revenue, sites, MyCareersFuture postings or dated activity in the last 12 months found. Adverse and MAS alert checks were by name through web search, plus a Scam.SG profile matched by UEN with no reports; the MAS list entries did not load when queried.",
     "suspicious": [],
     "searched": [
       "adverse",
