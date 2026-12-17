@@ -1,0 +1,8 @@
+{"uen": "202415644E", "focus": "all",
+ "website": {"url": "https://www.auto101.com.sg/", "shows_name": true, "shows_uen": true, "snapshot": "company-check/evidence/202415644E/2026-12-17-all-official-site.md"},
+ "premises": {"seen": true, "detail": "workshop at the registered North Point Bizhub unit per the company's own site", "snapshot": "company-check/evidence/202415644E/2026-12-17-all-official-site.md"},
+ "sites": [{"kind": "site", "name": "Auto 101 workshop, North Point Bizhub", "area": "Yishun", "count": null, "source": "company site", "snapshot": "company-check/evidence/202415644E/2026-12-17-all-official-site.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "A separate entity, AUTO 101 LLP (T11LL1320L, 2011), is listed as live at the same unit with the same website; how the two relate is not stated. The site dates the business to 2011, before this company was registered. Elite AM Pte Ltd, its claims arm nearby, is another company and not counted as a site. No dated activity: the site has a 2026 copyright and a festive promotion (26 Nov to 31 Dec) with no year. No headcount or revenue found; MyCareersFuture web search returned no postings. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

@@ -1,0 +1,211 @@
+{
+  "query": "202415644E",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202415644E",
+  "name": "AUTO 101 (S) PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2024-04-19",
+  "ssic": "95301 ",
+  "address": "2 YISHUN INDUSTRIAL STREET 1 #02-01 NORTH POINT BIZHUB Singapore 768159",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202415644E by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2025-10-22 (12 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-10-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2024-04-19 (2.7 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 76",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "4 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "workshop at the registered North Point Bizhub unit per the company's own site",
+      "source": "company-check/evidence/202415644E/2026-12-17-all-official-site.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.auto101.com.sg/ shows the UEN",
+      "source": "company-check/evidence/202415644E/2026-12-17-all-official-site.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): Yishun (company site)",
+      "source": "company-check/evidence/202415644E/2026-12-17-all-official-site.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): Yishun (company site)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "Auto 101 workshop, North Point Bizhub",
+          "area": "Yishun",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202415644E/2026-12-17-all-official-site.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "Auto 101 workshop, North Point Bizhub",
+        "area": "Yishun",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202415644E/2026-12-17-all-official-site.md"
+      }
+    ],
+    "uen": "202415644E",
+    "focus": "all",
+    "website": {
+      "url": "https://www.auto101.com.sg/",
+      "shows_name": true,
+      "shows_uen": true,
+      "snapshot": "company-check/evidence/202415644E/2026-12-17-all-official-site.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "workshop at the registered North Point Bizhub unit per the company's own site",
+      "snapshot": "company-check/evidence/202415644E/2026-12-17-all-official-site.md"
+    },
+    "mas_alert": false,
+    "notes": "A separate entity, AUTO 101 LLP (T11LL1320L, 2011), is listed as live at the same unit with the same website; how the two relate is not stated. The site dates the business to 2011, before this company was registered. Elite AM Pte Ltd, its claims arm nearby, is another company and not counted as a site. No dated activity: the site has a 2026 copyright and a festive promotion (26 Nov to 31 Dec) with no year. No headcount or revenue found; MyCareersFuture web search returned no postings. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

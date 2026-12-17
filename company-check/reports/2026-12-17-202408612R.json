@@ -1,0 +1,182 @@
+{
+  "query": "202408612R",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202408612R",
+  "name": "MC @JEWEL PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2024-03-05",
+  "ssic": "56111 ",
+  "address": "160 ROBINSON ROAD #22-04-06 SINGAPORE BUSINESS FEDERATION CENTER Singapore 068914",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [
+    "Premises seen: the registered address is a heavily shared Robinson Road address; a Monster Curry restaurant at Jewel #03-200 is probably this company's outlet, but no page names the operator"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202408612R by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-08-13 (2 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-10-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2024-03-05 (2.8 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 06",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "12 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "the registered address is a heavily shared Robinson Road address; a Monster Curry restaurant at Jewel #03-200 is probably this company's outlet, but no page names the operator",
+      "source": "company-check/evidence/202408612R/2026-12-17-all-jewel-outlet-page.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "202408612R",
+    "focus": "all",
+    "premises": {
+      "seen": false,
+      "detail": "the registered address is a heavily shared Robinson Road address; a Monster Curry restaurant at Jewel #03-200 is probably this company's outlet, but no page names the operator",
+      "snapshot": "company-check/evidence/202408612R/2026-12-17-all-jewel-outlet-page.md"
+    },
+    "mas_alert": false,
+    "notes": "Probably the operating company for the Monster Curry outlet at Jewel Changi Airport: it shares a registered unit with Monster Curry Pte. Ltd., MC Group and other MC @ location companies (company-check/evidence/202408612R/2026-12-17-all-group-directory.md). This is an inference, so the outlet is not counted in sites and the brand site monstercurry.com.sg is not recorded as this company's website; that home page names no legal entity and calls the brand a concept by EN Group. Confirm from an outlet receipt. No headcount, revenue or dated activity found for this entity; a MyCareersFuture web search returned no postings. A Scam.SG profile under this UEN shows no reports or flags as of 2026-09-17 (company-check/evidence/202408612R/2026-12-17-all-scamsg-profile.md). Adverse and MAS alert checks were by this legal name through web search only, not for the Monster Curry brand; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises"
+    ]
+  }
+}
