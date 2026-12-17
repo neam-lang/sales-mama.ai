@@ -1,0 +1,282 @@
+{
+  "query": "197701680D",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197701680D",
+  "name": "EVERLLENCE SINGAPORE PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1977-08-02",
+  "ssic": "28112 ",
+  "address": "29 TUAS AVENUE 2 Singapore 639460",
+  "verdict": "Verified",
+  "score": 90,
+  "reasons": [
+    "Accounts due: accounts were due 2026-07-31",
+    "Name changes: 5 former name(s)"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197701680D by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2025-11-18 (11 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "warn",
+      "detail": "accounts were due 2026-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1977-08-02 (49.4 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 63",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "main offices and workshop at 29 Tuas Avenue 2, the registered address, per the company page and the ASMI member directory",
+      "source": "company-check/evidence/197701680D/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "around 250 employees in Singapore per the careers page · company site",
+      "source": "company-check/evidence/197701680D/2026-12-17-all-careers.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "info",
+      "detail": "registration expired 2026-07-01",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.everllence.com/global/singapore shows the legal name",
+      "source": "company-check/evidence/197701680D/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. two open roles on the careers page when checked (sales manager, business development manager); posting dates not shown",
+      "source": "company-check/evidence/197701680D/2026-12-17-all-careers.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "warn",
+      "detail": "5 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "2 office/warehouses: Tuas (postal sector 63), Tuas South (company site)",
+      "source": "company-check/evidence/197701680D/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 250,
+        "max": 250,
+        "detail": "around 250 employees in Singapore per the careers page",
+        "source": "company site",
+        "date": "unknown",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197701680D/2026-12-17-all-careers.md",
+        "text": "around 250 employees in Singapore per the careers page · company site"
+      },
+      {
+        "kind": "news",
+        "min": 250,
+        "max": 250,
+        "detail": "250 staff at the opening of the Tuas hub, under the former name MAN Energy Solutions",
+        "source": "MPA media centre",
+        "date": "2024-03-01",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197701680D/2026-12-17-all-mpa.md",
+        "text": "250 staff at the opening of the Tuas hub, under the former name MAN Energy Solutions · MPA media centre"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 2,
+      "multi": true,
+      "text": "2 office/warehouses: Tuas (postal sector 63), Tuas South (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Everllence main offices and workshop, 29 Tuas Avenue 2",
+          "area": "Tuas (postal sector 63)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197701680D/2026-12-17-all-website.md"
+        },
+        {
+          "kind": "warehouse",
+          "name": "Everllence logistics centre, 2 Tuas South Link 1",
+          "area": "Tuas South",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197701680D/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-12-17",
+        "what": "two open roles on the careers page when checked (sales manager, business development manager); posting dates not shown",
+        "snapshot": "company-check/evidence/197701680D/2026-12-17-all-careers.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 250,
+        "max": 250,
+        "detail": "around 250 employees in Singapore per the careers page",
+        "source": "company site",
+        "date": "unknown",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197701680D/2026-12-17-all-careers.md"
+      },
+      {
+        "kind": "news",
+        "min": 250,
+        "max": 250,
+        "detail": "250 staff at the opening of the Tuas hub, under the former name MAN Energy Solutions",
+        "source": "MPA media centre",
+        "date": "2024-03-01",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197701680D/2026-12-17-all-mpa.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Everllence main offices and workshop, 29 Tuas Avenue 2",
+        "area": "Tuas (postal sector 63)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197701680D/2026-12-17-all-website.md"
+      },
+      {
+        "kind": "warehouse",
+        "name": "Everllence logistics centre, 2 Tuas South Link 1",
+        "area": "Tuas South",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197701680D/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "197701680D",
+    "focus": "all",
+    "website": {
+      "url": "https://www.everllence.com/global/singapore",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197701680D/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "main offices and workshop at 29 Tuas Avenue 2, the registered address, per the company page and the ASMI member directory",
+      "snapshot": "company-check/evidence/197701680D/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Formerly MAN Energy Solutions Singapore. The company's Singapore page says about 200 people work at 29 Tuas Avenue 2, against around 250 for Singapore on the careers page. The group (Everllence SE) states some 15,000 staff at over 120 sites, not counted. No revenue amount found. A similar domain, everllences.com, is rated suspicious by one automated scanner; no link to impersonation of this company was shown. Adverse and MAS checks were by web search on the name only; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}
