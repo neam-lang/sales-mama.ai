@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/197200615N/beauty-goldsmiths-jewellers-pte-ltd
+- Item date: 2026-10-07 (last scan shown on page)
+- Headline: Beauty Goldsmiths & Jewellers (Pte) Ltd, directory profile
+- Summary: Third-party directory profile matched by UEN, built from public registry data. It shows a live jewellery manufacturer and wholesaler registered in 1972. No website or phone is listed. There are no reviews, flags or scam reports at the scan date. The profile is unclaimed.
+- Supports: R1 adverse (none found)

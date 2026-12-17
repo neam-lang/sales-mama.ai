@@ -167,7 +167,7 @@
     "uen": "197200409R",
     "focus": "all",
     "mas_alert": false,
-    "notes": "No official website, contact page, job posting, headcount, revenue, site list or dated activity found in web searches. The only page matched by UEN is a directory profile (scam.sg, scanned 2026-10-07) that repeats registry data, so it does not show an operating premises. Similarly named MPS Singapore, MPS Limited (Singapore Branch), MPS SG and MPS APAC are different entities and were not counted. The MAS result means no entry surfaced in web search; the list itself was not queried.",
+    "notes": "No website confirmed. RecordOwl (UEN match) attaches mpssolutions.com.sg, but that site's home, about and contact pages name only MPS Solutions Pte Ltd (a separate entity, 201008943H, set up 2010, at Paya Ubi) and never MPS Services, its UEN or Sims Drive, so it was not used. No operating premises, job posting, headcount, revenue, site list or dated activity found for this entity. Other MPS-named companies were not counted. Adverse check: name searches plus a UEN-matched scam.sg profile (scanned 2026-10-07, no reports). The MAS result means no entry surfaced in web search; the list itself was not queried.",
     "suspicious": [],
     "searched": [
       "adverse",

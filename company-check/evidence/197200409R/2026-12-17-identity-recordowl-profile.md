@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/mps-services-pte-ltd
+- Item date: 2026-10-25 (record last changed)
+- Headline: MPS Services (Pte) Ltd, RecordOwl profile
+- Summary: Third-party directory profile matched by UEN. It attaches mpssolutions.com.sg and a fixed-line number to the company, and notes that two other entities share the same website. It says the address moved from Cecil Street to Sims Drive in December 2020. No jobs or news are listed.
+- Supports: A3 website (unconfirmed lead)

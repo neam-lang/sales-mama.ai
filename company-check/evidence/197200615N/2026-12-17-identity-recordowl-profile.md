@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/beauty-goldsmiths-jewellers-pte-ltd
+- Item date: 2026-10-29 (record last changed)
+- Headline: Beauty Goldsmiths & Jewellers (Pte) Ltd, RecordOwl profile
+- Summary: Third-party directory profile matched by UEN. It lists beautyjewels.com.sg, a domain registered in 1998, and a fixed-line number. The site is described as offering jewellery sets with diamonds and other stones, though the overview wrongly mentions wedding services. No jobs or news are listed.
+- Supports: A3 website

@@ -1,0 +1,5 @@
+- URL: https://www.mpssolutions.com.sg/contact-us/
+- Item date: unknown (footer says 2020; seen 2026-12-17)
+- Headline: Contact page of MPS Solutions Pte Ltd
+- Summary: The site names only MPS Solutions Pte Ltd, an IT firm set up in 2010 within McLink Group, at an office in Paya Ubi Industrial Park. The home, about and contact pages do not mention MPS Services, its UEN or Sims Drive. The directory link to this company is therefore not confirmed.
+- Supports: A3 website (not confirmed as this company)

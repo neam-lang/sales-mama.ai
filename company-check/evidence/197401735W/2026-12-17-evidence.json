@@ -1,0 +1,6 @@
+{"uen": "197401735W", "focus": "all",
+ "website": {"url": "https://www.freightlinks.net/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/197401735W/2026-12-17-all-freightlinks-website.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "RecordOwl lists the website for this UEN, but its home page (the only page read) names sister company Freight Links Express Pte Ltd, not this one. Part of Vibrant Group per SGX search snippets. A 2019 group annual report snippet places the company at 33/35 Penjuru Lane (snapshot 2026-12-17-all-vibrant-ar2019-snippet.md); too old to count as a current site, so premises are not confirmed. The group's FY2026 annual report could not be opened. No headcount, MyCareersFuture postings, revenue or recent activity found for this entity. Adverse and MAS alert list checked by name through web search only; the MAS list itself was not opened.",
+ "suspicious": []}

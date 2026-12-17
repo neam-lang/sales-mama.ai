@@ -1,0 +1,7 @@
+{"uen": "197601880H", "focus": "all",
+ "website": {"url": "https://www.cargill.co.jp/en", "snapshot": "company-check/evidence/197601880H/2026-12-17-all-recordowl-listing.md"},
+ "premises": {"seen": false, "detail": "only a registry-derived listing shows the registered address at CapitaGreen; not confirmed by a company page", "snapshot": "company-check/evidence/197601880H/2026-12-17-all-recordowl-listing.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "cargill.co.jp/en is a group site (Cargill in Japan) listed for this UEN by RecordOwl; the one page tried on it was refused (HTTP 403), so whether it shows the legal name or UEN is unknown. The Cargill link rests on RecordOwl alone. No job postings, headcount, revenue, sites or recent activity found for this entity. Adverse and MAS alert list checked by name through web search only.",
+ "suspicious": []}

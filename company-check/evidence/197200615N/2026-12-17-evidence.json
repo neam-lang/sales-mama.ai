@@ -1,0 +1,9 @@
+{
+  "uen": "197200615N",
+  "focus": "all",
+  "website": {"url": "https://www.beautyjewels.com.sg", "snapshot": "company-check/evidence/197200615N/2026-12-17-identity-recordowl-profile.md"},
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Website comes from a UEN-matched RecordOwl profile only; the site did not load on 2026-12-17 (connection failed), so whether it shows the name or UEN is unknown. A search summary of RecordOwl mentioned an employee change from 3 to 20 in July 2025, but the fetched page showed no employee count, and 20 equals the registered officer count on scam.sg, so it was not used. No operating premises, job posting, revenue, outlet or dated activity found. Beauty Jewels (47625800J) is a different entity. The MAS result means no entry surfaced in web search; the list itself was not queried.",
+  "suspicious": []
+}
