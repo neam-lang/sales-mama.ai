@@ -1015,3 +1015,4 @@
 - [2026-12-17 17:27] check | praveen | company-check/197600419D | Caution (55/100)
 - [2026-12-17 17:27] check | praveen | company-check/197101137C | Red flag (70/100)
 - [2026-12-17 17:27] check | praveen | company-check/197601880H | Caution (55/100)
+- [2026-12-17 17:27] check | praveen | company-check/197101238G | Caution (55/100)

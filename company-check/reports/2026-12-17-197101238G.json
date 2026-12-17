@@ -1,0 +1,184 @@
+{
+  "query": "197101238G",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197101238G",
+  "name": "HONG JOO ENTERPRISE PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1971-11-06",
+  "ssic": "47723 ",
+  "address": "230 VICTORIA STREET #15-01 BUGIS JUNCTION TOWERS Singapore 188024",
+  "verdict": "Caution",
+  "score": 55,
+  "reasons": [
+    "Physical or virtual: 128 live entities share this address: corporate secretary or virtual office",
+    "Premises seen: Only registry-derived profiles repeat the registered Bugis Junction Towers unit, which RecordOwl says is shared by 127 live entities (Scam.SG counts 334); no shop or business listing under this name was found"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197101238G by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-03-24 (7 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1971-11-06 (55.1 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 18",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "128 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "Only registry-derived profiles repeat the registered Bugis Junction Towers unit, which RecordOwl says is shared by 127 live entities (Scam.SG counts 334); no shop or business listing under this name was found",
+      "source": "company-check/evidence/197101238G/2026-12-17-all-recordowl-listing.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "197101238G",
+    "focus": "all",
+    "date": "2026-12-17",
+    "premises": {
+      "seen": false,
+      "detail": "Only registry-derived profiles repeat the registered Bugis Junction Towers unit, which RecordOwl says is shared by 127 live entities (Scam.SG counts 334); no shop or business listing under this name was found",
+      "snapshot": "company-check/evidence/197101238G/2026-12-17-all-recordowl-listing.md"
+    },
+    "mas_alert": false,
+    "notes": "No confirmed website: RecordOwl lists hongsoon.com.sg, but describes it as a bathroom-wares seller, and www.hongsoon.com.sg did not resolve, so it is not used. Registered as a Chinese medicine retailer, but no shop trading as Hong Joo was found; it may trade under another name. No MyCareersFuture posting, headcount, revenue or recent activity found by search. Similar names (Heng Joo Enterprise, Hong Joo Heng Provision) are different entities. Scam.SG shows no reports as of 2026-10-07 (company-check/evidence/197101238G/2026-12-17-all-scamsg-profile.md). Adverse check was by name through web search. MAS Investor Alert List search for 'hong joo' returned 0 results on 2026-12-17 (company-check/evidence/197101238G/2026-12-17-all-mas-ial-search.md).",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises"
+    ]
+  }
+}
