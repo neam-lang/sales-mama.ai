@@ -1,0 +1,215 @@
+{
+  "query": "202245708Z",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202245708Z",
+  "name": "WEART PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2022-12-23",
+  "ssic": "85609 ",
+  "address": "176 ORCHARD ROAD #04-02 THE CENTREPOINT Singapore 238843",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202245708Z by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-09-01 (1 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2022-12-23 (4.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 23",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "3 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "art studio at The Centrepoint #04-02/03 per a mall directory listing; includes the registered unit #04-02",
+      "source": "company-check/evidence/202245708Z/2026-12-17-all-mall-listing.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "https://weart.sg/: identity not checked",
+      "source": "company-check/evidence/202245708Z/2026-12-17-all-company-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. reported as partner in The Centrepoint's art event (23 March to 2 April 2026), leading public workshops",
+      "source": "company-check/evidence/202245708Z/2026-12-17-all-centrestage-march-2026.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): Orchard (SingMalls directory)",
+      "source": "company-check/evidence/202245708Z/2026-12-17-all-mall-listing.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): Orchard (SingMalls directory)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "WeArt Studio, The Centrepoint",
+          "area": "Orchard",
+          "count": null,
+          "source": "SingMalls directory",
+          "snapshot": "company-check/evidence/202245708Z/2026-12-17-all-mall-listing.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-03-27",
+        "what": "reported as partner in The Centrepoint's art event (23 March to 2 April 2026), leading public workshops",
+        "snapshot": "company-check/evidence/202245708Z/2026-12-17-all-centrestage-march-2026.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "WeArt Studio, The Centrepoint",
+        "area": "Orchard",
+        "count": null,
+        "source": "SingMalls directory",
+        "snapshot": "company-check/evidence/202245708Z/2026-12-17-all-mall-listing.md"
+      }
+    ],
+    "uen": "202245708Z",
+    "focus": "all",
+    "website": {
+      "url": "https://weart.sg/",
+      "snapshot": "company-check/evidence/202245708Z/2026-12-17-all-company-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "art studio at The Centrepoint #04-02/03 per a mall directory listing; includes the registered unit #04-02",
+      "snapshot": "company-check/evidence/202245708Z/2026-12-17-all-mall-listing.md"
+    },
+    "mas_alert": false,
+    "notes": "The studio is matched to this entity by brand name and the registered unit; no source read shows the legal name or UEN. Only page titles on weart.sg could be read, so whether it shows the legal name or UEN is unknown. No headcount or revenue found; a web search for job postings found none, but MyCareersFuture is poorly covered by the search tool. Our Art Studio is a different business and was not counted. Adverse and MAS alert checks were by name through web search only.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites"
+    ]
+  }
+}

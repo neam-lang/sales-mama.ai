@@ -1,0 +1,237 @@
+{
+  "query": "202223542G",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202223542G",
+  "name": "AMAN MEDICAL CENTRE PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2022-07-06",
+  "ssic": "86201 ",
+  "address": "228 CHANGI ROAD #01-01 ICON@CHANGI Singapore 419741",
+  "verdict": "Caution",
+  "score": 80,
+  "reasons": [
+    "Website identity: https://amanmedical.com.sg/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202223542G by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2025-10-08 (12 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-10-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2022-07-06 (4.4 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 41",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "clinic at the registered address, 228 Changi Road #01-01 ICON@Changi, per the company site; a directory also shows an outpatient licence for one outlet",
+      "source": "company-check/evidence/202223542G/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "4 doctors listed on the about page; nurses and support staff are not counted · company site",
+      "source": "company-check/evidence/202223542G/2026-12-17-all-about-page.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://amanmedical.com.sg/: name/UEN not shown",
+      "source": "company-check/evidence/202223542G/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 clinic (single site): Changi Road (ICON@Changi) (company site)",
+      "source": "company-check/evidence/202223542G/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 4,
+        "max": null,
+        "detail": "4 doctors listed on the about page; nurses and support staff are not counted",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202223542G/2026-12-17-all-about-page.md",
+        "text": "4 doctors listed on the about page; nurses and support staff are not counted · company site"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 clinic (single site): Changi Road (ICON@Changi) (company site)",
+      "items": [
+        {
+          "kind": "clinic",
+          "name": "Aman Medical Centre",
+          "area": "Changi Road (ICON@Changi)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202223542G/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 4,
+        "max": null,
+        "detail": "4 doctors listed on the about page; nurses and support staff are not counted",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202223542G/2026-12-17-all-about-page.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "clinic",
+        "name": "Aman Medical Centre",
+        "area": "Changi Road (ICON@Changi)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202223542G/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "202223542G",
+    "focus": "all",
+    "website": {
+      "url": "https://amanmedical.com.sg/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202223542G/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "clinic at the registered address, 228 Changi Road #01-01 ICON@Changi, per the company site; a directory also shows an outpatient licence for one outlet",
+      "snapshot": "company-check/evidence/202223542G/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "The site shows the trading name Aman Medical Centre without Pte. Ltd. or the UEN; a directory ties the domain to the UEN. No activity datable to the last 12 months: two site news posts say 5 November with no year. Formerly named Myclnq Medical@jurong (directory, matched by UEN). For human review: in July 2022 MOH withdrew MediSave accreditation from a similarly named clinic, MYCLNQ Medical in Ang Mo Kio; the notice gives no UEN and does not mention this company, so it is not counted as adverse, and any past group link is unconfirmed (company-check/evidence/202223542G/2026-12-17-all-moh-context.md). No revenue or MyCareersFuture posting found. Adverse and MAS alert checks were through web search only; adverse was checked under the current and former brand names, MAS under the current name only, and the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "query": "202210193R",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202210193R",
+  "name": "PANCARE MEDICAL (SERANGOON) PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2022-03-24",
+  "ssic": "86201 MEDICAL GP SERVICES",
+  "address": "3 LORONG LEW LIAN #01-70 LEW LIAN GARDENS Singapore 531003",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202210193R by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-09-28 (1 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2022-03-24 (4.7 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 53",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Serangoon clinic at the registered address per the group's locations page",
+      "source": "company-check/evidence/202210193R/2026-12-17-all-clinic-locations.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://pancaremedical.sg/ shows the legal name",
+      "source": "company-check/evidence/202210193R/2026-12-17-all-privacy-policy.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. clinic group posted a vaccination notice on its home page (group-wide, not specific to Serangoon)",
+      "source": "company-check/evidence/202210193R/2026-12-17-all-vaccination-notice.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 clinic (single site): Serangoon (Lorong Lew Lian) (company site)",
+      "source": "company-check/evidence/202210193R/2026-12-17-all-clinic-locations.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 clinic (single site): Serangoon (Lorong Lew Lian) (company site)",
+      "items": [
+        {
+          "kind": "clinic",
+          "name": "PanCare Medical (Serangoon)",
+          "area": "Serangoon (Lorong Lew Lian)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202210193R/2026-12-17-all-clinic-locations.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-11-25",
+        "what": "clinic group posted a vaccination notice on its home page (group-wide, not specific to Serangoon)",
+        "snapshot": "company-check/evidence/202210193R/2026-12-17-all-vaccination-notice.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "clinic",
+        "name": "PanCare Medical (Serangoon)",
+        "area": "Serangoon (Lorong Lew Lian)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202210193R/2026-12-17-all-clinic-locations.md"
+      }
+    ],
+    "uen": "202210193R",
+    "focus": "all",
+    "website": {
+      "url": "https://pancaremedical.sg/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202210193R/2026-12-17-all-privacy-policy.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Serangoon clinic at the registered address per the group's locations page",
+      "snapshot": "company-check/evidence/202210193R/2026-12-17-all-clinic-locations.md"
+    },
+    "mas_alert": false,
+    "notes": "Website is shared by the PanCare group; its privacy policy names this legal entity. The group's other eight clinics and its transitional care facilities are separate and not counted. The Serangoon clinic opened in 2022 per the group (company-check/evidence/202210193R/2026-12-17-all-milestones.md). Job postings found were for Pancare Medical Clinic Pte. Ltd. or the group, not this entity, so no headcount. The team page shows nine clinic doctors group-wide with no split by clinic. No revenue found. Adverse and MAS alert checks were by the group name through web search only; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

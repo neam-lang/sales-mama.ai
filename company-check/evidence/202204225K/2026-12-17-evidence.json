@@ -1,0 +1,8 @@
+{"uen": "202204225K", "focus": "all",
+ "website": {"url": "https://estuary.sg/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202204225K/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "restaurant at 9 Penang Road #01-08/09, the registered address, per its own site; a venue listing there names Estuary F&B Pte Ltd", "snapshot": "company-check/evidence/202204225K/2026-12-17-all-website.md"},
+ "sites": [{"kind": "outlet", "name": "Estuary Restaurant & Bar", "area": "Penang Road / Dhoby Ghaut", "count": null, "source": "company site", "snapshot": "company-check/evidence/202204225K/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The site shows the trading name only; the link to the legal entity is a Tagvenue listing (company-check/evidence/202204225K/2026-12-17-all-venue-listing.md). The earlier Palais Renaissance outlet was reportedly replaced by this one in July 2025 and is not counted (company-check/evidence/202204225K/2026-12-17-all-relocation.md). One foundit.sg posting for an assistant restaurant manager appeared in search, but its date is unknown and the page did not load, so it is not counted as headcount. No dated activity within 12 months and no revenue found. Adverse check was by trading name and address, MAS alert check by company name, both through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

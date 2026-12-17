@@ -1,0 +1,9 @@
+{"uen": "202210193R", "focus": "all",
+ "website": {"url": "https://pancaremedical.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202210193R/2026-12-17-all-privacy-policy.md"},
+ "premises": {"seen": true, "detail": "Serangoon clinic at the registered address per the group's locations page", "snapshot": "company-check/evidence/202210193R/2026-12-17-all-clinic-locations.md"},
+ "sites": [{"kind": "clinic", "name": "PanCare Medical (Serangoon)", "area": "Serangoon (Lorong Lew Lian)", "count": null, "source": "company site", "snapshot": "company-check/evidence/202210193R/2026-12-17-all-clinic-locations.md"}],
+ "activity": [{"date": "2026-11-25", "what": "clinic group posted a vaccination notice on its home page (group-wide, not specific to Serangoon)", "snapshot": "company-check/evidence/202210193R/2026-12-17-all-vaccination-notice.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website is shared by the PanCare group; its privacy policy names this legal entity. The group's other eight clinics and its transitional care facilities are separate and not counted. The Serangoon clinic opened in 2022 per the group (company-check/evidence/202210193R/2026-12-17-all-milestones.md). Job postings found were for Pancare Medical Clinic Pte. Ltd. or the group, not this entity, so no headcount. The team page shows nine clinic doctors group-wide with no split by clinic. No revenue found. Adverse and MAS alert checks were by the group name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

@@ -1,0 +1,8 @@
+{"uen": "202217157D", "focus": "all",
+ "premises": {"seen": true, "detail": "motor directory lists the dealer at the registered address, 12 Tampines North Drive 4 #03-05A", "snapshot": "company-check/evidence/202217157D/2026-12-17-all-motorist-listing.md"},
+ "sites": [{"kind": "site", "name": "Quadz Motor, Stellar @ Tampines", "area": "Tampines North", "count": null, "source": "Motorist.sg directory", "snapshot": "company-check/evidence/202217157D/2026-12-17-all-motorist-listing.md"}],
+ "activity": [{"date": "2026-10-25", "what": "registered address moved to 12 Tampines North Drive 4 #03-05A (registry change, per third-party directory)", "snapshot": "company-check/evidence/202217157D/2026-12-17-all-directory-profile.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Formerly Luxe Performance (Pte. Ltd.); adverse searches covered both names, the MAS search only the current name. No website, headcount, revenue, job postings or news found, and no vehicle stock was visible. A scam-checking site, matched by UEN, showed no reports as at 2026-09-17 (company-check/evidence/202217157D/2026-12-17-all-scam-sg-profile.md). Other adverse and MAS checks were by name through web search only; the MAS list itself could not be queried.",
+ "suspicious": []}

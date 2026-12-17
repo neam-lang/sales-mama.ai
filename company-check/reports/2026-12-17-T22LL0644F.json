@@ -1,0 +1,254 @@
+{
+  "query": "T22LL0644F",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T22LL0644F",
+  "name": "BAKER BOTTS (SINGAPORE) LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2022-06-23",
+  "ssic": "69101 ",
+  "address": "10 COLLYER QUAY #35-01 OCEAN FINANCIAL CENTRE Singapore 049315",
+  "verdict": "Likely legitimate",
+  "score": 85,
+  "reasons": [
+    "Website identity: https://www.bakerbotts.com/geographies/singapore: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T22LL0644F by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-12-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2022-06-23 (4.5 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 04",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Singapore office at the registered address, 10 Collyer Quay Level 35-01, per the firm's own site",
+      "source": "company-check/evidence/T22LL0644F/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "seven-lawyer Singapore office at launch in May 2023; lawyers only, and dated · company press release",
+      "source": "company-check/evidence/T22LL0644F/2026-12-17-all-office-launch.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.bakerbotts.com/geographies/singapore: name/UEN not shown",
+      "source": "company-check/evidence/T22LL0644F/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "3 item(s) in 12 months, e.g. Singapore practice ranked in Chambers Asia-Pacific 2027 (company release)",
+      "source": "company-check/evidence/T22LL0644F/2026-12-17-all-chambers-2027.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Raffles Place / Collyer Quay (company site)",
+      "source": "company-check/evidence/T22LL0644F/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 7,
+        "max": null,
+        "detail": "seven-lawyer Singapore office at launch in May 2023; lawyers only, and dated",
+        "source": "company press release",
+        "date": "2023-05",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T22LL0644F/2026-12-17-all-office-launch.md",
+        "text": "seven-lawyer Singapore office at launch in May 2023; lawyers only, and dated · company press release"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Raffles Place / Collyer Quay (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Baker Botts Singapore",
+          "area": "Raffles Place / Collyer Quay",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/T22LL0644F/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-12-10",
+        "what": "Singapore practice ranked in Chambers Asia-Pacific 2027 (company release)",
+        "snapshot": "company-check/evidence/T22LL0644F/2026-12-17-all-chambers-2027.md"
+      },
+      {
+        "date": "2026-03-18",
+        "what": "added an international arbitration partner in Singapore (company release)",
+        "snapshot": "company-check/evidence/T22LL0644F/2026-12-17-all-arbitration-partner.md"
+      },
+      {
+        "date": "2026-01-08",
+        "what": "corporate practice hire in Singapore (trade press)",
+        "snapshot": "company-check/evidence/T22LL0644F/2026-12-17-all-corporate-hire.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 7,
+        "max": null,
+        "detail": "seven-lawyer Singapore office at launch in May 2023; lawyers only, and dated",
+        "source": "company press release",
+        "date": "2023-05",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T22LL0644F/2026-12-17-all-office-launch.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Baker Botts Singapore",
+        "area": "Raffles Place / Collyer Quay",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/T22LL0644F/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "T22LL0644F",
+    "focus": "all",
+    "website": {
+      "url": "https://www.bakerbotts.com/geographies/singapore",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T22LL0644F/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Singapore office at the registered address, 10 Collyer Quay Level 35-01, per the firm's own site",
+      "snapshot": "company-check/evidence/T22LL0644F/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "The pages read name the global firm Baker Botts L.L.P., not the Singapore LLP or its UEN; the link is by name and exact unit address. The current Singapore headcount is probably above 7: a September 2025 release names 13 lawyers in an award-winning team, but states a Singapore base only for the partners (company-check/evidence/T22LL0644F/2026-12-17-all-award-team.md). Global firm figures (about 680 lawyers) are group-level and not counted. The firm warns of look-alike domains and impersonators; this is context, not adverse (company-check/evidence/T22LL0644F/2026-12-17-all-fraud-alert.md). No Singapore revenue or MyCareersFuture posting found. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

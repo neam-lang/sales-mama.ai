@@ -1,0 +1,196 @@
+{
+  "query": "T22LL1236J",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T22LL1236J",
+  "name": "OZZY & FRIENDS LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2022-12-10",
+  "ssic": "96095 DAYCARE FOR DOGS",
+  "address": "Private residential address, postal sector 78",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Website identity: https://www.ozzyandfriends.sg/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T22LL1236J by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-12-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2022-12-10 (4.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 78",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "website shows a visiting location in postal sector 78, the same sector as the registration; home-based, so the address is not recorded",
+      "source": "company-check/evidence/T22LL1236J/2026-12-17-all-company-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.ozzyandfriends.sg/: name/UEN not shown",
+      "source": "company-check/evidence/T22LL1236J/2026-12-17-all-company-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. latest date in photo filenames on the company website (weak sign of updates, not a dated post)",
+      "source": "company-check/evidence/T22LL1236J/2026-12-17-all-company-website.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-04-13",
+        "what": "latest date in photo filenames on the company website (weak sign of updates, not a dated post)",
+        "snapshot": "company-check/evidence/T22LL1236J/2026-12-17-all-company-website.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "T22LL1236J",
+    "focus": "all",
+    "website": {
+      "url": "https://www.ozzyandfriends.sg/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T22LL1236J/2026-12-17-all-company-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "website shows a visiting location in postal sector 78, the same sector as the registration; home-based, so the address is not recorded",
+      "snapshot": "company-check/evidence/T22LL1236J/2026-12-17-all-company-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Home, about and pricing pages show the brand Ozzy & Friends without LLP or a UEN; a Jotform registration form for the same daycare names Ozzy & Friends LLP (company-check/evidence/T22LL1236J/2026-12-17-all-registration-form.md). No source read shows the UEN. Registered at a private residential address, so there are no outlets to list and the address was not searched for or stored. No headcount or revenue found; MyCareersFuture was not searched by site. No licence mention was seen on the about page, and licensing was not checked. Adverse and MAS alert checks were by name through web search only.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}

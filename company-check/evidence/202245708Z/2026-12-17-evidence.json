@@ -1,0 +1,9 @@
+{"uen": "202245708Z", "focus": "all",
+ "website": {"url": "https://weart.sg/", "snapshot": "company-check/evidence/202245708Z/2026-12-17-all-company-website.md"},
+ "premises": {"seen": true, "detail": "art studio at The Centrepoint #04-02/03 per a mall directory listing; includes the registered unit #04-02", "snapshot": "company-check/evidence/202245708Z/2026-12-17-all-mall-listing.md"},
+ "sites": [{"kind": "site", "name": "WeArt Studio, The Centrepoint", "area": "Orchard", "count": null, "source": "SingMalls directory", "snapshot": "company-check/evidence/202245708Z/2026-12-17-all-mall-listing.md"}],
+ "activity": [{"date": "2026-03-27", "what": "reported as partner in The Centrepoint's art event (23 March to 2 April 2026), leading public workshops", "snapshot": "company-check/evidence/202245708Z/2026-12-17-all-centrestage-march-2026.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The studio is matched to this entity by brand name and the registered unit; no source read shows the legal name or UEN. Only page titles on weart.sg could be read, so whether it shows the legal name or UEN is unknown. No headcount or revenue found; a web search for job postings found none, but MyCareersFuture is poorly covered by the search tool. Our Art Studio is a different business and was not counted. Adverse and MAS alert checks were by name through web search only.",
+ "suspicious": []}
