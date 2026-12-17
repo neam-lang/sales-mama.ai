@@ -1,0 +1,176 @@
+{
+  "query": "202625449R",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202625449R",
+  "name": "WEI XUN TIPSY PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2026-06-07",
+  "ssic": "56130 ",
+  "address": "515 SERANGOON ROAD #02-00 Singapore 218155",
+  "verdict": "Caution",
+  "score": 60,
+  "reasons": [
+    "Age: new company: registered 2026-06-07 (6 months)"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202625449R by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "incorporated 2026-06-07 (6 months): first annual return not due",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-12-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "warn",
+      "detail": "new company: registered 2026-06-07 (6 months)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 21",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "202625449R",
+    "focus": "all",
+    "mas_alert": false,
+    "notes": "No website, venue listing at the registered unit, job ads, headcount, revenue, sites or recent activity found by web search. Incorporated 2026-06-07 as a pub operator; Crystal Bell KTV Nightclub is listed at #01-01 under the same postal code, and no source states a link (company-check/evidence/202625449R/2026-12-17-all-recordowl-listing.md). Scam.SG shows no reports as of 2026-09-17 (company-check/evidence/202625449R/2026-12-17-all-scamsg-profile.md). Tipsy Collective and its outlets and court cases, Tipsy Mao, Tipsy Taps and Tipsy Ventures are different names with no link seen, and were not counted. Adverse and MAS checks were by web search; the MAS list itself was not queried. Whether a liquor or public entertainment licence is held was not checked.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert"
+    ]
+  }
+}

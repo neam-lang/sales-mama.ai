@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/wen-min-renovation-pte-ltd
+- Item date: 2026-11-19 (page last updated)
+- Headline: WEN MIN RENOVATION PTE. LTD. (directory profile of a different entity)
+- Summary: Third-party directory lists a separate live company, UEN 202415659M, incorporated April 2024, renovation contractor, registered since June 2026 at 8 Kaki Bukit Avenue 4 #07-29, Premier @ Kaki Bukit. Similar name and same unit number, but a different UEN and block number. The page shows no link to 202637814M.
+- Supports: P4 premises (context only; does not confirm this company's premises)
