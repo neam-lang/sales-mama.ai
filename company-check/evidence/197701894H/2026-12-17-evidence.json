@@ -1,0 +1,16 @@
+{"uen": "197701894H", "focus": "all",
+ "website": {"url": "https://www.jetaviation.com/singapore", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/197701894H/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "JobStreet profile under the exact legal name gives 1071 West Camp Road, Seletar Airport (postcode 797800, registered 797799)", "snapshot": "company-check/evidence/197701894H/2026-12-17-all-jobstreet.md"},
+ "headcount": [
+  {"kind": "news", "min": 300, "max": null, "detail": "more than 300 employees in Singapore, per trade news", "source": "Business Air News", "date": "2026-11", "estimate": false, "snapshot": "company-check/evidence/197701894H/2026-12-17-all-businessairnews.md"},
+  {"kind": "size_band", "min": 101, "max": 1000, "detail": "JobStreet company size band, seen in search results", "source": "JobStreet", "date": "2026-12", "estimate": true, "snapshot": "company-check/evidence/197701894H/2026-12-17-all-jobstreet.md"}],
+ "sites": [
+  {"kind": "site", "name": "Jet Aviation Singapore, Seletar (maintenance hangars and executive terminal)", "area": "Seletar", "count": null, "source": "company site", "snapshot": "company-check/evidence/197701894H/2026-12-17-all-website.md"},
+  {"kind": "site", "name": "Jet Aviation Changi ground services", "area": "Changi Airport", "count": null, "source": "company site", "snapshot": "company-check/evidence/197701894H/2026-12-17-all-website.md"}],
+ "activity": [
+  {"date": "2026-11-29", "what": "broke ground on two hangars, a refurbishment shop and an Asia-Pacific headquarters office at Seletar (news)", "snapshot": "company-check/evidence/197701894H/2026-12-17-all-businessairnews.md"},
+  {"date": "2026-03-12", "what": "signed a non-binding agreement with EDB and JTC to explore a hangar development at Seletar", "snapshot": "company-check/evidence/197701894H/2026-12-17-all-mou.md"}],
+ "adverse": [{"what": "PDPC voluntary undertaking after unauthorised access to five email accounts holding personal data, reported July 2024 (matched by exact legal name, not UEN)", "date": "2025-02-27", "about": "company", "snapshot": "company-check/evidence/197701894H/2026-12-17-all-pdpc.md"}],
+ "mas_alert": false,
+ "notes": "Website is the group's (Jet Aviation, owned by General Dynamics) and uses the brand only; the link to this entity rests on the brand and the Seletar address, and the Changi service is not tied to the legal name on the page. Activity date 2026-11-29 is the article date; the event was reported from 2026-11-24. Group headcount was excluded. No MyCareersFuture postings surfaced in search and no Singapore revenue was looked up. The MAS check was by web search on the name; the list itself was not queried.",
+ "suspicious": []}

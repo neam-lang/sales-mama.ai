@@ -1,0 +1,225 @@
+{
+  "query": "197800048Z",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197800048Z",
+  "name": "ADITYA BIRLA GLOBAL TRADING (SINGAPORE) PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1978-01-07",
+  "ssic": "46900 ",
+  "address": "65 CHULIA STREET #48-05/08 OCBC CENTRE Singapore 049513",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [
+    "Name changes: 3 former name(s)"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197800048Z by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-09-10 (1 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-10-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1978-01-07 (48.9 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 04",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "12 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at OCBC Centre, 65 Chulia Street per the group's company page; matches the registered address",
+      "source": "company-check/evidence/197800048Z/2026-12-17-all-group-site.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://adityabirla.com/businesses/companies/aditya-birla-global-trading shows the legal name",
+      "source": "company-check/evidence/197800048Z/2026-12-17-all-group-site.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. restarting iron ore trading suspended in 2022 (news, matched by trade name)",
+      "source": "company-check/evidence/197800048Z/2026-12-17-all-iron-ore.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "warn",
+      "detail": "3 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Chulia Street (postal sector 04) (group site)",
+      "source": "company-check/evidence/197800048Z/2026-12-17-all-group-site.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Chulia Street (postal sector 04) (group site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Aditya Birla Global Trading, OCBC Centre",
+          "area": "Chulia Street (postal sector 04)",
+          "count": null,
+          "source": "group site",
+          "snapshot": "company-check/evidence/197800048Z/2026-12-17-all-group-site.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-03-06",
+        "what": "restarting iron ore trading suspended in 2022 (news, matched by trade name)",
+        "snapshot": "company-check/evidence/197800048Z/2026-12-17-all-iron-ore.md"
+      },
+      {
+        "date": "2026",
+        "what": "bronze sponsor of CT Asia 2026 (event profile, exact date not shown)",
+        "snapshot": "company-check/evidence/197800048Z/2026-12-17-all-ct-asia.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Aditya Birla Global Trading, OCBC Centre",
+        "area": "Chulia Street (postal sector 04)",
+        "count": null,
+        "source": "group site",
+        "snapshot": "company-check/evidence/197800048Z/2026-12-17-all-group-site.md"
+      }
+    ],
+    "uen": "197800048Z",
+    "focus": "all",
+    "website": {
+      "url": "https://adityabirla.com/businesses/companies/aditya-birla-global-trading",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197800048Z/2026-12-17-all-group-site.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office at OCBC Centre, 65 Chulia Street per the group's company page; matches the registered address",
+      "snapshot": "company-check/evidence/197800048Z/2026-12-17-all-group-site.md"
+    },
+    "mas_alert": false,
+    "notes": "The website is a page on the parent group's site: it shows the trade name and former legal name (Swiss Singapore Overseas Enterprises Pte Ltd) with the registered address, not the full current legal name. abgtrading.com, named on the event profile, did not load (redirect loop). Worldwide figures only: 350+ staff in 23 geographies and turnover above US$7bn (event profile), US$6bn (group page); no Singapore-only headcount or revenue found. Adverse, look-alike and MAS checks were web searches by name; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

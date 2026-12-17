@@ -1,0 +1,10 @@
+{"uen": "197800048Z", "focus": "all",
+ "website": {"url": "https://adityabirla.com/businesses/companies/aditya-birla-global-trading", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197800048Z/2026-12-17-all-group-site.md"},
+ "premises": {"seen": true, "detail": "office at OCBC Centre, 65 Chulia Street per the group's company page; matches the registered address", "snapshot": "company-check/evidence/197800048Z/2026-12-17-all-group-site.md"},
+ "sites": [{"kind": "office", "name": "Aditya Birla Global Trading, OCBC Centre", "area": "Chulia Street (postal sector 04)", "count": null, "source": "group site", "snapshot": "company-check/evidence/197800048Z/2026-12-17-all-group-site.md"}],
+ "activity": [{"date": "2026-03-06", "what": "restarting iron ore trading suspended in 2022 (news, matched by trade name)", "snapshot": "company-check/evidence/197800048Z/2026-12-17-all-iron-ore.md"},
+              {"date": "2026", "what": "bronze sponsor of CT Asia 2026 (event profile, exact date not shown)", "snapshot": "company-check/evidence/197800048Z/2026-12-17-all-ct-asia.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website is a page on the parent group's site: it shows the trade name and former legal name (Swiss Singapore Overseas Enterprises Pte Ltd) with the registered address, not the full current legal name. abgtrading.com, named on the event profile, did not load (redirect loop). Worldwide figures only: 350+ staff in 23 geographies and turnover above US$7bn (event profile), US$6bn (group page); no Singapore-only headcount or revenue found. Adverse, look-alike and MAS checks were web searches by name; the MAS list itself was not queried.",
+ "suspicious": []}
