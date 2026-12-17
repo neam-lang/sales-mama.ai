@@ -1,0 +1,225 @@
+{
+  "query": "202622544G",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202622544G",
+  "name": "BLAFINK PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2026-05-20",
+  "ssic": "47531 ",
+  "address": "68 KALLANG PUDDING ROAD #03-03 SYH LOGISTICS BUILDING Singapore 349327",
+  "verdict": "Likely legitimate",
+  "score": 70,
+  "reasons": [
+    "Age: new company: registered 2026-05-20 (7 months)"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202622544G by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "incorporated 2026-05-20 (7 months): first annual return not due",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "warn",
+      "detail": "new company: registered 2026-05-20 (7 months)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 34",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "customer studio (3,800 sq ft, per the company) at the registered address and unit, per the site's studio page",
+      "source": "company-check/evidence/202622544G/2026-12-17-all-website-studio.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.blafink.com shows the UEN",
+      "source": "company-check/evidence/202622544G/2026-12-17-all-website-terms.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. published a customer sofa project on its blog, after other project posts on 23 and 30 November and 1 December (company site)",
+      "source": "company-check/evidence/202622544G/2026-12-17-all-website-projects.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Kallang Pudding Road (company site)",
+      "source": "company-check/evidence/202622544G/2026-12-17-all-website-studio.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Kallang Pudding Road (company site)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "Blafink studio",
+          "area": "Kallang Pudding Road",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202622544G/2026-12-17-all-website-studio.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-12-17",
+        "what": "published a customer sofa project on its blog, after other project posts on 23 and 30 November and 1 December (company site)",
+        "snapshot": "company-check/evidence/202622544G/2026-12-17-all-website-projects.md"
+      },
+      {
+        "date": "2026-11-21",
+        "what": "website terms of service took effect, issued under this UEN (company site)",
+        "snapshot": "company-check/evidence/202622544G/2026-12-17-all-website-terms.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "Blafink studio",
+        "area": "Kallang Pudding Road",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202622544G/2026-12-17-all-website-studio.md"
+      }
+    ],
+    "uen": "202622544G",
+    "focus": "all",
+    "website": {
+      "url": "https://www.blafink.com",
+      "shows_name": true,
+      "shows_uen": true,
+      "snapshot": "company-check/evidence/202622544G/2026-12-17-all-website-terms.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "customer studio (3,800 sq ft, per the company) at the registered address and unit, per the site's studio page",
+      "snapshot": "company-check/evidence/202622544G/2026-12-17-all-website-studio.md"
+    },
+    "mas_alert": false,
+    "notes": "The Blafink brand is older than this company (incorporated 20 May 2026). A third-party page ties the brand and web domain to Fur and Fur Pte Ltd, and a directory lists a live Fur and Fur Pte. Ltd. at the same unit; no page read states how the two companies are related or whether the business was transferred. That third-party page's band of 1-10 staff and undated modelled revenue of about $427,775 (currency not stated) are for the Fur and Fur brand entry, so they are not counted. Older brand addresses at Tai Seng Avenue and Eunos Avenue 7 in search results are not counted as sites. No job postings found. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}
