@@ -1,0 +1,8 @@
+{"uen": "197802703H", "focus": "all",
+ "website": {"url": "https://www.integrate.com.sg/", "shows_name": true, "shows_uen": true, "snapshot": "company-check/evidence/197802703H/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "22 Pioneer Crescent per company website, not the 100 Tras Street address supplied; Tras Street not seen on the website", "snapshot": "company-check/evidence/197802703H/2026-12-17-all-website.md"},
+ "sites": [{"kind": "site", "name": "Integrate, 22 Pioneer Crescent", "area": "Pioneer (62)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197802703H/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Address differs: website and two directories show 22 Pioneer Crescent (#06-07 per directories), input shows 100 Tras Street; which is current in the register was not checked. Use of the Pioneer unit (office or warehouse) is not stated. Integrate Engineers Pte Ltd (201303704H) is a different company; its job and profile pages were not counted. LTA approval is the company's own claim. No headcount, revenue, job postings or dated activity found.",
+ "suspicious": []}

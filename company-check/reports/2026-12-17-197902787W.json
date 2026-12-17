@@ -1,0 +1,182 @@
+{
+  "query": "197902787W",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197902787W",
+  "name": "EKKO METAL ENGINEERING (PTE) LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1979-09-18",
+  "ssic": "25999 ",
+  "address": "8 TUAS SOUTH STREET 3 Singapore 638050",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [
+    "Premises seen: only directory listings show Tuas South Street 3, with an office phone number; one gives both no. 8 (registered) and no. 6; no company page or independent listing confirms either"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197902787W by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-06-30 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1979-09-18 (47.2 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 63",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "only directory listings show Tuas South Street 3, with an office phone number; one gives both no. 8 (registered) and no. 6; no company page or independent listing confirms either",
+      "source": "company-check/evidence/197902787W/2026-12-17-all-profile.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "197902787W",
+    "focus": "all",
+    "premises": {
+      "seen": false,
+      "detail": "only directory listings show Tuas South Street 3, with an office phone number; one gives both no. 8 (registered) and no. 6; no company page or independent listing confirms either",
+      "snapshot": "company-check/evidence/197902787W/2026-12-17-all-profile.md"
+    },
+    "mas_alert": false,
+    "notes": "No website, staff figure or revenue found. A search excerpt of RecordOwl showed two undated openings (delivery driver, factory worker), but the opened page showed none, so they are not counted as activity or headcount. RecordOwl's 6 to 17 change is officers, not employees. MAS check rests on search results; the list was not opened (snapshot 2026-12-17-all-risk.md).",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises"
+    ]
+  }
+}

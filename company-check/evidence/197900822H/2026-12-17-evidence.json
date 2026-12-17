@@ -1,0 +1,8 @@
+{"uen": "197900822H", "focus": "all",
+ "website": {"url": "https://www.millice.com.sg/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/197900822H/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "Singapore office at the registered Techplace 1 unit per the site's contact page; same address on SEMI and EMIS listings", "snapshot": "company-check/evidence/197900822H/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "Millice Singapore office, Techplace 1", "area": "Ang Mo Kio (56)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197900822H/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website tied to this company by the registered address; the two pages read show only the brand 'Millice', not the legal name or UEN. EMIS reports net sales down 36.35% in its latest year (2025) with no absolute figure, so no revenue is listed. Overseas offices (Malaysia, Thailand, China, Japan) not counted. SEMICON SEA 2026 exhibitor was the Malaysian affiliate, not this entity. No headcount, job postings or dated 2026 activity found. MAS check is by web search, list not opened.",
+ "suspicious": []}

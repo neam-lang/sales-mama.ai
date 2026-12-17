@@ -1,0 +1,211 @@
+{
+  "query": "197802703H",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197802703H",
+  "name": "INTEGRATE PRIVATE LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1978-10-20",
+  "ssic": "46639 SALE OF ALUMINIUM RAILING, ALUMINIUM LOUVER AND FACADE WINDOWS",
+  "address": "100 TRAS STREET #18-01 100 AM Singapore 079027",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197802703H by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-01 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1978-10-20 (48.2 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 07",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "9 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "22 Pioneer Crescent per company website, not the 100 Tras Street address supplied; Tras Street not seen on the website",
+      "source": "company-check/evidence/197802703H/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.integrate.com.sg/ shows the UEN",
+      "source": "company-check/evidence/197802703H/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): Pioneer (62) (company site)",
+      "source": "company-check/evidence/197802703H/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): Pioneer (62) (company site)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "Integrate, 22 Pioneer Crescent",
+          "area": "Pioneer (62)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197802703H/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "Integrate, 22 Pioneer Crescent",
+        "area": "Pioneer (62)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197802703H/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "197802703H",
+    "focus": "all",
+    "website": {
+      "url": "https://www.integrate.com.sg/",
+      "shows_name": true,
+      "shows_uen": true,
+      "snapshot": "company-check/evidence/197802703H/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "22 Pioneer Crescent per company website, not the 100 Tras Street address supplied; Tras Street not seen on the website",
+      "snapshot": "company-check/evidence/197802703H/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Address differs: website and two directories show 22 Pioneer Crescent (#06-07 per directories), input shows 100 Tras Street; which is current in the register was not checked. Use of the Pioneer unit (office or warehouse) is not stated. Integrate Engineers Pte Ltd (201303704H) is a different company; its job and profile pages were not counted. LTA approval is the company's own claim. No headcount, revenue, job postings or dated activity found.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

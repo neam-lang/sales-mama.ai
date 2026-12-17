@@ -1,0 +1,10 @@
+{"uen": "197901053W", "focus": "all",
+ "website": {"url": "https://www.gloryfood.com.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197901053W/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "company site lists the registered Woodlands Terrace address; a directory ties a food licence to it", "snapshot": "company-check/evidence/197901053W/2026-12-17-all-website.md"},
+ "sites": [
+  {"kind": "factory", "name": "38 Woodlands Terrace", "area": "Woodlands (73)", "count": null, "source": "company site; licence per recordowl.com", "snapshot": "company-check/evidence/197901053W/2026-12-17-all-website.md"},
+  {"kind": "site", "name": "94K Jalan Senang (licensed food premises)", "area": "Bedok", "count": null, "source": "recordowl.com", "snapshot": "company-check/evidence/197901053W/2026-12-17-all-listings.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The site shows the name without 'Pte Ltd'. Jalan Senang was the registered address until July 2025; whether it still operates is unconfirmed. Two distinct vacancies seen only in undated snippets, so not counted as headcount or activity. Glory Catering Pte Ltd is a separate entity, not counted. No headcount, revenue or dated 2026 activity found. MAS check is by web search, list not opened.",
+ "suspicious": ["recordowl.com company page: the fetch tool reported trailing text with formatting instructions; ignored (raw text not seen, so it may come from the tool itself)"]}

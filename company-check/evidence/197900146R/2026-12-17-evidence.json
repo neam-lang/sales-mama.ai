@@ -1,0 +1,14 @@
+{"uen": "197900146R", "focus": "all",
+ "website": {"url": "https://corp.i-pex.com/en/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197900146R/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "plant at the registered Yishun Industrial Park A address per the group's site", "snapshot": "company-check/evidence/197900146R/2026-12-17-all-website.md"},
+ "headcount": [
+  {"kind": "stated", "min": 278, "max": 278, "detail": "278 employees at I-PEX Singapore as of 2024-10-31", "source": "I-PEX group site", "date": "2024-10-31", "estimate": false, "snapshot": "company-check/evidence/197900146R/2026-12-17-all-website.md"},
+  {"kind": "job_postings", "min": 2, "max": null, "detail": "2 distinct postings in the last 12 months (2026-01-20, 2026-02-26), exact legal name, seen on a mirror crediting MyCareersFuture", "source": "MyCareersFuture via canberraplaza.com", "date": "2026-02", "estimate": false, "snapshot": "company-check/evidence/197900146R/2026-12-17-all-jobs.md"}],
+ "sites": [{"kind": "factory", "name": "Yishun Plant", "area": "Yishun", "count": null, "source": "I-PEX group site", "snapshot": "company-check/evidence/197900146R/2026-12-17-all-website.md"}],
+ "activity": [
+  {"date": "2026-02-26", "what": "advertised a regional commercial service and trading manager role (job mirror)", "snapshot": "company-check/evidence/197900146R/2026-12-17-all-jobs.md"},
+  {"date": "2026-01-20", "what": "advertised an electro-plating process engineer role (job mirror)", "snapshot": "company-check/evidence/197900146R/2026-12-17-all-jobs.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website is the Japanese group's, with pages on the Singapore entity; overseas sister plants were not counted. Formerly Singapore Dai-ichi Pte Ltd, renamed 2020. No absolute revenue found: an EMIS search snippet gives only 3.37% net sales growth for 2024. MAS check is by web search, list not opened.",
+ "suspicious": []}
