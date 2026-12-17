@@ -1,0 +1,7 @@
+{"uen": "202022976D", "focus": "all",
+ "premises": {"seen": true, "detail": "licensed tobacco retail outlet at the registered unit (1 Changi Business Park Crescent #01-16, Plaza 8) per a third-party profile; licence period shown ended 2026-02-03, no shop or map listing seen", "snapshot": "company-check/evidence/202022976D/2026-12-17-all-tobacco-licence.md"},
+ "sites": [{"kind": "outlet", "name": "Grocery Wala, Plaza 8 @ CBP", "area": "Changi Business Park", "count": null, "source": "RecordOwl (tobacco licence record)", "snapshot": "company-check/evidence/202022976D/2026-12-17-all-tobacco-licence.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The outlet rests on a licence record whose period ended in February 2026; renewal and current trading are not confirmed. No official website found; a Facebook page is listed by a third party but was not opened. No dated activity within 12 months, job postings, headcount or revenue found. MAS list checked by web search only.",
+ "suspicious": []}

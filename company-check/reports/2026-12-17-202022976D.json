@@ -1,0 +1,204 @@
+{
+  "query": "202022976D",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202022976D",
+  "name": "GROCERY WALA PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2020-08-05",
+  "ssic": "47102 ",
+  "address": "1 CHANGI BUSINESS PARK CRESCENT #01-16 PLAZA 8 @ CBP Singapore 486025",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202022976D by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-06-01 (4 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2020-08-05 (6.4 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 48",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "licensed tobacco retail outlet at the registered unit (1 Changi Business Park Crescent #01-16, Plaza 8) per a third-party profile; licence period shown ended 2026-02-03, no shop or map listing seen",
+      "source": "company-check/evidence/202022976D/2026-12-17-all-tobacco-licence.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Changi Business Park (RecordOwl (tobacco licence record))",
+      "source": "company-check/evidence/202022976D/2026-12-17-all-tobacco-licence.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Changi Business Park (RecordOwl (tobacco licence record))",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "Grocery Wala, Plaza 8 @ CBP",
+          "area": "Changi Business Park",
+          "count": null,
+          "source": "RecordOwl (tobacco licence record)",
+          "snapshot": "company-check/evidence/202022976D/2026-12-17-all-tobacco-licence.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "Grocery Wala, Plaza 8 @ CBP",
+        "area": "Changi Business Park",
+        "count": null,
+        "source": "RecordOwl (tobacco licence record)",
+        "snapshot": "company-check/evidence/202022976D/2026-12-17-all-tobacco-licence.md"
+      }
+    ],
+    "uen": "202022976D",
+    "focus": "all",
+    "premises": {
+      "seen": true,
+      "detail": "licensed tobacco retail outlet at the registered unit (1 Changi Business Park Crescent #01-16, Plaza 8) per a third-party profile; licence period shown ended 2026-02-03, no shop or map listing seen",
+      "snapshot": "company-check/evidence/202022976D/2026-12-17-all-tobacco-licence.md"
+    },
+    "mas_alert": false,
+    "notes": "The outlet rests on a licence record whose period ended in February 2026; renewal and current trading are not confirmed. No official website found; a Facebook page is listed by a third party but was not opened. No dated activity within 12 months, job postings, headcount or revenue found. MAS list checked by web search only.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites"
+    ]
+  }
+}

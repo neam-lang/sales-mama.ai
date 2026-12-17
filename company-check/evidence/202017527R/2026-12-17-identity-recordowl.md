@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/sl-shipping-logistics-pte-ltd
+- Item date: unknown
+- Headline: SL SHIPPING & LOGISTICS PTE. LTD. profile (RecordOwl)
+- Summary: Directory profile matched by UEN. Shows a live company in general wholesale trade, with freight arrangement as its second activity, and no licences or jobs. It lists sl-shiplog.net as the website, but that site names a Finnish company.
+- Supports: A3 website (not confirmed)

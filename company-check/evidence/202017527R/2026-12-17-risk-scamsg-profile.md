@@ -1,0 +1,5 @@
+- URL: https://scam.sg/companies/202017527R/sl-shipping-logistics-pte-ltd
+- Item date: 2026-09-17 (last scan shown on the page)
+- Headline: SL SHIPPING & LOGISTICS PTE. LTD. business review (Scam.SG)
+- Summary: Directory profile at a URL carrying the UEN. Shows a live company with no scam reports or flags, no website and no former names. The site relies on submitted reports, so an empty record is not a clearance.
+- Supports: R1 adverse (none found), A3 website (none listed)

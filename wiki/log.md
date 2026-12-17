@@ -639,3 +639,7 @@
 - [2026-12-17 15:47] check | praveen | company-check/202027450C | Caution (70/100)
 - [2026-12-17 15:47] check | praveen | company-check/202016973W | Caution (70/100)
 - [2026-12-17 15:47] check | praveen | company-check/202033964D | Likely legitimate (85/100)
+- [2026-12-17 15:47] check | praveen | company-check/202017527R | Caution (70/100)
+- [2026-12-17 15:47] check | praveen | company-check/202022976D | Caution (70/100)
+- [2026-12-17 15:47] check | praveen | company-check/202030304K | Caution (70/100)
+- [2026-12-17 15:48] check | praveen | company-check/202030836D | Caution (70/100)

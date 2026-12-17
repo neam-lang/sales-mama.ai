@@ -1,0 +1,5 @@
+- URL: https://sl-shiplog.net/
+- Item date: unknown
+- Headline: SL-Shipping & Logistics Oy Ab website
+- Summary: Site of a Finnish dry bulk chartering and shipbroking business with a near-identical name but a different legal form and country. It shows a Finnish address and no Singapore UEN, so it is not treated as this company's website.
+- Supports: A3 website (not this company)
