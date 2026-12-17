@@ -1,0 +1,9 @@
+{"uen": "T22LL0537J", "focus": "all",
+ "website": {"url": "https://www.goodwinlaw.com/en/locations/singapore", "shows_name": true, "shows_uen": true, "snapshot": "company-check/evidence/T22LL0537J/2026-12-17-all-website-legal-notices.md"},
+ "premises": {"seen": true, "detail": "office at the registered address, 50 Raffles Place #31-01/02, per the site's legal notices and Singapore office page", "snapshot": "company-check/evidence/T22LL0537J/2026-12-17-all-website-legal-notices.md"},
+ "sites": [{"kind": "office", "name": "Goodwin Singapore, Singapore Land Tower", "area": "Raffles Place", "count": null, "source": "company site", "snapshot": "company-check/evidence/T22LL0537J/2026-12-17-all-website-singapore-office.md"}],
+ "activity": [{"date": "2026-01-20", "what": "firm news item on its Asia rankings in two legal directories, shown on the Singapore office page (Asia practice, not this entity alone)", "snapshot": "company-check/evidence/T22LL0537J/2026-12-17-all-website-singapore-office.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The legal name and UEN appear on the site's legal notices page (https://www.goodwinlaw.com/en/legal-notices), not on the Singapore office page. No Singapore headcount, revenue or job postings found; a legal directory states about 1,800 lawyers in 17 offices firm-wide, which is a global figure. Context, not adverse: the UK regulator warned on 2026-04-24 of scammers impersonating the UK entity (company-check/evidence/T22LL0537J/2026-12-17-all-sra-impersonation-alert.md); no Singapore link found. Adverse and MAS checks were by name through web search only; the MAS list itself could not be queried.",
+ "suspicious": []}
