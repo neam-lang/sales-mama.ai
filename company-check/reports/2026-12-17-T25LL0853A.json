@@ -1,0 +1,182 @@
+{
+  "query": "T25LL0853A",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T25LL0853A",
+  "name": "WE CLUB LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2025-07-30",
+  "ssic": "47214 ",
+  "address": "213 BEDOK NORTH STREET 1 #01-137 Singapore 460213",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [
+    "Premises seen: only a registry-based directory places the partnership at the shop unit, and another business (U Mobile Shop, 53025811X) is registered at the same unit; no shop, map or business listing for We Club found"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T25LL0853A by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-12-09",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2025-07-30 (1.4 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 46",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "only a registry-based directory places the partnership at the shop unit, and another business (U Mobile Shop, 53025811X) is registered at the same unit; no shop, map or business listing for We Club found",
+      "source": "company-check/evidence/T25LL0853A/2026-12-17-identity-address-listing.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "T25LL0853A",
+    "focus": "all",
+    "premises": {
+      "seen": false,
+      "detail": "only a registry-based directory places the partnership at the shop unit, and another business (U Mobile Shop, 53025811X) is registered at the same unit; no shop, map or business listing for We Club found",
+      "snapshot": "company-check/evidence/T25LL0853A/2026-12-17-identity-address-listing.md"
+    },
+    "mas_alert": false,
+    "notes": "No official website, job postings, headcount, revenue, operating site or recent activity found by web search. A directory profile (company-check/evidence/T25LL0853A/2026-12-17-identity-recordowl-profile.md) matches the UEN but only repeats registry data. The name is generic, so a trading name may exist that was not found. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises"
+    ]
+  }
+}

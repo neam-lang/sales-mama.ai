@@ -1,0 +1,7 @@
+{"uen": "202523986K", "focus": "all",
+ "premises": {"seen": false, "detail": "only a third-party register profile shows the Lum Kong Building unit; no company page or business listing found for it", "snapshot": "company-check/evidence/202523986K/2026-12-17-all-recordowl-profile.md"},
+ "activity": [{"date": "2026-10-16", "what": "registered for Peppol e-invoicing, per a third-party profile", "snapshot": "company-check/evidence/202523986K/2026-12-17-all-recordowl-profile.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "A third-party profile links tailoo.com.sg to this UEN, but the site names only Tai Loo Industrial Works (Pte.) Ltd. (197702538H) at 48 Tannery Lane, so it is not counted as this entity's website or site (see 2026-12-17-all-tailoo-site.md). The two share a name, trade and road, but no source confirms a link. Tai Loo Enterprise Pte. Ltd. (202533190Z) is also a separate entity. No job postings, headcount or revenue found by web search. Adverse and MAS checks were web searches by name only; the MAS list was not queried directly.",
+ "suspicious": []}

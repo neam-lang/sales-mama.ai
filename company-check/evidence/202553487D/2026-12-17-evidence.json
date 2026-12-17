@@ -1,0 +1,6 @@
+{"uen": "202553487D", "focus": "all",
+ "premises": {"seen": false, "detail": "no business or map listing for this company found in search; a third-party directory counts 258 entities at the registered address", "snapshot": "company-check/evidence/202553487D/2026-12-17-all-scamsg-profile.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No website, job postings, headcount, revenue, sites or activity found by name, UEN or address. The directory profile records a February 2026 address change to 7500A Beach Road while still showing UE Square, so check the current address on BizFile. M & P Consulting Engineers (Singapore) Pte Ltd is a different entity and was not counted. Adverse and MAS checks were web searches by name; the live MAS list was not queried.",
+ "suspicious": []}
