@@ -1,0 +1,7 @@
+{"uen": "202404812Z", "focus": "all",
+ "premises": {"seen": false, "detail": "a third-party licence directory repeats the registered CapitaGreen unit under this UEN; no company contact page or map listing confirming operations there was seen", "snapshot": "company-check/evidence/202404812Z/2026-12-17-all-licence-directory.md"},
+ "activity": [{"date": "2026-11-03", "what": "shown as a MAS Licensed Financial Adviser on a third-party directory citing a MAS directory check of this date (matched by UEN; date is the check, not a business event)", "snapshot": "company-check/evidence/202404812Z/2026-12-17-all-licence-directory.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No official website found; guessed domains did not resolve or belonged to an unrelated logistics firm in Dubai. The licence was read from a third-party directory only: the MAS Financial Institutions Directory page did not return this firm's entry, so confirm it there. The same directory says the firm is not on the FIDReC member list under this name. A search summary suggested a link to Apeiron International, a Hong Kong insurance planning group; not confirmed. No headcount, revenue, operating sites or news found; a MyCareersFuture web search returned no postings. Adverse and MAS alert checks were by name through web search only; the MAS alert list itself was not queried.",
+ "suspicious": []}

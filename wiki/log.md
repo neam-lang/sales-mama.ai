@@ -722,3 +722,8 @@
 - [2026-12-17 16:49] check | praveen | company-check/202400319W | Caution (70/100)
 - [2026-12-17 16:49] check | praveen | company-check/T24LL0011A | Caution (70/100)
 - [2026-12-17 16:49] check | praveen | company-check/202403566G | Caution (70/100)
+- [2026-12-17 16:50] check | praveen | company-check/202343898Z | Caution (70/100)
+- [2026-12-17 16:50] check | praveen | company-check/202347660K | Caution (70/100)
+- [2026-12-17 16:50] check | praveen | company-check/202400712Z | Likely legitimate (75/100)
+- [2026-12-17 16:50] check | praveen | company-check/202404812Z | Likely legitimate (75/100)
+- [2026-12-17 16:50] check | praveen | company-check/202410374W | Caution (70/100)

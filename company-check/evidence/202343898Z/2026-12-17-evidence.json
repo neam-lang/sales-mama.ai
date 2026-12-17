@@ -1,0 +1,8 @@
+{"uen": "202343898Z", "focus": "all",
+ "website": {"url": "https://oneness.sg/", "snapshot": "company-check/evidence/202343898Z/2026-12-17-all-company-website.md"},
+ "premises": {"seen": true, "detail": "yoga studio listed at 20 Lorong Telok, the registered building, on a user-added fitness directory; not confirmed on the company's own site", "snapshot": "company-check/evidence/202343898Z/2026-12-17-all-fitness-listing.md"},
+ "sites": [{"kind": "site", "name": "Oneness Yoga studio", "area": "Boat Quay (postal sector 04)", "count": null, "source": "Brocnbells listing", "snapshot": "company-check/evidence/202343898Z/2026-12-17-all-fitness-listing.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website's page content did not load in the reader (headings only), so whether it shows the legal name or UEN is unknown. It is tied to this company by two third-party profiles under the UEN (company-check/evidence/202343898Z/2026-12-17-all-business-directory.md and company-check/evidence/202343898Z/2026-12-17-all-scam-sg-profile.md). No headcount, revenue or dated activity in the last 12 months found; a MyCareersFuture web search returned no postings. Adverse and MAS alert checks were by name through web search, plus one profile matched by UEN; the MAS list itself was not queried. Yoga-related court news in the results concerned other parties, not this company.",
+ "suspicious": []}

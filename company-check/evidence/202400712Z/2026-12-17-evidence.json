@@ -1,0 +1,8 @@
+{"uen": "202400712Z", "focus": "all",
+ "website": {"url": "https://www.tslines.com/en", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202400712Z/2026-12-17-all-website-office.md"},
+ "premises": {"seen": true, "detail": "Singapore principal office at the given address, 200 Cantonment Road #14-03A Southpoint, per the group website's office page", "snapshot": "company-check/evidence/202400712Z/2026-12-17-all-website-office.md"},
+ "sites": [{"kind": "office", "name": "TS Container Lines Singapore principal office", "area": "Cantonment Road", "count": null, "source": "group website office page", "snapshot": "company-check/evidence/202400712Z/2026-12-17-all-website-office.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website belongs to the T.S. Lines group; no UEN was seen on the two pages read. The group timeline says this company was set up on 4 January 2024 and began full operations on 1 January 2025 (company-check/evidence/202400712Z/2026-12-17-all-website-about.md). It is a wholly owned subsidiary of Hong Kong-listed T.S. Lines Limited (2510), whose 2025 annual report describes it as a shipping agency services provider, while its SSIC is ship chartering (company-check/evidence/202400712Z/2026-12-17-all-parent-annual-report.md). T.S. Line Pte. Ltd. and TS Marina Bay Pte. Ltd. are separate companies and are not counted. No entity-level headcount, revenue or MyCareersFuture posting found, and no dated activity specific to this entity in the last 12 months; the June 2026 service launch on the site is group news. Adverse and MAS checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

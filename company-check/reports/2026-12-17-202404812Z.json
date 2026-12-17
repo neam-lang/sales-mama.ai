@@ -1,0 +1,189 @@
+{
+  "query": "202404812Z",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202404812Z",
+  "name": "APEIRON WEALTH ADVISORY PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2024-02-02",
+  "ssic": "65110 ",
+  "address": "138 MARKET STREET #16-01 CAPITAGREEN Singapore 048946",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Premises seen: a third-party licence directory repeats the registered CapitaGreen unit under this UEN; no company contact page or map listing confirming operations there was seen"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202404812Z by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-08 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2024-02-02 (2.9 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 04",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "a third-party licence directory repeats the registered CapitaGreen unit under this UEN; no company contact page or map listing confirming operations there was seen",
+      "source": "company-check/evidence/202404812Z/2026-12-17-all-licence-directory.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. shown as a MAS Licensed Financial Adviser on a third-party directory citing a MAS directory check of this date (matched by UEN; date is the check, not a business event)",
+      "source": "company-check/evidence/202404812Z/2026-12-17-all-licence-directory.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-11-03",
+        "what": "shown as a MAS Licensed Financial Adviser on a third-party directory citing a MAS directory check of this date (matched by UEN; date is the check, not a business event)",
+        "snapshot": "company-check/evidence/202404812Z/2026-12-17-all-licence-directory.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "202404812Z",
+    "focus": "all",
+    "premises": {
+      "seen": false,
+      "detail": "a third-party licence directory repeats the registered CapitaGreen unit under this UEN; no company contact page or map listing confirming operations there was seen",
+      "snapshot": "company-check/evidence/202404812Z/2026-12-17-all-licence-directory.md"
+    },
+    "mas_alert": false,
+    "notes": "No official website found; guessed domains did not resolve or belonged to an unrelated logistics firm in Dubai. The licence was read from a third-party directory only: the MAS Financial Institutions Directory page did not return this firm's entry, so confirm it there. The same directory says the firm is not on the FIDReC member list under this name. A search summary suggested a link to Apeiron International, a Hong Kong insurance planning group; not confirmed. No headcount, revenue, operating sites or news found; a MyCareersFuture web search returned no postings. Adverse and MAS alert checks were by name through web search only; the MAS alert list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises"
+    ]
+  }
+}
