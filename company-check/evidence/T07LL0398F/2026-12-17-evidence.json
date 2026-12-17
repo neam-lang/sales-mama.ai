@@ -1,0 +1,36 @@
+{
+  "uen": "T07LL0398F",
+  "focus": "all",
+  "website": {
+    "url": "https://www.uhlmann.de/company/uhlmann-pac-systeme/singapore/",
+    "shows_name": false,
+    "shows_uen": false,
+    "snapshot": "company-check/evidence/T07LL0398F/2026-12-17-all-singapore-location-page.md"
+  },
+  "premises": {
+    "seen": true,
+    "detail": "Group site and 2024 press release show an operating Uhlmann facility at the LLP's registered unit, 11 Tampines Street 92 #01-02; shared with a sister Pte. Ltd.",
+    "snapshot": "company-check/evidence/T07LL0398F/2026-12-17-all-new-office.md"
+  },
+  "sites": [
+    {
+      "kind": "factory",
+      "name": "Uhlmann Singapore, Tampines Biz-Hub (assembly, office and storage)",
+      "area": "Tampines (528872)",
+      "count": null,
+      "source": "group press release; legal entity not named, matched by registered unit",
+      "snapshot": "company-check/evidence/T07LL0398F/2026-12-17-all-new-office.md"
+    }
+  ],
+  "activity": [
+    {
+      "date": "2026-08-28",
+      "what": "Singapore sales manager vacancy advertised under the German parent (search snippet only; advert since removed; hiring entity in Singapore not confirmed)",
+      "snapshot": "company-check/evidence/T07LL0398F/2026-12-17-all-sales-manager-job.md"
+    }
+  ],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Two Uhlmann entities share the unit, phone and website: this LLP and Uhlmann Packaging Systems Singapore Pte. Ltd. (UEN 201817255M, formerly Koch Singapore Packaging Systems, per search results). The group's Singapore page names the Pte. Ltd., with 40 staff, so that figure is not counted as the LLP's headcount; confirm which entity employs staff and trades. No MyCareersFuture postings or revenue found. Adverse and MAS alert checks were by web search only.",
+  "suspicious": []
+}

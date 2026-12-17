@@ -1,0 +1,29 @@
+{
+  "uen": "T09LL0587H",
+  "focus": "all",
+  "website": {
+    "url": "https://artsjuniormontessori.com/",
+    "shows_name": true,
+    "shows_uen": false,
+    "snapshot": "company-check/evidence/T09LL0587H/2026-12-17-all-website.md"
+  },
+  "premises": {
+    "seen": true,
+    "detail": "School at the registered address (Shriro House) per its contact page",
+    "snapshot": "company-check/evidence/T09LL0587H/2026-12-17-all-premises.md"
+  },
+  "sites": [
+    {
+      "kind": "site",
+      "name": "Arts Junior Montessori, Shriro House",
+      "area": "Chang Charn Road (postal sector 15)",
+      "count": null,
+      "source": "company site",
+      "snapshot": "company-check/evidence/T09LL0587H/2026-12-17-all-premises.md"
+    }
+  ],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Site shows the name without the LLP suffix; the domain is tied to the UEN by RecordOwl and the address matches. Teacher job ads for this LLP appear on Foundit and JobStreet, but those pages were blocked and their dates are unknown, so they are not counted as headcount. The school calendar page names no year, so it is not counted as recent activity. No staff number or revenue found. Adverse and MAS alert checks were by web search only; the MAS list itself was not opened.",
+  "suspicious": []
+}

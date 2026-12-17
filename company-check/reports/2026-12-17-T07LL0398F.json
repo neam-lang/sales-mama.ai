@@ -1,0 +1,220 @@
+{
+  "query": "T07LL0398F",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T07LL0398F",
+  "name": "UHLMANN SINGAPORE LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2007-03-23",
+  "ssic": "28195 ",
+  "address": "11 TAMPINES STREET 92 #01-02 TAMPINES BIZ-HUB Singapore 528872",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Website identity: https://www.uhlmann.de/company/uhlmann-pac-systeme/singapore/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T07LL0398F by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-12-03",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2007-03-23 (19.7 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 52",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Group site and 2024 press release show an operating Uhlmann facility at the LLP's registered unit, 11 Tampines Street 92 #01-02; shared with a sister Pte. Ltd.",
+      "source": "company-check/evidence/T07LL0398F/2026-12-17-all-new-office.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.uhlmann.de/company/uhlmann-pac-systeme/singapore/: name/UEN not shown",
+      "source": "company-check/evidence/T07LL0398F/2026-12-17-all-singapore-location-page.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. Singapore sales manager vacancy advertised under the German parent (search snippet only; advert since removed; hiring entity in Singapore not confirmed)",
+      "source": "company-check/evidence/T07LL0398F/2026-12-17-all-sales-manager-job.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 factory (single site): Tampines (528872) (group press release; legal entity not named, matched by regi)",
+      "source": "company-check/evidence/T07LL0398F/2026-12-17-all-new-office.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 factory (single site): Tampines (528872) (group press release; legal entity not named, matched by regi)",
+      "items": [
+        {
+          "kind": "factory",
+          "name": "Uhlmann Singapore, Tampines Biz-Hub (assembly, office and storage)",
+          "area": "Tampines (528872)",
+          "count": null,
+          "source": "group press release; legal entity not named, matched by registered unit",
+          "snapshot": "company-check/evidence/T07LL0398F/2026-12-17-all-new-office.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-08-28",
+        "what": "Singapore sales manager vacancy advertised under the German parent (search snippet only; advert since removed; hiring entity in Singapore not confirmed)",
+        "snapshot": "company-check/evidence/T07LL0398F/2026-12-17-all-sales-manager-job.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "factory",
+        "name": "Uhlmann Singapore, Tampines Biz-Hub (assembly, office and storage)",
+        "area": "Tampines (528872)",
+        "count": null,
+        "source": "group press release; legal entity not named, matched by registered unit",
+        "snapshot": "company-check/evidence/T07LL0398F/2026-12-17-all-new-office.md"
+      }
+    ],
+    "uen": "T07LL0398F",
+    "focus": "all",
+    "website": {
+      "url": "https://www.uhlmann.de/company/uhlmann-pac-systeme/singapore/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T07LL0398F/2026-12-17-all-singapore-location-page.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Group site and 2024 press release show an operating Uhlmann facility at the LLP's registered unit, 11 Tampines Street 92 #01-02; shared with a sister Pte. Ltd.",
+      "snapshot": "company-check/evidence/T07LL0398F/2026-12-17-all-new-office.md"
+    },
+    "mas_alert": false,
+    "notes": "Two Uhlmann entities share the unit, phone and website: this LLP and Uhlmann Packaging Systems Singapore Pte. Ltd. (UEN 201817255M, formerly Koch Singapore Packaging Systems, per search results). The group's Singapore page names the Pte. Ltd., with 40 staff, so that figure is not counted as the LLP's headcount; confirm which entity employs staff and trades. No MyCareersFuture postings or revenue found. Adverse and MAS alert checks were by web search only.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

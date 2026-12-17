@@ -1,0 +1,29 @@
+{
+  "uen": "T09LL1642A",
+  "focus": "all",
+  "website": {
+    "url": "https://cma.edu.sg/our-centres/",
+    "shows_name": false,
+    "shows_uen": false,
+    "snapshot": "company-check/evidence/T09LL1642A/2026-12-17-all-cma-our-centres.md"
+  },
+  "premises": {
+    "seen": true,
+    "detail": "Brand site lists a CMA Bedok Centre in a commercial unit at Blk 210 New Upper Changi Road #01-731; matched by brand and area, the page does not name the LLP as operator",
+    "snapshot": "company-check/evidence/T09LL1642A/2026-12-17-all-cma-our-centres.md"
+  },
+  "sites": [
+    {
+      "kind": "branch",
+      "name": "CMA Bedok Centre",
+      "area": "Bedok",
+      "count": null,
+      "source": "CMA brand site",
+      "snapshot": "company-check/evidence/T09LL1642A/2026-12-17-all-cma-our-centres.md"
+    }
+  ],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "cma.edu.sg is the CMA brand site, not the LLP's own: it shows 200514599E and names no operator for Bedok, so the link to this LLP is inferred from its name (home and centres pages read). Other CMA centres appear to be separate entities and are not counted. No MyCareersFuture postings, staff number, revenue or dated activity found for this LLP. Adverse and MAS checks were by web search only.",
+  "suspicious": []
+}

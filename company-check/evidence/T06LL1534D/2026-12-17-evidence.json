@@ -1,0 +1,12 @@
+{
+  "uen": "T06LL1534D",
+  "focus": "all",
+  "website": {
+    "url": "https://hipure.com.sg",
+    "snapshot": "company-check/evidence/T06LL1534D/2026-12-17-all-website-unreachable.md"
+  },
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Website domain comes from RecordOwl and Scam.SG (both matched by UEN) but did not load on 2026-12-17 (certificate mismatch), so name and UEN on site are unknown. RecordOwl lists bizSAFE Level 3; not checked against the official register. Scam.SG cites three Google reviews, but the map listing itself was not seen, so premises are not confirmed. Officer and partner counts are not headcount. No job postings, staff number, revenue, extra sites or dated business activity found. Adverse and MAS alert checks were by web search only.",
+  "suspicious": []
+}

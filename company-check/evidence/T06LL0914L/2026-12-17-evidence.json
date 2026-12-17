@@ -1,0 +1,13 @@
+{
+  "uen": "T06LL0914L",
+  "focus": "all",
+  "premises": {
+    "seen": true,
+    "detail": "Trade database listing, seen only as an undated search snippet, gives a third-floor contact address at the registered building; this does not confirm current operation there",
+    "snapshot": "company-check/evidence/T06LL0914L/2026-12-17-all-panjiva-listing.md"
+  },
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "No official website, job postings, headcount, revenue, news or dated activity found. The trade database tags the company's location as Taiwan while giving a Singapore address; the reason is unknown and the page did not load. Similar names such as Aibici Pte Ltd are different entities. Adverse and MAS alert checks were by web search on the name only; the MAS list itself was not queried.",
+  "suspicious": []
+}

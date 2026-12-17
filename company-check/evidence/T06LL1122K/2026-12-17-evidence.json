@@ -1,0 +1,36 @@
+{
+  "uen": "T06LL1122K",
+  "focus": "all",
+  "website": {
+    "url": "https://www.thegardenslug.com",
+    "shows_name": true,
+    "shows_uen": false,
+    "snapshot": "company-check/evidence/T06LL1122K/2026-12-17-all-website.md"
+  },
+  "premises": {
+    "seen": true,
+    "detail": "Restaurant at the registered Bright Centre address per its own location page and a booking platform listing",
+    "snapshot": "company-check/evidence/T06LL1122K/2026-12-17-all-website.md"
+  },
+  "sites": [
+    {
+      "kind": "outlet",
+      "name": "The Garden Slug",
+      "area": "Telok Kurau",
+      "count": null,
+      "source": "company site",
+      "snapshot": "company-check/evidence/T06LL1122K/2026-12-17-all-website.md"
+    }
+  ],
+  "activity": [
+    {
+      "date": "2026-09-07",
+      "what": "Latest diner review on a booking platform that lists the restaurant for reservations",
+      "snapshot": "company-check/evidence/T06LL1122K/2026-12-17-all-chope-listing.md"
+    }
+  ],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Website shows the name without the LLP suffix; it was tied to this UEN through a directory listing with the same website and phone number. Careers page lists service and kitchen crew roles but is undated; no headcount or revenue found, and no MyCareersFuture postings surfaced. A second outlet, The Garden Slug Petite, is marked closed and not counted. One search summary mentioned a single unverified 2012 diner comment alleging food poisoning; no official finding was found, so it is not listed as adverse. Adverse and MAS alert checks were by web search on the name only; the MAS list itself was not queried.",
+  "suspicious": []
+}
