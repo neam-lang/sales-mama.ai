@@ -1,0 +1,7 @@
+{"uen": "202344375E", "focus": "all",
+ "website": {"url": "https://www.zollner-electronics.com/en/about-us/locations", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202344375E/2026-12-17-all-group-locations.md"},
+ "premises": {"seen": false, "detail": "not confirmed: the group site lists a Singapore location at 20 Collyer Quay, but under the name Zollner Pte. Ltd.; a directory says the registered unit is shared with about 382 other entities through a corporate secretary's office", "snapshot": "company-check/evidence/202344375E/2026-12-17-all-group-locations.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website is the group's, linked to this UEN by a third-party directory; only its locations page was checked for the name and UEN. Zollner Pte. Ltd. is also the name of a separate company (UEN 200900498K), so the Collyer Quay location is not counted as this entity's site. Group-wide figures (about 12,500 people, 26 locations) are not this entity's. No MyCareersFuture postings, Singapore headcount, revenue or recent activity found. MAS alert check was by web search only.",
+ "suspicious": []}

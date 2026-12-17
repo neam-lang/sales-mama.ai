@@ -1,0 +1,202 @@
+{
+  "query": "202512411Z",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202512411Z",
+  "name": "OMS GEOMETRA SURVEY PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2025-03-20",
+  "ssic": "71119 ",
+  "address": "9 RAFFLES PLACE #26-01 REPUBLIC PLAZA Singapore 048619",
+  "verdict": "Likely legitimate",
+  "score": 60,
+  "reasons": [
+    "Physical or virtual: 2450 live entities share this address: corporate secretary or virtual office",
+    "Website identity: https://www.opticmarine.com/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202512411Z by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-09-29 (0 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2025-03-20 (1.7 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 04",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "2450 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Registered address is the contact address, with an office phone line, on the MPA list of registered hydrographic surveyors (Nov 2025)",
+      "source": "company-check/evidence/202512411Z/2026-12-17-all-mpa-list.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.opticmarine.com/: name/UEN not shown",
+      "source": "company-check/evidence/202512411Z/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. OMS Geometra opened a remote survey operations centre in Singapore (trade news; brand name only, legal entity not stated)",
+      "source": "company-check/evidence/202512411Z/2026-12-17-all-roc.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2025-11",
+        "what": "Named on MPA's list of registered hydrographic surveyors",
+        "snapshot": "company-check/evidence/202512411Z/2026-12-17-all-mpa-list.md"
+      },
+      {
+        "date": "2026-09-22",
+        "what": "OMS Geometra opened a remote survey operations centre in Singapore (trade news; brand name only, legal entity not stated)",
+        "snapshot": "company-check/evidence/202512411Z/2026-12-17-all-roc.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "202512411Z",
+    "focus": "all",
+    "website": {
+      "url": "https://www.opticmarine.com/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202512411Z/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Registered address is the contact address, with an office phone line, on the MPA list of registered hydrographic surveyors (Nov 2025)",
+      "snapshot": "company-check/evidence/202512411Z/2026-12-17-all-mpa-list.md"
+    },
+    "mas_alert": false,
+    "notes": "The website is the group's (OMS Group), not the entity's own; it is linked through the opticmarine.com emails on the MPA list, and only its home page was read. The remote operations centre is not counted as a site because no article read gives its address or legal operator. No headcount, job postings or revenue found for the Singapore entity. MAS alert check was by web search, not a direct list query.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}

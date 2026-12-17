@@ -1,0 +1,191 @@
+{
+  "query": "202344375E",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202344375E",
+  "name": "ZOLLNER ELECTRONICS (SINGAPORE) PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2023-11-09",
+  "ssic": "46900 ",
+  "address": "9 RAFFLES PLACE #18-21 REPUBLIC PLAZA Singapore 048619",
+  "verdict": "Caution",
+  "score": 55,
+  "reasons": [
+    "Physical or virtual: 385 live entities share this address: corporate secretary or virtual office",
+    "Premises seen: not confirmed: the group site lists a Singapore location at 20 Collyer Quay, but under the name Zollner Pte. Ltd.; a directory says the registered unit is shared with about 382 other entities through a corporate secretary's office",
+    "Website identity: https://www.zollner-electronics.com/en/about-us/locations: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202344375E by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-04-29 (6 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2023-11-09 (3.1 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 04",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "385 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "not confirmed: the group site lists a Singapore location at 20 Collyer Quay, but under the name Zollner Pte. Ltd.; a directory says the registered unit is shared with about 382 other entities through a corporate secretary's office",
+      "source": "company-check/evidence/202344375E/2026-12-17-all-group-locations.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.zollner-electronics.com/en/about-us/locations: name/UEN not shown",
+      "source": "company-check/evidence/202344375E/2026-12-17-all-group-locations.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "202344375E",
+    "focus": "all",
+    "website": {
+      "url": "https://www.zollner-electronics.com/en/about-us/locations",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202344375E/2026-12-17-all-group-locations.md"
+    },
+    "premises": {
+      "seen": false,
+      "detail": "not confirmed: the group site lists a Singapore location at 20 Collyer Quay, but under the name Zollner Pte. Ltd.; a directory says the registered unit is shared with about 382 other entities through a corporate secretary's office",
+      "snapshot": "company-check/evidence/202344375E/2026-12-17-all-group-locations.md"
+    },
+    "mas_alert": false,
+    "notes": "Website is the group's, linked to this UEN by a third-party directory; only its locations page was checked for the name and UEN. Zollner Pte. Ltd. is also the name of a separate company (UEN 200900498K), so the Collyer Quay location is not counted as this entity's site. Group-wide figures (about 12,500 people, 26 locations) are not this entity's. No MyCareersFuture postings, Singapore headcount, revenue or recent activity found. MAS alert check was by web search only.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}
