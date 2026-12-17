@@ -1,0 +1,9 @@
+{"uen": "202451402K", "focus": "all",
+ "website": {"url": null, "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202451402K/2026-12-17-all-directory-outlet.md"},
+ "premises": {"seen": true, "detail": "restaurant at the registered Upper Weld Road address with an SFA food licence, per a third-party directory (not checked on SFA site)", "snapshot": "company-check/evidence/202451402K/2026-12-17-all-directory-outlet.md"},
+ "sites": [{"kind": "outlet", "name": "Chendur Restaurant", "area": "Little India / Jalan Besar (postal sector 20)", "count": null, "source": "Recordowl directory (SFA licence listing)", "snapshot": "company-check/evidence/202451402K/2026-12-17-all-directory-outlet.md"}],
+ "activity": [{"date": "2026-11-24", "what": "full-time cook vacancy in Little India listed (directory job feed)", "snapshot": "company-check/evidence/202451402K/2026-12-17-all-directory-outlet.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No own website; facts from one third-party directory. One job posting seen but not confirmed on MyCareersFuture, so not counted as headcount. Chendur Vel Pte. Ltd. is a separate entity.",
+ "suspicious": []}

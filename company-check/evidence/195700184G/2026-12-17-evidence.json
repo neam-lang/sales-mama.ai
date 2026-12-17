@@ -1,0 +1,8 @@
+{"uen": "195700184G", "focus": "all",
+ "website": {"url": null, "shows_name": false, "shows_uen": false, "detail": "ussummit.com.sg (from aggregator) returned no content; related Malaysian site ussummit.pureen.com.my is the Malaysian sister company", "snapshot": "company-check/evidence/195700184G/2026-12-17-all-profile-licences.md"},
+ "premises": {"seen": false, "detail": "only the registered Link@AMK unit in registry/aggregator listings; no contact page or map listing seen", "snapshot": "company-check/evidence/195700184G/2026-12-17-all-profile-licences.md"},
+ "activity": [{"date": "2026-07-01", "what": "annual return filed; holds HSA importer/wholesaler licences and Pureen-brand cosmetic notifications (aggregator)", "snapshot": "company-check/evidence/195700184G/2026-12-17-all-profile-licences.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Aggregator officer counts (6->24->25) are ACRA officers, not employees, so not used; Summit Company (Malaysia) Sdn Bhd with six branches is a sister/related company, not counted; MAS-listed Summit International Pte Ltd is a different entity; no headcount or revenue found.",
+ "suspicious": []}

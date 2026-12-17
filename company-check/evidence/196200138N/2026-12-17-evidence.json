@@ -1,0 +1,19 @@
+{"uen": "196200138N", "focus": "all",
+ "website": {"url": "https://nipponpaint.com.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/196200138N/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office at the registered address 1 First Lok Yang Road, Jurong 629728 per company contact page (search snippet), with office hours", "snapshot": "company-check/evidence/196200138N/2026-12-17-all-website.md"},
+ "headcount": [
+  {"kind": "size_band", "min": 101, "max": 1000, "detail": "JobStreet Singapore company profile band (search snippet)", "source": "JobStreet", "date": "2026-12", "estimate": true, "snapshot": "company-check/evidence/196200138N/2026-12-17-all-jobstreet.md"}
+ ],
+ "sites": [
+  {"kind": "office", "name": "Nippon Paint Singapore HQ (First Lok Yang Road)", "area": "Jurong (postal sector 62)", "count": null, "source": "company site", "snapshot": "company-check/evidence/196200138N/2026-12-17-all-website.md"}
+ ],
+ "activity": [
+  {"date": "2026-10-05", "what": "Nippon Paint agreed to buy AkzoNobel's SE Asia decorative paints business (incl. Singapore, Vietnam); trade press says via Nippon Paint Singapore; close mid-2027", "snapshot": "company-check/evidence/196200138N/2026-12-17-all-akzonobel-deal.md"},
+  {"date": "2026", "what": "Colours of Fortune 2026 and Trend Beyond Colours 2026-27 campaigns; 2026 SGBP product certificate", "snapshot": "company-check/evidence/196200138N/2026-12-17-all-website.md"}
+ ],
+ "adverse": [
+  {"what": "five employees charged (CPIB) with cheating the company of about S$370,000 via a contractor; company was the victim", "date": "2023-11-22", "about": "other", "snapshot": "company-check/evidence/196200138N/2026-12-17-all-risk.md"}
+ ],
+ "mas_alert": false,
+ "notes": "No Singapore revenue found; deal value USD 1.35bn is AkzoNobel's multi-country business, not this company. Group figures (NIPSEA 23,000+ staff) not counted. First Lok Yang site described as factory in 1965 history but current factory location not stated.",
+ "suspicious": []}

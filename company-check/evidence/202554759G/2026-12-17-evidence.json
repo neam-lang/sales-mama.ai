@@ -1,0 +1,8 @@
+{"uen": "202554759G", "focus": "all",
+ "website": {"url": null, "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202554759G/2026-12-17-all-registry-profile.md"},
+ "premises": {"seen": false, "detail": "no contact page or map listing; only the registered Rowell Road address in a directory", "snapshot": "company-check/evidence/202554759G/2026-12-17-all-registry-profile.md"},
+ "activity": [{"date": "2026-09-20", "what": "registered address changed to Rowell Road (directory, registry event)", "snapshot": "company-check/evidence/202554759G/2026-12-17-all-registry-profile.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Company is about one year old with no web footprint beyond directories; similar names (MFF Engineering, MGR Engineering & Construction, Ming Fa) are different entities. MAS IAL checked only via a combined web search.",
+ "suspicious": []}

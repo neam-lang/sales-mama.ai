@@ -1,0 +1,7 @@
+{"uen": "194600112G", "focus": "all",
+ "website": {"url": null, "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/194600112G/2026-12-17-all-directory-snippet.md"},
+ "premises": {"seen": false, "detail": "home-based (residential registered address); not searched, no outlets to list", "snapshot": "company-check/evidence/194600112G/2026-12-17-all-directory-snippet.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Home-based 1946 company (SSIC 64202) with no web footprint beyond a directory snippet; many same-name Indian 'Peninsular' companies are unrelated.",
+ "suspicious": []}
