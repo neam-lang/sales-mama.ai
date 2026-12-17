@@ -1,0 +1,9 @@
+{"uen": "197201357Z", "focus": "all",
+ "website": {"url": "https://www.dnt.com.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197201357Z/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office at WCEGA Tower, Bukit Batok per company site and manufacturer directory (directory unit number differs slightly from registered unit)", "snapshot": "company-check/evidence/197201357Z/2026-12-17-all-premises.md"},
+ "sites": [{"kind": "office", "name": "DNT Singapore WCEGA Tower", "area": "Bukit Batok", "count": null, "source": "company site and directory listing", "snapshot": "company-check/evidence/197201357Z/2026-12-17-all-premises.md"}],
+ "activity": [],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Subsidiary set up by Dai Nippon Toryo (Japan); parent headcount (~719 per one dataset) is group-level, not counted. Website last updated around 2017; no recent activity, headcount or revenue found. DNT Marketing Pte Ltd (197401940E, struck off) is a different entity.",
+ "suspicious": []}

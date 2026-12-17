@@ -1,0 +1,11 @@
+{"uen": "197100446K", "focus": "all",
+ "website": {"url": "https://engtek.com.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197100446K/2026-12-17-all-engtek-website.md"},
+ "premises": {"seen": true, "detail": "Singapore HQ at the registered Kian Teck Road address per own website and ASMI member directory", "snapshot": "company-check/evidence/197100446K/2026-12-17-all-engtek-website.md"},
+ "headcount": [],
+ "revenue": [],
+ "sites": [{"kind": "office", "name": "Engtek Singapore HQ", "area": "Jurong / Kian Teck (62)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197100446K/2026-12-17-all-engtek-website.md"}],
+ "activity": [{"date": "2024-11", "what": "E-Pod thruster powers Hydroglyder electric hydrofoil (trade news; older than 12 months)", "snapshot": "company-check/evidence/197100446K/2026-12-17-all-epod-hydroglyder-news.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Group presence in China, Malaysia, South Africa, Vietnam (no addresses) and subsidiary E-Pod Propulsion are group-level, not counted. engtek.com (EngTek Group, Republic Plaza/Penang) not linked to this entity. No recent dated activity found.",
+ "suspicious": []}

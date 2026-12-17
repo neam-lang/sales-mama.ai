@@ -1,0 +1,9 @@
+{"uen": "197200834W", "focus": "all",
+ "website": {"url": "https://rolandrestaurant.com.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197200834W/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "operating restaurant at Marine Parade (6th floor, Marine Parade Central carpark building) per listings; third-party registry snippet ties the UEN's registered address (postal sector 44) to this restaurant premises", "snapshot": "company-check/evidence/197200834W/2026-12-17-all-premises.md"},
+ "sites": [{"kind": "outlet", "name": "Roland Restaurant", "area": "Marine Parade", "count": null, "source": "Time Out, Chope and registry listings seen in search results", "snapshot": "company-check/evidence/197200834W/2026-12-17-all-premises.md"}],
+ "activity": [{"date": "2026-12", "what": "website promotes 2027 CNY menu and 2026 set menus (trading)", "snapshot": "company-check/evidence/197200834W/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No headcount or revenue source found; no MyCareersFuture postings found. Registered address given as possibly residential by caller appears to be the restaurant premises per third-party snippet; full address not stored.",
+ "suspicious": []}

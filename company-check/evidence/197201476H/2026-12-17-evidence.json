@@ -1,0 +1,9 @@
+{"uen": "197201476H", "focus": "all",
+ "website": {"url": "https://www.khonglieng.com.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197201476H/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "operating premises on Neythal Road (Jurong industrial area) per company site, matching registered address; site describes gasket-making equipment", "snapshot": "company-check/evidence/197201476H/2026-12-17-all-website.md"},
+ "sites": [{"kind": "warehouse", "name": "Khong Lieng Neythal Road", "area": "Neythal Road, Jurong (postal sector 62)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197201476H/2026-12-17-all-website.md"}],
+ "activity": [],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website shows 'Khong Lieng Trading Co Pte Ltd' (short form of legal name, same address). Pubrio third-party profile says 14 employees (modelled, not counted). Site kind 'warehouse' reflects stockist role; site also shows fabrication equipment. Khong Lieng Marine Pte Ltd at same address is a separate entity in voluntary winding up. No recent activity found.",
+ "suspicious": []}

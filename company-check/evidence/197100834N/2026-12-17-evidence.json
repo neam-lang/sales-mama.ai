@@ -1,0 +1,11 @@
+{"uen": "197100834N", "focus": "all",
+ "website": {"url": "https://www.unitedmotor.com.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197100834N/2026-12-17-all-unitedmotor-website.md"},
+ "premises": {"seen": true, "detail": "Parts Centre at the registered Primax, New Industrial Road unit per own website", "snapshot": "company-check/evidence/197100834N/2026-12-17-all-unitedmotor-website.md"},
+ "headcount": [],
+ "revenue": [],
+ "sites": [{"kind": "warehouse", "name": "United Motor Trading Parts Centre", "area": "Paya Lebar / New Industrial Road (53)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197100834N/2026-12-17-all-unitedmotor-website.md"}],
+ "activity": [{"date": "2026-08-06", "what": "annual return filed (third-party registry aggregator)", "snapshot": "company-check/evidence/197100834N/2026-12-17-all-recordowl-profile.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site mentions a Service Centre with no address, not counted. United Motor Trading Co (sole prop, 20744100J) and United Auto Trading are separate entities.",
+ "suspicious": []}

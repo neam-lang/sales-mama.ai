@@ -1,0 +1,10 @@
+{"uen": "197000800H", "focus": "all",
+ "premises": {"seen": true, "detail": "Registered address is in Senkee Logistics Hub, Pandan Avenue (B2 logistics building named after the company), seen on property listings; occupancy extent unknown", "snapshot": "company-check/evidence/197000800H/2026-12-17-all-senkee-logistics-hub-listing.md"},
+ "headcount": [],
+ "revenue": [],
+ "sites": [{"kind": "warehouse", "name": "Senkee Logistics Hub", "area": "Pandan / Jurong (60)", "count": null, "source": "property listings (search results)", "snapshot": "company-check/evidence/197000800H/2026-12-17-all-senkee-logistics-hub-listing.md"}],
+ "activity": [{"date": "2026-09-14", "what": "annual return filed (third-party registry aggregator)", "snapshot": "company-check/evidence/197000800H/2026-12-17-all-recordowl-profile.md"}],
+ "adverse": [{"what": "2007 High Court civil judgment, Colliers International v Senkee Logistics (commercial dispute, old)", "date": "2007", "about": "company", "snapshot": "company-check/evidence/197000800H/2026-12-17-all-recordowl-profile.md"}],
+ "mas_alert": false,
+ "notes": "No official website found (senkee.com.sg does not resolve); no MyCareersFuture postings indexed; headcount and revenue unknown. 2007 case is an old civil dispute, not fraud.",
+ "suspicious": []}
