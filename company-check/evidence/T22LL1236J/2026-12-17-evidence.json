@@ -1,0 +1,8 @@
+{"uen": "T22LL1236J", "focus": "all",
+ "website": {"url": "https://www.ozzyandfriends.sg/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/T22LL1236J/2026-12-17-all-company-website.md"},
+ "premises": {"seen": true, "detail": "website shows a visiting location in postal sector 78, the same sector as the registration; home-based, so the address is not recorded", "snapshot": "company-check/evidence/T22LL1236J/2026-12-17-all-company-website.md"},
+ "activity": [{"date": "2026-04-13", "what": "latest date in photo filenames on the company website (weak sign of updates, not a dated post)", "snapshot": "company-check/evidence/T22LL1236J/2026-12-17-all-company-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Home, about and pricing pages show the brand Ozzy & Friends without LLP or a UEN; a Jotform registration form for the same daycare names Ozzy & Friends LLP (company-check/evidence/T22LL1236J/2026-12-17-all-registration-form.md). No source read shows the UEN. Registered at a private residential address, so there are no outlets to list and the address was not searched for or stored. No headcount or revenue found; MyCareersFuture was not searched by site. No licence mention was seen on the about page, and licensing was not checked. Adverse and MAS alert checks were by name through web search only.",
+ "suspicious": []}
