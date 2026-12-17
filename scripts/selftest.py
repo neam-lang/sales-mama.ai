@@ -1335,6 +1335,11 @@ def t_company_check(r: Runner) -> None:
              s1.get("result") == "info" and "S$" in s1.get("detail", "") and "SME 1000" in s1.get("detail", "")
              and rev_d.get("score") == base_d.get("score") and rev_d.get("verdict") == base_d.get("verdict")
              and (rev_d.get("size") or {}).get("revenue"), str(s1) + str(rev_d.get("size")))
+    mc.write_text(rv, json.dumps({"revenue": [{"min": 33000000, "max": 33000000, "source": "Infobel",
+                                               "estimate": True}]}))
+    s1 = next((c for c in check("202012345K", "--evidence", str(rv)).get("checks", []) if c["id"] == "S1"), {})
+    r.record("company_check: revenue with no currency -> 'currency unknown', never S$",
+             "33M (currency unknown)" in s1.get("detail", "") and "S$" not in s1.get("detail", ""), str(s1))
     sv = root.parent / "ev-sites.json"
     mc.write_text(sv, json.dumps({"sites": [
         {"kind": "outlet", "name": "Brightpath Tampines", "area": "Tampines", "source": "company site"},

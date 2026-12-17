@@ -214,14 +214,16 @@ def _hc_text(h: dict) -> str:
 
 
 def revenue_text(r: dict) -> str:
-    cur = {"SGD": "S$", "MYR": "RM", "INR": "₹", "USD": "US$"}.get(str(r.get("currency") or "SGD").upper(),
-                                                                   str(r.get("currency")) + " ")
+    code = str(r.get("currency") or "").strip().upper()  # never assume SGD: a missing currency stays unknown
+    cur = {"SGD": "S$", "MYR": "RM", "INR": "₹", "USD": "US$"}.get(code, f"{code} " if code else "")
 
     def money(x):
         return f"{cur}{x / 1e6:g}M" if x >= 1e6 else f"{cur}{x:,.0f}"
     lo, hi = _int(r.get("min")), _int(r.get("max"))
-    amt = (f"{money(lo)}-{money(hi).replace(cur, '')}" if lo is not None and hi is not None and lo != hi
+    amt = (f"{money(lo)}-{money(hi)[len(cur):]}" if lo is not None and hi is not None and lo != hi
            else money(lo if lo is not None else hi) if (lo is not None or hi is not None) else (r.get("detail") or "?"))
+    if not code and (lo is not None or hi is not None):
+        amt += " (currency unknown)"
     year = f" {r['year']}" if r.get("year") else ""
     return f"{amt}{year} ({r.get('source') or 'web'}{', estimate' if r.get('estimate') else ''})"
 
