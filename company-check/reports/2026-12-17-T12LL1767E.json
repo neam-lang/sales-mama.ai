@@ -1,0 +1,240 @@
+{
+  "query": "T12LL1767E",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T12LL1767E",
+  "name": "MORRISON & FOERSTER (SINGAPORE) LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2012-10-12",
+  "ssic": "69101 ",
+  "address": "50 COLLYER QUAY #12-01 OUE BAYFRONT Singapore 049321",
+  "verdict": "Verified",
+  "score": 90,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T12LL1767E by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-04-14",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2012-10-12 (14.2 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 04",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Singapore office at the registered OUE Bayfront unit, per Legal 500 and ALB Asia (December 2024)",
+      "source": "company-check/evidence/T12LL1767E/2026-12-17-all-premises.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "Legal 500's lawyer count panel shows 23 at the Singapore office; undated, and support staff are not mentioned · Legal 500, estimate",
+      "source": "company-check/evidence/T12LL1767E/2026-12-17-all-headcount.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.mofo.com/ shows the legal name",
+      "source": "company-check/evidence/T12LL1767E/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. national security partner relocated to the Singapore office (firm news release)",
+      "source": "company-check/evidence/T12LL1767E/2026-12-17-all-partner-move.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): OUE Bayfront, Collyer Quay (049321) (Legal 500)",
+      "source": "company-check/evidence/T12LL1767E/2026-12-17-all-premises.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 23,
+        "max": null,
+        "detail": "Legal 500's lawyer count panel shows 23 at the Singapore office; undated, and support staff are not mentioned",
+        "source": "Legal 500",
+        "estimate": true,
+        "snapshot": "company-check/evidence/T12LL1767E/2026-12-17-all-headcount.md",
+        "text": "Legal 500's lawyer count panel shows 23 at the Singapore office; undated, and support staff are not mentioned · Legal 500, estimate"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): OUE Bayfront, Collyer Quay (049321) (Legal 500)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Morrison Foerster Singapore office",
+          "area": "OUE Bayfront, Collyer Quay (049321)",
+          "count": null,
+          "source": "Legal 500",
+          "snapshot": "company-check/evidence/T12LL1767E/2026-12-17-all-premises.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-09-02",
+        "what": "national security partner relocated to the Singapore office (firm news release)",
+        "snapshot": "company-check/evidence/T12LL1767E/2026-12-17-all-partner-move.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 23,
+        "max": null,
+        "detail": "Legal 500's lawyer count panel shows 23 at the Singapore office; undated, and support staff are not mentioned",
+        "source": "Legal 500",
+        "estimate": true,
+        "snapshot": "company-check/evidence/T12LL1767E/2026-12-17-all-headcount.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Morrison Foerster Singapore office",
+        "area": "OUE Bayfront, Collyer Quay (049321)",
+        "count": null,
+        "source": "Legal 500",
+        "snapshot": "company-check/evidence/T12LL1767E/2026-12-17-all-premises.md"
+      }
+    ],
+    "uen": "T12LL1767E",
+    "focus": "all",
+    "website": {
+      "url": "https://www.mofo.com/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T12LL1767E/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Singapore office at the registered OUE Bayfront unit, per Legal 500 and ALB Asia (December 2024)",
+      "snapshot": "company-check/evidence/T12LL1767E/2026-12-17-all-premises.md"
+    },
+    "mas_alert": false,
+    "notes": "Singapore arm of the US law firm Morrison Foerster. The website is the global firm's; its terms page names this LLP, and only that page and one news item were read, so the UEN may appear elsewhere. The firm's figure of over 1,000 lawyers is global and not counted. No Singapore revenue found; ALB Asia's figure of more than $27 billion is the value of deals advised on, not revenue. No MyCareersFuture postings found by search. Adverse and MAS checks were web searches by name; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "uen": "T12LL1767E",
+  "focus": "all",
+  "website": {"url": "https://www.mofo.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T12LL1767E/2026-12-17-all-website.md"},
+  "premises": {"seen": true, "detail": "Singapore office at the registered OUE Bayfront unit, per Legal 500 and ALB Asia (December 2024)", "snapshot": "company-check/evidence/T12LL1767E/2026-12-17-all-premises.md"},
+  "headcount": [{"kind": "stated", "min": 23, "max": null, "detail": "Legal 500's lawyer count panel shows 23 at the Singapore office; undated, and support staff are not mentioned", "source": "Legal 500", "estimate": true, "snapshot": "company-check/evidence/T12LL1767E/2026-12-17-all-headcount.md"}],
+  "sites": [{"kind": "office", "name": "Morrison Foerster Singapore office", "area": "OUE Bayfront, Collyer Quay (049321)", "count": null, "source": "Legal 500", "snapshot": "company-check/evidence/T12LL1767E/2026-12-17-all-premises.md"}],
+  "activity": [{"date": "2026-09-02", "what": "national security partner relocated to the Singapore office (firm news release)", "snapshot": "company-check/evidence/T12LL1767E/2026-12-17-all-partner-move.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Singapore arm of the US law firm Morrison Foerster. The website is the global firm's; its terms page names this LLP, and only that page and one news item were read, so the UEN may appear elsewhere. The firm's figure of over 1,000 lawyers is global and not counted. No Singapore revenue found; ALB Asia's figure of more than $27 billion is the value of deals advised on, not revenue. No MyCareersFuture postings found by search. Adverse and MAS checks were web searches by name; the MAS list itself was not queried.",
+  "suspicious": []
+}

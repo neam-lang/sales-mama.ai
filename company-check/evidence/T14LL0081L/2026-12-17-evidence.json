@@ -1,0 +1,11 @@
+{
+  "uen": "T14LL0081L",
+  "focus": "all",
+  "website": {"url": "http://www.crossfithub.com/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/T14LL0081L/2026-12-17-all-website.md"},
+  "premises": {"seen": true, "detail": "Gym at 44 Pasir Panjang Road, matching the registered address, on the company site and the CrossFit affiliate directory", "snapshot": "company-check/evidence/T14LL0081L/2026-12-17-all-crossfit-affiliate.md"},
+  "sites": [{"kind": "site", "name": "CrossFit Hub", "area": "Pasir Panjang, postal sector 11", "count": null, "source": "company site", "snapshot": "company-check/evidence/T14LL0081L/2026-12-17-all-website.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "The site shows the trading name CrossFit Hub, not the LLP name or UEN; a third-party profile matched by UEN lists the same domain. Older listings give earlier addresses (Playfair Road, Irving Road); these look like past locations and are not counted. No job postings, staff number, revenue or dated activity in the last 12 months found. Adverse and MAS checks were web searches by name; the MAS list itself was not queried.",
+  "suspicious": []
+}

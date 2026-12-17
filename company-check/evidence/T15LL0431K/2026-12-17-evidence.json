@@ -1,0 +1,11 @@
+{
+  "uen": "T15LL0431K",
+  "focus": "all",
+  "website": {"url": "https://sgstudentcare.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T15LL0431K/2026-12-17-all-website.md"},
+  "premises": {"seen": true, "detail": "the company's own site gives the registered address, 332 Tah Ching Road #01-169, as the centre's address", "snapshot": "company-check/evidence/T15LL0431K/2026-12-17-all-website.md"},
+  "sites": [{"kind": "site", "name": "Olyumpus Student Care Centre, Taman Jurong", "area": "Taman Jurong", "count": null, "source": "company site", "snapshot": "company-check/evidence/T15LL0431K/2026-12-17-all-website.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "The site shows the name without 'LLP'; a third-party profile matched by UEN links the LLP to it. The latest dated post seen is 2024-03-07 and the footer says 2017, so no activity within 12 months was found. No job postings, staff number or revenue found. The MAS check was a web search only; the list itself was not queried.",
+  "suspicious": []
+}
