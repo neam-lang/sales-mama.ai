@@ -1,0 +1,5 @@
+- URL: https://foodaffinity.com.sg/
+- Item date: unknown (footer copyright 2026)
+- Headline: Food Affinity online store homepage
+- Summary: Online food store under the Food Affinity brand, with the Pte. Ltd. name and UEN absent from the homepage and contact page. Some content looks like unedited shop-theme filler, including a broken sale countdown and a placeholder news article.
+- Supports: A3 website

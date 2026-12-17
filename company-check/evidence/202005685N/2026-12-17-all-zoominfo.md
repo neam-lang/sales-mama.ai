@@ -1,0 +1,5 @@
+- URL: https://www.zoominfo.com/c/allocate-space/557622264
+- Item date: unknown
+- Headline: Allocate Space profile (ZoomInfo)
+- Summary: Third-party estimate read from search results only: 11 to 50 employees and revenue under 5 million dollars (currency assumed USD). Headquarters matches the registered address. Not company-stated.
+- Supports: E1 employees, S1 revenue

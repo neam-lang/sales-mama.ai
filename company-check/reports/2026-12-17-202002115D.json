@@ -1,0 +1,211 @@
+{
+  "query": "202002115D",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202002115D",
+  "name": "TCB EMPLOYMENT AGENCY PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2020-01-15",
+  "ssic": "78103 ",
+  "address": "1 SOON LEE STREET #03-17 PIONEER CENTRE Singapore 627605",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202002115D by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-06-09 (4 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2020-01-15 (6.9 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 62",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "4 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Office at the registered address (1 Soon Lee Street #03-17, Pioneer Centre) per the company site",
+      "source": "company-check/evidence/202002115D/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://tcbagency.sg shows the UEN",
+      "source": "company-check/evidence/202002115D/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Pioneer (company site)",
+      "source": "company-check/evidence/202002115D/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Pioneer (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "TCB Employment Agency, Pioneer Centre #03-17",
+          "area": "Pioneer",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202002115D/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "TCB Employment Agency, Pioneer Centre #03-17",
+        "area": "Pioneer",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202002115D/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "202002115D",
+    "focus": "all",
+    "website": {
+      "url": "https://tcbagency.sg",
+      "shows_name": true,
+      "shows_uen": true,
+      "snapshot": "company-check/evidence/202002115D/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Office at the registered address (1 Soon Lee Street #03-17, Pioneer Centre) per the company site",
+      "snapshot": "company-check/evidence/202002115D/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Site shows the name without 'Pte. Ltd.', with the matching UEN. It states MOM licence 20C0133; a third-party directory shows that licence live with 0 demerit points, not checked on MOM's own directory. A second domain on a third-party profile, tcbagency.com.sg, did not load (HTTP 530). No headcount, revenue, job postings or dated activity within 12 months found. Adverse and MAS alert list checked by web search only, not the live list.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

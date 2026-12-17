@@ -1,0 +1,5 @@
+- URL: https://www.lawsociety.org.sg/practice-training-contract/longbow-law-corporation/
+- Item date: unknown
+- Headline: Law Society of Singapore training contract listing (search excerpt only)
+- Summary: The excerpt lists the firm at the same Octagon suite, as a corporate and commercial practice covering deals, funds, employment, regulation, tax and trusts, and points to its website. The page itself returned not found when opened.
+- Supports: A3 website, P4 premises

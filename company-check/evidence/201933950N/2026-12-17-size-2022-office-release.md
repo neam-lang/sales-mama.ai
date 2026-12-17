@@ -1,0 +1,5 @@
+- URL: https://thearabianpost.com/evyd-technology-opens-new-office-in-singapore-to-accelerate-development-of-innovative-data-driven-technologies-for-healthcare/
+- Item date: 2022-05-17
+- Headline: EVYD Technology opens new office in Singapore
+- Summary: Press release reporting a Singapore team of 50 and a new office at 55 Tras Street, with plans to hire about 200 more. It names only the EVYD Technology brand, not the registered company. The figure is over four years old and the office has since changed.
+- Supports: E1 employees (dated context, not counted)

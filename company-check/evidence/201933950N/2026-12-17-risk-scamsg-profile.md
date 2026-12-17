@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/201933950N/evyd-research-private-limited
+- Item date: 2026-12-04 (report status date shown on the page)
+- Headline: EVYD Research Private Limited profile (Scam.SG)
+- Summary: Third-party directory page matched by UEN. Links evydtech.com to the company and shows no scam reports or flags. Its timeline gives a former name, Singapore Happy Life Technology, though its FAQ says there were none. Its trust score is not relied on.
+- Supports: R1 adverse (none listed), A3 website

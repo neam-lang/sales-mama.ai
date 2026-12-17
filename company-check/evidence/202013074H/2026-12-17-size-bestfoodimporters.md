@@ -1,0 +1,5 @@
+- URL: https://bestfoodimporters.com/company/ultimate-sup/
+- Item date: unknown
+- Headline: Ultimate Sup directory profile (Best Food Importers)
+- Summary: Third-party trade directory, read through search results only because the page refused access. Gives a band of 2 to 10 employees, the website ultimatesupsg.com and a Serangoon North address that differs from the registered one, so the profile may be out of date.
+- Supports: E1 employees (estimate)

@@ -1,0 +1,8 @@
+{"uen": "201931032G", "focus": "all",
+ "website": {"url": "https://www.tridentinternational.com.sg/", "shows_name": true, "shows_uen": true, "snapshot": "company-check/evidence/201931032G/2026-12-17-identity-contact-page.md"},
+ "premises": {"seen": true, "detail": "Office at the registered address per the company's own contact page; unit and phone shared with Trident Management Services (S) Pte Ltd", "snapshot": "company-check/evidence/201931032G/2026-12-17-identity-contact-page.md"},
+ "sites": [{"kind": "office", "name": "Trident International Logistics, Henderson Building", "area": "Henderson", "count": null, "source": "company site", "snapshot": "company-check/evidence/201931032G/2026-12-17-identity-contact-page.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site is shared with Trident Management Services (S) Pte Ltd, whose 1995 history should not be credited to this company; how the two are related is not stated. No dated activity in the last 12 months, headcount, revenue or MyCareersFuture postings found (web search only). Similarly named Trident Logistics Services and Trident Shipping & Trading were not treated as this company. MAS alert list checked by web search only, not the live list.",
+ "suspicious": []}

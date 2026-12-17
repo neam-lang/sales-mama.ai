@@ -1,0 +1,5 @@
+- URL: https://tsa.sarana.ai/b2b/about-us
+- Item date: 2026 (year only)
+- Headline: Tasty Snack Asia business platform, about page
+- Summary: Brand timeline: gift boxes from 2020, Indonesia and corporate pantries in 2022, an own cracker brand in 2024 and an AI-based platform in 2026. Hosted on another company's domain, so treated as supporting evidence only. No legal name, team size or address.
+- Supports: A4 activity

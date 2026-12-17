@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/202006673R/tasty-snack-asia-pte-ltd
+- Item date: 2026-10-07 (last scanned, per the page)
+- Headline: Tasty Snack Asia Pte. Ltd. profile (Scam.SG)
+- Summary: Third-party directory, matched by UEN. Links the company to tastysnack.asia and gives the Henderson Road address, with a timeline entry for a Kim Seng Promenade address in June 2024. Reports no scam reports, flags or concerns, and no job listings.
+- Supports: A3 website, P4 premises, R1 adverse (none found)

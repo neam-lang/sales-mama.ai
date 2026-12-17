@@ -1,0 +1,5 @@
+- URL: https://tastysnack.asia/
+- Item date: 2026-03 (latest dated item, a Hari Raya catalogue)
+- Headline: Tasty Snack Asia online store
+- Summary: Online store for snacks, gift boxes, office pantry supplies and corporate gifting, with a business section and an Indonesian sister site. The footer uses the brand Tasty Snack Asia without Pte Ltd. The home page shows no UEN, address or team size.
+- Supports: A3 website, A4 activity

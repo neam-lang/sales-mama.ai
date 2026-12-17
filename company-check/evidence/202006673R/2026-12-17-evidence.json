@@ -1,0 +1,10 @@
+{"uen": "202006673R", "focus": "all",
+ "website": {"url": "https://tastysnack.asia/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202006673R/2026-12-17-all-website.md"},
+ "premises": {"seen": false, "detail": "nothing public places the business at the registered Henderson Road unit; the site's terms give a returns address at Great World City (1 Kim Seng), which looks like an earlier address", "snapshot": "company-check/evidence/202006673R/2026-12-17-all-website-terms.md"},
+ "activity": [
+  {"date": "2026-03", "what": "published a Hari Raya 2026 gift catalogue on its online store", "snapshot": "company-check/evidence/202006673R/2026-12-17-all-website.md"},
+  {"date": "2026", "what": "introduced an AI-based platform for workplace pantry and gifting, per its about page (year only)", "snapshot": "company-check/evidence/202006673R/2026-12-17-all-about-platform.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website shows the brand Tasty Snack Asia but not the full legal name or UEN; the link to this UEN comes from a third-party directory (Scam.SG). A separate struck-off company, Snacks of Asia Pte. Ltd. (201508117R), previously listed the same website; ownership link not shown. The Indonesian site is a sister operation and is not counted. No headcount, revenue or job postings found. MAS alert list checked by web search only, not the live list.",
+ "suspicious": []}

@@ -1,0 +1,215 @@
+{
+  "query": "202017608R",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202017608R",
+  "name": "T&C BEAUTY AND WELLNESS PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2020-06-23",
+  "ssic": "96024 FOOT REFLEXOLOGY",
+  "address": "803 KING GEORGE'S AVENUE #01-222 Singapore 200803",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202017608R by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-20 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2020-06-23 (6.5 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 20",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "TC Reflexology listed at the registered unit (803 King George's Avenue #01-222) in a Feb 2026 guide; legal name not shown, matched by unit and trade",
+      "source": "company-check/evidence/202017608R/2026-12-17-all-tc-reflexology-listing.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "https://tcreflexology.business.site/: identity not checked",
+      "source": "company-check/evidence/202017608R/2026-12-17-all-tc-reflexology-listing.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. TC Reflexology, at the registered unit, listed with opening hours and prices in a TheSmartLocal guide",
+      "source": "company-check/evidence/202017608R/2026-12-17-all-tc-reflexology-listing.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Lavender (TheSmartLocal)",
+      "source": "company-check/evidence/202017608R/2026-12-17-all-tc-reflexology-listing.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Lavender (TheSmartLocal)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "TC Reflexology",
+          "area": "Lavender",
+          "count": null,
+          "source": "TheSmartLocal",
+          "snapshot": "company-check/evidence/202017608R/2026-12-17-all-tc-reflexology-listing.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-02-25",
+        "what": "TC Reflexology, at the registered unit, listed with opening hours and prices in a TheSmartLocal guide",
+        "snapshot": "company-check/evidence/202017608R/2026-12-17-all-tc-reflexology-listing.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "TC Reflexology",
+        "area": "Lavender",
+        "count": null,
+        "source": "TheSmartLocal",
+        "snapshot": "company-check/evidence/202017608R/2026-12-17-all-tc-reflexology-listing.md"
+      }
+    ],
+    "uen": "202017608R",
+    "focus": "all",
+    "website": {
+      "url": "https://tcreflexology.business.site/",
+      "snapshot": "company-check/evidence/202017608R/2026-12-17-all-tc-reflexology-listing.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "TC Reflexology listed at the registered unit (803 King George's Avenue #01-222) in a Feb 2026 guide; legal name not shown, matched by unit and trade",
+      "snapshot": "company-check/evidence/202017608R/2026-12-17-all-tc-reflexology-listing.md"
+    },
+    "mas_alert": false,
+    "notes": "TC Reflexology is linked to this company only by the same unit, trade and similar name; no source names the legal entity. The website comes from the guide and returned 404, so whether it shows the name or UEN is unknown. No job postings, headcount or revenue found. MAS list checked by web search only.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites"
+    ]
+  }
+}

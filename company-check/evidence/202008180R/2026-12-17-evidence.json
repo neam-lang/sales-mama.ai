@@ -1,0 +1,8 @@
+{"uen": "202008180R", "focus": "all",
+ "website": {"url": "https://cz.com.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202008180R/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office at the registered address (10 Anson Road #31-18) per the company site", "snapshot": "company-check/evidence/202008180R/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "CZ Consultancy Singapore office", "area": "Anson Road (postal sector 07)", "count": null, "source": "company site", "snapshot": "company-check/evidence/202008180R/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website matched by full legal name and registered address; UEN not shown. The site also lists offices in Johor Bahru and Qingdao (the latter under a separate Chinese company); not counted. It claims operation since 2015, but this entity was incorporated in March 2020, so the earlier years are unexplained. Cubic Z Pte. Ltd. (202130347W, struck off in 2026) listed the same website; relationship not stated. CZ Consulting (S) Pte. Ltd. (202226993H) is a different entity. No headcount, revenue, job postings or dated activity found. MAS alert list checked by web search only, not the live list.",
+ "suspicious": []}

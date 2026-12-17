@@ -1,0 +1,218 @@
+{
+  "query": "202018578G",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202018578G",
+  "name": "LEAGLE SENSE LLC",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2020-07-01",
+  "ssic": "69101 ",
+  "address": "10 JALAN BESAR #08-02 SIM LIM TOWER Singapore 208787",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202018578G by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-08-14 (2 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-10-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2020-07-01 (6.5 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 20",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at the registered address (10 Jalan Besar #08-02, Sim Lim Tower) per the firm's contact page",
+      "source": "company-check/evidence/202018578G/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://leagle.com.sg/ shows the UEN",
+      "source": "company-check/evidence/202018578G/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. announced commissioner for oaths services (own news page)",
+      "source": "company-check/evidence/202018578G/2026-12-17-all-news-page.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Jalan Besar (company site)",
+      "source": "company-check/evidence/202018578G/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Jalan Besar (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Leagle Sense LLC, Sim Lim Tower",
+          "area": "Jalan Besar",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202018578G/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-05-22",
+        "what": "announced commissioner for oaths services (own news page)",
+        "snapshot": "company-check/evidence/202018578G/2026-12-17-all-news-page.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Leagle Sense LLC, Sim Lim Tower",
+        "area": "Jalan Besar",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202018578G/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "202018578G",
+    "focus": "all",
+    "website": {
+      "url": "https://leagle.com.sg/",
+      "shows_name": true,
+      "shows_uen": true,
+      "snapshot": "company-check/evidence/202018578G/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office at the registered address (10 Jalan Besar #08-02, Sim Lim Tower) per the firm's contact page",
+      "snapshot": "company-check/evidence/202018578G/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "No team size, job postings or revenue found. A search summary of the RecordOwl profile mentioned three employees as of July 2025, but the page as read did not show it, so it is not counted. Unrelated to the US case-law site Leagle.com. MAS list checked by web search only.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

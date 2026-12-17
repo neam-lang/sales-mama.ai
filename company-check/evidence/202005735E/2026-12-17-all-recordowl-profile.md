@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/bionix-enterprise-pte-ltd
+- Item date: 2026-10-25 (record last changed, per the page)
+- Headline: Bionix Enterprise Pte. Ltd. profile (RecordOwl)
+- Summary: Third-party directory, matched by UEN. Classes the company as a footwear retailer at its registered address in Tailee Industrial Building. Lists a contact number, but no website, news or jobs. It repeats registry data, so it does not independently confirm operating premises.
+- Supports: A3 website, P4 premises, A4 activity

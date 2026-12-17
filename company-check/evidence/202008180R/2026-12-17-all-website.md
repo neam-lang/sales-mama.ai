@@ -1,0 +1,5 @@
+- URL: https://cz.com.sg/ ; https://cz.com.sg/about-us/
+- Item date: unknown (footer year 2026)
+- Headline: CZ Consultancy company website
+- Summary: Own site names the full legal entity and an office at 10 Anson Road #31-18, the same as the registered address. Offers business, grant, market entry, accounting and secretarial services. Also lists offices in Johor Bahru and Qingdao. Claims operation since 2015 and over 800 clients. No UEN, staff count or dated news.
+- Supports: A3 website, P4 premises, S2 sites

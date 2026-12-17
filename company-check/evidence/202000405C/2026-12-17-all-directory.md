@@ -1,0 +1,5 @@
+- URL: https://scam.sg/companies/202000405C/joy-dental-centre-canberra-pte-ltd
+- Item date: 2026-10-07
+- Headline: Joy Dental Centre (Canberra) Pte. Ltd. third-party profile
+- Summary: Third-party profile matched by UEN. It links the company to joydental.sg and shows no scam reports or user reviews as of 7 October 2026. The site compiles public records, and the company has not confirmed the details.
+- Supports: A3 website, R1 adverse (none found)

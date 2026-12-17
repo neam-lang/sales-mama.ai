@@ -1,0 +1,5 @@
+- URL: https://partners.koreainvestment.com/en/about
+- Item date: unknown
+- Headline: Korea Investment Partners group site, about page (search excerpt only)
+- Summary: The search excerpt shows a group milestone for opening the Singapore office of KIP Southeast Asia. The page returned a not-found error when opened, and the home page gave no readable detail, so the legal name and UEN could not be checked.
+- Supports: A3 website

@@ -1,0 +1,5 @@
+- URL: https://joydental.sg/locations
+- Item date: unknown (read 2026-12-17)
+- Headline: Joy Dental Centre clinic locations
+- Summary: Brand site listing six clinics, including one at the registered address (164 Bukit Merah Central #01-3641) and one at Canberra Plaza #02-15. Only the brand name appears; no page read says which legal entity runs which clinic.
+- Supports: A3 website, P4 premises, S2 sites (brand only, not counted)

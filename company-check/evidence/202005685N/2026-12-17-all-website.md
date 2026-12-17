@@ -1,0 +1,5 @@
+- URL: https://allocatespace.co/ ; https://allocatespace.co/privacy-policy
+- Item date: 2025-12-31 (privacy policy updated)
+- Headline: Allocate Space company website
+- Summary: Own site for a workflow, asset and IoT management platform covering water monitoring, UPS and lift maintenance. Shows the legal name and an office at 21 Keppel Road #A2-07, the same as the registered address. UEN not shown. No client names, team size or dated news.
+- Supports: A3 website, P4 premises, S2 sites, A4 activity

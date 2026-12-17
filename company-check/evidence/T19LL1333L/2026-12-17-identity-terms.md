@@ -1,0 +1,5 @@
+- URL: https://thebrewratio.com/terms-and-conditions/
+- Item date: 2026-11-02 (last updated)
+- Headline: BrewRatio terms and conditions
+- Summary: The online store's terms name BrewRatio LLP as the legal entity and give 8 Ubi Road 2 #07-28, which matches the registered address. No UEN is shown. The terms were revised in November 2026, so the site is being maintained.
+- Supports: A3 website, P4 premises, A4 activity

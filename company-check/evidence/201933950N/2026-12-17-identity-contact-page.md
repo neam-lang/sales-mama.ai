@@ -1,0 +1,5 @@
+- URL: https://www.evydtech.com/about/contact-us/
+- Item date: unknown
+- Headline: EVYD Technology contact page
+- Summary: Lists two entities: EVYD Technology Sdn Bhd in Brunei and EVYD Research Private Limited at 300 Beach Road, The Concourse, #30-01/02, Singapore. The Singapore address matches the register. No UEN is shown, and the header phone number looks like leftover website-template text.
+- Supports: A3 website, P4 premises, S2 sites

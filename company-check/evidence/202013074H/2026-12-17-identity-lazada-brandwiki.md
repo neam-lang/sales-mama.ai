@@ -1,0 +1,5 @@
+- URL: https://brandwiki.lazada.sg/ultimate-sup/
+- Item date: unknown (footer copyright 2026)
+- Headline: About Ultimate Sup (Lazada brand profile)
+- Summary: AI-assisted brand profile linking ultimatesupsg.com to the registered address at Kaki Bukit Road 2 #01-03. Describes an online retailer and distributor selling through marketplaces and its own shop, with much of the operations team in Hanoi. Reports over ten online stores, and no physical shops.
+- Supports: A3 website, P4 premises

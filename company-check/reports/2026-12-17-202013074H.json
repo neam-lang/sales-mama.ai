@@ -1,0 +1,242 @@
+{
+  "query": "202013074H",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202013074H",
+  "name": "ULTIMATE SUP PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2020-05-08",
+  "ssic": "47214 ",
+  "address": "5 KAKI BUKIT ROAD 2 #01-03 CITY WAREHOUSE Singapore 417839",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Website identity: https://ultimatesupsg.com/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202013074H by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2025-11-28 (11 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-11-30",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2020-05-08 (6.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 41",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "3 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "warehouse at 5 Kaki Bukit Rd 2 #01-02 per contact page; registered unit is #01-03 in the same building",
+      "source": "company-check/evidence/202013074H/2026-12-17-identity-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "inconclusive: 2-10 employees per third-party trade directory, seen in search results only; undated and lists a different address · bestfoodimporters.com, estimate",
+      "source": "company-check/evidence/202013074H/2026-12-17-size-bestfoodimporters.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://ultimatesupsg.com/: name/UEN not shown",
+      "source": "company-check/evidence/202013074H/2026-12-17-identity-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. newest post on the store's own blog; near-daily posts 13-17 Dec 2026",
+      "source": "company-check/evidence/202013074H/2026-12-17-people-blog.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 warehouse (single site): Kaki Bukit (company site)",
+      "source": "company-check/evidence/202013074H/2026-12-17-identity-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 2,
+        "max": 10,
+        "detail": "2-10 employees per third-party trade directory, seen in search results only; undated and lists a different address",
+        "source": "bestfoodimporters.com",
+        "estimate": true,
+        "snapshot": "company-check/evidence/202013074H/2026-12-17-size-bestfoodimporters.md",
+        "text": "2-10 employees per third-party trade directory, seen in search results only; undated and lists a different address · bestfoodimporters.com, estimate"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 warehouse (single site): Kaki Bukit (company site)",
+      "items": [
+        {
+          "kind": "warehouse",
+          "name": "Ultimate Sup warehouse",
+          "area": "Kaki Bukit",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202013074H/2026-12-17-identity-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-12-17",
+        "what": "newest post on the store's own blog; near-daily posts 13-17 Dec 2026",
+        "snapshot": "company-check/evidence/202013074H/2026-12-17-people-blog.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 2,
+        "max": 10,
+        "detail": "2-10 employees per third-party trade directory, seen in search results only; undated and lists a different address",
+        "source": "bestfoodimporters.com",
+        "estimate": true,
+        "snapshot": "company-check/evidence/202013074H/2026-12-17-size-bestfoodimporters.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "warehouse",
+        "name": "Ultimate Sup warehouse",
+        "area": "Kaki Bukit",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202013074H/2026-12-17-identity-website.md"
+      }
+    ],
+    "uen": "202013074H",
+    "focus": "all",
+    "website": {
+      "url": "https://ultimatesupsg.com/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202013074H/2026-12-17-identity-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "warehouse at 5 Kaki Bukit Rd 2 #01-02 per contact page; registered unit is #01-03 in the same building",
+      "snapshot": "company-check/evidence/202013074H/2026-12-17-identity-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Site shows the brand 'Ultimate Sup' but not the legal name or UEN on the pages read; the link to this entity rests on the name, the building and a Lazada brand profile. Site says since 2018, entity incorporated 2020. Lazada profile says much of the operations team is in Hanoi. No job postings or revenue found. Adverse search was by name only. MAS alert list checked by web search only, not the live list.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

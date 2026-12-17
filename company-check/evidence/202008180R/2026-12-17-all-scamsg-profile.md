@@ -1,0 +1,5 @@
+- URL: https://scam.sg/companies/202008180R/cz-consultancy-sin-pte-ltd
+- Item date: 2026-12-04 (community data date, per the page)
+- Headline: CZ Consultancy (SIN) Pte. Ltd. profile (Scam.SG)
+- Summary: Third-party directory, matched by UEN. Links the company to cz.com.sg and the Anson Road unit since June 2024. Shows no reviews, flags or scam reports. Notes that the building address is shared by many registered entities, as is common for serviced offices.
+- Supports: A3 website, P4 premises, R1 adverse (none found)

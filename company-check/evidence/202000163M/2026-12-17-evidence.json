@@ -1,0 +1,9 @@
+{"uen": "202000163M", "focus": "all",
+ "website": {"url": "https://www.longbowlawcorp.com", "shows_name": true, "shows_uen": true, "snapshot": "company-check/evidence/202000163M/2026-12-17-all-about.md"},
+ "premises": {"seen": true, "detail": "Office at the registered address (105 Cecil Street #16-01 The Octagon, Suite 1614) per the company site", "snapshot": "company-check/evidence/202000163M/2026-12-17-all-website.md"},
+ "headcount": [{"kind": "team_page", "min": 1, "max": null, "detail": "One person, the managing director, profiled on the About Us page; no total stated", "source": "company site", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/202000163M/2026-12-17-all-about.md"}],
+ "sites": [{"kind": "office", "name": "LONGBOW Law Corporation, The Octagon #16-01 (Suite 1614)", "area": "Cecil Street", "count": null, "source": "company site", "snapshot": "company-check/evidence/202000163M/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The one-person count is only who the site profiles, not a staff total. No revenue or dated activity within 12 months found; careers page is undated. Law Society listing was read from a search excerpt only. Adverse and MAS alert list checked by web search only, not the live list.",
+ "suspicious": []}

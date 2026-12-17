@@ -1,0 +1,5 @@
+- URL: https://scam.sg/companies/202014846E/food-affinity-pte-ltd
+- Item date: 2026-10-07 (last scan shown on the page)
+- Headline: FOOD AFFINITY PTE. LTD. business review (Scam.SG)
+- Summary: Directory profile at a URL carrying the UEN. Shows no scam reports or flags, and lists Facebook and Instagram pages but no website. The site relies on submitted reports, so an empty record is not a clearance.
+- Supports: R1 adverse (none found)

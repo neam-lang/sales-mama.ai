@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/snacks-of-asia-pte-ltd
+- Item date: 2024-09-06 (first seen as closed)
+- Headline: Snacks of Asia Pte. Ltd. profile (RecordOwl)
+- Summary: A different, struck-off company (UEN 201508117R) whose last known website was also tastysnack.asia. The directory says a shared website does not prove common ownership. Context only, not an adverse item about Tasty Snack Asia.
+- Supports: A3 website

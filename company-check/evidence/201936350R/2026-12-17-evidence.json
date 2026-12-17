@@ -1,0 +1,9 @@
+{"uen": "201936350R", "focus": "all",
+ "website": {"url": "https://partners.koreainvestment.com/", "snapshot": "company-check/evidence/201936350R/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "Office at the registered address (65 Chulia Street #49-04, OCBC Centre) per the MAS Financial Institutions Directory", "snapshot": "company-check/evidence/201936350R/2026-12-17-all-mas-directory.md"},
+ "sites": [{"kind": "office", "name": "Korea Investment Partners Southeast Asia, OCBC Centre #49-04", "area": "Raffles Place", "count": null, "source": "MAS Financial Institutions Directory", "snapshot": "company-check/evidence/201936350R/2026-12-17-all-mas-directory.md"}],
+ "activity": [{"date": "2026-08-21", "what": "News profile says the Korean parent manages funds on-site in Singapore and plans to focus on Southeast Asia from there (about the group; entity not named)", "snapshot": "company-check/evidence/201936350R/2026-12-17-all-asiae-2026.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "MAS directory lists it as a Capital Markets Services licensee for venture capital fund management. Website is the Korean parent's group site; its content could not be read, so name and UEN display are unknown. The US$60M fund closed in October 2023 (company-check/evidence/201936350R/2026-12-17-all-technode-2023.md) is fund size, not revenue. No Singapore headcount or revenue found. Korea Investment Corporation is a different organisation. Adverse and MAS alert list checked by web search only, not the live alert list.",
+ "suspicious": []}

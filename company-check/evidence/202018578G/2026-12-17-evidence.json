@@ -1,0 +1,9 @@
+{"uen": "202018578G", "focus": "all",
+ "website": {"url": "https://leagle.com.sg/", "shows_name": true, "shows_uen": true, "snapshot": "company-check/evidence/202018578G/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office at the registered address (10 Jalan Besar #08-02, Sim Lim Tower) per the firm's contact page", "snapshot": "company-check/evidence/202018578G/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "Leagle Sense LLC, Sim Lim Tower", "area": "Jalan Besar", "count": null, "source": "company site", "snapshot": "company-check/evidence/202018578G/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-05-22", "what": "announced commissioner for oaths services (own news page)", "snapshot": "company-check/evidence/202018578G/2026-12-17-all-news-page.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No team size, job postings or revenue found. A search summary of the RecordOwl profile mentioned three employees as of July 2025, but the page as read did not show it, so it is not counted. Unrelated to the US case-law site Leagle.com. MAS list checked by web search only.",
+ "suspicious": []}

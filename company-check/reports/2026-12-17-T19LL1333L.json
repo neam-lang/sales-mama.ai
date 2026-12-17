@@ -1,0 +1,218 @@
+{
+  "query": "T19LL1333L",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T19LL1333L",
+  "name": "BREWRATIO LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2019-09-23",
+  "ssic": "46223 ",
+  "address": "8 UBI ROAD 2 #7-28 ZERVEX Singapore 408538",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T19LL1333L by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-12-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2019-09-23 (7.2 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 40",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Showroom and service centre at the registered address per the company's own contact page",
+      "source": "company-check/evidence/T19LL1333L/2026-12-17-premises-contact-page.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://thebrewratio.com/ shows the legal name",
+      "source": "company-check/evidence/T19LL1333L/2026-12-17-identity-terms.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. Website terms and conditions updated, naming BrewRatio LLP at its current address",
+      "source": "company-check/evidence/T19LL1333L/2026-12-17-identity-terms.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Ubi (company site)",
+      "source": "company-check/evidence/T19LL1333L/2026-12-17-premises-contact-page.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Ubi (company site)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "BrewRatio Showroom & Service Centre",
+          "area": "Ubi",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/T19LL1333L/2026-12-17-premises-contact-page.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-11-02",
+        "what": "Website terms and conditions updated, naming BrewRatio LLP at its current address",
+        "snapshot": "company-check/evidence/T19LL1333L/2026-12-17-identity-terms.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "BrewRatio Showroom & Service Centre",
+        "area": "Ubi",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/T19LL1333L/2026-12-17-premises-contact-page.md"
+      }
+    ],
+    "uen": "T19LL1333L",
+    "focus": "all",
+    "website": {
+      "url": "https://thebrewratio.com/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T19LL1333L/2026-12-17-identity-terms.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Showroom and service centre at the registered address per the company's own contact page",
+      "snapshot": "company-check/evidence/T19LL1333L/2026-12-17-premises-contact-page.md"
+    },
+    "mas_alert": false,
+    "notes": "Website matched by legal name and unit, not UEN. Some directories still show an earlier Pereira Road address. Latest blog post is 2025-11-04, just outside 12 months. No headcount, revenue or MyCareersFuture postings found (web search only). Police notices on the 'Fun Coffee' platform came up in search but do not name this company. MAS alert list checked by web search only, not the live list.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

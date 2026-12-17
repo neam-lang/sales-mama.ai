@@ -1,0 +1,5 @@
+- URL: https://tcbagency.sg/contact
+- Item date: unknown (read 2026-12-17; footer copyright 2026)
+- Headline: TCB Employment Agency contact page
+- Summary: The site carries the matching UEN 202002115D and states an employment agency licence number, 20C0133. It gives one office, Pioneer Centre #03-17, the same as the registered address. The name appears without 'Pte. Ltd.'. No staff figure or dated posts.
+- Supports: A3 website, P4 premises, S2 sites

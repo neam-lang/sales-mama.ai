@@ -1,0 +1,5 @@
+- URL: https://tastysnack.asia/policies/terms-of-service ; https://tastysnack.asia/pages/lets-connect
+- Item date: unknown
+- Headline: Tasty Snack Asia terms and contact pages
+- Summary: Terms give a returns address at Great World City, 1 Kim Seng, not the registered Henderson Road unit. The contact page has a hotline and email but no address. Neither page states the legal name or UEN.
+- Supports: A3 website, P4 premises

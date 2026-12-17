@@ -1,0 +1,5 @@
+- URL: https://sg.jobstreet.com/job/93376546
+- Item date: 2026-07-16
+- Headline: Tech Product Management Intern, Allocate Space (JobStreet)
+- Summary: Internship advert listed by Allocate Space. Read from the search result only, because the page blocked fetching. Match is by trading name.
+- Supports: A4 activity

@@ -1,0 +1,5 @@
+- URL: https://apps.apple.com/ci/app/allocate-space/id1596866914
+- Item date: unknown (version 1.21.0 dated 21 September, year not shown)
+- Headline: Allocate Space app on the App Store
+- Summary: Listing names Allocate Space Pte. Ltd. as provider. The app handles booking facilities, digital access passes, and remote control of lights and air conditioning. Match is by legal name.
+- Supports: A4 activity

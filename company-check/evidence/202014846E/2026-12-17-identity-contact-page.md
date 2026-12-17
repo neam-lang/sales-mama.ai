@@ -1,0 +1,5 @@
+- URL: https://foodaffinity.com.sg/pages/contact
+- Item date: unknown
+- Headline: Food Affinity contact page
+- Summary: Gives no Singapore address, phone number or opening hours. It lists three offices in San Francisco, Austin and New York, whose direction links all lead to one unrelated Toronto address, so they appear to be theme sample text rather than real premises.
+- Supports: P4 premises (none confirmed)

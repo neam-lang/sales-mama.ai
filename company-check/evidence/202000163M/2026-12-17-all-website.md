@@ -1,0 +1,5 @@
+- URL: https://www.longbowlawcorp.com
+- Item date: unknown (read 2026-12-17)
+- Headline: LONGBOW Law Corporation home page
+- Summary: The firm's own site shows its legal name and one office, at The Octagon, 105 Cecil Street #16-01 (Suite 1614), matching the registered address. No news, posts or other offices appear.
+- Supports: A3 website, P4 premises, S2 sites

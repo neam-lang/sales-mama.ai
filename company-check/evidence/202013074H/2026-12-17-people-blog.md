@@ -1,0 +1,5 @@
+- URL: https://ultimatesupsg.com/blogs/nutrition
+- Item date: 2026-12-17 (newest post)
+- Headline: Ultimate Sup nutrition blog
+- Summary: The store's blog is updated almost daily, with product guides for Singapore buyers dated 13 to 17 December 2026.
+- Supports: A4 activity

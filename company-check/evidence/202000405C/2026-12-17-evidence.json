@@ -1,0 +1,7 @@
+{"uen": "202000405C", "focus": "all",
+ "website": {"url": "https://joydental.sg", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202000405C/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "A Joy Dental Centre clinic operates at the registered address (164 Bukit Merah Central #01-3641) per the brand site; the operating entity is not named", "snapshot": "company-check/evidence/202000405C/2026-12-17-all-website.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The site shows only the brand name 'Joy Dental Centre'; the link to this UEN comes from a third-party profile. The brand lists six clinics (Bukit Merah, Buangkok, Canberra Plaza, Tampines, Tampines North, Punggol) and about 20 practitioners, but does not say which company runs which, so none are counted. The company name suggests the Canberra Plaza clinic; unconfirmed. At least one sister company exists (Joy Dental Centre (Tampines North) Pte. Ltd.). No entity headcount, revenue or dated activity found. Adverse and MAS alert list checked by web search only, not the live list.",
+ "suspicious": []}

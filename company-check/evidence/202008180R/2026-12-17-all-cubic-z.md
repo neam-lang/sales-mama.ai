@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/cubic-z-pte-ltd
+- Item date: 2026-04-06 (final gazette notice)
+- Headline: Cubic Z Pte. Ltd. profile (RecordOwl)
+- Summary: A different company (UEN 202130347W), classed as a holding company and struck off in 2026, whose listed website is also cz.com.sg. The page does not state how it relates to CZ Consultancy. Context only, not an adverse item about CZ Consultancy.
+- Supports: A3 website

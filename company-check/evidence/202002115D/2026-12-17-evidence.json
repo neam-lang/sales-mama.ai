@@ -1,0 +1,8 @@
+{"uen": "202002115D", "focus": "all",
+ "website": {"url": "https://tcbagency.sg", "shows_name": true, "shows_uen": true, "snapshot": "company-check/evidence/202002115D/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "Office at the registered address (1 Soon Lee Street #03-17, Pioneer Centre) per the company site", "snapshot": "company-check/evidence/202002115D/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "TCB Employment Agency, Pioneer Centre #03-17", "area": "Pioneer", "count": null, "source": "company site", "snapshot": "company-check/evidence/202002115D/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site shows the name without 'Pte. Ltd.', with the matching UEN. It states MOM licence 20C0133; a third-party directory shows that licence live with 0 demerit points, not checked on MOM's own directory. A second domain on a third-party profile, tcbagency.com.sg, did not load (HTTP 530). No headcount, revenue, job postings or dated activity within 12 months found. Adverse and MAS alert list checked by web search only, not the live list.",
+ "suspicious": []}

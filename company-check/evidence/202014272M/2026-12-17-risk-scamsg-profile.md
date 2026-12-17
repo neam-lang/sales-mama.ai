@@ -1,0 +1,5 @@
+- URL: https://scam.sg/companies/202014272M/pets-atelier-pte-ltd
+- Item date: 2026-10-07 (last scan shown on the page)
+- Headline: PETS ATELIER PTE. LTD. business review (Scam.SG)
+- Summary: Directory profile at a URL carrying the UEN. Shows no scam reports or flags and no official website, and lists Facebook and Instagram pages for the business. The site relies on submitted reports, so an empty record is not a clearance.
+- Supports: R1 adverse (none found), A3 website (none listed)

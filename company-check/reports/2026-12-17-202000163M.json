@@ -1,0 +1,235 @@
+{
+  "query": "202000163M",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202000163M",
+  "name": "LONGBOW LAW CORPORATION",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2020-01-02",
+  "ssic": "69101 LAW PRACTICE",
+  "address": "105 CECIL STREET #16-01 THE OCTAGON Singapore 069534",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202000163M by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-04-30 (5 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2020-01-02 (7.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 06",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "7 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Office at the registered address (105 Cecil Street #16-01 The Octagon, Suite 1614) per the company site",
+      "source": "company-check/evidence/202000163M/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "inconclusive: One person, the managing director, profiled on the About Us page; no total stated · company site",
+      "source": "company-check/evidence/202000163M/2026-12-17-all-about.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.longbowlawcorp.com shows the UEN",
+      "source": "company-check/evidence/202000163M/2026-12-17-all-about.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Cecil Street (company site)",
+      "source": "company-check/evidence/202000163M/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 1,
+        "max": null,
+        "detail": "One person, the managing director, profiled on the About Us page; no total stated",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202000163M/2026-12-17-all-about.md",
+        "text": "One person, the managing director, profiled on the About Us page; no total stated · company site"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Cecil Street (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "LONGBOW Law Corporation, The Octagon #16-01 (Suite 1614)",
+          "area": "Cecil Street",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202000163M/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 1,
+        "max": null,
+        "detail": "One person, the managing director, profiled on the About Us page; no total stated",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202000163M/2026-12-17-all-about.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "LONGBOW Law Corporation, The Octagon #16-01 (Suite 1614)",
+        "area": "Cecil Street",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202000163M/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "202000163M",
+    "focus": "all",
+    "website": {
+      "url": "https://www.longbowlawcorp.com",
+      "shows_name": true,
+      "shows_uen": true,
+      "snapshot": "company-check/evidence/202000163M/2026-12-17-all-about.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Office at the registered address (105 Cecil Street #16-01 The Octagon, Suite 1614) per the company site",
+      "snapshot": "company-check/evidence/202000163M/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "The one-person count is only who the site profiles, not a staff total. No revenue or dated activity within 12 months found; careers page is undated. Law Society listing was read from a search excerpt only. Adverse and MAS alert list checked by web search only, not the live list.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+- URL: https://www.tridentinternational.com.sg/
+- Item date: unknown (2026 copyright year)
+- Headline: Trident International home page
+- Summary: The copyright line names Trident International Logistics Pte Ltd. The company history on the page, dating from 1995, belongs to Trident Management Services (S) Pte Ltd. The about page credits this company with the container logistics work. No staff numbers or dated news are given.
+- Supports: A3 website

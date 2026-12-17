@@ -1,0 +1,9 @@
+{"uen": "201933950N", "focus": "all",
+ "website": {"url": "https://www.evydtech.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/201933950N/2026-12-17-identity-contact-page.md"},
+ "premises": {"seen": true, "detail": "Singapore office at the registered address (units #30-01/02) per the group site's contact page", "snapshot": "company-check/evidence/201933950N/2026-12-17-identity-contact-page.md"},
+ "sites": [{"kind": "office", "name": "EVYD Research, The Concourse", "area": "Beach Road", "count": null, "source": "company site", "snapshot": "company-check/evidence/201933950N/2026-12-17-identity-contact-page.md"}],
+ "activity": [{"date": "2026-01-01", "what": "Data protection notice naming this company as the Singapore entity took effect", "snapshot": "company-check/evidence/201933950N/2026-12-17-people-data-protection-notice.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website is the EVYD group's, shared with EVYD Technology Sdn Bhd (Brunei). Group news runs to 2026-12-14 but concerns Brunei (2026-12-17-people-group-news.md). A 2022-05-17 release cites 50 staff in Singapore under the brand name only; not counted as it is old and does not name this entity (2026-12-17-size-2022-office-release.md). The four jobs on the group careers board are all in Brunei. No revenue or MyCareersFuture postings found (web search only). Scam.SG shows a former name, Singapore Happy Life Technology, not confirmed; adverse search used 'EVYD' only. MAS alert list checked by web search only, not the live list.",
+ "suspicious": []}

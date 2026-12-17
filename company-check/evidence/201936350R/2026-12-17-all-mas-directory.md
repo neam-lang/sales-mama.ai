@@ -1,0 +1,5 @@
+- URL: https://eservices.mas.gov.sg/fid/institution/detail/246937-KOREA-INVESTMENT-PARTNERS-SOUTHEAST-ASIA-PTE-LTD
+- Item date: unknown (read 2026-12-17)
+- Headline: MAS Financial Institutions Directory entry
+- Summary: The regulator's directory lists the exact legal name as a Capital Markets Services licensee for venture capital fund management. Its address is the OCBC Centre unit at 65 Chulia Street, the same as the registered address. No website or representative count is shown.
+- Supports: P4 premises, S2 sites

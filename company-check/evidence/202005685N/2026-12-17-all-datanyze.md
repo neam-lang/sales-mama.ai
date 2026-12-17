@@ -1,0 +1,5 @@
+- URL: https://www.datanyze.com/companies/allocate-space/557622264
+- Item date: unknown
+- Headline: Allocate Space overview (Datanyze)
+- Summary: Third-party estimate read from search results only, as the page blocked fetching: 17 employees and about 972 thousand dollars revenue (currency assumed USD). Address matches the registered one.
+- Supports: E1 employees, S1 revenue

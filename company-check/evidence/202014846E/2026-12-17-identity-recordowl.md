@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/food-affinity-pte-ltd
+- Item date: 2026-10-25 (record last changed)
+- Headline: FOOD AFFINITY PTE. LTD. profile (RecordOwl)
+- Summary: Directory profile matched by UEN. Links the company to foodaffinity.com.sg and places its registered unit in the Proxima@Gambas building. Describes an online grocery seller with delivery, using its own site plus Oddle and Shopee, and shows no open jobs.
+- Supports: A3 website

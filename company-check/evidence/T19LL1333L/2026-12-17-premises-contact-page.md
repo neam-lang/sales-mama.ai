@@ -1,0 +1,5 @@
+- URL: https://thebrewratio.com/contact-us/
+- Item date: unknown (2026 copyright year)
+- Headline: BrewRatio contact page
+- Summary: Describes a showroom and service centre at Zervex, 8 Ubi Road 2 #07-28, open weekdays 10am to 5pm with appointments advised. The unit is the registered address. The about page repeats the same single location. Business email and WhatsApp contacts are provided.
+- Supports: P4 premises, S2 sites

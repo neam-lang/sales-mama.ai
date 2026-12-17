@@ -1,0 +1,5 @@
+- URL: https://www.evydtech.com/data-protection-notice/
+- Item date: 2026-01-01 (effective date)
+- Headline: EVYD data protection notice
+- Summary: Notice in force from January 2026 names EVYD Research Private Limited as the Singapore entity, with its Beach Road office, alongside the Brunei company. It shows the Singapore entity being kept current on the group site, though it is not evidence of trading.
+- Supports: A4 activity, A3 website

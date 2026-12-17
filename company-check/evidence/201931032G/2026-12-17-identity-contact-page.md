@@ -1,0 +1,5 @@
+- URL: https://www.tridentinternational.com.sg/contact.html
+- Item date: unknown
+- Headline: Trident International contact page
+- Summary: Lists Trident International Logistics Pte Ltd with UEN 201931032G at 221 Henderson Road #08-15, the registered address. Trident Management Services (S) Pte Ltd, a separate company with its own UEN, shares the same unit and phone. A stray postal code (079903) appears beside the address, probably left over from an earlier one.
+- Supports: A3 website, P4 premises, S2 sites

@@ -1,0 +1,9 @@
+{"uen": "T19LL1333L", "focus": "all",
+ "website": {"url": "https://thebrewratio.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T19LL1333L/2026-12-17-identity-terms.md"},
+ "premises": {"seen": true, "detail": "Showroom and service centre at the registered address per the company's own contact page", "snapshot": "company-check/evidence/T19LL1333L/2026-12-17-premises-contact-page.md"},
+ "sites": [{"kind": "outlet", "name": "BrewRatio Showroom & Service Centre", "area": "Ubi", "count": null, "source": "company site", "snapshot": "company-check/evidence/T19LL1333L/2026-12-17-premises-contact-page.md"}],
+ "activity": [{"date": "2026-11-02", "what": "Website terms and conditions updated, naming BrewRatio LLP at its current address", "snapshot": "company-check/evidence/T19LL1333L/2026-12-17-identity-terms.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website matched by legal name and unit, not UEN. Some directories still show an earlier Pereira Road address. Latest blog post is 2025-11-04, just outside 12 months. No headcount, revenue or MyCareersFuture postings found (web search only). Police notices on the 'Fun Coffee' platform came up in search but do not name this company. MAS alert list checked by web search only, not the live list.",
+ "suspicious": []}

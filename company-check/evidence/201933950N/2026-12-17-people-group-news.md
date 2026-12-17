@@ -1,0 +1,5 @@
+- URL: https://www.evydtech.com/resources/news/
+- Item date: 2026-12-14 (latest item)
+- Headline: EVYD Technology newsroom
+- Summary: Group news in 2026 includes items dated 28 August, 17 September and 14 December, covering AI governance, cyber security and health data work in Brunei. None mentions the Singapore company, so this is group context only.
+- Supports: A4 activity (group context)

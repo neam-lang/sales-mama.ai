@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/202002115D/tcb-employment-agency-pte-ltd
+- Item date: 2026-10-07
+- Headline: TCB Employment Agency Pte. Ltd. third-party profile
+- Summary: Third-party profile matched by UEN, with no scam reports, flags or reviews as of 7 October 2026. It gives a different web address, tcbagency.com.sg, which did not load. Details are compiled from public records and unconfirmed by the company.
+- Supports: R1 adverse (none found)

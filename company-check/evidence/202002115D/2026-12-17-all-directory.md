@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/tcb-employment-agency-pte-ltd
+- Item date: unknown (read 2026-12-17)
+- Headline: TCB Employment Agency Pte. Ltd. directory profile
+- Summary: Third-party profile matched by UEN. It shows a live manpower ministry licence, 20C0133, issued in April 2020, with zero demerit points, 35 work permit placements and one domestic worker placement. These are placed workers, not staff. Not checked against the ministry's own directory.
+- Supports: A3 website, R1 adverse (none found)

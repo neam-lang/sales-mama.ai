@@ -1,0 +1,309 @@
+{
+  "query": "202005685N",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202005685N",
+  "name": "ALLOCATE SPACE PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2020-02-19",
+  "ssic": "62011 DEVELOPMENT OF CLOUD, MOBILE, AND EMBEDDED DEVICE APPLICATIONS",
+  "address": "21 KEPPEL ROAD #A2-07 PORT BRANCH HQ Singapore 089067",
+  "verdict": "Verified",
+  "score": 90,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202005685N by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-23 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2020-02-19 (6.8 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 08",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "3 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at the registered address (21 Keppel Road #A2-07) per the company site",
+      "source": "company-check/evidence/202005685N/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "Datanyze modelled figure, from search results · Datanyze, estimate",
+      "source": "company-check/evidence/202005685N/2026-12-17-all-datanyze.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://allocatespace.co/ shows the legal name",
+      "source": "company-check/evidence/202005685N/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. advertised a tech product management internship on JobStreet (from search result)",
+      "source": "company-check/evidence/202005685N/2026-12-17-all-jobstreet.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "info",
+      "detail": "US$5M (ZoomInfo, estimate)",
+      "source": "company-check/evidence/202005685N/2026-12-17-all-zoominfo.md"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Keppel Road (postal sector 08) (company site)",
+      "source": "company-check/evidence/202005685N/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 17,
+        "max": 17,
+        "detail": "Datanyze modelled figure, from search results",
+        "source": "Datanyze",
+        "estimate": true,
+        "snapshot": "company-check/evidence/202005685N/2026-12-17-all-datanyze.md",
+        "text": "Datanyze modelled figure, from search results · Datanyze, estimate"
+      },
+      {
+        "kind": "size_band",
+        "min": 11,
+        "max": 50,
+        "detail": "ZoomInfo size band, from search results",
+        "source": "ZoomInfo",
+        "estimate": true,
+        "snapshot": "company-check/evidence/202005685N/2026-12-17-all-zoominfo.md",
+        "text": "ZoomInfo size band, from search results · ZoomInfo, estimate"
+      }
+    ],
+    "revenue": [
+      {
+        "min": null,
+        "max": 5000000,
+        "currency": "USD",
+        "year": null,
+        "detail": "ZoomInfo modelled band (under 5 million), year not given; currency assumed from the $ sign",
+        "source": "ZoomInfo",
+        "estimate": true,
+        "snapshot": "company-check/evidence/202005685N/2026-12-17-all-zoominfo.md",
+        "text": "US$5M (ZoomInfo, estimate)"
+      },
+      {
+        "min": 972000,
+        "max": 972000,
+        "currency": "USD",
+        "year": null,
+        "detail": "Datanyze modelled figure, year not given; currency assumed from the $ sign",
+        "source": "Datanyze",
+        "estimate": true,
+        "snapshot": "company-check/evidence/202005685N/2026-12-17-all-datanyze.md",
+        "text": "US$972,000 (Datanyze, estimate)"
+      }
+    ],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Keppel Road (postal sector 08) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Allocate Space office",
+          "area": "Keppel Road (postal sector 08)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202005685N/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-07-16",
+        "what": "advertised a tech product management internship on JobStreet (from search result)",
+        "snapshot": "company-check/evidence/202005685N/2026-12-17-all-jobstreet.md"
+      },
+      {
+        "date": "2025-12-31",
+        "what": "updated the privacy policy on its website",
+        "snapshot": "company-check/evidence/202005685N/2026-12-17-all-website.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 11,
+        "max": 50,
+        "detail": "ZoomInfo size band, from search results",
+        "source": "ZoomInfo",
+        "estimate": true,
+        "snapshot": "company-check/evidence/202005685N/2026-12-17-all-zoominfo.md"
+      },
+      {
+        "kind": "size_band",
+        "min": 17,
+        "max": 17,
+        "detail": "Datanyze modelled figure, from search results",
+        "source": "Datanyze",
+        "estimate": true,
+        "snapshot": "company-check/evidence/202005685N/2026-12-17-all-datanyze.md"
+      }
+    ],
+    "revenue": [
+      {
+        "min": null,
+        "max": 5000000,
+        "currency": "USD",
+        "year": null,
+        "detail": "ZoomInfo modelled band (under 5 million), year not given; currency assumed from the $ sign",
+        "source": "ZoomInfo",
+        "estimate": true,
+        "snapshot": "company-check/evidence/202005685N/2026-12-17-all-zoominfo.md"
+      },
+      {
+        "min": 972000,
+        "max": 972000,
+        "currency": "USD",
+        "year": null,
+        "detail": "Datanyze modelled figure, year not given; currency assumed from the $ sign",
+        "source": "Datanyze",
+        "estimate": true,
+        "snapshot": "company-check/evidence/202005685N/2026-12-17-all-datanyze.md"
+      }
+    ],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Allocate Space office",
+        "area": "Keppel Road (postal sector 08)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202005685N/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "202005685N",
+    "focus": "all",
+    "website": {
+      "url": "https://allocatespace.co/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202005685N/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office at the registered address (21 Keppel Road #A2-07) per the company site",
+      "snapshot": "company-check/evidence/202005685N/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Website matched by legal name and registered address; UEN not shown. Headcount and revenue are third-party estimates seen only in search results and they differ. No MyCareersFuture postings surfaced. App last updated 21 September, year not shown. MAS alert list checked by web search only, not the live list.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "revenue",
+      "sites",
+      "website"
+    ]
+  }
+}

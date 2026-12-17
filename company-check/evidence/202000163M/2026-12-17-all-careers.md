@@ -1,0 +1,5 @@
+- URL: https://www.longbowlawcorp.com/careers
+- Item date: unknown (read 2026-12-17)
+- Headline: Careers, LONGBOW Law Corporation
+- Summary: The firm invites applications for practice training contracts, legal training and student internships in general terms. There are no dated vacancies, so this is not counted as recent activity or as job postings.
+- Supports: A4 activity (undated)

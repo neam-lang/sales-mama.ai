@@ -1,0 +1,9 @@
+{"uen": "202017608R", "focus": "all",
+ "website": {"url": "https://tcreflexology.business.site/", "snapshot": "company-check/evidence/202017608R/2026-12-17-all-tc-reflexology-listing.md"},
+ "premises": {"seen": true, "detail": "TC Reflexology listed at the registered unit (803 King George's Avenue #01-222) in a Feb 2026 guide; legal name not shown, matched by unit and trade", "snapshot": "company-check/evidence/202017608R/2026-12-17-all-tc-reflexology-listing.md"},
+ "sites": [{"kind": "outlet", "name": "TC Reflexology", "area": "Lavender", "count": null, "source": "TheSmartLocal", "snapshot": "company-check/evidence/202017608R/2026-12-17-all-tc-reflexology-listing.md"}],
+ "activity": [{"date": "2026-02-25", "what": "TC Reflexology, at the registered unit, listed with opening hours and prices in a TheSmartLocal guide", "snapshot": "company-check/evidence/202017608R/2026-12-17-all-tc-reflexology-listing.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "TC Reflexology is linked to this company only by the same unit, trade and similar name; no source names the legal entity. The website comes from the guide and returned 404, so whether it shows the name or UEN is unknown. No job postings, headcount or revenue found. MAS list checked by web search only.",
+ "suspicious": []}

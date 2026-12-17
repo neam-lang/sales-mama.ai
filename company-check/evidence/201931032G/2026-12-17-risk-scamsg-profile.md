@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/201931032G/trident-international-logistics-pte-ltd
+- Item date: 2026-12-04 (last scan date shown on the page)
+- Headline: Trident International Logistics profile (Scam.SG)
+- Summary: Third-party directory page matched by UEN. Shows no scam reports, flags or reviews at its last scan, and no former names. It records a June 2024 address change involving 10 Anson Road. Its trust score is not relied on.
+- Supports: R1 adverse (none listed)
