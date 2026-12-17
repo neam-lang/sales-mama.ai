@@ -1,0 +1,11 @@
+{"uen": "196000051C", "focus": "all",
+ "website": {"url": "https://www.easternnavigation.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/196000051C/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "shipyard/office at the registered 3 Pandan Road address per website contact details", "snapshot": "company-check/evidence/196000051C/2026-12-17-all-website.md"},
+ "headcount": [{"kind": "stated", "min": 400, "max": null, "detail": "website states 400+ onshore and offshore employees (may include Batam yard/affiliates)", "source": "company site", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/196000051C/2026-12-17-all-website.md"}],
+ "sites": [{"kind": "site", "name": "Eastern Navigation Pandan Road shipyard", "area": "Pandan / Jurong East (609255)", "count": null, "source": "company site", "snapshot": "company-check/evidence/196000051C/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-04-07", "what": "added multi-role vessel Ena Haven to its offshore fleet (Baird Maritime vessel review)", "snapshot": "company-check/evidence/196000051C/2026-12-17-all-activity.md"},
+              {"date": "2024-09", "what": "ongoing Brunei Shell decommissioning support with ENA Habitat (company site)", "snapshot": "company-check/evidence/196000051C/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "400+ headcount is the site's unqualified claim and may cover the Batam shipyard or affiliates (Eastern Towage, Pandan Shipyard share the address); Batam facility not counted as an SG site; aggregator bands (11-50, 51-200) and ZoomInfo revenue ~US$6.6m are modelled and not used; 2019 winding-up application was filed by the company as creditor.",
+ "suspicious": []}
