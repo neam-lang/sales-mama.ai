@@ -1,0 +1,8 @@
+{"uen": "202622581E", "focus": "all",
+ "premises": {"seen": true, "detail": "registered unit is the office shown on parent Centurion Corporation's contact page; this entity is not named there", "snapshot": "company-check/evidence/202622581E/2026-12-17-all-centurion-contact.md"},
+ "sites": [{"kind": "site", "name": "Kranji Close purpose-built dormitory (awarded, not yet operating)", "area": "Kranji", "count": null, "source": "BCA tender result", "snapshot": "company-check/evidence/202622581E/2026-12-17-all-bca-kranji-award.md"}],
+ "activity": [{"date": "2026-08-04", "what": "awarded BCA's Kranji Close site for a 7,000-worker dormitory at S$343,003,000, 30-year lease (BCA names this entity)", "snapshot": "company-check/evidence/202622581E/2026-12-17-all-bca-kranji-award.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Project company of SGX-listed Centurion Corporation. No website of its own: the group brand site westlite.com.sg does not name this entity or Kranji Close, and its ten listed dormitories are not counted here. The S$343 million is the land tender price, not revenue. No headcount, job postings or revenue found for this entity. SGX text (seen through search results only) calls it an indirect wholly owned subsidiary, while Mingtiandi reports a 90:10 joint venture for the site; not reconciled. Completion is targeted for 2Q 2028. Westlite Dormitory (S II) is a separate sister company. An article on COVID-19 complaints at Westlite Jalan Tukang concerns another dormitory and is not counted as adverse. Adverse news and the MAS alert list were checked by name through web search only; the search did not return the MAS list entries themselves.",
+ "suspicious": []}

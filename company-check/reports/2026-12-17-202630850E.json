@@ -1,0 +1,178 @@
+{
+  "query": "202630850E",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202630850E",
+  "name": "PUFEI GLOBAL (SINGAPORE) SUPPLY CHAIN TECHNOLOGY PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2026-07-08",
+  "ssic": "70201 ",
+  "address": "35 SELEGIE ROAD #10-17 PARKLANE SHOPPING MALL Singapore 188307",
+  "verdict": "Caution",
+  "score": 45,
+  "reasons": [
+    "Age: new company: registered 2026-07-08 (5 months)",
+    "Physical or virtual: 66 live entities share this address: likely a registered-address service",
+    "Shell-like profile: SSIC 70201 () at a shared address with no website"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202630850E by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "incorporated 2026-07-08 (5 months): first annual return not due",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2028-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "warn",
+      "detail": "new company: registered 2026-07-08 (5 months)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 18",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "66 live entities share this address: likely a registered-address service",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "warn",
+      "detail": "SSIC 70201 () at a shared address with no website",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "202630850E",
+    "focus": "all",
+    "mas_alert": false,
+    "notes": "ADDRESS DIFFERS: RecordOwl shows the registered address moved on 2026-11-19 from 35 Selegie Road to 105 Cecil Street #23-00, The Octagon, so the address supplied for this check looks out of date; confirm on BizFile. Only that registry-derived directory page names this entity (incorporated 2026-07-08); no website, headcount, job postings, revenue, sites or operating activity found in English or under guessed Chinese names (the Chinese name is unknown). No operating premises seen. The name says supply chain technology, but the registered activities are management consultancy and book-keeping. The page labels it an SBF member; not confirmed with SBF. Adverse news was checked by name through web search only; the MAS alert list search returned no entry for the name. Snapshots: 2026-12-17-all-recordowl-listing.md, 2026-12-17-all-mas-alert-search.md.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert"
+    ]
+  }
+}

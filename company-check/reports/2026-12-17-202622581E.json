@@ -1,0 +1,214 @@
+{
+  "query": "202622581E",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202622581E",
+  "name": "WESTLITE DORMITORY (S I) PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2026-05-20",
+  "ssic": "55900 ",
+  "address": "45 UBI ROAD 1 #05-01 Singapore 408696",
+  "verdict": "Likely legitimate",
+  "score": 50,
+  "reasons": [
+    "Age: new company: registered 2026-05-20 (7 months)",
+    "Physical or virtual: 43 live entities share this address: likely a registered-address service"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202622581E by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "incorporated 2026-05-20 (7 months): first annual return not due",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "warn",
+      "detail": "new company: registered 2026-05-20 (7 months)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 40",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "43 live entities share this address: likely a registered-address service",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "registered unit is the office shown on parent Centurion Corporation's contact page; this entity is not named there",
+      "source": "company-check/evidence/202622581E/2026-12-17-all-centurion-contact.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. awarded BCA's Kranji Close site for a 7,000-worker dormitory at S$343,003,000, 30-year lease (BCA names this entity)",
+      "source": "company-check/evidence/202622581E/2026-12-17-all-bca-kranji-award.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): Kranji (BCA tender result)",
+      "source": "company-check/evidence/202622581E/2026-12-17-all-bca-kranji-award.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): Kranji (BCA tender result)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "Kranji Close purpose-built dormitory (awarded, not yet operating)",
+          "area": "Kranji",
+          "count": null,
+          "source": "BCA tender result",
+          "snapshot": "company-check/evidence/202622581E/2026-12-17-all-bca-kranji-award.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-08-04",
+        "what": "awarded BCA's Kranji Close site for a 7,000-worker dormitory at S$343,003,000, 30-year lease (BCA names this entity)",
+        "snapshot": "company-check/evidence/202622581E/2026-12-17-all-bca-kranji-award.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "Kranji Close purpose-built dormitory (awarded, not yet operating)",
+        "area": "Kranji",
+        "count": null,
+        "source": "BCA tender result",
+        "snapshot": "company-check/evidence/202622581E/2026-12-17-all-bca-kranji-award.md"
+      }
+    ],
+    "uen": "202622581E",
+    "focus": "all",
+    "premises": {
+      "seen": true,
+      "detail": "registered unit is the office shown on parent Centurion Corporation's contact page; this entity is not named there",
+      "snapshot": "company-check/evidence/202622581E/2026-12-17-all-centurion-contact.md"
+    },
+    "mas_alert": false,
+    "notes": "Project company of SGX-listed Centurion Corporation. No website of its own: the group brand site westlite.com.sg does not name this entity or Kranji Close, and its ten listed dormitories are not counted here. The S$343 million is the land tender price, not revenue. No headcount, job postings or revenue found for this entity. SGX text (seen through search results only) calls it an indirect wholly owned subsidiary, while Mingtiandi reports a 90:10 joint venture for the site; not reconciled. Completion is targeted for 2Q 2028. Westlite Dormitory (S II) is a separate sister company. An article on COVID-19 complaints at Westlite Jalan Tukang concerns another dormitory and is not counted as adverse. Adverse news and the MAS alert list were checked by name through web search only; the search did not return the MAS list entries themselves.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites"
+    ]
+  }
+}
