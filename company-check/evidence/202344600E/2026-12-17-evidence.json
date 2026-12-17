@@ -1,0 +1,15 @@
+{"uen": "202344600E", "focus": "all",
+ "website": {"url": "https://www.silith.com", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202344600E/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "job descriptions naming the legal entity give 8 Cleantech Loop #01-12 Cleantech Three (registered unit #01-11 is shared by ~45 entities); a test centre in Yishun Industrial Park A mentioned in a snippet", "snapshot": "company-check/evidence/202344600E/2026-12-17-all-jobs.md"},
+ "sites": [
+  {"kind": "office", "name": "Cleantech Three, 8 Cleantech Loop", "area": "Jurong West / CleanTech Park (postal sector 63)", "count": null, "source": "job descriptions (search snippet)", "snapshot": "company-check/evidence/202344600E/2026-12-17-all-jobs.md"},
+  {"kind": "site", "name": "test centre, Yishun Industrial Park A", "area": "Yishun (postal sector 76)", "count": null, "source": "job description (search snippet, unverified)", "snapshot": "company-check/evidence/202344600E/2026-12-17-all-jobs.md"}
+ ],
+ "activity": [
+  {"date": "2026-07-16", "what": "press release: mass-production milestone with UMC for 1.6T silicon photonics platform at UMC's Singapore fab", "snapshot": "company-check/evidence/202344600E/2026-12-17-all-umc-press-release.md"},
+  {"date": "unknown", "what": "engineer job descriptions (logistics, manufacturing process) naming the legal entity; dates not confirmed", "snapshot": "company-check/evidence/202344600E/2026-12-17-all-jobs.md"}
+ ],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Brand SILITH (founded 2021) predates this UEN (incorporated Nov 2023); press release does not name the legal form, but job descriptions tie 'Silith Technology Pte. Ltd.' to the business. 8M+ PICs shipped is brand-level, not a revenue figure. No headcount or revenue stated; www.silith.com resolves but content did not render.",
+ "suspicious": []}
