@@ -1,0 +1,11 @@
+{"uen": "202127773G", "focus": "all",
+ "website": {"url": "https://www.hairobotics.com/contact-us", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202127773G/2026-12-17-all-contact-page.md"},
+ "premises": {"seen": true, "detail": "Singapore office at the registered address per the group's contact page", "snapshot": "company-check/evidence/202127773G/2026-12-17-all-contact-page.md"},
+ "headcount": [{"kind": "news", "min": 12, "max": 12, "detail": "12 employees at the Braddell facility when it opened in 2024 (Straits Times, seen as a search snippet)", "source": "The Straits Times via Magzter", "date": "2024-05", "estimate": false, "snapshot": "company-check/evidence/202127773G/2026-12-17-all-straits-times-headcount.md"}],
+ "sites": [{"kind": "office", "name": "Hai Robotics Southeast Asia headquarters and demo centre, 351 on Braddell", "area": "Braddell", "count": null, "source": "company site", "snapshot": "company-check/evidence/202127773G/2026-12-17-all-contact-page.md"}],
+ "activity": [{"date": "2026-04-14", "what": "announced a robotic fashion fulfilment centre deployed with Maersk in Singapore (press release)", "snapshot": "company-check/evidence/202127773G/2026-12-17-all-maersk-fulfilment.md"},
+  {"date": "2026-02-13", "what": "named as a wholly owned major subsidiary in the parent's Hong Kong listing application", "snapshot": "company-check/evidence/202127773G/2026-12-17-all-hkex-subsidiary.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The headcount is from 2024 and may be out of date. Group headcount estimates (about 576 to 2,533 across third-party sites) are global and not counted. No Singapore revenue found; the listing application's financial and litigation sections were not read. Several foundit.sg postings for Hai Robotics Singapore appeared in search, but the pages did not load and their dates are unknown, so they were not counted. Adverse and MAS alert checks were by name through web search only. The 2024 opening is also covered in company-check/evidence/202127773G/2026-12-17-all-sea-hq-opening.md.",
+ "suspicious": []}

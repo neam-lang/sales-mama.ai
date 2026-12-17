@@ -1,0 +1,205 @@
+{
+  "query": "202039367G",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202039367G",
+  "name": "DM ADVERTISING PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2020-12-04",
+  "ssic": "32901 ",
+  "address": "83 GEYLANG BAHRU #01-2572 GEYLANG BAHRU INDUSTRIAL ESTATE Singapore 339691",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202039367G by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-30 (2 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2020-12-04 (6.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 33",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "inconclusive: 2 distinct open postings dated 9 Dec 2026, shown on a directory page that lists only the two newest; matched by UEN · RecordOwl (links to MyCareersFuture)",
+      "source": "company-check/evidence/202039367G/2026-12-17-all-jobs.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. hiring a Supervisor and a Technical Supervisor (directory listing of job postings)",
+      "source": "company-check/evidence/202039367G/2026-12-17-all-jobs.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 2,
+        "max": null,
+        "detail": "2 distinct open postings dated 9 Dec 2026, shown on a directory page that lists only the two newest; matched by UEN",
+        "source": "RecordOwl (links to MyCareersFuture)",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202039367G/2026-12-17-all-jobs.md",
+        "text": "2 distinct open postings dated 9 Dec 2026, shown on a directory page that lists only the two newest; matched by UEN · RecordOwl (links to MyCareersFuture)"
+      }
+    ],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-12-09",
+        "what": "hiring a Supervisor and a Technical Supervisor (directory listing of job postings)",
+        "snapshot": "company-check/evidence/202039367G/2026-12-17-all-jobs.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 2,
+        "max": null,
+        "detail": "2 distinct open postings dated 9 Dec 2026, shown on a directory page that lists only the two newest; matched by UEN",
+        "source": "RecordOwl (links to MyCareersFuture)",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202039367G/2026-12-17-all-jobs.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [],
+    "uen": "202039367G",
+    "focus": "all",
+    "mas_alert": false,
+    "notes": "No company website, independent premises listing or revenue found. Both postings link to MyCareersFuture; the postings themselves were not opened. A search summary attributed 12 employees and two older manager postings to the same directory, but the live page did not show them, so they are not counted. MAS list checked through search only.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert"
+    ]
+  }
+}

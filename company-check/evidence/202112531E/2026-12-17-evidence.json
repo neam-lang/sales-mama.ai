@@ -1,0 +1,10 @@
+{"uen": "202112531E", "focus": "all",
+ "premises": {"seen": true, "detail": "vintage shop at the registered Playfair Road unit per Her World (August 2026) and a place listing with opening hours", "snapshot": "company-check/evidence/202112531E/2026-12-17-all-her-world-vintage-stores.md"},
+ "sites": [{"kind": "outlet", "name": "Treasure At Home", "area": "Playfair Road (Kapo Factory Building)", "count": null, "source": "Her World", "snapshot": "company-check/evidence/202112531E/2026-12-17-all-her-world-vintage-stores.md"}],
+ "activity": [
+  {"date": "2026-08-05", "what": "listed among Singapore vintage stores by Her World", "snapshot": "company-check/evidence/202112531E/2026-12-17-all-her-world-vintage-stores.md"},
+  {"date": "2026-06-28", "what": "latest customer review shown on a place listing", "snapshot": "company-check/evidence/202112531E/2026-12-17-all-wanderlog-listing.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Matched by trading name plus the exact registered unit; no source shows the UEN or the Pte Ltd name. No own website found, only social media pages. The shop sells vintage furniture and collectibles. A 2024 profile describes one physical store (company-check/evidence/202112531E/2026-12-17-all-canvasrebel-profile.md). No job postings, headcount or revenue found. Directory entries for Treasury Antique Pte Ltd and Home Treasure 77 Pte Ltd reuse this shop's description but are different UENs and were not counted. Adverse and MAS alert checks were by name through web search only.",
+ "suspicious": []}

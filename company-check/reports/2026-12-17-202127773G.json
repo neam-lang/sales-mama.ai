@@ -1,0 +1,247 @@
+{
+  "query": "202127773G",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202127773G",
+  "name": "HAI ROBOTICS SINGAPORE PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2021-08-10",
+  "ssic": "46549 PROVIDE WAREHOUSE AUTOMATION SOLUTION",
+  "address": "351 BRADDELL ROAD #01-01 351 ON BRADDELL Singapore 579713",
+  "verdict": "Verified",
+  "score": 90,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202127773G by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-09-29 (0 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2021-08-10 (5.4 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 57",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Singapore office at the registered address per the group's contact page",
+      "source": "company-check/evidence/202127773G/2026-12-17-all-contact-page.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "12 employees at the Braddell facility when it opened in 2024 (Straits Times, seen as a search snippet) · The Straits Times via Magzter",
+      "source": "company-check/evidence/202127773G/2026-12-17-all-straits-times-headcount.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.hairobotics.com/contact-us shows the legal name",
+      "source": "company-check/evidence/202127773G/2026-12-17-all-contact-page.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. announced a robotic fashion fulfilment centre deployed with Maersk in Singapore (press release)",
+      "source": "company-check/evidence/202127773G/2026-12-17-all-maersk-fulfilment.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Braddell (company site)",
+      "source": "company-check/evidence/202127773G/2026-12-17-all-contact-page.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "news",
+        "min": 12,
+        "max": 12,
+        "detail": "12 employees at the Braddell facility when it opened in 2024 (Straits Times, seen as a search snippet)",
+        "source": "The Straits Times via Magzter",
+        "date": "2024-05",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202127773G/2026-12-17-all-straits-times-headcount.md",
+        "text": "12 employees at the Braddell facility when it opened in 2024 (Straits Times, seen as a search snippet) · The Straits Times via Magzter"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Braddell (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Hai Robotics Southeast Asia headquarters and demo centre, 351 on Braddell",
+          "area": "Braddell",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202127773G/2026-12-17-all-contact-page.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-04-14",
+        "what": "announced a robotic fashion fulfilment centre deployed with Maersk in Singapore (press release)",
+        "snapshot": "company-check/evidence/202127773G/2026-12-17-all-maersk-fulfilment.md"
+      },
+      {
+        "date": "2026-02-13",
+        "what": "named as a wholly owned major subsidiary in the parent's Hong Kong listing application",
+        "snapshot": "company-check/evidence/202127773G/2026-12-17-all-hkex-subsidiary.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "news",
+        "min": 12,
+        "max": 12,
+        "detail": "12 employees at the Braddell facility when it opened in 2024 (Straits Times, seen as a search snippet)",
+        "source": "The Straits Times via Magzter",
+        "date": "2024-05",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202127773G/2026-12-17-all-straits-times-headcount.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Hai Robotics Southeast Asia headquarters and demo centre, 351 on Braddell",
+        "area": "Braddell",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202127773G/2026-12-17-all-contact-page.md"
+      }
+    ],
+    "uen": "202127773G",
+    "focus": "all",
+    "website": {
+      "url": "https://www.hairobotics.com/contact-us",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202127773G/2026-12-17-all-contact-page.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Singapore office at the registered address per the group's contact page",
+      "snapshot": "company-check/evidence/202127773G/2026-12-17-all-contact-page.md"
+    },
+    "mas_alert": false,
+    "notes": "The headcount is from 2024 and may be out of date. Group headcount estimates (about 576 to 2,533 across third-party sites) are global and not counted. No Singapore revenue found; the listing application's financial and litigation sections were not read. Several foundit.sg postings for Hai Robotics Singapore appeared in search, but the pages did not load and their dates are unknown, so they were not counted. Adverse and MAS alert checks were by name through web search only. The 2024 opening is also covered in company-check/evidence/202127773G/2026-12-17-all-sea-hq-opening.md.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

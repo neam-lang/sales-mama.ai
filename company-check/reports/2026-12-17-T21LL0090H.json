@@ -1,0 +1,229 @@
+{
+  "query": "T21LL0090H",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T21LL0090H",
+  "name": "SNAKEWEED STUDIOS LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2021-01-15",
+  "ssic": "59201 ",
+  "address": "61 KAKI BUKIT AVENUE 1 #04-14 SHUN LI INDUSTRIAL PARK Singapore 417943",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [
+    "Website identity: https://snakeweedstudios.co/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T21LL0090H by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-11-26",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2021-01-15 (5.9 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 41",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "recording studio at the registered Kaki Bukit address per a music publication's guide (2022, updated June 2024)",
+      "source": "company-check/evidence/T21LL0090H/2026-12-17-all-kaki-bukit-studio.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://snakeweedstudios.co/: name/UEN not shown",
+      "source": "company-check/evidence/T21LL0090H/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "2 sites: Kaki Bukit, Esplanade (Bandwagon)",
+      "source": "company-check/evidence/T21LL0090H/2026-12-17-all-kaki-bukit-studio.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 2,
+      "multi": true,
+      "text": "2 sites: Kaki Bukit, Esplanade (Bandwagon)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "Snakeweed Studios recording studio",
+          "area": "Kaki Bukit",
+          "count": null,
+          "source": "Bandwagon",
+          "snapshot": "company-check/evidence/T21LL0090H/2026-12-17-all-kaki-bukit-studio.md"
+        },
+        {
+          "kind": "site",
+          "name": "Tumbleweed Studios (rehearsal rooms)",
+          "area": "Esplanade",
+          "count": null,
+          "source": "Bandwagon",
+          "snapshot": "company-check/evidence/T21LL0090H/2026-12-17-all-tumbleweed-esplanade.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "Snakeweed Studios recording studio",
+        "area": "Kaki Bukit",
+        "count": null,
+        "source": "Bandwagon",
+        "snapshot": "company-check/evidence/T21LL0090H/2026-12-17-all-kaki-bukit-studio.md"
+      },
+      {
+        "kind": "site",
+        "name": "Tumbleweed Studios (rehearsal rooms)",
+        "area": "Esplanade",
+        "count": null,
+        "source": "Bandwagon",
+        "snapshot": "company-check/evidence/T21LL0090H/2026-12-17-all-tumbleweed-esplanade.md"
+      }
+    ],
+    "uen": "T21LL0090H",
+    "focus": "all",
+    "website": {
+      "url": "https://snakeweedstudios.co/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T21LL0090H/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "recording studio at the registered Kaki Bukit address per a music publication's guide (2022, updated June 2024)",
+      "snapshot": "company-check/evidence/T21LL0090H/2026-12-17-all-kaki-bukit-studio.md"
+    },
+    "mas_alert": false,
+    "notes": "Website home page shows the trading name Snakeweed Studios but not the LLP suffix or UEN; only the home page was read. The link to the LLP is from a directory matched by UEN (company-check/evidence/T21LL0090H/2026-12-17-all-directory-profile.md). Tumbleweed Studios is reported as opened by Snakeweed Studios in April 2024, legal operator not stated and current status not confirmed. No activity within 12 months found; latest dated project is May 2025 (company-check/evidence/T21LL0090H/2026-12-17-all-slow-burn-album.md). No job postings, headcount or revenue found. Adverse and MAS alert checks were by name through web search only.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

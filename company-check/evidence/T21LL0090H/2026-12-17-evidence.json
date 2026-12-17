@@ -1,0 +1,10 @@
+{"uen": "T21LL0090H", "focus": "all",
+ "website": {"url": "https://snakeweedstudios.co/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/T21LL0090H/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "recording studio at the registered Kaki Bukit address per a music publication's guide (2022, updated June 2024)", "snapshot": "company-check/evidence/T21LL0090H/2026-12-17-all-kaki-bukit-studio.md"},
+ "sites": [
+  {"kind": "site", "name": "Snakeweed Studios recording studio", "area": "Kaki Bukit", "count": null, "source": "Bandwagon", "snapshot": "company-check/evidence/T21LL0090H/2026-12-17-all-kaki-bukit-studio.md"},
+  {"kind": "site", "name": "Tumbleweed Studios (rehearsal rooms)", "area": "Esplanade", "count": null, "source": "Bandwagon", "snapshot": "company-check/evidence/T21LL0090H/2026-12-17-all-tumbleweed-esplanade.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website home page shows the trading name Snakeweed Studios but not the LLP suffix or UEN; only the home page was read. The link to the LLP is from a directory matched by UEN (company-check/evidence/T21LL0090H/2026-12-17-all-directory-profile.md). Tumbleweed Studios is reported as opened by Snakeweed Studios in April 2024, legal operator not stated and current status not confirmed. No activity within 12 months found; latest dated project is May 2025 (company-check/evidence/T21LL0090H/2026-12-17-all-slow-burn-album.md). No job postings, headcount or revenue found. Adverse and MAS alert checks were by name through web search only.",
+ "suspicious": []}

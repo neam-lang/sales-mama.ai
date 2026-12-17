@@ -1,0 +1,216 @@
+{
+  "query": "202112531E",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202112531E",
+  "name": "TREASURE AT HOME PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2021-04-08",
+  "ssic": "16291 ",
+  "address": "80 PLAYFAIR ROAD #06-13B KAPO FACTORY BUILDING Singapore 367998",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202112531E by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-26 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2021-04-08 (5.7 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 36",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "vintage shop at the registered Playfair Road unit per Her World (August 2026) and a place listing with opening hours",
+      "source": "company-check/evidence/202112531E/2026-12-17-all-her-world-vintage-stores.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. listed among Singapore vintage stores by Her World",
+      "source": "company-check/evidence/202112531E/2026-12-17-all-her-world-vintage-stores.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Playfair Road (Kapo Factory Building) (Her World)",
+      "source": "company-check/evidence/202112531E/2026-12-17-all-her-world-vintage-stores.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Playfair Road (Kapo Factory Building) (Her World)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "Treasure At Home",
+          "area": "Playfair Road (Kapo Factory Building)",
+          "count": null,
+          "source": "Her World",
+          "snapshot": "company-check/evidence/202112531E/2026-12-17-all-her-world-vintage-stores.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-08-05",
+        "what": "listed among Singapore vintage stores by Her World",
+        "snapshot": "company-check/evidence/202112531E/2026-12-17-all-her-world-vintage-stores.md"
+      },
+      {
+        "date": "2026-06-28",
+        "what": "latest customer review shown on a place listing",
+        "snapshot": "company-check/evidence/202112531E/2026-12-17-all-wanderlog-listing.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "Treasure At Home",
+        "area": "Playfair Road (Kapo Factory Building)",
+        "count": null,
+        "source": "Her World",
+        "snapshot": "company-check/evidence/202112531E/2026-12-17-all-her-world-vintage-stores.md"
+      }
+    ],
+    "uen": "202112531E",
+    "focus": "all",
+    "premises": {
+      "seen": true,
+      "detail": "vintage shop at the registered Playfair Road unit per Her World (August 2026) and a place listing with opening hours",
+      "snapshot": "company-check/evidence/202112531E/2026-12-17-all-her-world-vintage-stores.md"
+    },
+    "mas_alert": false,
+    "notes": "Matched by trading name plus the exact registered unit; no source shows the UEN or the Pte Ltd name. No own website found, only social media pages. The shop sells vintage furniture and collectibles. A 2024 profile describes one physical store (company-check/evidence/202112531E/2026-12-17-all-canvasrebel-profile.md). No job postings, headcount or revenue found. Directory entries for Treasury Antique Pte Ltd and Home Treasure 77 Pte Ltd reuse this shop's description but are different UENs and were not counted. Adverse and MAS alert checks were by name through web search only.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites"
+    ]
+  }
+}

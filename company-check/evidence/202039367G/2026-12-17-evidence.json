@@ -1,0 +1,7 @@
+{"uen": "202039367G", "focus": "all",
+ "headcount": [{"kind": "job_postings", "min": 2, "max": null, "detail": "2 distinct open postings dated 9 Dec 2026, shown on a directory page that lists only the two newest; matched by UEN", "source": "RecordOwl (links to MyCareersFuture)", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/202039367G/2026-12-17-all-jobs.md"}],
+ "activity": [{"date": "2026-12-09", "what": "hiring a Supervisor and a Technical Supervisor (directory listing of job postings)", "snapshot": "company-check/evidence/202039367G/2026-12-17-all-jobs.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No company website, independent premises listing or revenue found. Both postings link to MyCareersFuture; the postings themselves were not opened. A search summary attributed 12 employees and two older manager postings to the same directory, but the live page did not show them, so they are not counted. MAS list checked through search only.",
+ "suspicious": []}
