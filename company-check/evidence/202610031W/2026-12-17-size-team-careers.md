@@ -1,0 +1,5 @@
+- URL: https://www.proferina.com/careers/
+- Item date: unknown (seen 2026-12-17)
+- Headline: Proferina Solutions careers page
+- Summary: The careers page invites general applications but lists no open roles. The separate team page (https://www.proferina.com/team/) shows no team members or staff count. Neither gives a basis for a headcount figure.
+- Supports: E1 employees (no figure)

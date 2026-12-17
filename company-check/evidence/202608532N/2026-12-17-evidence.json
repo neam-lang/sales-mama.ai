@@ -1,0 +1,8 @@
+{"uen": "202608532N", "focus": "all",
+ "website": {"url": "https://beauholic.com/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202608532N/2026-12-17-identity-website.md"},
+ "premises": {"seen": true, "detail": "Senja salon outlet at the registered block and unit, with phone and daily opening hours, per the brand website", "snapshot": "company-check/evidence/202608532N/2026-12-17-identity-website.md"},
+ "sites": [{"kind": "outlet", "name": "Beauholic Senja (643 Senja Close)", "area": "Bukit Panjang", "count": null, "source": "brand site", "snapshot": "company-check/evidence/202608532N/2026-12-17-identity-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website is a shared Beauholic brand site; it shows the brand but not this legal name or UEN, and the match rests on the identical block and unit. The brand lists nine outlets, including a second Senja one at Blk 642, but does not say which entity runs each, so only the outlet at the registered address is counted. Beauholic WL Pte. Ltd. and Beauholic TG Pte. Ltd. are registered at the same unit per a registry copy and are separate entities. The brand says it dates from 2000; this company was registered in February 2026. No job postings, headcount, revenue or dated activity found. Adverse and MAS alert checks were by the brand name through web search; the MAS list itself was not queried.",
+ "suspicious": []}

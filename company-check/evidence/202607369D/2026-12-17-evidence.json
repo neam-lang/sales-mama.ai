@@ -1,0 +1,9 @@
+{"uen": "202607369D", "focus": "all",
+ "website": {"url": "https://www.gurasuhouse.com", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202607369D/2026-12-17-identity-contact-page.md"},
+ "premises": {"seen": true, "detail": "glass flameworking studio at the registered unit, 80 Playfair Road #06-10A, per the website contact page", "snapshot": "company-check/evidence/202607369D/2026-12-17-identity-contact-page.md"},
+ "sites": [{"kind": "site", "name": "Gurasu House studio, Kapo Factory Building", "area": "Tai Seng (postal sector 36)", "count": null, "source": "company site", "snapshot": "company-check/evidence/202607369D/2026-12-17-identity-contact-page.md"}],
+ "activity": [{"what": "website advertises a beadmaking masterclass for 8 to 11 March 2027; posting date unknown, page read 2026-12-17", "snapshot": "company-check/evidence/202607369D/2026-12-17-people-home-page.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Matched by brand name and exact registered unit. The site shows Gurasu House without Pte. Ltd. or a UEN, and its terms page has unfilled placeholders for the registration details (company-check/evidence/202607369D/2026-12-17-identity-terms-page.md). 2025 articles place the studio at another unit in the same building, #04-13E; not counted, as the current contact page lists only #06-10A. The brand launched in March 2025, before this company was registered (company-check/evidence/202607369D/2026-12-17-people-fzine-article.md). No headcount, revenue or job posting found. MAS check was a web search of mas.gov.sg on the name with no hit; the Investor Alert List page opened but showed no entries, so the list itself was not read.",
+ "suspicious": []}

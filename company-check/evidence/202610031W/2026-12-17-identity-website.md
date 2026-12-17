@@ -1,0 +1,5 @@
+- URL: https://www.proferina.com/
+- Item date: unknown (footer copyright 2026; image upload paths from March 2026; seen 2026-12-17)
+- Headline: Proferina Solutions company website
+- Summary: Singapore-based advisory firm offering management consulting, financial advisory and trade support. The footer carries the full legal name with "Singapore" as location. No UEN, street address, client names, staff numbers or revenue appear.
+- Supports: A3 website

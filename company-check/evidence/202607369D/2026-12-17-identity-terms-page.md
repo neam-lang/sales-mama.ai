@@ -1,0 +1,5 @@
+- URL: https://www.gurasuhouse.com/policies/terms-of-service
+- Item date: unknown (read 2026-12-17)
+- Headline: Gurasu House terms of service
+- Summary: The terms page still has unfilled template placeholders where the trading name, business registration number and address should be, so it does not confirm which legal entity runs the site.
+- Supports: A3 website (legal name and UEN not shown)

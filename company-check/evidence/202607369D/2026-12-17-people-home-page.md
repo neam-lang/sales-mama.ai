@@ -1,0 +1,5 @@
+- URL: https://www.gurasuhouse.com/
+- Item date: unknown (read 2026-12-17; footer year 2026)
+- Headline: Gurasu House home page
+- Summary: Home page of a Singapore studio teaching flameworking, with workshops, private and corporate events, and a small product range. It advertises a beadmaking masterclass for 8 to 11 March 2027, which points to current trading. No staff count is given.
+- Supports: A3 website, A4 activity

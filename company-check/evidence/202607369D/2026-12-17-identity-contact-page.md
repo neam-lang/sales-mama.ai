@@ -1,0 +1,5 @@
+- URL: https://www.gurasuhouse.com/pages/contact
+- Item date: unknown (read 2026-12-17)
+- Headline: Gurasu House contact page
+- Summary: The studio's contact page gives 80 Playfair Road, Tower A #06-10A, Kapo Factory Building, which is this company's registered unit. It lists opening hours from Friday to Sunday. Only the Gurasu House brand appears; the full legal name and UEN are not shown.
+- Supports: A3 website, P4 premises, S2 sites

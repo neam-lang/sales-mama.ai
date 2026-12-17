@@ -1,0 +1,214 @@
+{
+  "query": "202608532N",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202608532N",
+  "name": "BEAUHOLIC SJ PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2026-02-25",
+  "ssic": "96023 ",
+  "address": "643 SENJA CLOSE #01-08 Singapore 670643",
+  "verdict": "Caution",
+  "score": 60,
+  "reasons": [
+    "Age: new company: registered 2026-02-25 (10 months)",
+    "Website identity: https://beauholic.com/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202608532N by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "incorporated 2026-02-25 (10 months): first annual return not due",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-08-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "warn",
+      "detail": "new company: registered 2026-02-25 (10 months)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 67",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "6 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Senja salon outlet at the registered block and unit, with phone and daily opening hours, per the brand website",
+      "source": "company-check/evidence/202608532N/2026-12-17-identity-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://beauholic.com/: name/UEN not shown",
+      "source": "company-check/evidence/202608532N/2026-12-17-identity-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Bukit Panjang (brand site)",
+      "source": "company-check/evidence/202608532N/2026-12-17-identity-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Bukit Panjang (brand site)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "Beauholic Senja (643 Senja Close)",
+          "area": "Bukit Panjang",
+          "count": null,
+          "source": "brand site",
+          "snapshot": "company-check/evidence/202608532N/2026-12-17-identity-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "Beauholic Senja (643 Senja Close)",
+        "area": "Bukit Panjang",
+        "count": null,
+        "source": "brand site",
+        "snapshot": "company-check/evidence/202608532N/2026-12-17-identity-website.md"
+      }
+    ],
+    "uen": "202608532N",
+    "focus": "all",
+    "website": {
+      "url": "https://beauholic.com/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202608532N/2026-12-17-identity-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Senja salon outlet at the registered block and unit, with phone and daily opening hours, per the brand website",
+      "snapshot": "company-check/evidence/202608532N/2026-12-17-identity-website.md"
+    },
+    "mas_alert": false,
+    "notes": "The website is a shared Beauholic brand site; it shows the brand but not this legal name or UEN, and the match rests on the identical block and unit. The brand lists nine outlets, including a second Senja one at Blk 642, but does not say which entity runs each, so only the outlet at the registered address is counted. Beauholic WL Pte. Ltd. and Beauholic TG Pte. Ltd. are registered at the same unit per a registry copy and are separate entities. The brand says it dates from 2000; this company was registered in February 2026. No job postings, headcount, revenue or dated activity found. Adverse and MAS alert checks were by the brand name through web search; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

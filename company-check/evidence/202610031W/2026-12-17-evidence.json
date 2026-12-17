@@ -1,0 +1,7 @@
+{"uen": "202610031W", "focus": "all",
+ "website": {"url": "https://www.proferina.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202610031W/2026-12-17-identity-website.md"},
+ "premises": {"seen": false, "detail": "The contact page gives only \"Singapore\", with no street address or unit. No listing was found for the company at its registered unit.", "snapshot": "company-check/evidence/202610031W/2026-12-17-identity-contact-page.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website matched by exact legal name in the footer; it shows no UEN. The site offers financial advisory (trade finance, treasury, capital structuring); the financial advisory page states no MAS licence or exemption, and licensing was not checked. Team and careers pages show no people, headcount or open roles. No revenue, sites or dated activity found. MAS alert check was by web search only.",
+ "suspicious": []}

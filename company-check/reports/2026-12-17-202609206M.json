@@ -1,0 +1,237 @@
+{
+  "query": "202609206M",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202609206M",
+  "name": "TOIMOR ENGINEERING PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2026-03-02",
+  "ssic": "43301 ",
+  "address": "99 JOO CHIAT ROAD #01-01 Singapore 427393",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Age: new company: registered 2026-03-02 (10 months)"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202609206M by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "incorporated 2026-03-02 (10 months): first annual return not due",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "warn",
+      "detail": "new company: registered 2026-03-02 (10 months)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 42",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "4 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "own contact page gives the registered Joo Chiat Road unit with opening hours; no independent map or business listing seen",
+      "source": "company-check/evidence/202609206M/2026-12-17-all-contact.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "company site says its team is over 10 people (self-reported, page undated) · company site",
+      "source": "company-check/evidence/202609206M/2026-12-17-all-about.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://toimorengineering.com/ shows the legal name",
+      "source": "company-check/evidence/202609206M/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Joo Chiat (company site)",
+      "source": "company-check/evidence/202609206M/2026-12-17-all-contact.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 10,
+        "max": null,
+        "detail": "company site says its team is over 10 people (self-reported, page undated)",
+        "source": "company site",
+        "date": "2026",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202609206M/2026-12-17-all-about.md",
+        "text": "company site says its team is over 10 people (self-reported, page undated) · company site"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Joo Chiat (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Toimor Engineering, Joo Chiat Road",
+          "area": "Joo Chiat",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202609206M/2026-12-17-all-contact.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 10,
+        "max": null,
+        "detail": "company site says its team is over 10 people (self-reported, page undated)",
+        "source": "company site",
+        "date": "2026",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202609206M/2026-12-17-all-about.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Toimor Engineering, Joo Chiat Road",
+        "area": "Joo Chiat",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202609206M/2026-12-17-all-contact.md"
+      }
+    ],
+    "uen": "202609206M",
+    "focus": "all",
+    "website": {
+      "url": "https://toimorengineering.com/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202609206M/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "own contact page gives the registered Joo Chiat Road unit with opening hours; no independent map or business listing seen",
+      "snapshot": "company-check/evidence/202609206M/2026-12-17-all-contact.md"
+    },
+    "mas_alert": false,
+    "notes": "Claims to check: the site says about 10 years in business and 1,000+ projects, but the company was incorporated 2 Mar 2026, and a directory description says over 3 years. Site also claims BCA L6 grade, ISO 9001, bizSAFE Level 3, CONQUAS and GST registration without numbers; none was verified (a guessed BCA directory page for the UEN returned 404, which is not conclusive). No MyCareersFuture posting, revenue figure, news or dated activity found. MAS check was a web search for the name with no hit.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+- URL: https://www.proferina.com/contact-us/
+- Item date: unknown (seen 2026-12-17)
+- Headline: Proferina Solutions contact page
+- Summary: The contact page gives only the company name, "Singapore" and a general email address. There is no street address, office unit, phone number or UEN, so the registered Marina Bay unit is not confirmed as an operating office.
+- Supports: P4 premises (not confirmed)

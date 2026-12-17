@@ -1,0 +1,5 @@
+- URL: https://www.fzine.com/culture/glass-workshops-singapore-lampworking-stained-glass
+- Item date: 2025-07-02
+- Headline: Feature on glass workshops in Singapore
+- Summary: Magazine feature that includes Gurasu House, saying it launched in March 2025. It gives a different unit in the same building, Tower B #04-13E. The launch predates this company's 2026 registration, so the studio traded before this entity existed.
+- Supports: A3 website (brand background; older than 12 months, so not recent activity)

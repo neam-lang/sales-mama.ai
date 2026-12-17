@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/202607369D/gurasu-house-pte-ltd
+- Item date: 2026-09-16 (last scan shown)
+- Headline: Gurasu House Pte. Ltd. profile on Scam.SG
+- Summary: Unclaimed, auto-generated profile matched by UEN. It shows a live company incorporated 14 February 2026, with no reviews, scam reports or flags as of 16 September 2026. It says 389 other entities share the building address.
+- Supports: R1 adverse (none found)
