@@ -1,0 +1,9 @@
+{"uen": "197201203W", "focus": "all",
+ "website": {"url": "https://www.commserv.com", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/197201203W/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "company contact page lists its Singapore office at the registered Midview City unit, Sin Ming Lane", "snapshot": "company-check/evidence/197201203W/2026-12-17-all-website.md"},
+ "headcount": [{"kind": "size_band", "min": 51, "max": 200, "detail": "ZoomInfo modelled employee band (search snippet)", "source": "ZoomInfo", "date": "2026-12", "estimate": true, "snapshot": "company-check/evidence/197201203W/2026-12-17-all-directory.md"}],
+ "sites": [{"kind": "office", "name": "CommServ Singapore office", "area": "Sin Ming (postal sector 57)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197201203W/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site uses only the brand CommServ; link to legal name rests on ZoomInfo/RecordOwl and the matching address. ZoomInfo also shows a modelled revenue (~23.6M, currency unstated) not counted. No MyCareersFuture postings or recent news found.",
+ "suspicious": []}
