@@ -1,0 +1,5 @@
+- URL: https://scam.sg/companies/T06LL0504J/pioneer-property-consultants-llp
+- Item date: 2026-12-15 (last update shown on page)
+- Headline: Pioneer Property Consultants LLP, directory profile
+- Summary: Third-party directory profile matched by UEN. It shows a live partnership registered in April 2006 and links it to pioneerproperty.com.sg. No reviews, flags or scam reports had been submitted at the update date. The profile is unclaimed by the business.
+- Supports: R1 adverse (none found), A3 website (link to UEN)

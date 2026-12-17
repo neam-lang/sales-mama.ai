@@ -1,0 +1,5 @@
+- URL: https://www.pioneerproperty.com.sg/property-market-news-update
+- Item date: 2018-07-09 (newest post)
+- Headline: Pioneer Property news page, latest entries
+- Summary: The news page carries general property market posts, the newest from July 2018, and none about the firm itself. The separate projects page (https://www.pioneerproperty.com.sg/recent-projects-done/) lists 45 past valuation jobs dated July 2015 to September 2017. Nothing on either page falls within the last 12 months.
+- Supports: A4 activity (none recent)

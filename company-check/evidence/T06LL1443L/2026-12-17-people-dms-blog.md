@@ -1,0 +1,5 @@
+- URL: https://blogs.duanemorris.com/duanemorrisandselvam/
+- Item date: 2026-12-16 (newest post)
+- Headline: Duane Morris & Selvam blog, latest posts
+- Summary: The joint law venture's blog is updated often. Late 2026 posts cover a legal guide, directory rankings for 2027, and advice on a coal company's US$969 million IPO (29 November). Posts are in the venture's name; the page does not name Duane Morris Singapore LLP itself.
+- Supports: A4 activity (joint venture)

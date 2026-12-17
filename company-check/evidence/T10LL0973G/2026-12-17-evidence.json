@@ -1,0 +1,6 @@
+{"uen": "T10LL0973G", "focus": "all", "date": "2026-12-17",
+ "premises": {"seen": false, "detail": "No business or map listing found for a salon or office at the registered Pioneer Junction unit; only a registry-based listing repeats the address", "snapshot": "company-check/evidence/T10LL0973G/2026-12-17-all-scamsg-listing.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No website, salon outlets, job postings, headcount, revenue or recent activity found by legal name; a UEN search also found nothing. The salon may trade under another name. Similarly named Indian Barber Shop Pte Ltd (UEN 201630011D) is a different entity and was not counted. Adverse check was by name through web search; the Scam.SG listing, matched by UEN, shows no reports. MAS Investor Alert List search for 'indian hair' returned 0 results (company-check/evidence/T10LL0973G/2026-12-17-all-mas-ial-search.md).",
+ "suspicious": []}

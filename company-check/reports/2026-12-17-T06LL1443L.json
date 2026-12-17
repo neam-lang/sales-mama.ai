@@ -1,0 +1,220 @@
+{
+  "query": "T06LL1443L",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T06LL1443L",
+  "name": "DUANE MORRIS SINGAPORE LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2006-10-27",
+  "ssic": "69101 ",
+  "address": "16 COLLYER QUAY #17-00 COLLYER QUAY CENTRE Singapore 049318",
+  "verdict": "Likely legitimate",
+  "score": 65,
+  "reasons": [
+    "Physical or virtual: 98 live entities share this address: likely a registered-address service"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T06LL1443L by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-12-24",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2006-10-27 (20.1 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 04",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "98 live entities share this address: likely a registered-address service",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at the registered address (16 Collyer Quay #17-00) per the firm's Singapore page, shared with the joint law venture it operates",
+      "source": "company-check/evidence/T06LL1443L/2026-12-17-identity-duanemorris-singapore-office.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.duanemorris.com/offices/singapore.html shows the legal name",
+      "source": "company-check/evidence/T06LL1443L/2026-12-17-identity-duanemorris-singapore-office.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. the joint law venture it co-operates, Duane Morris & Selvam LLP, reported advising on a US$969 million IPO (firm blog; this LLP not named)",
+      "source": "company-check/evidence/T06LL1443L/2026-12-17-people-dms-blog.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Raffles Place (postal sector 04) (firm website)",
+      "source": "company-check/evidence/T06LL1443L/2026-12-17-identity-duanemorris-singapore-office.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Raffles Place (postal sector 04) (firm website)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Duane Morris & Selvam LLP, Singapore office",
+          "area": "Raffles Place (postal sector 04)",
+          "count": null,
+          "source": "firm website",
+          "snapshot": "company-check/evidence/T06LL1443L/2026-12-17-identity-duanemorris-singapore-office.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-11-29",
+        "what": "the joint law venture it co-operates, Duane Morris & Selvam LLP, reported advising on a US$969 million IPO (firm blog; this LLP not named)",
+        "snapshot": "company-check/evidence/T06LL1443L/2026-12-17-people-dms-blog.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Duane Morris & Selvam LLP, Singapore office",
+        "area": "Raffles Place (postal sector 04)",
+        "count": null,
+        "source": "firm website",
+        "snapshot": "company-check/evidence/T06LL1443L/2026-12-17-identity-duanemorris-singapore-office.md"
+      }
+    ],
+    "uen": "T06LL1443L",
+    "focus": "all",
+    "website": {
+      "url": "https://www.duanemorris.com/offices/singapore.html",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T06LL1443L/2026-12-17-identity-duanemorris-singapore-office.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office at the registered address (16 Collyer Quay #17-00) per the firm's Singapore page, shared with the joint law venture it operates",
+      "snapshot": "company-check/evidence/T06LL1443L/2026-12-17-identity-duanemorris-singapore-office.md"
+    },
+    "mas_alert": false,
+    "notes": "This LLP is one of two constituents (with Selvam LLC) of the joint law venture Duane Morris & Selvam LLP, which is the trading name. Search results show directory counts of 32 to 34 lawyers for the venture; not counted, as they are not for this LLP alone. No headcount, revenue or MyCareersFuture posting found for the LLP; the JobStreet page did not load. Context, not adverse: UK regulator alerts about scammers impersonating Duane Morris. The UEN check covers the office page only. The adverse and MAS results mean nothing surfaced in one web search by name; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

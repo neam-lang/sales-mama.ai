@@ -1,0 +1,5 @@
+- URL: https://talents.vaia.com/companies/aspri-hr-services-llp/
+- Item date: unknown
+- Headline: Aspri HR Services LLP (company profile on a job aggregator)
+- Summary: Third-party profile describing the firm as a provider of corporate secretarial services to international clients, covering compliance, incorporations and share transfers. It gives no website, address, staff number or dated jobs. Name match only.
+- Supports: A4 activity (undated, weak)

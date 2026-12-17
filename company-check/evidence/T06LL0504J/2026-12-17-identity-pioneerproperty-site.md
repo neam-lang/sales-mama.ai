@@ -1,0 +1,5 @@
+- URL: https://pioneerproperty.com.sg/
+- Item date: unknown (seen 2026-12-17; contact page footer shows copyright 2017)
+- Headline: Pioneer Property Consultants LLP company website
+- Summary: The firm's own site carries the exact legal name and describes a property valuation practice covering homes, offices, factories and special properties. It mentions a team of licensed valuers without a number. The home, contact and projects pages show a phone and email but no street address or UEN.
+- Supports: A3 website, P4 premises (no address shown)

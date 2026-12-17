@@ -1,0 +1,7 @@
+{"uen": "T09LL1853F", "focus": "all", "date": "2026-12-17",
+ "website": {"url": "https://capadvisorygroup.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T09LL1853F/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "Website lists an office at 114 Lavender Street #10-07 CT Hub 2, one of the registered units", "snapshot": "company-check/evidence/T09LL1853F/2026-12-17-all-website.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The site shows 'CAP Advisory Partners' without 'LLP'; matched by that name plus the registered address. The site also uses 'CAP Advisory Group', and a separate CAP Advisory Group Pte Ltd (UEN 201100976M) exists, so brand figures were not counted for the LLP: 16 team members per the about-us page (company-check/evidence/T09LL1853F/2026-12-17-all-about-us.md). The careers page lists 5 undated roles without naming the employer (company-check/evidence/T09LL1853F/2026-12-17-all-careers.md). No MyCareersFuture postings, revenue or dated activity in the last 12 months found. Adverse check was by name through web search; the Scam.SG listing, matched by UEN, shows no reports (company-check/evidence/T09LL1853F/2026-12-17-all-scamsg-listing.md). MAS Investor Alert List search for 'cap advisory' returned 0 results (company-check/evidence/T09LL1853F/2026-12-17-all-mas-ial-search.md).",
+ "suspicious": []}

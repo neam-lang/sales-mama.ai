@@ -1,0 +1,12 @@
+{
+  "uen": "T06LL1443L",
+  "focus": "all",
+  "website": {"url": "https://www.duanemorris.com/offices/singapore.html", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T06LL1443L/2026-12-17-identity-duanemorris-singapore-office.md"},
+  "premises": {"seen": true, "detail": "office at the registered address (16 Collyer Quay #17-00) per the firm's Singapore page, shared with the joint law venture it operates", "snapshot": "company-check/evidence/T06LL1443L/2026-12-17-identity-duanemorris-singapore-office.md"},
+  "sites": [{"kind": "office", "name": "Duane Morris & Selvam LLP, Singapore office", "area": "Raffles Place (postal sector 04)", "count": null, "source": "firm website", "snapshot": "company-check/evidence/T06LL1443L/2026-12-17-identity-duanemorris-singapore-office.md"}],
+  "activity": [{"date": "2026-11-29", "what": "the joint law venture it co-operates, Duane Morris & Selvam LLP, reported advising on a US$969 million IPO (firm blog; this LLP not named)", "snapshot": "company-check/evidence/T06LL1443L/2026-12-17-people-dms-blog.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "This LLP is one of two constituents (with Selvam LLC) of the joint law venture Duane Morris & Selvam LLP, which is the trading name. Search results show directory counts of 32 to 34 lawyers for the venture; not counted, as they are not for this LLP alone. No headcount, revenue or MyCareersFuture posting found for the LLP; the JobStreet page did not load. Context, not adverse: UK regulator alerts about scammers impersonating Duane Morris. The UEN check covers the office page only. The adverse and MAS results mean nothing surfaced in one web search by name; the MAS list itself was not queried.",
+  "suspicious": []
+}

@@ -1,0 +1,5 @@
+- URL: https://www.sra.org.uk/consumers/scam-alerts/2025/july/mark-handley-duane-morris
+- Item date: 2025-07-15
+- Headline: UK regulator scam alert about correspondence misusing the Duane Morris name
+- Summary: The UK solicitors regulator warned that someone posing as a Duane Morris solicitor asked members of the public to pay a retainer. The contact details used are not tied to any regulated practice. The firm was the party impersonated, and Singapore is not mentioned.
+- Supports: R1 adverse (context only: impersonation of the group in the UK)

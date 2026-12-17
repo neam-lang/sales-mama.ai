@@ -1,0 +1,5 @@
+- URL: https://www.jobleads.com/sg/job/outsourcing-accounting-manager--singapore--e6f728ac85717b7545df5e820f28f4a6b
+- Item date: unknown
+- Headline: Outsourcing accounting manager, Singapore (job listing)
+- Summary: Search result for a job board listing that names Aspri HR Services LLP as the employer for a full-time accounting manager role and shows EA licence 15C7792. The page itself refused the fetch, so this rests on the search result only. The role may be for a client. Name match only.
+- Supports: A4 activity (undated, weak)

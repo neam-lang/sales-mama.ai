@@ -1,0 +1,5 @@
+- URL: https://liba.studio/about/
+- Item date: unknown (copyright notice 2018; seen 2026-12-17)
+- Headline: LIBA studio about page
+- Summary: A Singapore creative studio using the brand LIBA says it was founded in 2012 and offers branding, art direction, editorial, exhibition and wayfinding design. Visits are by appointment. No legal name, UEN, street address or staff number is shown, so the link to Liba Group LLP rests on brand name, founding year and trade only.
+- Supports: A3 website (unconfirmed match)

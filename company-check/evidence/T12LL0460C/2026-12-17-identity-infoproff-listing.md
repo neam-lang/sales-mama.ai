@@ -1,0 +1,5 @@
+- URL: https://www.infoproff.com/en/companies/search/SGP18001552072/T12LL0460C/LIBA+GROUP+LLP
+- Item date: unknown (seen 2026-12-17 as a search result; the page itself returned 403)
+- Headline: Directory entry for LIBA GROUP LLP
+- Summary: A third-party registry directory lists the LLP under this UEN as active, registered in March 2012, formerly Awong Associates LLP, with art and graphic design as its activity. Its address is in Paya Lebar Square but at unit #07-54, not the #06-28 unit given for this check.
+- Supports: A3 website (identity context), P4 premises (registry copy only, not proof of an operating office)

@@ -1,0 +1,10 @@
+{
+  "uen": "T06LL0504J",
+  "focus": "all",
+  "website": {"url": "https://pioneerproperty.com.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T06LL0504J/2026-12-17-identity-pioneerproperty-site.md"},
+  "premises": {"seen": false, "detail": "the site's home, contact and projects pages give a phone and email but no street address; no business listing at the registered address surfaced in search", "snapshot": "company-check/evidence/T06LL0504J/2026-12-17-identity-pioneerproperty-site.md"},
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Property valuation firm. The website looks dormant: newest post July 2018, newest listed job September 2017, footer 2017. No activity within 12 months, headcount, revenue, sites or MyCareersFuture posting found. UEN check covers the four site pages read. A UEN-matched scam.sg profile links this website to the company. The adverse and MAS results mean nothing surfaced in one web search by name; the MAS list itself was not queried.",
+  "suspicious": []
+}

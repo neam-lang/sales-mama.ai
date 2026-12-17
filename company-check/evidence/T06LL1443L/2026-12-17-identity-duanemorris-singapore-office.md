@@ -1,0 +1,5 @@
+- URL: https://www.duanemorris.com/offices/singapore.html
+- Item date: unknown (seen 2026-12-17)
+- Headline: Duane Morris & Selvam LLP, Singapore office page
+- Summary: The US law firm's Singapore page names Duane Morris Singapore LLP in its disclaimer as one of two parties, with Selvam LLC, operating the licensed joint law venture Duane Morris & Selvam LLP. The office is at 16 Collyer Quay #17-00, matching the registered address. No UEN or lawyer count is shown.
+- Supports: A3 website, P4 premises, S2 sites
