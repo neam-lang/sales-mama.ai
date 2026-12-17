@@ -1,0 +1,5 @@
+- URL: https://www.avenhospitality.com/privacy
+- Item date: 2026-01-01
+- Headline: Aven Hospitality website and privacy notice
+- Summary: The global Aven Hospitality site promotes a commerce platform for hotels. Its privacy notice names a United States entity in Plano, Texas, and refers generally to affiliates. The home, privacy, careers and contact pages read did not show the Singapore company's legal name, UEN or an office in Singapore.
+- Supports: A3 website (context only, group link unconfirmed)

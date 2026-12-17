@@ -1,0 +1,5 @@
+- URL: https://acrawatch.sg/company/aven-hospitality-solutions-pte-ltd
+- Item date: unknown; seen 2026-12-17 in search results only (page returned an error)
+- Headline: Directory entry for Aven Hospitality Solutions Pte. Ltd.
+- Summary: A third-party registry-copy directory lists the company under UEN 202608670W as an active local company. The search result did not show the address or any group ownership.
+- Supports: context only (registry copy; matches this company by UEN)

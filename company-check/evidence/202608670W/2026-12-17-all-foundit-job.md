@@ -1,0 +1,5 @@
+- URL: https://www.foundit.sg/job/customer-success-manager-aven-hospitality-sabre-asia-pacific-pte-ltd-singapore-53210227
+- Item date: unknown; seen 2026-12-17 in search results only (page refused access)
+- Headline: Customer Success Manager, Aven Hospitality, Singapore
+- Summary: A job board result shows a Singapore customer success role for Aven Hospitality, with Sabre Asia Pacific Pte Ltd as the employer. It suggests the Aven business has had staff or hiring in Singapore, but the employer is a different legal entity, so it is not counted for this company.
+- Supports: E1 employees (context only, different employer entity)

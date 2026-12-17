@@ -1,0 +1,5 @@
+- URL: none (web searches run 2026-12-17; no page about this company was returned)
+- Item date: unknown
+- Headline: No job, news or adverse result for CRAFTCLOTHING SINGAPORE PTE. LTD.
+- Summary: Searches by legal name, UEN, brand, job postings, reviews, adverse terms and MAS alert list returned no page naming this company. Results concerned other apparel suppliers or general police advisories, so none was counted.
+- Supports: E1 employees (none seen), A4 activity (none seen), R1 adverse (none found)

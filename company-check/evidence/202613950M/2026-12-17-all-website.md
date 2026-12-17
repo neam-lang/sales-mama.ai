@@ -1,0 +1,5 @@
+- URL: https://craftclothing.sg/ (also /pages/about-cc, /pages/privacy-policy, /policies/terms-of-service.html)
+- Item date: unknown (footer copyright 2026; read 2026-12-17)
+- Headline: Craft/Clothing custom apparel site for Singapore
+- Summary: Sells custom jackets, polos, shirts, bags and uniforms. Footer address matches the registered unit exactly. The brand says it was founded in 2018, has 11-50 team members and is now bringing its services to Singapore. Neither the exact legal name nor a UEN appears; terms name "Craft Clothing" and "CraftClothingSG Corp."
+- Supports: A3 website, P4 premises, S2 sites

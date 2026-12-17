@@ -1,0 +1,5 @@
+{"uen": "202608670W", "focus": "all",
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Only a third-party directory entry matches by UEN (company-check/evidence/202608670W/2026-12-17-all-acrawatch-listing.md). The name matches Aven Hospitality, the hotel technology group formerly part of Sabre, rebranded January 2026 (2026-12-17-all-aven-group-rebrand.md), and a Singapore job for Aven Hospitality was advertised by Sabre Asia Pacific Pte Ltd, a different entity (2026-12-17-all-foundit-job.md). A group link is likely but no source found confirms it, so group news, jobs and figures are not counted. avenhospitality.com loads but the pages read do not name the Singapore company, its UEN or a Singapore office (2026-12-17-all-group-website.md), so it is not recorded as its website. No premises, headcount, revenue, sites or activity found for this entity. Lawsuits against Aven Financial, Inc. (US) concern an unrelated company. Adverse and MAS results mean nothing surfaced in web searches by name; the MAS list itself was not queried.",
+ "suspicious": []}

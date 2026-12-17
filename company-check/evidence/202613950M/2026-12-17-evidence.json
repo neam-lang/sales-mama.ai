@@ -1,0 +1,8 @@
+{"uen": "202613950M", "focus": "all",
+ "website": {"url": "https://craftclothing.sg/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202613950M/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "company site lists the registered Venture Drive unit as its primary office; self-stated only, no independent listing found", "snapshot": "company-check/evidence/202613950M/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "Craft/Clothing primary office", "area": "Venture Drive (Jurong East)", "count": null, "source": "company site", "snapshot": "company-check/evidence/202613950M/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website matched by brand name and exact registered unit, not by legal name or UEN; its terms name 'CraftClothingSG Corp.', whose link to this entity is not explained. The site's 11-50 team size and 2018 founding describe the brand, which predates this UEN, so they are not counted as this entity's headcount. The site links to a Philippine-named Facebook page (craftclothingph) and cites Philippine clients; no parent is stated. The blog shows no dated posts. MAS alert check was by web search only; the full list was not read.",
+ "suspicious": []}

@@ -1,0 +1,5 @@
+- URL: https://www.hospitalitynet.org/news/4130624.html
+- Item date: 2026-01-28
+- Headline: Aven Hospitality Launches to Continue Shaping Future of Hospitality Technology
+- Summary: The hotel technology business formerly owned by Sabre took the name Aven Hospitality after becoming independent in 2025. Its announcement is datelined Southlake, Texas, and cites more than 35,000 hotels served worldwide. No Singapore company or office is mentioned, so any link to this company is inferred from the name.
+- Supports: A4 activity (context only, group link unconfirmed)
