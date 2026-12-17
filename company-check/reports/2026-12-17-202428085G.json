@@ -1,0 +1,268 @@
+{
+  "query": "202428085G",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202428085G",
+  "name": "SREENIVASAN CHAMBERS LLC",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2024-07-10",
+  "ssic": "69101 LEGAL ACTIVITIES",
+  "address": "96 ROBINSON ROAD #15-02 SIF BUILDING Singapore 068899",
+  "verdict": "Verified",
+  "score": 90,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202428085G by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-09-24 (1 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2028-01-30",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2024-07-10 (2.4 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 06",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at the registered SIF Building unit per the firm's own site",
+      "source": "company-check/evidence/202428085G/2026-12-17-all-official-site.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "12-lawyer team per the firm's profile in the Chambers Financial Crime 2026 guide · Chambers and Partners",
+      "source": "company-check/evidence/202428085G/2026-12-17-all-chambers-guide-team.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.sreenivasanchambers.com/ shows the legal name",
+      "source": "company-check/evidence/202428085G/2026-12-17-all-official-site.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. acted as counsel in a reported Family Court case, [2026] SGFC 144 (third-party case index)",
+      "source": "company-check/evidence/202428085G/2026-12-17-all-reported-cases.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Robinson Road (company site)",
+      "source": "company-check/evidence/202428085G/2026-12-17-all-official-site.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 12,
+        "max": null,
+        "detail": "12-lawyer team per the firm's profile in the Chambers Financial Crime 2026 guide",
+        "source": "Chambers and Partners",
+        "date": "2026",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202428085G/2026-12-17-all-chambers-guide-team.md",
+        "text": "12-lawyer team per the firm's profile in the Chambers Financial Crime 2026 guide · Chambers and Partners"
+      },
+      {
+        "kind": "team_page",
+        "min": 12,
+        "max": null,
+        "detail": "12 lawyers listed on the firm's people page; no support staff shown",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202428085G/2026-12-17-all-people-page.md",
+        "text": "12 lawyers listed on the firm's people page; no support staff shown · company site"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Robinson Road (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Sreenivasan Chambers LLC, SIF Building",
+          "area": "Robinson Road",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202428085G/2026-12-17-all-official-site.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-11-23",
+        "what": "acted as counsel in a reported Family Court case, [2026] SGFC 144 (third-party case index)",
+        "snapshot": "company-check/evidence/202428085G/2026-12-17-all-reported-cases.md"
+      },
+      {
+        "date": "2026",
+        "what": "ranked in 2026 legal directories, including Chambers Asia-Pacific and Legal 500 (firm's awards page)",
+        "snapshot": "company-check/evidence/202428085G/2026-12-17-all-awards-page.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 12,
+        "max": null,
+        "detail": "12 lawyers listed on the firm's people page; no support staff shown",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202428085G/2026-12-17-all-people-page.md"
+      },
+      {
+        "kind": "stated",
+        "min": 12,
+        "max": null,
+        "detail": "12-lawyer team per the firm's profile in the Chambers Financial Crime 2026 guide",
+        "source": "Chambers and Partners",
+        "date": "2026",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202428085G/2026-12-17-all-chambers-guide-team.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Sreenivasan Chambers LLC, SIF Building",
+        "area": "Robinson Road",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202428085G/2026-12-17-all-official-site.md"
+      }
+    ],
+    "uen": "202428085G",
+    "focus": "all",
+    "website": {
+      "url": "https://www.sreenivasanchambers.com/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202428085G/2026-12-17-all-official-site.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office at the registered SIF Building unit per the firm's own site",
+      "snapshot": "company-check/evidence/202428085G/2026-12-17-all-official-site.md"
+    },
+    "mas_alert": false,
+    "notes": "Headcount covers lawyers only. Earlier hiring news dates from January 2025 (company-check/evidence/202428085G/2026-12-17-all-alb-team-hire.md). Legal associate ads seen in search on job boards could not be opened or dated, so they are not counted; MyCareersFuture web search returned no postings. No revenue found. The firm's lawyers appear in court and disciplinary reports as counsel, which is not adverse. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}
