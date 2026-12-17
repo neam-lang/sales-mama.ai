@@ -1,0 +1,6 @@
+{"uen": "202569666M", "focus": "all",
+ "premises": {"seen": false, "detail": "a Laifaba restaurant is open at the registered address and unit, but a directory lists its food licence under a separate company, Laifaba Enterprises Pte. Ltd. (201936884K); nothing shows this company operating there", "snapshot": "company-check/evidence/202569666M/2026-12-17-size-sister-company-licences.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The Laifaba brand is active: its site laifaba.sg (company-check/evidence/202569666M/2026-12-17-identity-brand-site.md) lists Bukit Batok and New Bahru outlets, and HungryGoWhere covered New Bahru on 2026-07-25 (company-check/evidence/202569666M/2026-12-17-people-new-bahru-outlet.md). A directory ties the licences, trademark and website to Laifaba Enterprises Pte. Ltd. at the same unit, so no website, sites or activity are counted for this company; its role in the brand is not confirmed. A GrabJobs kitchen lead posting is also under Laifaba Enterprises. No headcount or revenue found for this UEN. Adverse and MAS alert checks were by the brand name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}
