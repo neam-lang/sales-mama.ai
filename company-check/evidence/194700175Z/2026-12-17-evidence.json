@@ -1,0 +1,35 @@
+{
+  "uen": "194700175Z",
+  "focus": "all",
+  "website": {
+    "url": "https://robin-group.com",
+    "snapshot": "company-check/evidence/194700175Z/2026-12-17-all-website-unreachable.md",
+    "note": "Site did not load; name/UEN on site not confirmed."
+  },
+  "premises": {
+    "seen": true,
+    "detail": "office unit at Parkway Parade listed with a business phone in a third-party directory; no map listing or yard/fleet location seen",
+    "snapshot": "company-check/evidence/194700175Z/2026-12-17-all-directory-profile.md"
+  },
+  "sites": [
+    {
+      "kind": "office",
+      "name": "Robin Company office",
+      "area": "Marine Parade (postal sector 44)",
+      "count": null,
+      "source": "Recordowl directory",
+      "snapshot": "company-check/evidence/194700175Z/2026-12-17-all-directory-profile.md"
+    }
+  ],
+  "activity": [
+    {
+      "date": "2026-06-30",
+      "what": "annual return filed (directory, registry event)",
+      "snapshot": "company-check/evidence/194700175Z/2026-12-17-all-directory-profile.md"
+    }
+  ],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Website robin-group.com listed by a directory but unreadable (cert mismatch / 406), so shows_name is unconfirmed rather than false. A search summary called the 3-to-18 change 'headcount' but the directory says it is the officer count; not used. Related Robin group companies are separate entities.",
+  "suspicious": []
+}

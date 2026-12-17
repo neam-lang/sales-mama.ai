@@ -1,0 +1,8 @@
+{"uen": "195900011W", "focus": "all",
+ "website": {"url": "https://www.khsfood.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/195900011W/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office/warehouse at the registered Henderson Industrial Park unit per website contact page, with weekday business hours", "snapshot": "company-check/evidence/195900011W/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "Kwang Hap Siang Henderson Industrial Park", "area": "Bukit Merah (159546)", "count": null, "source": "company site", "snapshot": "company-check/evidence/195900011W/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website shows legal name but no UEN; mentions warehouses without counts or locations; no headcount, revenue or dated activity within 12 months found; MAS check via a combined web search only.",
+ "suspicious": []}
