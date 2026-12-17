@@ -1199,3 +1199,6 @@
 - [2026-12-17 17:51] check | praveen | company-check/202622930H | Caution (45/100)
 - [2026-12-17 17:51] check | praveen | company-check/202631508C | Caution (45/100)
 - [2026-12-17 17:51] check | praveen | company-check/198000240W | Caution (40/100)
+- [2026-12-17 17:51] check | praveen | company-check/202623453K | Caution (45/100)
+- [2026-12-17 17:51] check | praveen | company-check/202625867W | Caution (45/100)
+- [2026-12-17 17:51] check | praveen | company-check/202632419G | Caution (45/100)
