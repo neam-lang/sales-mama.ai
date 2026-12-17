@@ -1,0 +1,190 @@
+{
+  "query": "S52FC1054K",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "S52FC1054K",
+  "name": "THE INTERNATIONAL MISSION BOARD OF THE SOUTHERN BAPTIST CONVENTION",
+  "status": "Live Company",
+  "entity_type": "Foreign Company Branch",
+  "registered": "1952-04-01",
+  "ssic": "94919 ",
+  "address": "190 MIDDLE ROAD #16-01 FORTUNE CENTRE Singapore 188979",
+  "verdict": "Likely legitimate",
+  "score": 65,
+  "reasons": [
+    "Physical or virtual: 82 live entities share this address: likely a registered-address service"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "S52FC1054K by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-02-12 (8 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-04-30",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1952-04-01 (74.7 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 18",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "82 live entities share this address: likely a registered-address service",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.imb.org shows the legal name",
+      "source": "company-check/evidence/S52FC1054K/2026-12-17-identity-imb-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. church team trip to Singapore working with the International Mission Board (denominational news; date inferred from search results, around August 2026, not confirmed)",
+      "source": "company-check/evidence/S52FC1054K/2026-12-17-people-baptist-press-singapore.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026",
+        "what": "church team trip to Singapore working with the International Mission Board (denominational news; date inferred from search results, around August 2026, not confirmed)",
+        "snapshot": "company-check/evidence/S52FC1054K/2026-12-17-people-baptist-press-singapore.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "S52FC1054K",
+    "focus": "all",
+    "website": {
+      "url": "https://www.imb.org",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/S52FC1054K/2026-12-17-identity-imb-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Foreign branch of a US religious organisation. imb.org is the US head office site: it shows the shortened name 'International Mission Board, SBC' and, on the home and about pages read, no Singapore office or UEN. Premises at Fortune Centre were not confirmed: only a registry-derived directory ties the organisation to the unit. No Singapore headcount, revenue, sites or MyCareersFuture postings found. Global figure only: the site cites 3,506 missionaries supported. Adverse search (by name) returned only older cases outside Singapore involving former IMB personnel, not this branch. The MAS result means no entry surfaced in web search; the list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "website"
+    ]
+  }
+}

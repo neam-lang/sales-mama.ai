@@ -1,0 +1,10 @@
+{
+  "uen": "S52FC1054K",
+  "focus": "all",
+  "website": {"url": "https://www.imb.org", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/S52FC1054K/2026-12-17-identity-imb-website.md"},
+  "activity": [{"date": "2026", "what": "church team trip to Singapore working with the International Mission Board (denominational news; date inferred from search results, around August 2026, not confirmed)", "snapshot": "company-check/evidence/S52FC1054K/2026-12-17-people-baptist-press-singapore.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Foreign branch of a US religious organisation. imb.org is the US head office site: it shows the shortened name 'International Mission Board, SBC' and, on the home and about pages read, no Singapore office or UEN. Premises at Fortune Centre were not confirmed: only a registry-derived directory ties the organisation to the unit. No Singapore headcount, revenue, sites or MyCareersFuture postings found. Global figure only: the site cites 3,506 missionaries supported. Adverse search (by name) returned only older cases outside Singapore involving former IMB personnel, not this branch. The MAS result means no entry surfaced in web search; the list itself was not queried.",
+  "suspicious": []
+}

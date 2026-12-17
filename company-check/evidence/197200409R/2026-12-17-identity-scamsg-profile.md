@@ -1,0 +1,5 @@
+- URL: https://scam.sg/companies/197200409R/mps-services-pte-ltd
+- Item date: 2026-10-07 (last scan shown on page)
+- Headline: MPS Services (Pte) Ltd, directory profile
+- Summary: Third-party directory profile matched by UEN, built from public registry data. It shows a live management consultancy registered in 1972 at SCN Centre. No website or phone is listed. There are no reviews, flags or scam reports at the scan date. The profile is unclaimed.
+- Supports: R1 adverse (none found); A3 website (none listed)

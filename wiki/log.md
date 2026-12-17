@@ -1000,3 +1000,10 @@
 - [2026-12-17 17:25] check | praveen | company-check/197000284G | Caution (55/100)
 - [2026-12-17 17:25] check | praveen | company-check/197000860E | Caution (55/100)
 - [2026-12-17 17:25] check | praveen | company-check/batch | 1000 companies
+- [2026-12-17 17:26] check | praveen | company-check/195100060C | Caution (55/100)
+- [2026-12-17 17:26] check | praveen | company-check/S52FC1054K | Likely legitimate (65/100)
+- [2026-12-17 17:26] check | praveen | company-check/196100199W | Caution (55/100)
+- [2026-12-17 17:26] check | praveen | company-check/197100574C | Caution (55/100)
+- [2026-12-17 17:26] check | praveen | company-check/197100652H | Caution (55/100)
+- [2026-12-17 17:26] check | praveen | company-check/197200409R | Caution (55/100)
+- [2026-12-17 17:26] check | praveen | company-check/197400697E | Caution (55/100)

@@ -1,0 +1,5 @@
+- URL: https://www.baptistpress.com/resource-library/news/first-person-southern-baptists-asian-baptist-churches-advance-gospel-in-singapore/
+- Item date: 2026 (inferred from search results, around August; article date not seen)
+- Headline: First-person: Southern Baptists, Asian Baptist churches advance gospel in Singapore
+- Summary: Denominational news piece, read through search results only because the page refused access. A US church team describes a summer trip to Singapore, working alongside the International Mission Board's existing effort and local Baptist churches. It does not mention the Singapore branch's office or staff numbers.
+- Supports: A4 activity

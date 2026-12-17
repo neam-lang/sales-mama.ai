@@ -1,0 +1,5 @@
+- URL: https://www.imb.org/
+- Item date: 2025 (footer copyright year; seen 2026-12-17)
+- Headline: International Mission Board, SBC, organisation website
+- Summary: Website of the US mission organisation of which the Singapore registration is a foreign branch. The footer uses the shortened name "International Mission Board, SBC" and gives a head office in Richmond, Virginia. Neither the home page nor the about page mentions a Singapore office or UEN.
+- Supports: A3 website
