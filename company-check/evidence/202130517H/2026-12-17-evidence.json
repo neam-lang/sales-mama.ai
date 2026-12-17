@@ -1,0 +1,10 @@
+{"uen": "202130517H", "focus": "all",
+ "website": {"url": "https://sg2.sg/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202130517H/2026-12-17-all-company-website.md"},
+ "premises": {"seen": true, "detail": "gym at 1 Fusionopolis Way #02-09 (One-North) per the gym's website; matched by name only and different from the registered address", "snapshot": "company-check/evidence/202130517H/2026-12-17-all-company-website.md"},
+ "sites": [{"kind": "site", "name": "SG² / Singapore Submission Grappling gym, Fusionopolis (name match only)", "area": "One-North", "count": null, "source": "gym website", "snapshot": "company-check/evidence/202130517H/2026-12-17-all-company-website.md"}],
+ "activity": [{"date": "2026-11-02", "what": "latest post shown on a gym directory listing (name match only)", "snapshot": "company-check/evidence/202130517H/2026-12-17-all-gym-listing.md"},
+  {"date": "2026-07-25", "what": "hosted a no-gi grappling seminar run by an outside organiser (name match only)", "snapshot": "company-check/evidence/202130517H/2026-12-17-all-seminar-july-2026.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website, gym and activity are tied to this entity by the near-identical name and same trade only; no source read links them to the UEN, so confirm with the company. The site shows the brand, not the registered name. The registered address is a private residence (postal sector 57) and was not searched for. No headcount or revenue found; MyCareersFuture was not searched by site. Adverse and MAS alert checks were by name through web search, and a directory matched by UEN showed no reports as of 2026-10-07 (company-check/evidence/202130517H/2026-12-17-all-scam-sg-profile.md).",
+ "suspicious": []}

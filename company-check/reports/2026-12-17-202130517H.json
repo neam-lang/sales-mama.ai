@@ -1,0 +1,225 @@
+{
+  "query": "202130517H",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202130517H",
+  "name": "SG SUBMISSION GRAPPLING PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2021-09-01",
+  "ssic": "85507 MARTIAL ARTS ACADEMY TEACHING JIUJITSU, GRAPPLING, WRESTLING, SAMBO, JUDO",
+  "address": "Private residential address, postal sector 57",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Website identity: https://sg2.sg/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202130517H by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-02-23 (8 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-03-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2021-09-01 (5.3 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 57",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "3 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "gym at 1 Fusionopolis Way #02-09 (One-North) per the gym's website; matched by name only and different from the registered address",
+      "source": "company-check/evidence/202130517H/2026-12-17-all-company-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://sg2.sg/: name/UEN not shown",
+      "source": "company-check/evidence/202130517H/2026-12-17-all-company-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. latest post shown on a gym directory listing (name match only)",
+      "source": "company-check/evidence/202130517H/2026-12-17-all-gym-listing.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): One-North (gym website)",
+      "source": "company-check/evidence/202130517H/2026-12-17-all-company-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): One-North (gym website)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "SG² / Singapore Submission Grappling gym, Fusionopolis (name match only)",
+          "area": "One-North",
+          "count": null,
+          "source": "gym website",
+          "snapshot": "company-check/evidence/202130517H/2026-12-17-all-company-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-11-02",
+        "what": "latest post shown on a gym directory listing (name match only)",
+        "snapshot": "company-check/evidence/202130517H/2026-12-17-all-gym-listing.md"
+      },
+      {
+        "date": "2026-07-25",
+        "what": "hosted a no-gi grappling seminar run by an outside organiser (name match only)",
+        "snapshot": "company-check/evidence/202130517H/2026-12-17-all-seminar-july-2026.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "SG² / Singapore Submission Grappling gym, Fusionopolis (name match only)",
+        "area": "One-North",
+        "count": null,
+        "source": "gym website",
+        "snapshot": "company-check/evidence/202130517H/2026-12-17-all-company-website.md"
+      }
+    ],
+    "uen": "202130517H",
+    "focus": "all",
+    "website": {
+      "url": "https://sg2.sg/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202130517H/2026-12-17-all-company-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "gym at 1 Fusionopolis Way #02-09 (One-North) per the gym's website; matched by name only and different from the registered address",
+      "snapshot": "company-check/evidence/202130517H/2026-12-17-all-company-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Website, gym and activity are tied to this entity by the near-identical name and same trade only; no source read links them to the UEN, so confirm with the company. The site shows the brand, not the registered name. The registered address is a private residence (postal sector 57) and was not searched for. No headcount or revenue found; MyCareersFuture was not searched by site. Adverse and MAS alert checks were by name through web search, and a directory matched by UEN showed no reports as of 2026-10-07 (company-check/evidence/202130517H/2026-12-17-all-scam-sg-profile.md).",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

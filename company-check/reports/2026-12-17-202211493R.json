@@ -1,0 +1,194 @@
+{
+  "query": "202211493R",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202211493R",
+  "name": "Q-PEST PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2022-04-04",
+  "ssic": "82999 ",
+  "address": "5 ANG MO KIO INDUSTRIAL PARK 2A #06-35 AMK TECH II Singapore 567760",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Premises seen: no website or business listing found showing an operating premises; a directory shows the registered address moved out of AMK Tech II on 2026-12-15 to postal sector 53"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202211493R by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2025-10-31 (11 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-10-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2022-04-04 (4.7 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 56",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "7 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "no website or business listing found showing an operating premises; a directory shows the registered address moved out of AMK Tech II on 2026-12-15 to postal sector 53",
+      "source": "company-check/evidence/202211493R/2026-12-17-all-directory-profile.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. renamed from Q-Pest Pte. Ltd. to Kinlux Pte. Ltd. (registry change, per third-party directory)",
+      "source": "company-check/evidence/202211493R/2026-12-17-all-directory-profile.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-11-25",
+        "what": "renamed from Q-Pest Pte. Ltd. to Kinlux Pte. Ltd. (registry change, per third-party directory)",
+        "snapshot": "company-check/evidence/202211493R/2026-12-17-all-directory-profile.md"
+      },
+      {
+        "date": "2026-12-15",
+        "what": "registered address changed from AMK Tech II to postal sector 53 (registry change, per third-party directory)",
+        "snapshot": "company-check/evidence/202211493R/2026-12-17-all-directory-profile.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "202211493R",
+    "focus": "all",
+    "premises": {
+      "seen": false,
+      "detail": "no website or business listing found showing an operating premises; a directory shows the registered address moved out of AMK Tech II on 2026-12-15 to postal sector 53",
+      "snapshot": "company-check/evidence/202211493R/2026-12-17-all-directory-profile.md"
+    },
+    "mas_alert": false,
+    "notes": "The input name and address appear out of date: a third-party directory matched by UEN shows a rename to Kinlux Pte. Ltd. and an address move within the last month; confirm on ACRA BizFile. Its listed BCA FM04 registration shows expiry 2025-04-01; renewal not confirmed. Searches covered both names. No website, job postings, headcount, revenue or news found. Two NEA operator lists seen in search results returned 404, so they were not checked. Adverse and MAS checks were by name through web search only; the MAS list itself could not be queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises"
+    ]
+  }
+}

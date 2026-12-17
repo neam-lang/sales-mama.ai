@@ -1,0 +1,8 @@
+{"uen": "202211493R", "focus": "all",
+ "premises": {"seen": false, "detail": "no website or business listing found showing an operating premises; a directory shows the registered address moved out of AMK Tech II on 2026-12-15 to postal sector 53", "snapshot": "company-check/evidence/202211493R/2026-12-17-all-directory-profile.md"},
+ "activity": [{"date": "2026-11-25", "what": "renamed from Q-Pest Pte. Ltd. to Kinlux Pte. Ltd. (registry change, per third-party directory)", "snapshot": "company-check/evidence/202211493R/2026-12-17-all-directory-profile.md"},
+  {"date": "2026-12-15", "what": "registered address changed from AMK Tech II to postal sector 53 (registry change, per third-party directory)", "snapshot": "company-check/evidence/202211493R/2026-12-17-all-directory-profile.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The input name and address appear out of date: a third-party directory matched by UEN shows a rename to Kinlux Pte. Ltd. and an address move within the last month; confirm on ACRA BizFile. Its listed BCA FM04 registration shows expiry 2025-04-01; renewal not confirmed. Searches covered both names. No website, job postings, headcount, revenue or news found. Two NEA operator lists seen in search results returned 404, so they were not checked. Adverse and MAS checks were by name through web search only; the MAS list itself could not be queried.",
+ "suspicious": []}
