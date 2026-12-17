@@ -1,0 +1,5 @@
+- URL: https://te-el.org/contact
+- Item date: 2026 (footer year); read 2026-12-17
+- Headline: TE-EL contact page
+- Summary: Lists an office phone number and an address at 25 Lorong Telok, unit 03-01. That is the same building and floor as the registered address supplied for this check, but a different unit (the supplied address is 03-05). The footer shows the legal name.
+- Supports: P4 premises

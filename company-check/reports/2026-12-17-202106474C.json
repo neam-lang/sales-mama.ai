@@ -1,0 +1,190 @@
+{
+  "query": "202106474C",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202106474C",
+  "name": "TE-EL PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2021-02-23",
+  "ssic": "74191 ",
+  "address": "25 LORONG TELOK #03-05 Singapore 049037",
+  "verdict": "Caution",
+  "score": 55,
+  "reasons": [
+    "Annual return: last filed 2022-08-01; more than 13 months before the 2026-10-14 data",
+    "Accounts due: accounts were due 2023-08-31"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202106474C by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "fail",
+      "detail": "last filed 2022-08-01; more than 13 months before the 2026-10-14 data",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "warn",
+      "detail": "accounts were due 2023-08-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2021-02-23 (5.8 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 04",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Contact page lists an office at 25 Lorong Telok, unit 03-01 (supplied registered address is unit 03-05); a directory says the registered address moved to 1 Keong Saik Road #02-01 in November 2026",
+      "source": "company-check/evidence/202106474C/2026-12-17-all-contact.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://te-el.org/ shows the legal name",
+      "source": "company-check/evidence/202106474C/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "202106474C",
+    "focus": "all",
+    "website": {
+      "url": "https://te-el.org/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202106474C/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Contact page lists an office at 25 Lorong Telok, unit 03-01 (supplied registered address is unit 03-05); a directory says the registered address moved to 1 Keong Saik Road #02-01 in November 2026",
+      "snapshot": "company-check/evidence/202106474C/2026-12-17-all-contact.md"
+    },
+    "mas_alert": false,
+    "notes": "Current office is uncertain: the directory (2026-12-17-all-directory.md) reports a move recorded on 2026-11-19, while the company site still shows Lorong Telok, so confirm the registered address in BizFile. No dated activity within 12 months, job postings or revenue found; press features seen are older or undated. One search summary mentioned three employees as of July 2025, but the directory page as read shows no employee count, so it is not recorded. MAS alert check was by web search, not a direct list query.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}

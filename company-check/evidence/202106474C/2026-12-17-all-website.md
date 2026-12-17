@@ -1,0 +1,5 @@
+- URL: https://te-el.org/
+- Item date: 2026 (footer year); read 2026-12-17
+- Headline: TE-EL, spatial design studio in Singapore
+- Summary: The company's own site. It describes a Singapore-based spatial design studio with interior and furniture projects, and its footer shows the legal name TE-EL PTE. LTD. No UEN, team page or staff number is shown on the pages read. The only dated press link found is from 2020.
+- Supports: A3 website

@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/te-el-pte-ltd
+- Item date: 2026-11-19 (address change, per page); read 2026-12-17
+- Headline: Directory entry for TE-EL Pte. Ltd.
+- Summary: Matched by UEN. Describes an interior, product and architectural design studio incorporated in February 2021, and links to te-el.org. Says the registered address moved from Lorong Telok to 1 Keong Saik Road #02-01, recorded on 19 November 2026. It shows the same office phone number as the company site.
+- Supports: P4 premises, A3 website

@@ -1,0 +1,7 @@
+{"uen": "202106474C", "focus": "all",
+ "website": {"url": "https://te-el.org/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202106474C/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "Contact page lists an office at 25 Lorong Telok, unit 03-01 (supplied registered address is unit 03-05); a directory says the registered address moved to 1 Keong Saik Road #02-01 in November 2026", "snapshot": "company-check/evidence/202106474C/2026-12-17-all-contact.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Current office is uncertain: the directory (2026-12-17-all-directory.md) reports a move recorded on 2026-11-19, while the company site still shows Lorong Telok, so confirm the registered address in BizFile. No dated activity within 12 months, job postings or revenue found; press features seen are older or undated. One search summary mentioned three employees as of July 2025, but the directory page as read shows no employee count, so it is not recorded. MAS alert check was by web search, not a direct list query.",
+ "suspicious": []}
