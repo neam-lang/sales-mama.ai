@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/super-blades-pte-ltd
+- Item date: 2026-10-30 (record last changed)
+- Headline: Super Blades Pte. Ltd. directory profile
+- Summary: Directory profile of a separate company, Super Blades Pte. Ltd. (201936768N). It gives superbladessg.com as the website and says another company, Super Blades Signature Pte. Ltd. (202539219H), publishes the same site. It cautions that a shared website does not prove common ownership. The 2026 company is not mentioned.
+- Supports: A3 website (context on similarly named companies)

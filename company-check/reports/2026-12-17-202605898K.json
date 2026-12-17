@@ -1,0 +1,214 @@
+{
+  "query": "202605898K",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202605898K",
+  "name": "SUPER BLADES SIGNATURE 2026 PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2026-02-05",
+  "ssic": "96021 ",
+  "address": "2 VENTURE DRIVE #02-03 VISION EXCHANGE Singapore 608526",
+  "verdict": "Caution",
+  "score": 60,
+  "reasons": [
+    "Age: new company: registered 2026-02-05 (10 months)",
+    "Website identity: https://www.superbladessg.com: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202605898K by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "incorporated 2026-02-05 (10 months): first annual return not due",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-08-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "warn",
+      "detail": "new company: registered 2026-02-05 (10 months)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 60",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Super Blades Signature hair salon at the registered unit, 2 Venture Drive #02-03 Vision Exchange, per the brand's locations page",
+      "source": "company-check/evidence/202605898K/2026-12-17-identity-locate-us.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.superbladessg.com: name/UEN not shown",
+      "source": "company-check/evidence/202605898K/2026-12-17-identity-locate-us.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Jurong East (brand website)",
+      "source": "company-check/evidence/202605898K/2026-12-17-identity-locate-us.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Jurong East (brand website)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "Super Blades Signature, Vision Exchange #02-03",
+          "area": "Jurong East",
+          "count": null,
+          "source": "brand website",
+          "snapshot": "company-check/evidence/202605898K/2026-12-17-identity-locate-us.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "Super Blades Signature, Vision Exchange #02-03",
+        "area": "Jurong East",
+        "count": null,
+        "source": "brand website",
+        "snapshot": "company-check/evidence/202605898K/2026-12-17-identity-locate-us.md"
+      }
+    ],
+    "uen": "202605898K",
+    "focus": "all",
+    "website": {
+      "url": "https://www.superbladessg.com",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202605898K/2026-12-17-identity-locate-us.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Super Blades Signature hair salon at the registered unit, 2 Venture Drive #02-03 Vision Exchange, per the brand's locations page",
+      "snapshot": "company-check/evidence/202605898K/2026-12-17-identity-locate-us.md"
+    },
+    "mas_alert": false,
+    "notes": "Matched by brand name and exact registered unit; the pages read show 'Super Blades Signature' but no full legal name or UEN. The website is shared by the brand and at least two other companies, Super Blades Pte. Ltd. (201936768N) and Super Blades Signature Pte. Ltd. (202539219H), per a directory (snapshot 2026-12-17-identity-related-entities.md). The brand's other outlets (#02-36 Vision Exchange and Jurong West) and its stylist list are not tied to this entity and were not counted. No MyCareersFuture posting, revenue figure or dated activity found for this entity; the latest blog posts are from March 2025, before it was formed. MAS check was a web search of mas.gov.sg for the name with no hit.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

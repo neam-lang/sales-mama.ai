@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/202606809D/feymer-international-singapore-pte-ltd
+- Item date: 2026-09-17 (date of its "no flags" statement)
+- Headline: Feymer International Singapore Pte. Ltd. profile on Scam.SG
+- Summary: Unclaimed, auto-generated profile matched by UEN. It shows a live chemicals wholesaler registered 11 February 2026, with no website, contacts or reviews, and no scam reports as of 17 September 2026. It says 477 other entities share the Springleaf Tower address, as is common with serviced offices.
+- Supports: P4 premises (not confirmed), R1 adverse (none found)

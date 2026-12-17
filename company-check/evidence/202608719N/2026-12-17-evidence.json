@@ -1,0 +1,9 @@
+{
+  "uen": "202608719N",
+  "focus": "all",
+  "premises": {"seen": false, "detail": "only a registry-derived directory repeats the registered Soon Lee Street unit; no company contact page or business listing seen", "snapshot": "company-check/evidence/202608719N/2026-12-17-all-directory.md"},
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Incorporated 26 Feb 2026; directory shows bizSAFE Level 4 (date unknown). No own website, MyCareersFuture posting, revenue figure or news found. A separate company, Sea Star Engineering Pte. Ltd. (UEN 201328308M), is registered at the same unit; its site seastarengineering.com is a placeholder naming only that company, so it was not counted. No source confirms a link between the two. MAS check was a web search for the name with no hit.",
+  "suspicious": []
+}

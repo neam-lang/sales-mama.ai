@@ -1,0 +1,11 @@
+{
+  "uen": "202605898K",
+  "focus": "all",
+  "website": {"url": "https://www.superbladessg.com", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202605898K/2026-12-17-identity-locate-us.md"},
+  "premises": {"seen": true, "detail": "Super Blades Signature hair salon at the registered unit, 2 Venture Drive #02-03 Vision Exchange, per the brand's locations page", "snapshot": "company-check/evidence/202605898K/2026-12-17-identity-locate-us.md"},
+  "sites": [{"kind": "outlet", "name": "Super Blades Signature, Vision Exchange #02-03", "area": "Jurong East", "count": null, "source": "brand website", "snapshot": "company-check/evidence/202605898K/2026-12-17-identity-locate-us.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Matched by brand name and exact registered unit; the pages read show 'Super Blades Signature' but no full legal name or UEN. The website is shared by the brand and at least two other companies, Super Blades Pte. Ltd. (201936768N) and Super Blades Signature Pte. Ltd. (202539219H), per a directory (snapshot 2026-12-17-identity-related-entities.md). The brand's other outlets (#02-36 Vision Exchange and Jurong West) and its stylist list are not tied to this entity and were not counted. No MyCareersFuture posting, revenue figure or dated activity found for this entity; the latest blog posts are from March 2025, before it was formed. MAS check was a web search of mas.gov.sg for the name with no hit.",
+  "suspicious": []
+}

@@ -1,0 +1,5 @@
+- URL: https://www.feymer.com/
+- Item date: 2026-04-09 (latest news item seen)
+- Headline: Jiangsu Feymer Technology website
+- Summary: Site of a Chinese water-treatment chemicals maker that uses the Feymer name. The home page lists locations in Jiangsu and Anhui and does not mention Singapore, this company or its UEN. The shared name and chemicals trade suggest a possible link, but none is confirmed.
+- Supports: A3 website (not confirmed as this company's)

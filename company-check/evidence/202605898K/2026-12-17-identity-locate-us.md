@@ -1,0 +1,5 @@
+- URL: https://www.superbladessg.com/locate-us
+- Item date: unknown (seen 2026-12-17)
+- Headline: Super Blades outlet locations
+- Summary: The hair salon brand's location page lists a Super Blades Signature outlet at 2 Venture Drive, Vision Exchange #02-03, which is this company's registered unit. It also lists a second Signature unit at #02-36 and a Jurong West salon. No legal entity or UEN is shown, so the match is by brand name and exact unit.
+- Supports: A3 website, P4 premises, S2 sites
