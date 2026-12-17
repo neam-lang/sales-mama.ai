@@ -1,0 +1,10 @@
+{"uen": "197400287N", "focus": "all",
+ "website": {"url": "https://www.tbhim.com", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197400287N/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "company site lists 51 Benoi Road (postal sector 62), not the registered 74 Tuas South Street 5 address; third-party profiles list the Tuas address", "snapshot": "company-check/evidence/197400287N/2026-12-17-all-website.md"},
+ "headcount": [],
+ "sites": [{"kind": "site", "name": "TBH 51 Benoi Road premises", "area": "Benoi / Jurong (postal sector 62)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197400287N/2026-12-17-all-website.md"}],
+ "activity": [],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site copyright 2019, looks stale; site address (Benoi Road) differs from registered Tuas address, so Tuas premises not confirmed; former name Teck Beng Hardware per registry sites; no MyCareersFuture postings found via search; no recent activity found.",
+ "suspicious": []}

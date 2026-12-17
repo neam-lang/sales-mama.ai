@@ -1,0 +1,10 @@
+{"uen": "197400465R", "focus": "all",
+ "website": {"url": "https://www.ese.com.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197400465R/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "contact page gives 53 Serangoon North Ave 4 #03-02/03 (postal sector 55), not the registered Old Toh Tuck Road address", "snapshot": "company-check/evidence/197400465R/2026-12-17-all-website.md"},
+ "headcount": [],
+ "sites": [{"kind": "office", "name": "ESE Serangoon North premises", "area": "Serangoon North (postal sector 55)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197400465R/2026-12-17-all-website.md"}],
+ "activity": [],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site copyright 2023; registered address (Old Toh Tuck Road, sector 59) not shown on site, so that premises is unconfirmed; 2 undated sales vacancies on own careers page not counted as dated postings; no MyCareersFuture postings found via search; no dated activity within 12 months found.",
+ "suspicious": []}

@@ -1,0 +1,10 @@
+{"uen": "197400539R", "focus": "all",
+ "website": {"url": "https://www.sesameoil.com.sg", "snapshot": "company-check/evidence/197400539R/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "directory listings place the factory at 9 Chin Bee Crescent, Jurong (postal sector 61), matching the registered address; not confirmed on the image-only website", "snapshot": "company-check/evidence/197400539R/2026-12-17-all-website.md"},
+ "headcount": [],
+ "sites": [{"kind": "factory", "name": "Oh Guan Hing Chin Bee Crescent factory", "area": "Jurong (postal sector 61)", "count": null, "source": "business listings", "snapshot": "company-check/evidence/197400539R/2026-12-17-all-website.md"}],
+ "activity": [],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website domain from a third-party profile; site is image-only and dated (2009), so shows_name/shows_uen unknown; Sunlight-brand sesame oil (Singapore origin) is sold at FairPrice but the listing does not name the maker; separate entity Sin Guan Hing Sesame Oil Factory shares the address; no MyCareersFuture postings or recent activity found.",
+ "suspicious": []}

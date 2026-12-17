@@ -1,0 +1,10 @@
+{"uen": "197400676H", "focus": "all",
+ "website": {"url": "https://www.fonterra.com/sea/en/contact-us.html", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/197400676H/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "Fonterra SEA contact page lists Fonterra Singapore at 182 Cecil Street, Frasers Tower (postal sector 06), matching the registered address", "snapshot": "company-check/evidence/197400676H/2026-12-17-all-website.md"},
+ "headcount": [],
+ "sites": [{"kind": "office", "name": "Fonterra Singapore, Frasers Tower", "area": "Tanjong Pagar / CBD (postal sector 06)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197400676H/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-03-31", "what": "parent completed sale of global consumer business (Mainland Group) to Lactalis; Singapore entity's inclusion likely but not stated", "snapshot": "company-check/evidence/197400676H/2026-12-17-all-activity.md"}],
+ "adverse": [{"what": "Court of Appeal trade-mark dispute with Parmigiano Reggiano consortium ([2024] SGCA 53); civil IP matter, not misconduct; matched by name only (directory listing)", "date": "2024", "about": "company", "snapshot": "company-check/evidence/197400676H/2026-12-17-all-risk.md"}],
+ "mas_alert": false,
+ "notes": "Ownership may have moved to Lactalis (Mainland Dairy) in March 2026; site is regional group page, not entity-specific; a third-party 501-1000 staff band is modelled and not counted; Singapore roles on careers.fonterra.com (e.g. Sales Manager, Jan 2026) do not name the hiring entity, not counted; separate entity Fonterra Brands (New Young) Pte Ltd (200513646G) is not this company.",
+ "suspicious": []}

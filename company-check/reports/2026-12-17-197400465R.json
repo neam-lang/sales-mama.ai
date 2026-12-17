@@ -1,0 +1,215 @@
+{
+  "query": "197400465R",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197400465R",
+  "name": "ESE INDUSTRIES (S) PTE LTD",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1974-03-20",
+  "ssic": "27900 MFY & TRADE IN SOLDER WIRES BARS & INDUSTRIAL CHEMICALS",
+  "address": "32 OLD TOH TUCK ROAD #01-02 I.BIZ CENTRE Singapore 597658",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Recent activity: nothing found in 12 months"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197400465R by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-03-27 (7 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-01-30",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1974-03-20 (52.7 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 59",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "contact page gives 53 Serangoon North Ave 4 #03-02/03 (postal sector 55), not the registered Old Toh Tuck Road address",
+      "source": "company-check/evidence/197400465R/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.ese.com.sg shows the legal name",
+      "source": "company-check/evidence/197400465R/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "warn",
+      "detail": "nothing found in 12 months",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Serangoon North (postal sector 55) (company site)",
+      "source": "company-check/evidence/197400465R/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Serangoon North (postal sector 55) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "ESE Serangoon North premises",
+          "area": "Serangoon North (postal sector 55)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197400465R/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "ESE Serangoon North premises",
+        "area": "Serangoon North (postal sector 55)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197400465R/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "197400465R",
+    "focus": "all",
+    "website": {
+      "url": "https://www.ese.com.sg",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197400465R/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "contact page gives 53 Serangoon North Ave 4 #03-02/03 (postal sector 55), not the registered Old Toh Tuck Road address",
+      "snapshot": "company-check/evidence/197400465R/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Site copyright 2023; registered address (Old Toh Tuck Road, sector 59) not shown on site, so that premises is unconfirmed; 2 undated sales vacancies on own careers page not counted as dated postings; no MyCareersFuture postings found via search; no dated activity within 12 months found.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}
