@@ -1,0 +1,244 @@
+{
+  "query": "T23LL1172D",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T23LL1172D",
+  "name": "RESOWLUTE EDUCATION HUB LIMITED LIABILITY PARTNERSHIP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2023-11-02",
+  "ssic": "85509 ",
+  "address": "11 WOODLANDS CLOSE #03-44 WOODLANDS 11 Singapore 737853",
+  "verdict": "Likely legitimate",
+  "score": 85,
+  "reasons": [
+    "Website identity: https://www.resowlute.com/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T23LL1172D by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-04-23",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2023-11-02 (3.1 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 73",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "tuition centre at the registered unit, 11 Woodlands Close #03-44, per the website's contact page",
+      "source": "company-check/evidence/T23LL1172D/2026-12-17-all-company-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "4 distinct people on the team page, all co-founders; total staff not stated · company site",
+      "source": "company-check/evidence/T23LL1172D/2026-12-17-all-team-page.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.resowlute.com/: name/UEN not shown",
+      "source": "company-check/evidence/T23LL1172D/2026-12-17-all-company-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. website carries a 2027 class timetable; page is undated, year inferred from the 2026 footer, seen live on 2026-12-17",
+      "source": "company-check/evidence/T23LL1172D/2026-12-17-all-class-schedule.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): Woodlands (postal sector 73) (company site)",
+      "source": "company-check/evidence/T23LL1172D/2026-12-17-all-company-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 4,
+        "max": null,
+        "detail": "4 distinct people on the team page, all co-founders; total staff not stated",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T23LL1172D/2026-12-17-all-team-page.md",
+        "text": "4 distinct people on the team page, all co-founders; total staff not stated · company site"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): Woodlands (postal sector 73) (company site)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "Resowlute Education Hub, Woodlands 11",
+          "area": "Woodlands (postal sector 73)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/T23LL1172D/2026-12-17-all-company-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026",
+        "what": "website carries a 2027 class timetable; page is undated, year inferred from the 2026 footer, seen live on 2026-12-17",
+        "snapshot": "company-check/evidence/T23LL1172D/2026-12-17-all-class-schedule.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 4,
+        "max": null,
+        "detail": "4 distinct people on the team page, all co-founders; total staff not stated",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T23LL1172D/2026-12-17-all-team-page.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "Resowlute Education Hub, Woodlands 11",
+        "area": "Woodlands (postal sector 73)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/T23LL1172D/2026-12-17-all-company-website.md"
+      }
+    ],
+    "uen": "T23LL1172D",
+    "focus": "all",
+    "website": {
+      "url": "https://www.resowlute.com/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T23LL1172D/2026-12-17-all-company-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "tuition centre at the registered unit, 11 Woodlands Close #03-44, per the website's contact page",
+      "snapshot": "company-check/evidence/T23LL1172D/2026-12-17-all-company-website.md"
+    },
+    "mas_alert": false,
+    "notes": "shows_name is false only because the site omits the LLP suffix: it shows Resowlute Education Hub at the exact registered unit, and a directory profile under this UEN names the same website and phone (company-check/evidence/T23LL1172D/2026-12-17-all-business-directory.md), so the match is strong. Headcount date is the date the page was read. No revenue found; a MyCareersFuture web search returned no postings. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

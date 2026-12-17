@@ -1,0 +1,202 @@
+{
+  "query": "202329998R",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202329998R",
+  "name": "AEG PRESENTS ASIA PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2023-07-28",
+  "ssic": "82303 ",
+  "address": "38A CRAIG ROAD Singapore 089676",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Premises seen: home page shows no address; directories repeat the registered address only; trade news mentions a Singapore office without an address",
+    "Website identity: https://asia.aegpresents.com: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202329998R by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-08-25 (2 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2023-07-28 (3.4 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 08",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "4 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "home page shows no address; directories repeat the registered address only; trade news mentions a Singapore office without an address",
+      "source": "company-check/evidence/202329998R/2026-12-17-all-variety-asia-touring.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://asia.aegpresents.com: name/UEN not shown",
+      "source": "company-check/evidence/202329998R/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. AEG appointed a president of Asia touring; Singapore named as one of four regional offices (trade news)",
+      "source": "company-check/evidence/202329998R/2026-12-17-all-variety-asia-touring.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-12-08",
+        "what": "AEG appointed a president of Asia touring; Singapore named as one of four regional offices (trade news)",
+        "snapshot": "company-check/evidence/202329998R/2026-12-17-all-variety-asia-touring.md"
+      },
+      {
+        "date": "2026-07-29",
+        "what": "named as promoter of the BIGBANG tour, with a Singapore National Stadium show listed for 17 October 2026 (music news)",
+        "snapshot": "company-check/evidence/202329998R/2026-12-17-all-bigbang-tour.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "202329998R",
+    "focus": "all",
+    "website": {
+      "url": "https://asia.aegpresents.com",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202329998R/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": false,
+      "detail": "home page shows no address; directories repeat the registered address only; trade news mentions a Singapore office without an address",
+      "snapshot": "company-check/evidence/202329998R/2026-12-17-all-variety-asia-touring.md"
+    },
+    "mas_alert": false,
+    "notes": "The home page shows the brand 'AEG Presents Asia' but not the legal name; the about page returned no readable text. The website is tied to this UEN by a third-party directory only, and news uses the brand name, not the legal entity. Headcount, revenue and entity-level sites unknown; no MyCareersFuture postings found. Group context, not counted: 2019 news projected about two dozen staff at AEG's new Singapore base, before this entity was incorporated (2023). BBB complaints found concern AEG in Los Angeles. mas_alert is based on web search only, not a lookup in the MAS list itself.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}

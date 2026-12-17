@@ -1,0 +1,10 @@
+{"uen": "T23LL1172D", "focus": "all",
+ "website": {"url": "https://www.resowlute.com/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/T23LL1172D/2026-12-17-all-company-website.md"},
+ "premises": {"seen": true, "detail": "tuition centre at the registered unit, 11 Woodlands Close #03-44, per the website's contact page", "snapshot": "company-check/evidence/T23LL1172D/2026-12-17-all-company-website.md"},
+ "headcount": [{"kind": "team_page", "min": 4, "max": null, "detail": "4 distinct people on the team page, all co-founders; total staff not stated", "source": "company site", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/T23LL1172D/2026-12-17-all-team-page.md"}],
+ "sites": [{"kind": "site", "name": "Resowlute Education Hub, Woodlands 11", "area": "Woodlands (postal sector 73)", "count": null, "source": "company site", "snapshot": "company-check/evidence/T23LL1172D/2026-12-17-all-company-website.md"}],
+ "activity": [{"date": "2026", "what": "website carries a 2027 class timetable; page is undated, year inferred from the 2026 footer, seen live on 2026-12-17", "snapshot": "company-check/evidence/T23LL1172D/2026-12-17-all-class-schedule.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "shows_name is false only because the site omits the LLP suffix: it shows Resowlute Education Hub at the exact registered unit, and a directory profile under this UEN names the same website and phone (company-check/evidence/T23LL1172D/2026-12-17-all-business-directory.md), so the match is strong. Headcount date is the date the page was read. No revenue found; a MyCareersFuture web search returned no postings. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

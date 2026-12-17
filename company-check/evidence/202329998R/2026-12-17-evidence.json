@@ -1,0 +1,14 @@
+{
+  "uen": "202329998R",
+  "focus": "all",
+  "website": {"url": "https://asia.aegpresents.com", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202329998R/2026-12-17-all-website.md"},
+  "premises": {"seen": false, "detail": "home page shows no address; directories repeat the registered address only; trade news mentions a Singapore office without an address", "snapshot": "company-check/evidence/202329998R/2026-12-17-all-variety-asia-touring.md"},
+  "activity": [
+    {"date": "2026-12-08", "what": "AEG appointed a president of Asia touring; Singapore named as one of four regional offices (trade news)", "snapshot": "company-check/evidence/202329998R/2026-12-17-all-variety-asia-touring.md"},
+    {"date": "2026-07-29", "what": "named as promoter of the BIGBANG tour, with a Singapore National Stadium show listed for 17 October 2026 (music news)", "snapshot": "company-check/evidence/202329998R/2026-12-17-all-bigbang-tour.md"}
+  ],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "The home page shows the brand 'AEG Presents Asia' but not the legal name; the about page returned no readable text. The website is tied to this UEN by a third-party directory only, and news uses the brand name, not the legal entity. Headcount, revenue and entity-level sites unknown; no MyCareersFuture postings found. Group context, not counted: 2019 news projected about two dozen staff at AEG's new Singapore base, before this entity was incorporated (2023). BBB complaints found concern AEG in Los Angeles. mas_alert is based on web search only, not a lookup in the MAS list itself.",
+  "suspicious": []
+}

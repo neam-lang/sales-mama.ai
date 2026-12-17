@@ -1,0 +1,7 @@
+{"uen": "T24LL0011A", "focus": "all",
+ "premises": {"seen": true, "detail": "eye centre at the given address, 80 Changi Road #03-17 Centropod, per a June 2025 flyer for MOE staff; matched by name and unit, no UEN shown", "snapshot": "company-check/evidence/T24LL0011A/2026-12-17-all-moe-staff-flyer.md"},
+ "sites": [{"kind": "clinic", "name": "NOOCC Eye Centre", "area": "Eunos", "count": null, "source": "June 2025 flyer for MOE staff", "snapshot": "company-check/evidence/T24LL0011A/2026-12-17-all-moe-staff-flyer.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "www.noocc.com, named in 2022 NOOCC material seen in search results, could not be opened (expired security certificate), so what it shows and whether it belongs to this LLP are unknown. New Optometry and Ocular Care Centre Pte Ltd is a separate legal entity with a JobStreet page that could not be opened; nothing about it is counted here. A directory says this LLP carries on that practice's services (company-check/evidence/T24LL0011A/2026-12-17-all-directory-profile.md). A 2022 location at 775 Geylang Road predates this LLP and is not counted. No headcount, revenue, MyCareersFuture posting or activity in the last 12 months found. Adverse and MAS checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

@@ -1,0 +1,204 @@
+{
+  "query": "T24LL0011A",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T24LL0011A",
+  "name": "NOOCC EYE CENTRE LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2024-01-02",
+  "ssic": "47751 RETAIL, CLINICAL & EDUCATION SERVICES",
+  "address": "80 CHANGI ROAD #03-17 CENTROPOD @ CHANGI Singapore 419715",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T24LL0011A by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-15",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2024-01-02 (3.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 41",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "4 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "eye centre at the given address, 80 Changi Road #03-17 Centropod, per a June 2025 flyer for MOE staff; matched by name and unit, no UEN shown",
+      "source": "company-check/evidence/T24LL0011A/2026-12-17-all-moe-staff-flyer.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 clinic (single site): Eunos (June 2025 flyer for MOE staff)",
+      "source": "company-check/evidence/T24LL0011A/2026-12-17-all-moe-staff-flyer.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 clinic (single site): Eunos (June 2025 flyer for MOE staff)",
+      "items": [
+        {
+          "kind": "clinic",
+          "name": "NOOCC Eye Centre",
+          "area": "Eunos",
+          "count": null,
+          "source": "June 2025 flyer for MOE staff",
+          "snapshot": "company-check/evidence/T24LL0011A/2026-12-17-all-moe-staff-flyer.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "clinic",
+        "name": "NOOCC Eye Centre",
+        "area": "Eunos",
+        "count": null,
+        "source": "June 2025 flyer for MOE staff",
+        "snapshot": "company-check/evidence/T24LL0011A/2026-12-17-all-moe-staff-flyer.md"
+      }
+    ],
+    "uen": "T24LL0011A",
+    "focus": "all",
+    "premises": {
+      "seen": true,
+      "detail": "eye centre at the given address, 80 Changi Road #03-17 Centropod, per a June 2025 flyer for MOE staff; matched by name and unit, no UEN shown",
+      "snapshot": "company-check/evidence/T24LL0011A/2026-12-17-all-moe-staff-flyer.md"
+    },
+    "mas_alert": false,
+    "notes": "www.noocc.com, named in 2022 NOOCC material seen in search results, could not be opened (expired security certificate), so what it shows and whether it belongs to this LLP are unknown. New Optometry and Ocular Care Centre Pte Ltd is a separate legal entity with a JobStreet page that could not be opened; nothing about it is counted here. A directory says this LLP carries on that practice's services (company-check/evidence/T24LL0011A/2026-12-17-all-directory-profile.md). A 2022 location at 775 Geylang Road predates this LLP and is not counted. No headcount, revenue, MyCareersFuture posting or activity in the last 12 months found. Adverse and MAS checks were by name through web search only; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites"
+    ]
+  }
+}
