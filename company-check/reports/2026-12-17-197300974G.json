@@ -1,0 +1,253 @@
+{
+  "query": "197300974G",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197300974G",
+  "name": "WIN SIN (PTE) LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1973-05-24",
+  "ssic": "10712 ",
+  "address": "55 QUALITY ROAD Singapore 618815",
+  "verdict": "Caution",
+  "score": 80,
+  "reasons": [
+    "Website identity: https://www.win-sin.com: name/UEN not shown",
+    "Recent activity: nothing found in 12 months"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197300974G by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2025-12-17 (10 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-01-30",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1973-05-24 (53.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 61",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "3 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "production building and warehouse at the registered address 55 Quality Road per website",
+      "source": "company-check/evidence/197300974G/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "Indian High Commission traders directory lists 60 employees (undated, search snippet) · hcisingapore.gov.in traders directory, estimate",
+      "source": "company-check/evidence/197300974G/2026-12-17-all-directories.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.win-sin.com: name/UEN not shown",
+      "source": "company-check/evidence/197300974G/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "warn",
+      "detail": "nothing found in 12 months",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "2 factory/warehouses: Quality Road / Jurong (618815) (company site)",
+      "source": "company-check/evidence/197300974G/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 60,
+        "max": null,
+        "detail": "Indian High Commission traders directory lists 60 employees (undated, search snippet)",
+        "source": "hcisingapore.gov.in traders directory",
+        "date": "undated",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197300974G/2026-12-17-all-directories.md",
+        "text": "Indian High Commission traders directory lists 60 employees (undated, search snippet) · hcisingapore.gov.in traders directory, estimate"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 2,
+      "multi": true,
+      "text": "2 factory/warehouses: Quality Road / Jurong (618815) (company site)",
+      "items": [
+        {
+          "kind": "factory",
+          "name": "Win Sin production building",
+          "area": "Quality Road / Jurong (618815)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197300974G/2026-12-17-all-website.md"
+        },
+        {
+          "kind": "warehouse",
+          "name": "Win Sin warehouse",
+          "area": "Quality Road / Jurong (618815)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197300974G/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 60,
+        "max": null,
+        "detail": "Indian High Commission traders directory lists 60 employees (undated, search snippet)",
+        "source": "hcisingapore.gov.in traders directory",
+        "date": "undated",
+        "estimate": true,
+        "snapshot": "company-check/evidence/197300974G/2026-12-17-all-directories.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "factory",
+        "name": "Win Sin production building",
+        "area": "Quality Road / Jurong (618815)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197300974G/2026-12-17-all-website.md"
+      },
+      {
+        "kind": "warehouse",
+        "name": "Win Sin warehouse",
+        "area": "Quality Road / Jurong (618815)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197300974G/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "197300974G",
+    "focus": "all",
+    "website": {
+      "url": "https://www.win-sin.com",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197300974G/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "production building and warehouse at the registered address 55 Quality Road per website",
+      "snapshot": "company-check/evidence/197300974G/2026-12-17-all-website.md"
+    },
+    "notes": "Site says founded 1969 vs 1973 incorporation; RecordOwl modelled headcount 6->14 (Mar 2025) not counted; no MyCareersFuture postings found; no revenue found; MAS IAL search not run (web search budget exhausted); latest dated site milestone 2023.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{"uen": "197300974G", "focus": "all",
+ "website": {"url": "https://www.win-sin.com", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/197300974G/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "production building and warehouse at the registered address 55 Quality Road per website", "snapshot": "company-check/evidence/197300974G/2026-12-17-all-website.md"},
+ "headcount": [{"kind": "stated", "min": 60, "max": null, "detail": "Indian High Commission traders directory lists 60 employees (undated, search snippet)", "source": "hcisingapore.gov.in traders directory", "date": "undated", "estimate": true, "snapshot": "company-check/evidence/197300974G/2026-12-17-all-directories.md"}],
+ "sites": [{"kind": "factory", "name": "Win Sin production building", "area": "Quality Road / Jurong (618815)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197300974G/2026-12-17-all-website.md"},
+           {"kind": "warehouse", "name": "Win Sin warehouse", "area": "Quality Road / Jurong (618815)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197300974G/2026-12-17-all-website.md"}],
+ "activity": [],
+ "adverse": [],
+ "notes": "Site says founded 1969 vs 1973 incorporation; RecordOwl modelled headcount 6->14 (Mar 2025) not counted; no MyCareersFuture postings found; no revenue found; MAS IAL search not run (web search budget exhausted); latest dated site milestone 2023.",
+ "suspicious": []}

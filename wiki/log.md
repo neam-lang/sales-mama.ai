@@ -343,3 +343,6 @@
 - [2026-12-17 11:24] check | praveen | company-check/197300847G | Caution (70/100)
 - [2026-12-17 11:24] check | praveen | company-check/197300961C | Caution (70/100)
 - [2026-12-17 11:25] check | praveen | company-check/batch | 1000 companies
+- [2026-12-17 11:31] check | praveen | company-check/197300974G | Caution (80/100)
+- [2026-12-17 11:31] check | praveen | company-check/197301596M | Caution (70/100)
+- [2026-12-17 11:31] check | praveen | company-check/batch | 1000 companies
