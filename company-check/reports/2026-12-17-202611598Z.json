@@ -1,0 +1,190 @@
+{
+  "query": "202611598Z",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202611598Z",
+  "name": "MY SCAFFOLD ENGINEERING PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2026-03-16",
+  "ssic": "41009 ",
+  "address": "24 SIN MING LANE #04-65 MIDVIEW CITY Singapore 573970",
+  "verdict": "Likely legitimate",
+  "score": 65,
+  "reasons": [
+    "Age: new company: registered 2026-03-16 (9 months)",
+    "Premises seen: Only a registry-derived directory page shows a registered Midview City unit, and it records a move on 2026-12-15 from 24 to 20 Sin Ming Lane (both #04-65); no own contact page or independent business listing found"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202611598Z by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "incorporated 2026-03-16 (9 months): first annual return not due",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-10-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "warn",
+      "detail": "new company: registered 2026-03-16 (9 months)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 57",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "Only a registry-derived directory page shows a registered Midview City unit, and it records a move on 2026-12-15 from 24 to 20 Sin Ming Lane (both #04-65); no own contact page or independent business listing found",
+      "source": "company-check/evidence/202611598Z/2026-12-17-all-recordowl-listing.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. registry-derived page records a name change to GRC Engineering Pte. Ltd. and a change of registered address",
+      "source": "company-check/evidence/202611598Z/2026-12-17-all-recordowl-listing.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-12-15",
+        "what": "registry-derived page records a name change to GRC Engineering Pte. Ltd. and a change of registered address",
+        "snapshot": "company-check/evidence/202611598Z/2026-12-17-all-recordowl-listing.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "202611598Z",
+    "focus": "all",
+    "premises": {
+      "seen": false,
+      "detail": "Only a registry-derived directory page shows a registered Midview City unit, and it records a move on 2026-12-15 from 24 to 20 Sin Ming Lane (both #04-65); no own contact page or independent business listing found",
+      "snapshot": "company-check/evidence/202611598Z/2026-12-17-all-recordowl-listing.md"
+    },
+    "mas_alert": false,
+    "notes": "The legal name and address in the brief look out of date: the directory page for this UEN shows GRC Engineering Pte. Ltd. at 20 Sin Ming Lane #04-65 (573968) since 2026-12-15; confirm on BizFile. Not on MOM's approved scaffold contractor list as at 2026-10-09 (snapshot 2026-12-17-all-mom-scaffold-list.md), context only. SGX-listed GRC Limited / Global Resource Construction is a different company; no link found. No website, headcount, job postings, revenue or sites found. Adverse and MAS alert list checked under both names through web search only.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises"
+    ]
+  }
+}

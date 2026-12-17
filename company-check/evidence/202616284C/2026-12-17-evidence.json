@@ -1,0 +1,6 @@
+{"uen": "202616284C", "focus": "all",
+ "premises": {"seen": false, "detail": "Only registry-derived directory pages repeat the registered Oxley Bizhub unit; no contact page or business listing found", "snapshot": "company-check/evidence/202616284C/2026-12-17-all-recordowl-listing.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Name history needs an ACRA check: Scam.SG shows a change from Octologic to Beijer Electronics Private Limited on 2026-06-15 (company-check/evidence/202616284C/2026-12-17-all-scamsg-profile.md), and RecordOwl shows a change from that name to Octologic on 2026-11-25. Any link to the international Beijer Electronics brand is unconfirmed: its contact page lists a Singapore office at Genting Lane with no legal name and does not mention Octologic (company-check/evidence/202616284C/2026-12-17-all-beijer-contact.md), so that site and office are not counted. No website, MyCareersFuture posting, headcount, revenue, site or dated activity found under the Octologic name; MyCareersFuture was not searched under the Beijer name. Registered 2026-04-13. Adverse search covered both names; the MAS search covered Octologic only, by web search and not a query of the list itself.",
+ "suspicious": []}

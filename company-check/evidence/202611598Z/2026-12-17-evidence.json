@@ -1,0 +1,7 @@
+{"uen": "202611598Z", "focus": "all",
+ "premises": {"seen": false, "detail": "Only a registry-derived directory page shows a registered Midview City unit, and it records a move on 2026-12-15 from 24 to 20 Sin Ming Lane (both #04-65); no own contact page or independent business listing found", "snapshot": "company-check/evidence/202611598Z/2026-12-17-all-recordowl-listing.md"},
+ "activity": [{"date": "2026-12-15", "what": "registry-derived page records a name change to GRC Engineering Pte. Ltd. and a change of registered address", "snapshot": "company-check/evidence/202611598Z/2026-12-17-all-recordowl-listing.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The legal name and address in the brief look out of date: the directory page for this UEN shows GRC Engineering Pte. Ltd. at 20 Sin Ming Lane #04-65 (573968) since 2026-12-15; confirm on BizFile. Not on MOM's approved scaffold contractor list as at 2026-10-09 (snapshot 2026-12-17-all-mom-scaffold-list.md), context only. SGX-listed GRC Limited / Global Resource Construction is a different company; no link found. No website, headcount, job postings, revenue or sites found. Adverse and MAS alert list checked under both names through web search only.",
+ "suspicious": []}
