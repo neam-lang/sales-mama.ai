@@ -1,0 +1,220 @@
+{
+  "query": "202132331M",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202132331M",
+  "name": "MY FATHER'S FEET KOVAN (PTE. LTD.)",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2021-09-16",
+  "ssic": "96022 ",
+  "address": "6 YIO CHU KANG ROAD ICB SHOPPING CENTRE Singapore 545521",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Website identity: https://myfathersfeettcm.com.sg/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202132331M by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-03-25 (7 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2021-09-16 (5.3 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 54",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "8 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "brand website lists an outlet at the registered address (ICB Shopping Centre, 6 Yio Chu Kang Road)",
+      "source": "company-check/evidence/202132331M/2026-12-17-all-brand-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://myfathersfeettcm.com.sg/: name/UEN not shown",
+      "source": "company-check/evidence/202132331M/2026-12-17-all-brand-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. brand website review counts updated as at this date (brand-level, not specific to this entity)",
+      "source": "company-check/evidence/202132331M/2026-12-17-all-brand-website.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Serangoon Gardens / Yio Chu Kang Road (brand website; operating entity not stated)",
+      "source": "company-check/evidence/202132331M/2026-12-17-all-brand-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Serangoon Gardens / Yio Chu Kang Road (brand website; operating entity not stated)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "My Father's Feet YCK, ICB Shopping Centre",
+          "area": "Serangoon Gardens / Yio Chu Kang Road",
+          "count": null,
+          "source": "brand website; operating entity not stated",
+          "snapshot": "company-check/evidence/202132331M/2026-12-17-all-brand-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-08-26",
+        "what": "brand website review counts updated as at this date (brand-level, not specific to this entity)",
+        "snapshot": "company-check/evidence/202132331M/2026-12-17-all-brand-website.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "My Father's Feet YCK, ICB Shopping Centre",
+        "area": "Serangoon Gardens / Yio Chu Kang Road",
+        "count": null,
+        "source": "brand website; operating entity not stated",
+        "snapshot": "company-check/evidence/202132331M/2026-12-17-all-brand-website.md"
+      }
+    ],
+    "uen": "202132331M",
+    "focus": "all",
+    "website": {
+      "url": "https://myfathersfeettcm.com.sg/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202132331M/2026-12-17-all-brand-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "brand website lists an outlet at the registered address (ICB Shopping Centre, 6 Yio Chu Kang Road)",
+      "snapshot": "company-check/evidence/202132331M/2026-12-17-all-brand-website.md"
+    },
+    "mas_alert": false,
+    "notes": "The website is for the whole brand (seven outlets, one closed for renovation) and names no legal entity; it is tied to this company by the matching registered address. Several companies share the brand name and at least one other is registered at the same building (company-check/evidence/202132331M/2026-12-17-all-directory-profile.md), so it is unclear which one runs the ICB outlet or the two Kovan outlets at Hougang Street 21; only the ICB outlet is listed here. No headcount, revenue or job postings found. Adverse and MAS alert checks were by name through web search only; the MAS list itself could not be queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{"uen": "202132331M", "focus": "all",
+ "website": {"url": "https://myfathersfeettcm.com.sg/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202132331M/2026-12-17-all-brand-website.md"},
+ "premises": {"seen": true, "detail": "brand website lists an outlet at the registered address (ICB Shopping Centre, 6 Yio Chu Kang Road)", "snapshot": "company-check/evidence/202132331M/2026-12-17-all-brand-website.md"},
+ "sites": [{"kind": "outlet", "name": "My Father's Feet YCK, ICB Shopping Centre", "area": "Serangoon Gardens / Yio Chu Kang Road", "count": null, "source": "brand website; operating entity not stated", "snapshot": "company-check/evidence/202132331M/2026-12-17-all-brand-website.md"}],
+ "activity": [{"date": "2026-08-26", "what": "brand website review counts updated as at this date (brand-level, not specific to this entity)", "snapshot": "company-check/evidence/202132331M/2026-12-17-all-brand-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website is for the whole brand (seven outlets, one closed for renovation) and names no legal entity; it is tied to this company by the matching registered address. Several companies share the brand name and at least one other is registered at the same building (company-check/evidence/202132331M/2026-12-17-all-directory-profile.md), so it is unclear which one runs the ICB outlet or the two Kovan outlets at Hougang Street 21; only the ICB outlet is listed here. No headcount, revenue or job postings found. Adverse and MAS alert checks were by name through web search only; the MAS list itself could not be queried.",
+ "suspicious": []}

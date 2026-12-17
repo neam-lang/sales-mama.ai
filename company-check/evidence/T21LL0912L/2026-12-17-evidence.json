@@ -1,0 +1,9 @@
+{"uen": "T21LL0912L", "focus": "all",
+ "website": {"url": "https://www.deloft.com.sg/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/T21LL0912L/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "Showroom at the registered address, 18 Sin Ming Lane #06-04 Midview City, per the company site and a HomeTrust listing", "snapshot": "company-check/evidence/T21LL0912L/2026-12-17-all-hometrust-listing.md"},
+ "headcount": [{"kind": "team_page", "min": 2, "max": null, "detail": "2 people in the site's team section; the site carries a 2021 copyright, so this may be out of date", "source": "company site", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/T21LL0912L/2026-12-17-all-website.md"}],
+ "sites": [{"kind": "office", "name": "De Loft showroom", "area": "Sin Ming (Midview City)", "count": null, "source": "company site", "snapshot": "company-check/evidence/T21LL0912L/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The site shows the trading name De Loft, not the LLP name or UEN; the link is by name and exact unit address. The site looks dated (2021) and no activity in the last 12 months was found. HomeTrust project and review figures conflict (0 versus 37 projects and 41 reviews), and its auto-generated 'terrible' label rests on zero reviews, so it is not treated as adverse. No revenue figure or MyCareersFuture posting found. Reno Loft, Loft.nine and Loft Dzign are different firms. MAS list checked by web search only.",
+ "suspicious": []}
