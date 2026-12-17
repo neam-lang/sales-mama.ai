@@ -1,0 +1,29 @@
+{
+  "uen": "T11LL2047L",
+  "focus": "all",
+  "website": {
+    "url": "http://www.golazo.com.sg/",
+    "shows_name": true,
+    "shows_uen": false,
+    "snapshot": "company-check/evidence/T11LL2047L/2026-12-17-all-website.md"
+  },
+  "premises": {
+    "seen": true,
+    "detail": "Futsal venue at the registered address per the company site (undated); the state land tenure on record ended by December 2024, so current use is unconfirmed",
+    "snapshot": "company-check/evidence/T11LL2047L/2026-12-17-all-website.md"
+  },
+  "sites": [
+    {
+      "kind": "site",
+      "name": "Golazo futsal venue",
+      "area": "Jurong West",
+      "count": null,
+      "source": "company site",
+      "snapshot": "company-check/evidence/T11LL2047L/2026-12-17-all-website.md"
+    }
+  ],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Confirm the venue is still open: the SLA award to Golazo LLP (2016) ran to December 2024 at the latest, and the SLA award list to June 2026 shows no later award for the street or the LLP; a renewal outside that list is possible. The website has no dated company update. No closure report, job postings, staff number, revenue or activity in the last 12 months found. A Belgian sports group called Golazo is not linked. Adverse and MAS checks were by web search only, name match.",
+  "suspicious": []
+}

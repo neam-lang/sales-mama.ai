@@ -1,0 +1,11 @@
+{
+  "uen": "T12LL0935L",
+  "focus": "all",
+  "website": {"url": "https://www.heartstudiosg.com/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/T12LL0935L/2026-12-17-all-website.md"},
+  "premises": {"seen": true, "detail": "Studio near Kovan MRT (postal sector 53) shown on the company site and a parenting directory", "snapshot": "company-check/evidence/T12LL0935L/2026-12-17-all-website.md"},
+  "sites": [{"kind": "site", "name": "heART Studio", "area": "Kovan, postal sector 53", "count": null, "source": "company site", "snapshot": "company-check/evidence/T12LL0935L/2026-12-17-all-website.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Only the website home page was read; it shows the trading name Heart Studio, not the LLP name or UEN. The site is tied to this company by a phone number shared between a 2019 directory listing and a registry profile (search result) of the predecessor business, converted to an LLP. Art educator job ads under the LLP name appear in search results (foundit, JobLeads), but the pages were blocked and undated, so they are not counted. No staff number, revenue or dated activity in the last 12 months found. Adverse and MAS checks were web searches by name; the MAS list itself was not queried.",
+  "suspicious": []
+}

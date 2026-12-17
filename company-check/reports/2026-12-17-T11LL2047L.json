@@ -1,0 +1,211 @@
+{
+  "query": "T11LL2047L",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T11LL2047L",
+  "name": "GOLAZO LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2011-11-12",
+  "ssic": "93119 ",
+  "address": "21 JURONG WEST STREET 23 Singapore 648196",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T11LL2047L by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-12-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2011-11-12 (15.1 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 64",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Futsal venue at the registered address per the company site (undated); the state land tenure on record ended by December 2024, so current use is unconfirmed",
+      "source": "company-check/evidence/T11LL2047L/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "http://www.golazo.com.sg/ shows the legal name",
+      "source": "company-check/evidence/T11LL2047L/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): Jurong West (company site)",
+      "source": "company-check/evidence/T11LL2047L/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): Jurong West (company site)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "Golazo futsal venue",
+          "area": "Jurong West",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/T11LL2047L/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "Golazo futsal venue",
+        "area": "Jurong West",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/T11LL2047L/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "T11LL2047L",
+    "focus": "all",
+    "website": {
+      "url": "http://www.golazo.com.sg/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T11LL2047L/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Futsal venue at the registered address per the company site (undated); the state land tenure on record ended by December 2024, so current use is unconfirmed",
+      "snapshot": "company-check/evidence/T11LL2047L/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Confirm the venue is still open: the SLA award to Golazo LLP (2016) ran to December 2024 at the latest, and the SLA award list to June 2026 shows no later award for the street or the LLP; a renewal outside that list is possible. The website has no dated company update. No closure report, job postings, staff number, revenue or activity in the last 12 months found. A Belgian sports group called Golazo is not linked. Adverse and MAS checks were by web search only, name match.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

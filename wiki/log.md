@@ -538,3 +538,6 @@
 - [2026-12-17 15:31] check | praveen | company-check/T08LL0528B | Caution (70/100)
 - [2026-12-17 15:31] check | praveen | company-check/T11LL0783B | Caution (70/100)
 - [2026-12-17 15:31] check | praveen | company-check/T11LL1320L | Caution (70/100)
+- [2026-12-17 15:31] check | praveen | company-check/T08LL1080A | Caution (70/100)
+- [2026-12-17 15:31] check | praveen | company-check/T11LL2047L | Likely legitimate (75/100)
+- [2026-12-17 15:31] check | praveen | company-check/T12LL0935L | Caution (70/100)
