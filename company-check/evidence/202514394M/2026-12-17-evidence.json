@@ -1,0 +1,6 @@
+{"uen": "202514394M", "focus": "all",
+ "premises": {"seen": false, "detail": "only third-party register profiles show the Centennial Tower address; one says 547 other entities share it, which suggests a serviced or shared office", "snapshot": "company-check/evidence/202514394M/2026-12-17-all-scamsg-profile.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No website, dated activity, job postings, headcount or revenue found by web search. Otto Marine Limited and its group (insolvency reports) have a different spelling and are different entities; no link to this company was found, so those reports are not counted. Adverse and MAS checks were web searches by name only; the MAS list was not queried directly.",
+ "suspicious": []}
