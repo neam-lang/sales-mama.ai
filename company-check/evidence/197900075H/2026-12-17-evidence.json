@@ -1,0 +1,6 @@
+{"uen": "197900075H", "focus": "all",
+ "premises": {"seen": false, "detail": "only a registry aggregator repeats the registered Gambas Crescent address; no own site or independent listing found", "snapshot": "company-check/evidence/197900075H/2026-12-17-all-listing.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No official website, dated activity beyond registry filings, MyCareersFuture posting, headcount, revenue or outlet found. Laundry Network Pte Ltd (UEN 197902594H) is listed at the same unit; any relationship is unconfirmed and it was not counted (see 2026-12-17-all-same-unit.md). RecordOwl lists an SBF membership (undated, not checked at source). MAS check is by web search, list not opened.",
+ "suspicious": []}
