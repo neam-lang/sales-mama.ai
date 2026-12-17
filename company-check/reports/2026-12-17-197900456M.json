@@ -1,0 +1,184 @@
+{
+  "query": "197900456M",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197900456M",
+  "name": "HONG FOK REALTY PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1979-02-20",
+  "ssic": "68101 PROPERTY DEVELOPMENT",
+  "address": "300 BEACH ROAD #41-00 THE CONCOURSE Singapore 199555",
+  "verdict": "Caution",
+  "score": 55,
+  "reasons": [
+    "Physical or virtual: 31 live entities share this address: likely a registered-address service",
+    "Premises seen: The registered Concourse unit is the contact address on the parent group's website, so it is the group's office. No page found says Hong Fok Realty itself operates there, and RecordOwl says 31 live entities share the unit"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197900456M by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-15 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1979-02-20 (47.8 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 19",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "31 live entities share this address: likely a registered-address service",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "The registered Concourse unit is the contact address on the parent group's website, so it is the group's office. No page found says Hong Fok Realty itself operates there, and RecordOwl says 31 live entities share the unit",
+      "source": "company-check/evidence/197900456M/2026-12-17-all-hongfok-site.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "197900456M",
+    "focus": "all",
+    "date": "2026-12-17",
+    "premises": {
+      "seen": false,
+      "detail": "The registered Concourse unit is the contact address on the parent group's website, so it is the group's office. No page found says Hong Fok Realty itself operates there, and RecordOwl says 31 live entities share the unit",
+      "snapshot": "company-check/evidence/197900456M/2026-12-17-all-hongfok-site.md"
+    },
+    "mas_alert": false,
+    "notes": "Wholly owned subsidiary of SGX-listed Hong Fok Corporation Limited per its Annual Report 2025, matched by exact name (company-check/evidence/197900456M/2026-12-17-all-hfc-annual-report-2025.md). No website of its own found: hongfok.com.sg is the group's site, and its home and careers pages do not name this company or show its UEN. Group figures only, not counted for this entity: 2025 revenue about S$98.3 million; 81 employees used in the group's FY2025 working-hours calculation. RecordOwl listing: company-check/evidence/197900456M/2026-12-17-all-recordowl-listing.md. No MyCareersFuture postings, entity-level headcount, revenue, sites or recent activity found. Adverse check was by this company's name through web search; the parent was not checked. MAS Investor Alert List search for 'hong fok' returned 0 results on 2026-12-17 (company-check/evidence/197900456M/2026-12-17-all-mas-ial-search.md).",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises"
+    ]
+  }
+}
