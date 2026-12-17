@@ -1,0 +1,211 @@
+{
+  "query": "T16LL1413K",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T16LL1413K",
+  "name": "TLS ASIA LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2016-07-23",
+  "ssic": "70203 TRADING AND SUPPLY OF HOTEL SUPPLIES FOR HOSPITALITY INDUSTRY",
+  "address": "33 UBI AVENUE 3 #06-14 VERTEX Singapore 408868",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T16LL1413K by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-05-23",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2016-07-23 (10.4 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 40",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "3 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "the company's contact page gives the registered address, 33 Ubi Avenue 3 #06-14, as its Singapore office; a third-party profile says about 2,700 entities share the address",
+      "source": "company-check/evidence/T16LL1413K/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://tls-asia.com/ shows the legal name",
+      "source": "company-check/evidence/T16LL1413K/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Ubi (company site)",
+      "source": "company-check/evidence/T16LL1413K/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Ubi (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "TLS Asia Singapore office",
+          "area": "Ubi",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/T16LL1413K/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "TLS Asia Singapore office",
+        "area": "Ubi",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/T16LL1413K/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "T16LL1413K",
+    "focus": "all",
+    "website": {
+      "url": "https://tls-asia.com/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T16LL1413K/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "the company's contact page gives the registered address, 33 Ubi Avenue 3 #06-14, as its Singapore office; a third-party profile says about 2,700 entities share the address",
+      "snapshot": "company-check/evidence/T16LL1413K/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "The site shows 'TLS Asia' without 'LLP'; a third-party profile matched by UEN links the LLP to it and the address matches. The site also lists offices in Malaysia, Thailand, Vietnam and Cambodia; these are not counted because their legal owner is not stated. An undated Vietnamese job board page for TLS Asia gives fewer than 10 employees, but at a different Ubi address and with no legal name, so it is not counted. News on the site is undated, so no activity within 12 months was confirmed. No job postings or revenue found. Adverse and MAS searches were web searches by name; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

@@ -583,3 +583,6 @@
 - [2026-12-17 15:38] check | praveen | company-check/T17LL0817E | Caution (70/100)
 - [2026-12-17 15:38] check | praveen | company-check/T17LL1325K | Likely legitimate (75/100)
 - [2026-12-17 15:39] check | praveen | company-check/batch | 1000 companies
+- [2026-12-17 15:39] check | praveen | company-check/T15LL0343E | Caution (70/100)
+- [2026-12-17 15:39] check | praveen | company-check/T16LL1413K | Likely legitimate (75/100)
+- [2026-12-17 15:39] check | praveen | company-check/T16LL2332B | Likely legitimate (75/100)
