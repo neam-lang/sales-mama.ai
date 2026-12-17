@@ -1,0 +1,13 @@
+{
+  "uen": "202137710R",
+  "focus": "all",
+  "premises": {
+    "seen": false,
+    "detail": "a directory says the registered unit is shared by 765 live entities and may be a virtual or registered-office address; no operating premises found",
+    "snapshot": "company-check/evidence/202137710R/2026-12-17-identity-recordowl-profile.md"
+  },
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "No website confirmed. Candidate: https://www.supersus.io/ (the mobile game Super Sus), credited to PIProductions, which Uptodown calls a Singapore game studio; it fits the name and trade but no page read shows the legal name or UEN, so it and its recent app updates are not counted (snapshots company-check/evidence/202137710R/2026-12-17-identity-supersus-site.md and company-check/evidence/202137710R/2026-12-17-identity-uptodown-piproductions.md). Apple's store and Steam name Giant Network group companies for the same game; any link to this company is unproven. No headcount, revenue, job postings or operating sites found. A UK company, PI Productions Limited, shares the name only. Fraud cases about an individual with the surname Pi surfaced in searches; nothing links them to this company. Adverse and MAS results mean nothing surfaced in web searches by name; the MAS list itself was not queried.",
+  "suspicious": []
+}

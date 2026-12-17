@@ -1,0 +1,7 @@
+{"uen": "T24LL0612J", "focus": "all",
+ "website": {"url": "https://artlens.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T24LL0612J/2026-12-17-all-website.md"},
+ "premises": {"seen": false, "detail": "The website gives the registered International Plaza unit as its address, but a directory says 134 live entities share that unit, so it may be a virtual or registered-office address; no gallery or other operating premises seen", "snapshot": "company-check/evidence/T24LL0612J/2026-12-17-all-recordowl-listing.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website still has some placeholder text and lists no dated exhibitions or projects; no dated activity in the last 12 months found. No headcount, revenue, outlets or job postings found. MAS check was by web search, not a direct list query.",
+ "suspicious": []}

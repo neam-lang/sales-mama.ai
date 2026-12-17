@@ -11,10 +11,11 @@
   "registered": "1972-12-30",
   "ssic": "43301 ",
   "address": "Private residential address, postal sector 48",
-  "verdict": "Caution",
+  "verdict": "Red flag",
   "score": 80,
   "reasons": [
-    "Premises seen: possibly residential: registered at a private residential address in postal sector 48; no operating premises seen"
+    "Premises seen: possibly residential: registered at a private residential address in postal sector 48; no operating premises seen",
+    "Adverse media / MAS alert: Gazetted to be struck off the register: named in ACRA's First Gazette list under section 344A of the Companies Act, effective 60 days after the notification (match by UEN). This is a registry status, not an allegation of wrongdoing"
   ],
   "checks": [
     {
@@ -118,9 +119,9 @@
     {
       "id": "R1",
       "check": "Adverse media / MAS alert",
-      "result": "pass",
-      "detail": "none found",
-      "source": "web"
+      "result": "fail",
+      "detail": "Gazetted to be struck off the register: named in ACRA's First Gazette list under section 344A of the Companies Act, effective 60 days after the notification (match by UEN). This is a registry status, not an allegation of wrongdoing",
+      "source": "company-check/evidence/197201882R/2026-12-17-risk-acra-first-gazette.md"
     },
     {
       "id": "R2",
@@ -170,7 +171,14 @@
   },
   "evidence": {
     "activity": [],
-    "adverse": [],
+    "adverse": [
+      {
+        "what": "Gazetted to be struck off the register: named in ACRA's First Gazette list under section 344A of the Companies Act, effective 60 days after the notification (match by UEN). This is a registry status, not an allegation of wrongdoing",
+        "date": "2026-11-09",
+        "about": "company",
+        "snapshot": "company-check/evidence/197201882R/2026-12-17-risk-acra-first-gazette.md"
+      }
+    ],
     "vendor": [],
     "headcount": [
       {

@@ -1,7 +1,31 @@
-{"uen": "197201882R", "focus": "all",
- "premises": {"seen": false, "detail": "possibly residential: registered at a private residential address in postal sector 48; no operating premises seen", "snapshot": "company-check/evidence/197201882R/2026-12-17-all-directory.md"},
- "headcount": [{"kind": "size_band", "min": 8, "max": 8, "detail": "aggregator shows headcount changed from 5 to 8 on 2025-07-08; underlying source not stated",
-                "source": "recordowl.com (search snippet)", "date": "2025-07", "estimate": true, "snapshot": "company-check/evidence/197201882R/2026-12-17-all-directory.md"}],
- "adverse": [],
+{
+ "uen": "197201882R",
+ "focus": "all",
+ "premises": {
+  "seen": false,
+  "detail": "possibly residential: registered at a private residential address in postal sector 48; no operating premises seen",
+  "snapshot": "company-check/evidence/197201882R/2026-12-17-all-directory.md"
+ },
+ "headcount": [
+  {
+   "kind": "size_band",
+   "min": 8,
+   "max": 8,
+   "detail": "aggregator shows headcount changed from 5 to 8 on 2025-07-08; underlying source not stated",
+   "source": "recordowl.com (search snippet)",
+   "date": "2025-07",
+   "estimate": true,
+   "snapshot": "company-check/evidence/197201882R/2026-12-17-all-directory.md"
+  }
+ ],
+ "adverse": [
+  {
+   "what": "Gazetted to be struck off the register: named in ACRA's First Gazette list under section 344A of the Companies Act, effective 60 days after the notification (match by UEN). This is a registry status, not an allegation of wrongdoing",
+   "date": "2026-11-09",
+   "about": "company",
+   "snapshot": "company-check/evidence/197201882R/2026-12-17-risk-acra-first-gazette.md"
+  }
+ ],
  "notes": "Home-based registration, so no outlets listed; no own website found (Malaysian Waltex Corporation (M) Sdn Bhd and Waltex Wallcoverings are separate); MAS alert search not run because web search budget ran out.",
- "suspicious": []}
+ "suspicious": []
+}

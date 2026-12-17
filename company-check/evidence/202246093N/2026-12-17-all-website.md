@@ -1,0 +1,5 @@
+- URL: https://kiriast.com/en/terms/
+- Item date: unknown (footer copyright 2026); read 2026-12-17
+- Headline: Kiriast website terms page
+- Summary: Names Kiriast Pte. Ltd. as site operator at 19 Keppel Road, the registered building, without a UEN. The site offers data centre fire detection, cooling control and IT operations solutions. It says third-party brand names shown do not imply partnership or delivery by Kiriast.
+- Supports: A3 website, P4 premises

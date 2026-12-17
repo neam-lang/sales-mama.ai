@@ -1,0 +1,6 @@
+{"uen": "202404340D", "focus": "all",
+ "premises": {"seen": false, "detail": "a ba&sh brand boutique at Marina Bay Sands was reported in November 2023, opened with distributor Bluebell Group; no source links it to this entity", "snapshot": "company-check/evidence/202404340D/2026-12-17-all-bluebell-partnership.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The name matches the French fashion brand ba&sh, but no page found names this legal entity or UEN. The only Singapore boutique found (Marina Bay Sands, 2023) was opened with Bluebell Group, so it is not counted as a site. The guessed brand URL returned 404 and the mall page did not load. No MyCareersFuture postings, headcount, revenue or activity within 12 months found. MAS alert check was by web search only.",
+ "suspicious": []}

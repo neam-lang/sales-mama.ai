@@ -1,0 +1,190 @@
+{
+  "query": "202246093N",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202246093N",
+  "name": "KIRIAST PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2022-12-28",
+  "ssic": "46522 ",
+  "address": "19 KEPPEL ROAD #03-04 JIT POH BUILDING Singapore 089058",
+  "verdict": "Likely legitimate",
+  "score": 60,
+  "reasons": [
+    "Physical or virtual: 101 live entities share this address: corporate secretary or virtual office",
+    "Premises seen: Site terms give the registered building at 19 Keppel Road, but a directory says the registered unit is a corporate advisory firm's office with 109 live entities; no separate operating premises found"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202246093N by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2025-09-29 (12 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-10-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2022-12-28 (4.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 08",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "101 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "Site terms give the registered building at 19 Keppel Road, but a directory says the registered unit is a corporate advisory firm's office with 109 live entities; no separate operating premises found",
+      "source": "company-check/evidence/202246093N/2026-12-17-all-address.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://kiriast.com/en shows the legal name",
+      "source": "company-check/evidence/202246093N/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "202246093N",
+    "focus": "all",
+    "website": {
+      "url": "https://kiriast.com/en",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202246093N/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": false,
+      "detail": "Site terms give the registered building at 19 Keppel Road, but a directory says the registered unit is a corporate advisory firm's office with 109 live entities; no separate operating premises found",
+      "snapshot": "company-check/evidence/202246093N/2026-12-17-all-address.md"
+    },
+    "mas_alert": false,
+    "notes": "Project cases on the site belong to Securiton, GRUNER and Beijing Yabowei, and the site says showing these names does not imply partnership or delivery by Kiriast (snapshot 2026-12-17-all-projects.md). The contact page's enquiry form was marked not ready when read. No headcount, revenue, job postings or dated activity within 12 months found. MAS check was by web search, not a direct list query.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}

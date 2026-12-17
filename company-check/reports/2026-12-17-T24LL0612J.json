@@ -1,0 +1,190 @@
+{
+  "query": "T24LL0612J",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T24LL0612J",
+  "name": "ART LENS LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2024-05-24",
+  "ssic": "47741 INCLUDING VIA ONLINE, AT EXHIBITIONS, AS A GALLERY OR AGENT",
+  "address": "10 ANSON ROAD #21-07 INTERNATIONAL PLAZA Singapore 079903",
+  "verdict": "Likely legitimate",
+  "score": 60,
+  "reasons": [
+    "Physical or virtual: 136 live entities share this address: corporate secretary or virtual office",
+    "Premises seen: The website gives the registered International Plaza unit as its address, but a directory says 134 live entities share that unit, so it may be a virtual or registered-office address; no gallery or other operating premises seen"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T24LL0612J by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-11-15",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2024-05-24 (2.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 07",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "136 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "The website gives the registered International Plaza unit as its address, but a directory says 134 live entities share that unit, so it may be a virtual or registered-office address; no gallery or other operating premises seen",
+      "source": "company-check/evidence/T24LL0612J/2026-12-17-all-recordowl-listing.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://artlens.sg shows the legal name",
+      "source": "company-check/evidence/T24LL0612J/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "T24LL0612J",
+    "focus": "all",
+    "website": {
+      "url": "https://artlens.sg",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T24LL0612J/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": false,
+      "detail": "The website gives the registered International Plaza unit as its address, but a directory says 134 live entities share that unit, so it may be a virtual or registered-office address; no gallery or other operating premises seen",
+      "snapshot": "company-check/evidence/T24LL0612J/2026-12-17-all-recordowl-listing.md"
+    },
+    "mas_alert": false,
+    "notes": "Website still has some placeholder text and lists no dated exhibitions or projects; no dated activity in the last 12 months found. No headcount, revenue, outlets or job postings found. MAS check was by web search, not a direct list query.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}

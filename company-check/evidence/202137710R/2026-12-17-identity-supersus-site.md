@@ -1,0 +1,5 @@
+- URL: https://www.supersus.io/en/others/policy
+- Item date: unknown (seen 2026-12-17)
+- Headline: Super Sus game site, policy page
+- Summary: The game's site credits PIProductions in its copyright line. The text that could be read gives no Pte Ltd name, UEN or Singapore address. Apple's store names Giant Network Technology as seller, and Steam names Giant Interactive HK, so who runs the game is unclear.
+- Supports: A3 website (unconfirmed match)

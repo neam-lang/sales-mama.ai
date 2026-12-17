@@ -1,0 +1,5 @@
+- URL: https://artlens.sg/
+- Item date: unknown; read 2026-12-17
+- Headline: Art Lens website
+- Summary: Names Art Lens LLP in its about text and footer and gives the Anson Road registered address; no UEN. Offers curatorial, research, project development and artwork sales services, with three artists featured. An online shop is described as coming soon. Some sections still hold placeholder text.
+- Supports: A3 website, P4 premises

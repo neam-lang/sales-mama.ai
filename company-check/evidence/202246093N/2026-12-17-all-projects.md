@@ -1,0 +1,5 @@
+- URL: https://kiriast.com/en/projects/
+- Item date: unknown (Securiton cases listed span 2009 to 2021); read 2026-12-17
+- Headline: Kiriast projects page
+- Summary: Lists reference cases drawn from the materials of Securiton, GRUNER and Beijing Yabowei. They are the brands' cases, not shown as Kiriast's own work, and none is dated 2026. They are not counted as company activity.
+- Supports: A4 activity (none found)

@@ -11,11 +11,12 @@
   "registered": "2021-05-25",
   "ssic": "63901 ",
   "address": "1 GOLDHILL PLAZA #03-39 GOLDHILL PLAZA Singapore 308899",
-  "verdict": "Caution",
+  "verdict": "Red flag",
   "score": 55,
   "reasons": [
     "Physical or virtual: 236 live entities share this address: corporate secretary or virtual office",
-    "Premises seen: a directory says the registered unit is shared by 230 other live entities and may be a virtual or registered-office address; no operating premises found"
+    "Premises seen: a directory says the registered unit is shared by 230 other live entities and may be a virtual or registered-office address; no operating premises found",
+    "Adverse media / MAS alert: Gazetted to be struck off the register: named in ACRA's First Gazette list under section 344A of the Companies Act, effective 60 days after the notification (match by UEN). This is a registry status, not an allegation of wrongdoing"
   ],
   "checks": [
     {
@@ -119,9 +120,9 @@
     {
       "id": "R1",
       "check": "Adverse media / MAS alert",
-      "result": "pass",
-      "detail": "none found",
-      "source": "web"
+      "result": "fail",
+      "detail": "Gazetted to be struck off the register: named in ACRA's First Gazette list under section 344A of the Companies Act, effective 60 days after the notification (match by UEN). This is a registry status, not an allegation of wrongdoing",
+      "source": "company-check/evidence/202118301R/2026-12-17-risk-acra-first-gazette.md"
     },
     {
       "id": "R2",
@@ -159,7 +160,14 @@
   },
   "evidence": {
     "activity": [],
-    "adverse": [],
+    "adverse": [
+      {
+        "what": "Gazetted to be struck off the register: named in ACRA's First Gazette list under section 344A of the Companies Act, effective 60 days after the notification (match by UEN). This is a registry status, not an allegation of wrongdoing",
+        "date": "2026-11-03",
+        "about": "company",
+        "snapshot": "company-check/evidence/202118301R/2026-12-17-risk-acra-first-gazette.md"
+      }
+    ],
     "vendor": [],
     "headcount": [],
     "revenue": [],

@@ -1,0 +1,5 @@
+- URL: https://en.uptodown.com/developer/piproductions
+- Item date: unknown (seen 2026-12-17)
+- Headline: PIProductions developer page on Uptodown
+- Summary: An app store describes PIProductions as a Singapore game studio with one Android title, Super Sus. The name, country and trade fit this company, but the page gives no legal name, UEN or address, so the match is by name only.
+- Supports: A3 website (unconfirmed match)

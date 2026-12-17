@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/aeon-commercial-asset-management-asia-pte-ltd
+- Item date: 2026-10-29 (record last changed, per page); read 2026-12-17
+- Headline: Directory entry for AEON Commercial Asset Management Asia Pte. Ltd.
+- Summary: Matched by UEN. Describes a property fund manager incorporated in September 2022. Says 42 live entities are registered at the Suntec Tower Three unit, so it may be a registered or virtual office. Lists no website and no job openings.
+- Supports: P4 premises

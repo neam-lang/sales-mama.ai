@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/kiriast-pte-ltd
+- Item date: 2026-11-19 (record last changed, per page); read 2026-12-17
+- Headline: Directory entry for Kiriast Pte. Ltd.
+- Summary: Matched by UEN. Links the company to kiriast.com. Says the registered Jit Poh Building unit is the office of a corporate advisory firm, with 109 live entities registered there. Lists no job openings.
+- Supports: P4 premises, A3 website

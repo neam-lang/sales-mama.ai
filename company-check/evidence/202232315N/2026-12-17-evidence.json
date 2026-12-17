@@ -1,0 +1,6 @@
+{"uen": "202232315N", "focus": "all",
+ "premises": {"seen": false, "detail": "A directory says 42 live entities share the registered Suntec Tower Three unit, possibly a registered or virtual office; no page confirming an operating office found", "snapshot": "company-check/evidence/202232315N/2026-12-17-all-address.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No website, headcount, job postings or recent activity found. No page read confirms which group owns this company, so a link to Japan's AEON group is not established. The business is property fund management, which can need a MAS licence; searches did not return a MAS directory entry either way, so licence status is unknown and should be checked in the MAS Financial Institutions Directory. A search summary mentioned a directory band of revenue under S$1 million, but that page (sgpgrid.com) could not be opened and no year was given, so it is not recorded as revenue. MAS alert check was by web search, not a direct list query.",
+ "suspicious": []}

@@ -1,0 +1,5 @@
+- URL: https://www.mpa.gov.sg/api/media/2fbc1a97-d45a-4320-b676-1d11102609b7/mpa-registered-hydrographic-surveyors-nov-2025.pdf
+- Item date: 2025-11 (list edition); read 2026-12-17
+- Headline: MPA Registered Hydrographic Surveyors (Nov 2025)
+- Summary: The port authority's list of registered hydrographic surveyors names OMS Geometra Survey Pte Ltd, with a contact address at Republic Plaza, 9 Raffles Place #26-01, and an office phone line. Its contact emails use the opticmarine.com domain. Matched by exact legal name and registered address; no UEN is shown.
+- Supports: P4 premises, A3 website

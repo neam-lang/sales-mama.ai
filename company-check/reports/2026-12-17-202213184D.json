@@ -178,7 +178,7 @@
       "snapshot": "company-check/evidence/202213184D/2026-12-17-all-address.md"
     },
     "mas_alert": false,
-    "notes": "Site shows the name without 'Pte. Ltd.'; the link to this UEN comes from a directory plus the matching address. The same directory says a closed company, Mindconnect Pte. Ltd. (201510427Z), used the same website; common ownership not established. Site claims of 15+ years and S$800 million in funding for clients are self-reported, predate this company's 2022 incorporation in part, and are not its revenue. No headcount, revenue, job postings or activity within 12 months found (latest posts 2025-07-10). MAS check was by web search, not a direct list query.",
+    "notes": "Site shows the name without 'Pte. Ltd.'; the link to this UEN comes from a directory plus the matching address. The same directory says a closed company, Mindconnect Pte. Ltd. (201510427Z), used the same website; common ownership not established. Site claims of 15+ years and S$800 million in funding for clients are self-reported and are not its revenue; the directory gives this company's incorporation as April 2022. No headcount, revenue, job postings or activity within 12 months found (latest posts 2025-07-10). MAS check was by web search, not a direct list query.",
     "suspicious": [],
     "searched": [
       "adverse",

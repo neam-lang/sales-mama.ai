@@ -1,17 +1,24 @@
 {
-  "uen": "202118301R",
-  "focus": "all",
-  "website": {
-    "url": "https://www.carchilli.com/",
-    "snapshot": "company-check/evidence/202118301R/2026-12-17-identity-recordowl-profile.md"
-  },
-  "premises": {
-    "seen": false,
-    "detail": "a directory says the registered unit is shared by 230 other live entities and may be a virtual or registered-office address; no operating premises found",
-    "snapshot": "company-check/evidence/202118301R/2026-12-17-identity-recordowl-profile.md"
-  },
-  "adverse": [],
-  "mas_alert": false,
-  "notes": "IMPORTANT: ACRA gazetted this company (matched by UEN) on 2026-11-03 to be struck off 60 days later, under section 344A, the route for a company's own application; this is a registry status, not misconduct (snapshot company-check/evidence/202118301R/2026-12-17-risk-acra-first-gazette.md). The website, named by a directory and the company's 2023 release, returned 404 on 2026-12-17, so name and UEN display are unknown; the Singapore App Store listing also returned 404. Latest activity found is a March 2024 partnership (snapshot company-check/evidence/202118301R/2026-12-17-people-lylodrive-partnership.md). The 2023 launch release mentions four service areas, which are car locations and not counted as sites, and a fleet belonging to the parent (snapshot company-check/evidence/202118301R/2026-12-17-people-launch-release.md). No headcount, revenue or job postings found. Adverse and MAS results mean nothing surfaced in web searches by name; the MAS list itself was not queried.",
-  "suspicious": []
+ "uen": "202118301R",
+ "focus": "all",
+ "website": {
+  "url": "https://www.carchilli.com/",
+  "snapshot": "company-check/evidence/202118301R/2026-12-17-identity-recordowl-profile.md"
+ },
+ "premises": {
+  "seen": false,
+  "detail": "a directory says the registered unit is shared by 230 other live entities and may be a virtual or registered-office address; no operating premises found",
+  "snapshot": "company-check/evidence/202118301R/2026-12-17-identity-recordowl-profile.md"
+ },
+ "adverse": [
+  {
+   "what": "Gazetted to be struck off the register: named in ACRA's First Gazette list under section 344A of the Companies Act, effective 60 days after the notification (match by UEN). This is a registry status, not an allegation of wrongdoing",
+   "date": "2026-11-03",
+   "about": "company",
+   "snapshot": "company-check/evidence/202118301R/2026-12-17-risk-acra-first-gazette.md"
+  }
+ ],
+ "mas_alert": false,
+ "notes": "IMPORTANT: ACRA gazetted this company (matched by UEN) on 2026-11-03 to be struck off 60 days later, under section 344A, the route for a company's own application; this is a registry status, not misconduct (snapshot company-check/evidence/202118301R/2026-12-17-risk-acra-first-gazette.md). The website, named by a directory and the company's 2023 release, returned 404 on 2026-12-17, so name and UEN display are unknown; the Singapore App Store listing also returned 404. Latest activity found is a March 2024 partnership (snapshot company-check/evidence/202118301R/2026-12-17-people-lylodrive-partnership.md). The 2023 launch release mentions four service areas, which are car locations and not counted as sites, and a fleet belonging to the parent (snapshot company-check/evidence/202118301R/2026-12-17-people-launch-release.md). No headcount, revenue or job postings found. Adverse and MAS results mean nothing surfaced in web searches by name; the MAS list itself was not queried.",
+ "suspicious": []
 }

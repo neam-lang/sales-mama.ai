@@ -1,0 +1,9 @@
+{"uen": "202512411Z", "focus": "all",
+ "website": {"url": "https://www.opticmarine.com/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202512411Z/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "Registered address is the contact address, with an office phone line, on the MPA list of registered hydrographic surveyors (Nov 2025)", "snapshot": "company-check/evidence/202512411Z/2026-12-17-all-mpa-list.md"},
+ "activity": [{"date": "2025-11", "what": "Named on MPA's list of registered hydrographic surveyors", "snapshot": "company-check/evidence/202512411Z/2026-12-17-all-mpa-list.md"},
+  {"date": "2026-09-22", "what": "OMS Geometra opened a remote survey operations centre in Singapore (trade news; brand name only, legal entity not stated)", "snapshot": "company-check/evidence/202512411Z/2026-12-17-all-roc.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website is the group's (OMS Group), not the entity's own; it is linked through the opticmarine.com emails on the MPA list, and only its home page was read. The remote operations centre is not counted as a site because no article read gives its address or legal operator. No headcount, job postings or revenue found for the Singapore entity. MAS alert check was by web search, not a direct list query.",
+ "suspicious": []}

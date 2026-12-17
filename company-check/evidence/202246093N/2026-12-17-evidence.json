@@ -1,0 +1,7 @@
+{"uen": "202246093N", "focus": "all",
+ "website": {"url": "https://kiriast.com/en", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202246093N/2026-12-17-all-website.md"},
+ "premises": {"seen": false, "detail": "Site terms give the registered building at 19 Keppel Road, but a directory says the registered unit is a corporate advisory firm's office with 109 live entities; no separate operating premises found", "snapshot": "company-check/evidence/202246093N/2026-12-17-all-address.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Project cases on the site belong to Securiton, GRUNER and Beijing Yabowei, and the site says showing these names does not imply partnership or delivery by Kiriast (snapshot 2026-12-17-all-projects.md). The contact page's enquiry form was marked not ready when read. No headcount, revenue, job postings or dated activity within 12 months found. MAS check was by web search, not a direct list query.",
+ "suspicious": []}

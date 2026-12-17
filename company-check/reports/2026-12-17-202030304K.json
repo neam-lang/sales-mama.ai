@@ -11,10 +11,11 @@
   "registered": "2020-09-29",
   "ssic": "63901 ",
   "address": "Home-based (HDB residential), postal sector 46",
-  "verdict": "Caution",
+  "verdict": "Red flag",
   "score": 70,
   "reasons": [
-    "Accounts due: accounts were due 2025-01-30"
+    "Accounts due: accounts were due 2025-01-30",
+    "Adverse media / MAS alert: Gazetted to be struck off the register: named in ACRA's First Gazette list under section 344A of the Companies Act, effective 60 days after the notification (match by UEN). This is a registry status, not an allegation of wrongdoing"
   ],
   "checks": [
     {
@@ -118,9 +119,9 @@
     {
       "id": "R1",
       "check": "Adverse media / MAS alert",
-      "result": "pass",
-      "detail": "none found",
-      "source": "web"
+      "result": "fail",
+      "detail": "Gazetted to be struck off the register: named in ACRA's First Gazette list under section 344A of the Companies Act, effective 60 days after the notification (match by UEN). This is a registry status, not an allegation of wrongdoing",
+      "source": "company-check/evidence/202030304K/2026-12-17-risk-acra-first-gazette.md"
     },
     {
       "id": "R2",
@@ -158,7 +159,14 @@
   },
   "evidence": {
     "activity": [],
-    "adverse": [],
+    "adverse": [
+      {
+        "what": "Gazetted to be struck off the register: named in ACRA's First Gazette list under section 344A of the Companies Act, effective 60 days after the notification (match by UEN). This is a registry status, not an allegation of wrongdoing",
+        "date": "2026-11-02",
+        "about": "company",
+        "snapshot": "company-check/evidence/202030304K/2026-12-17-risk-acra-first-gazette.md"
+      }
+    ],
     "vendor": [],
     "headcount": [],
     "revenue": [],

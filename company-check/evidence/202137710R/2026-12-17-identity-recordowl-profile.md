@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/pi-productions-pte-ltd
+- Item date: unknown (seen 2026-12-17)
+- Headline: RecordOwl profile of PI PRODUCTIONS PTE. LTD.
+- Summary: A third-party directory, matched by UEN, shows a live company incorporated in October 2021 that publishes games software. It lists no official website. It says the registered Novena Square unit is shared by 765 live entities, so it may be a virtual or registered-office address.
+- Supports: P4 premises (possible virtual office)

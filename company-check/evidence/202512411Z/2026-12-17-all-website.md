@@ -1,0 +1,5 @@
+- URL: https://www.opticmarine.com/
+- Item date: unknown; read 2026-12-17
+- Headline: OMS Group (Optic Marine) home page
+- Summary: Group website of a subsea cable installer, OMS Group Sdn Bhd. A news teaser names OMS Geometra as the group's marine survey business and mentions a Singapore remote operations centre. The home page shows neither the Singapore entity's legal name nor its UEN. Only the home page was read.
+- Supports: A3 website

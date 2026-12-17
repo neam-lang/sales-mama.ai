@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/meta-time-pte-ltd
+- Item date: 2026-11-26 (record last changed, per page); read 2026-12-17
+- Headline: Directory entry for Meta Time Pte. Ltd.
+- Summary: Matched by UEN. Describes a holding company offering technology services to banks and financial institutions. Flags the Gateway West unit as a possible virtual office with 242 live entities. Shows an email domain, metatimesg.com, but no website and no job openings. Lists it as a Singapore Business Federation member.
+- Supports: P4 premises, A3 website

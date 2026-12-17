@@ -1,6 +1,19 @@
-{"uen": "202030304K", "focus": "all",
- "website": {"url": "https://www.hungryy.com", "snapshot": "company-check/evidence/202030304K/2026-12-17-all-website.md"},
- "adverse": [],
+{
+ "uen": "202030304K",
+ "focus": "all",
+ "website": {
+  "url": "https://www.hungryy.com",
+  "snapshot": "company-check/evidence/202030304K/2026-12-17-all-website.md"
+ },
+ "adverse": [
+  {
+   "what": "Gazetted to be struck off the register: named in ACRA's First Gazette list under section 344A of the Companies Act, effective 60 days after the notification (match by UEN). This is a registry status, not an allegation of wrongdoing",
+   "date": "2026-11-02",
+   "about": "company",
+   "snapshot": "company-check/evidence/202030304K/2026-12-17-risk-acra-first-gazette.md"
+  }
+ ],
  "mas_alert": false,
  "notes": "Home-based (postal sector 46), so no outlets to list. App Store listings name this company as developer of the Hungryy halal delivery app (2026-12-17-all-appstore.md), but hungryy.com now redirects to a domain marketplace, so it is unclear if the service still runs. Latest dated item is a Dec 2021 press release about HGRY International, said to own Hungryy (2026-12-17-all-partnership.md); its 7,000 delivery partners are not staff and are not counted. No activity within 12 months, job postings, headcount or revenue found. App reviews mention late deliveries (search summary, undated), not treated as adverse. MAS list checked by web search only.",
- "suspicious": []}
+ "suspicious": []
+}

@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/art-lens-llp
+- Item date: 2026-11-19 (record last changed, per page); read 2026-12-17
+- Headline: Directory entry for Art Lens LLP
+- Summary: Matched by UEN. Links the firm to artlens.sg and describes curatorial, exhibition and art sales work. Says 134 live entities share the registered International Plaza unit, so it may be a virtual or registered-office address.
+- Supports: P4 premises, A3 website
