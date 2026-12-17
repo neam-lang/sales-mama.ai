@@ -1,0 +1,7 @@
+{"uen": "202622861D", "focus": "all",
+ "premises": {"seen": true, "detail": "An undated job ad under the exact legal name gives the registered unit at Keppel South Central as the address; no other listing of an office was seen", "snapshot": "company-check/evidence/202622861D/2026-12-17-all-jooble-job-ad.md"},
+ "headcount": [{"kind": "job_postings", "min": 1, "max": null, "detail": "1 job ad (Executive Assistant, one vacancy) on an aggregator, matched by exact legal name and registered unit; posting date not shown, but the company was incorporated in May 2026", "source": "Jooble", "estimate": false, "snapshot": "company-check/evidence/202622861D/2026-12-17-all-jooble-job-ad.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The job ad was read from search-result text only; the opened page showed no posting. No website, revenue, sites or news found. Incorporated 2026-05-21 (company-check/evidence/202622861D/2026-12-17-all-recordowl-listing.md). Regulator warnings exist for differently named Apex firms (for example Apex Capital Markets and Apex Trust Capital on the UK FCA list); nothing links them to this company and they are not counted. Apex Global Capital Pte. Ltd. (UEN 202439257N) and Apex Group are also different companies. Scam.SG shows no reports as of 2026-09-17 (company-check/evidence/202622861D/2026-12-17-all-scamsg-profile.md). Adverse and MAS checks were by web search; the MAS list itself was not queried.",
+ "suspicious": []}
