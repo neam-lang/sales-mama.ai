@@ -1,0 +1,10 @@
+{"uen": "T11LL0786A", "focus": "all",
+ "website": {"url": "https://www.rhtlawasia.com", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T11LL0786A/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office at the registered address per contact page", "snapshot": "company-check/evidence/T11LL0786A/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "RHTLaw Asia LLP", "area": "Collyer Quay (049318)", "count": null, "source": "company site", "snapshot": "company-check/evidence/T11LL0786A/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-12-16", "what": "latest of nine news items since 4 November 2026: advised on the Hatten Land reverse takeover", "snapshot": "company-check/evidence/T11LL0786A/2026-12-17-all-news.md"},
+              {"date": "2026-12-11", "what": "advised on the acquisition of seven Singapore preschool operators", "snapshot": "company-check/evidence/T11LL0786A/2026-12-17-all-oaks-plus.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "UEN not seen on the website pages opened. No headcount or revenue found for the Singapore LLP; a 2023 press release gives over 2,000 lawyers for the ASEAN Plus Group network, which is not this entity. Search results showed job ads on Foundit naming the firm, but they could not be opened or dated, so no posting count is given. Adverse and MAS Investor Alert List checks were by name via web search only.",
+ "suspicious": []}
