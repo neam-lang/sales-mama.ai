@@ -14,7 +14,8 @@
   "verdict": "Caution",
   "score": 60,
   "reasons": [
-    "Age: new company: registered 2026-03-06 (9 months)"
+    "Age: new company: registered 2026-03-06 (9 months)",
+    "Premises seen: Only a registry-derived directory page shows the registered Kreta Ayer Heights unit; no shop listing or contact page found"
   ],
   "checks": [
     {
@@ -76,9 +77,9 @@
     {
       "id": "P4",
       "check": "Premises seen",
-      "result": "unknown",
-      "detail": "no web evidence yet",
-      "source": "web"
+      "result": "warn",
+      "detail": "Only a registry-derived directory page shows the registered Kreta Ayer Heights unit; no shop listing or contact page found",
+      "source": "company-check/evidence/202610137W/2026-12-17-all-recordowl-listing.md"
     },
     {
       "id": "E1",
@@ -165,12 +166,18 @@
     "sites": [],
     "uen": "202610137W",
     "focus": "all",
+    "premises": {
+      "seen": false,
+      "detail": "Only a registry-derived directory page shows the registered Kreta Ayer Heights unit; no shop listing or contact page found",
+      "snapshot": "company-check/evidence/202610137W/2026-12-17-all-recordowl-listing.md"
+    },
     "mas_alert": false,
-    "notes": "No page found naming KOOKA SG PTE. LTD. or its UEN. Searched name, UEN, the registered unit, the brand name with Singapore, adverse terms, the MAS alert list (by web search only) and MyCareersFuture. Similar names (Vooka, Cookka, Kooola, the fashion brand Kookai) are different companies and are not used. No website, operating premises, headcount, revenue, sites or activity found.",
+    "notes": "Only a registry-derived directory page was found. It also lists a clothing retailer, Love.Prettyplus+, at the same unit; no link to this company is stated. Similar names (Vooka, Cookka, Kooola, the fashion brand Kookai) are different companies and are not used. No website, headcount, revenue, sites or activity found. MAS alert list checked by web search only.",
     "suspicious": [],
     "searched": [
       "adverse",
-      "mas_alert"
+      "mas_alert",
+      "premises"
     ]
   }
 }
