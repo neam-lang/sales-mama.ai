@@ -1,0 +1,11 @@
+{
+  "uen": "T17LL0250H",
+  "focus": "all",
+  "website": {"url": "https://builtwheels.cc/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T17LL0250H/2026-12-17-all-website.md"},
+  "premises": {"seen": true, "detail": "the company's own site gives the registered address, 57 Eng Hoon Street #01-80, as its by-appointment studio; an older marketplace ad agrees", "snapshot": "company-check/evidence/T17LL0250H/2026-12-17-all-website.md"},
+  "sites": [{"kind": "site", "name": "BUILT Wheels studio", "area": "Tiong Bahru", "count": null, "source": "company site", "snapshot": "company-check/evidence/T17LL0250H/2026-12-17-all-website.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "The terms page names Built LLP as site operator. The site says founded in 2013, while the LLP was registered in 2017. A 2024 shop guide lists Cycle Project at the same unit; the relationship is unknown. Build posts are undated, so no activity within 12 months was confirmed. No staff number, job postings or revenue found. Built Interiors LLP (T14LL0088E) is a different entity. The MAS check was a web search only; the list itself was not queried.",
+  "suspicious": []
+}

@@ -1,0 +1,258 @@
+{
+  "query": "T17LL2182F",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T17LL2182F",
+  "name": "MIRACLE MATH TUITION CENTRE LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2017-11-15",
+  "ssic": "85509 ",
+  "address": "11 BEDOK NORTH STREET 1 #01-06 HEARTBEAT @ BEDOK Singapore 469662",
+  "verdict": "Verified",
+  "score": 90,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T17LL2182F by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-28",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2017-11-15 (9.1 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 46",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "the company's own site gives the registered address, 11 Bedok North Street 1 #01-06 Heartbeat@Bedok, as a centre",
+      "source": "company-check/evidence/T17LL2182F/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "8 tutors per a third-party review article; tutors only, basis not confirmed · The Best Singapore, estimate",
+      "source": "company-check/evidence/T17LL2182F/2026-12-17-all-listicle.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://miraclemath.sg/ shows the legal name",
+      "source": "company-check/evidence/T17LL2182F/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. latest customer review shown on a review page for the centre",
+      "source": "company-check/evidence/T17LL2182F/2026-12-17-all-reviews.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "1 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "2 branchs: Bedok, Tampines (company site)",
+      "source": "company-check/evidence/T17LL2182F/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 8,
+        "max": null,
+        "detail": "8 tutors per a third-party review article; tutors only, basis not confirmed",
+        "source": "The Best Singapore",
+        "date": "2026-05",
+        "estimate": true,
+        "snapshot": "company-check/evidence/T17LL2182F/2026-12-17-all-listicle.md",
+        "text": "8 tutors per a third-party review article; tutors only, basis not confirmed · The Best Singapore, estimate"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 2,
+      "multi": true,
+      "text": "2 branchs: Bedok, Tampines (company site)",
+      "items": [
+        {
+          "kind": "branch",
+          "name": "Miracle Math Heartbeat@Bedok",
+          "area": "Bedok",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/T17LL2182F/2026-12-17-all-website.md"
+        },
+        {
+          "kind": "branch",
+          "name": "Miracle Math Our Tampines Hub",
+          "area": "Tampines",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/T17LL2182F/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-03-01",
+        "what": "latest customer review shown on a review page for the centre",
+        "snapshot": "company-check/evidence/T17LL2182F/2026-12-17-all-reviews.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 8,
+        "max": null,
+        "detail": "8 tutors per a third-party review article; tutors only, basis not confirmed",
+        "source": "The Best Singapore",
+        "date": "2026-05",
+        "estimate": true,
+        "snapshot": "company-check/evidence/T17LL2182F/2026-12-17-all-listicle.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "branch",
+        "name": "Miracle Math Heartbeat@Bedok",
+        "area": "Bedok",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/T17LL2182F/2026-12-17-all-website.md"
+      },
+      {
+        "kind": "branch",
+        "name": "Miracle Math Our Tampines Hub",
+        "area": "Tampines",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/T17LL2182F/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "T17LL2182F",
+    "focus": "all",
+    "website": {
+      "url": "https://miraclemath.sg/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T17LL2182F/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "the company's own site gives the registered address, 11 Bedok North Street 1 #01-06 Heartbeat@Bedok, as a centre",
+      "snapshot": "company-check/evidence/T17LL2182F/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "The site shows the name without 'LLP'; the address matches the registered one. Which legal entity runs the Tampines centre is not stated, and no second source confirmed it. The site says 'since 2007', earlier than this LLP's 2017 registration. The careers page lists 2 undated roles, so they are not counted as postings. No revenue found. The MAS check was a web search only; the list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

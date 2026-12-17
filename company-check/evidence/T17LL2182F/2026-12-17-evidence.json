@@ -1,0 +1,16 @@
+{
+  "uen": "T17LL2182F",
+  "focus": "all",
+  "website": {"url": "https://miraclemath.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T17LL2182F/2026-12-17-all-website.md"},
+  "premises": {"seen": true, "detail": "the company's own site gives the registered address, 11 Bedok North Street 1 #01-06 Heartbeat@Bedok, as a centre", "snapshot": "company-check/evidence/T17LL2182F/2026-12-17-all-website.md"},
+  "headcount": [{"kind": "size_band", "min": 8, "max": null, "detail": "8 tutors per a third-party review article; tutors only, basis not confirmed", "source": "The Best Singapore", "date": "2026-05", "estimate": true, "snapshot": "company-check/evidence/T17LL2182F/2026-12-17-all-listicle.md"}],
+  "sites": [
+    {"kind": "branch", "name": "Miracle Math Heartbeat@Bedok", "area": "Bedok", "count": null, "source": "company site", "snapshot": "company-check/evidence/T17LL2182F/2026-12-17-all-website.md"},
+    {"kind": "branch", "name": "Miracle Math Our Tampines Hub", "area": "Tampines", "count": null, "source": "company site", "snapshot": "company-check/evidence/T17LL2182F/2026-12-17-all-website.md"}
+  ],
+  "activity": [{"date": "2026-03-01", "what": "latest customer review shown on a review page for the centre", "snapshot": "company-check/evidence/T17LL2182F/2026-12-17-all-reviews.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "The site shows the name without 'LLP'; the address matches the registered one. Which legal entity runs the Tampines centre is not stated, and no second source confirmed it. The site says 'since 2007', earlier than this LLP's 2017 registration. The careers page lists 2 undated roles, so they are not counted as postings. No revenue found. The MAS check was a web search only; the list itself was not queried.",
+  "suspicious": []
+}

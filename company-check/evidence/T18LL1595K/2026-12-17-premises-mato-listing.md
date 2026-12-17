@@ -1,0 +1,5 @@
+- URL: https://ma.to/venue/riceballphoto
+- Item date: unknown
+- Headline: Riceballphoto venue listing (ma.to)
+- Summary: Venue directory describes a camera specialist at Peninsula Shopping Complex, unit #03-30, focused on Leica, Hasselblad and Ricoh, with pre-owned gear and trade-ins. The unit matches the registered address. Read from search-result excerpts only; the page itself refused the fetch (HTTP 403).
+- Supports: P4 premises, S2 sites

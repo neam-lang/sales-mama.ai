@@ -1,0 +1,211 @@
+{
+  "query": "T17LL0250H",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T17LL0250H",
+  "name": "BUILT LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2017-02-06",
+  "ssic": "47630 CUSTOM BUILT BICYCLE WHEELS",
+  "address": "57 ENG HOON STREET #01-80 TIONG BAHRU ESTATE Singapore 160057",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T17LL0250H by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-12-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2017-02-06 (9.9 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 16",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "3 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "the company's own site gives the registered address, 57 Eng Hoon Street #01-80, as its by-appointment studio; an older marketplace ad agrees",
+      "source": "company-check/evidence/T17LL0250H/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://builtwheels.cc/ shows the legal name",
+      "source": "company-check/evidence/T17LL0250H/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): Tiong Bahru (company site)",
+      "source": "company-check/evidence/T17LL0250H/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): Tiong Bahru (company site)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "BUILT Wheels studio",
+          "area": "Tiong Bahru",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/T17LL0250H/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "BUILT Wheels studio",
+        "area": "Tiong Bahru",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/T17LL0250H/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "T17LL0250H",
+    "focus": "all",
+    "website": {
+      "url": "https://builtwheels.cc/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T17LL0250H/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "the company's own site gives the registered address, 57 Eng Hoon Street #01-80, as its by-appointment studio; an older marketplace ad agrees",
+      "snapshot": "company-check/evidence/T17LL0250H/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "The terms page names Built LLP as site operator. The site says founded in 2013, while the LLP was registered in 2017. A 2024 shop guide lists Cycle Project at the same unit; the relationship is unknown. Build posts are undated, so no activity within 12 months was confirmed. No staff number, job postings or revenue found. Built Interiors LLP (T14LL0088E) is a different entity. The MAS check was a web search only; the list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

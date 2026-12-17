@@ -1,0 +1,9 @@
+{
+  "uen": "T16LL1527A",
+  "focus": "all",
+  "website": {"url": "https://www.kmc-partners.com", "snapshot": "company-check/evidence/T16LL1527A/2026-12-17-all-website.md"},
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Two third-party profiles matched by UEN link kmc-partners.com, but the site did not load on 2026-12-17 (expired security certificate), so whether it shows the name or UEN is unknown. The registered address appears only in registry-derived profiles, so an operating premises is not confirmed; one says about 125 other entities share it. No job postings, recent activity, staff number or revenue found. Adverse and MAS searches were web searches by name; the MAS list itself was not queried.",
+  "suspicious": []
+}

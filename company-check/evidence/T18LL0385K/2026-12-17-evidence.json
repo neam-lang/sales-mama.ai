@@ -1,0 +1,10 @@
+{
+  "uen": "T18LL0385K",
+  "focus": "all",
+  "premises": {"seen": true, "detail": "a third-party profile lists a licensed food establishment named CLUNYTHAI at the registered address; not checked against the official food licence register", "snapshot": "company-check/evidence/T18LL0385K/2026-12-17-all-directory.md"},
+  "sites": [{"kind": "outlet", "name": "CLUNYTHAI, Lucky Plaza", "area": "Orchard", "count": null, "source": "RecordOwl food licence listing", "snapshot": "company-check/evidence/T18LL0385K/2026-12-17-all-directory.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Premises and outlet rest on one third-party profile; no restaurant review, map or mall listing for #02-111 was found, and the licence status date is unknown. No official website, dated trading activity, job postings, staff number or revenue found. The MAS check was a web search only; the list itself was not queried.",
+  "suspicious": []
+}

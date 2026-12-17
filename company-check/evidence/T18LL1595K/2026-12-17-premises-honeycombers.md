@@ -1,0 +1,5 @@
+- URL: https://thehoneycombers.com/singapore/camera-shop-singapore/
+- Item date: unknown
+- Headline: Camera shops in Singapore (Honeycombers)
+- Summary: Shop guide lists "Riceball Photography" at 3 Coleman Street, Peninsula Shopping Complex, units #01-04 and #01-28. Same building as the registered address but different units; no legal name is given. Read from search-result excerpts only.
+- Supports: P4 premises

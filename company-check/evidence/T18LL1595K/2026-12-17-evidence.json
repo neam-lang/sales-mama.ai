@@ -1,0 +1,7 @@
+{"uen": "T18LL1595K", "focus": "all",
+ "premises": {"seen": true, "detail": "Camera shop 'Riceballphoto' listed at Peninsula Shopping Complex #03-30, matching the registered unit (undated directory listing, search excerpt)", "snapshot": "company-check/evidence/T18LL1595K/2026-12-17-premises-mato-listing.md"},
+ "sites": [{"kind": "outlet", "name": "Riceballphoto, Peninsula Shopping Complex #03-30", "area": "City Hall", "count": null, "source": "ma.to venue listing", "snapshot": "company-check/evidence/T18LL1595K/2026-12-17-premises-mato-listing.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Match is by trading name and unit, not UEN. 'Riceball Photography' is also listed at #01-04 and #01-28 in the same building (Honeycombers, undated); not counted because no page ties those units to this LLP. No official website found; two guessed domains did not resolve. No MyCareersFuture postings, headcount, revenue or dated activity found. MAS alert list checked by web search only, not the live list.",
+ "suspicious": []}

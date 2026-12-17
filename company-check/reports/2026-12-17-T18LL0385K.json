@@ -1,0 +1,204 @@
+{
+  "query": "T18LL0385K",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T18LL0385K",
+  "name": "CLUNYTHAI LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2018-03-01",
+  "ssic": "56111 RESTAURANT",
+  "address": "304 ORCHARD ROAD #02-111 LUCKY PLAZA Singapore 238863",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T18LL0385K by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-11-14",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2018-03-01 (8.8 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 23",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "a third-party profile lists a licensed food establishment named CLUNYTHAI at the registered address; not checked against the official food licence register",
+      "source": "company-check/evidence/T18LL0385K/2026-12-17-all-directory.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Orchard (RecordOwl food licence listing)",
+      "source": "company-check/evidence/T18LL0385K/2026-12-17-all-directory.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Orchard (RecordOwl food licence listing)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "CLUNYTHAI, Lucky Plaza",
+          "area": "Orchard",
+          "count": null,
+          "source": "RecordOwl food licence listing",
+          "snapshot": "company-check/evidence/T18LL0385K/2026-12-17-all-directory.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "CLUNYTHAI, Lucky Plaza",
+        "area": "Orchard",
+        "count": null,
+        "source": "RecordOwl food licence listing",
+        "snapshot": "company-check/evidence/T18LL0385K/2026-12-17-all-directory.md"
+      }
+    ],
+    "uen": "T18LL0385K",
+    "focus": "all",
+    "premises": {
+      "seen": true,
+      "detail": "a third-party profile lists a licensed food establishment named CLUNYTHAI at the registered address; not checked against the official food licence register",
+      "snapshot": "company-check/evidence/T18LL0385K/2026-12-17-all-directory.md"
+    },
+    "mas_alert": false,
+    "notes": "Premises and outlet rest on one third-party profile; no restaurant review, map or mall listing for #02-111 was found, and the licence status date is unknown. No official website, dated trading activity, job postings, staff number or revenue found. The MAS check was a web search only; the list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites"
+    ]
+  }
+}
