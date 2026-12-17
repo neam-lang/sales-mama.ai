@@ -1,0 +1,9 @@
+{"uen": "197700050C", "focus": "all",
+ "website": {"url": "http://www.viking.com.sg/", "snapshot": "company-check/evidence/197700050C/2026-12-17-all-scamsg.md"},
+ "premises": {"seen": true, "detail": "third-party traders directory lists the company at 184 Pandan Loop, next to the registered 182 Pandan Loop, with the same landline; seen in search results only", "snapshot": "company-check/evidence/197700050C/2026-12-17-all-traders-directory.md"},
+ "headcount": [
+  {"kind": "size_band", "min": 60, "max": 60, "detail": "undated directory entry reported as 60 employees in one search result; a second search could not confirm it and the page could not be opened", "source": "High Commission of India traders directory", "estimate": true, "snapshot": "company-check/evidence/197700050C/2026-12-17-all-traders-directory.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "viking.com.sg returned HTTP 500 on 2026-12-17, so what it shows is unknown; the directory's older domain viking.sg did not resolve. Court judgments from 2019 to 2022 concern a shareholder dispute the company brought and won; the 2022 judgment and a summary of the 2020 one were read and show no finding against it, so they are context, not adverse. The headcount is weak. No job postings, revenue or activity within 12 months found. Viking LNG Pte Ltd shares the address and phone, but common ownership is not shown. Adverse and MAS checks were by web search on the name; no Viking entry on MOM's demerit list of 2026-12-17.",
+ "suspicious": []}

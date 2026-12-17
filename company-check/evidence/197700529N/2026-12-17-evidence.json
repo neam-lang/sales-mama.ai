@@ -1,0 +1,14 @@
+{"uen": "197700529N", "focus": "all",
+ "website": {"url": "https://www.trumarine.com", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197700529N/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "headquarters at the registered address, 35 Tuas Basin Link, per the company's locations page and brochure", "snapshot": "company-check/evidence/197700529N/2026-12-17-all-website.md"},
+ "headcount": [
+  {"kind": "size_band", "min": 51, "max": 100, "detail": "JobStreet company size band, undated, seen in search results", "source": "JobStreet", "date": null, "estimate": true, "snapshot": "company-check/evidence/197700529N/2026-12-17-all-jobstreet.md"},
+  {"kind": "job_postings", "min": 4, "max": null, "detail": "4 Singapore roles listed on the company's careers page when read; posting dates not shown and MyCareersFuture postings not opened", "source": "company site", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/197700529N/2026-12-17-all-careers.md"}],
+ "sites": [{"kind": "site", "name": "Tru-Marine Pte Ltd global headquarters", "area": "Tuas", "count": null, "source": "company site", "snapshot": "company-check/evidence/197700529N/2026-12-17-all-website.md"}],
+ "activity": [
+  {"date": "2026-05-19", "what": "announced Bosch service authorisation (own site)", "snapshot": "company-check/evidence/197700529N/2026-12-17-all-bosch.md"},
+  {"date": "2026-01-26", "what": "announced the merger of PMAX ONE Technologies into Tru-Marine (own site)", "snapshot": "company-check/evidence/197700529N/2026-12-17-all-pmax-merger.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website matched by legal name and registered address, not UEN (no UEN on the pages read). Group figure: 8 service stations worldwide, run by separate overseas entities, not counted. PMAX One Technologies Pte Ltd at 11A Tuas Road is listed as a separate entity and not counted, though the site says it merged in January 2026. Headcount is uncertain: other directories in search results show 21-50 (Prospeo) and 201-500 (SGPGrid). Prospeo also models revenue of about 15.7 million (currency and entity unclear), so no revenue is recorded. UN Global Compact shows the company as non-communicating, a programme reporting status. Adverse and MAS checks were by web search on the name; the MAS list itself was not queried.",
+ "suspicious": []}

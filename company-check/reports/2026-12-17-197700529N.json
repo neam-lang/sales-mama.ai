@@ -1,0 +1,268 @@
+{
+  "query": "197700529N",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197700529N",
+  "name": "TRU-MARINE PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1977-03-15",
+  "ssic": "30110 ",
+  "address": "35 TUAS BASIN LINK Singapore 638769",
+  "verdict": "Verified",
+  "score": 90,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197700529N by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-29 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1977-03-15 (49.8 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 63",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "6 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "headquarters at the registered address, 35 Tuas Basin Link, per the company's locations page and brochure",
+      "source": "company-check/evidence/197700529N/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "4 Singapore roles listed on the company's careers page when read; posting dates not shown and MyCareersFuture postings not opened · company site",
+      "source": "company-check/evidence/197700529N/2026-12-17-all-careers.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.trumarine.com shows the legal name",
+      "source": "company-check/evidence/197700529N/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. announced Bosch service authorisation (own site)",
+      "source": "company-check/evidence/197700529N/2026-12-17-all-bosch.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): Tuas (company site)",
+      "source": "company-check/evidence/197700529N/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 4,
+        "max": null,
+        "detail": "4 Singapore roles listed on the company's careers page when read; posting dates not shown and MyCareersFuture postings not opened",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197700529N/2026-12-17-all-careers.md",
+        "text": "4 Singapore roles listed on the company's careers page when read; posting dates not shown and MyCareersFuture postings not opened · company site"
+      },
+      {
+        "kind": "size_band",
+        "min": 51,
+        "max": 100,
+        "detail": "JobStreet company size band, undated, seen in search results",
+        "source": "JobStreet",
+        "date": null,
+        "estimate": true,
+        "snapshot": "company-check/evidence/197700529N/2026-12-17-all-jobstreet.md",
+        "text": "JobStreet company size band, undated, seen in search results · JobStreet, estimate"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): Tuas (company site)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "Tru-Marine Pte Ltd global headquarters",
+          "area": "Tuas",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/197700529N/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-05-19",
+        "what": "announced Bosch service authorisation (own site)",
+        "snapshot": "company-check/evidence/197700529N/2026-12-17-all-bosch.md"
+      },
+      {
+        "date": "2026-01-26",
+        "what": "announced the merger of PMAX ONE Technologies into Tru-Marine (own site)",
+        "snapshot": "company-check/evidence/197700529N/2026-12-17-all-pmax-merger.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 51,
+        "max": 100,
+        "detail": "JobStreet company size band, undated, seen in search results",
+        "source": "JobStreet",
+        "date": null,
+        "estimate": true,
+        "snapshot": "company-check/evidence/197700529N/2026-12-17-all-jobstreet.md"
+      },
+      {
+        "kind": "job_postings",
+        "min": 4,
+        "max": null,
+        "detail": "4 Singapore roles listed on the company's careers page when read; posting dates not shown and MyCareersFuture postings not opened",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/197700529N/2026-12-17-all-careers.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "Tru-Marine Pte Ltd global headquarters",
+        "area": "Tuas",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/197700529N/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "197700529N",
+    "focus": "all",
+    "website": {
+      "url": "https://www.trumarine.com",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197700529N/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "headquarters at the registered address, 35 Tuas Basin Link, per the company's locations page and brochure",
+      "snapshot": "company-check/evidence/197700529N/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Website matched by legal name and registered address, not UEN (no UEN on the pages read). Group figure: 8 service stations worldwide, run by separate overseas entities, not counted. PMAX One Technologies Pte Ltd at 11A Tuas Road is listed as a separate entity and not counted, though the site says it merged in January 2026. Headcount is uncertain: other directories in search results show 21-50 (Prospeo) and 201-500 (SGPGrid). Prospeo also models revenue of about 15.7 million (currency and entity unclear), so no revenue is recorded. UN Global Compact shows the company as non-communicating, a programme reporting status. Adverse and MAS checks were by web search on the name; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}
