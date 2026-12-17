@@ -11,10 +11,10 @@
   "registered": "2020-12-31",
   "ssic": "56111 ",
   "address": "1557 KEPPEL ROAD #01-02 Singapore 089066",
-  "verdict": "Registry OK - needs web check",
+  "verdict": "Likely legitimate",
   "score": 75,
   "reasons": [
-    "Website identity: https://fi-woodfire.com: name/UEN not shown"
+    "Website identity: https://www.fi-woodfire.com: name/UEN not shown"
   ],
   "checks": [
     {
@@ -84,8 +84,8 @@
       "id": "E1",
       "check": "Employees > 3",
       "result": "unknown",
-      "detail": "inconclusive: 2 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings",
-      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
     },
     {
       "id": "A1",
@@ -105,21 +105,21 @@
       "id": "A3",
       "check": "Website identity",
       "result": "warn",
-      "detail": "https://fi-woodfire.com: name/UEN not shown",
-      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+      "detail": "https://www.fi-woodfire.com: name/UEN not shown",
+      "source": "company-check/evidence/202042351M/2026-12-17-all-website.md"
     },
     {
       "id": "A4",
       "check": "Recent activity",
       "result": "pass",
-      "detail": "1 item(s) in 12 months, e.g. 2 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
-      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+      "detail": "1 item(s) in 12 months, e.g. restaurant moved from Robertson Walk (closed) to Shaw Centre, 1 Scotts Rd; run by The Hey Co",
+      "source": "company-check/evidence/202042351M/2026-12-17-risk-shaw-move.md"
     },
     {
       "id": "R1",
       "check": "Adverse media / MAS alert",
-      "result": "unknown",
-      "detail": "not searched yet",
+      "result": "pass",
+      "detail": "none found",
       "source": "web"
     },
     {
@@ -152,18 +152,7 @@
     }
   ],
   "size": {
-    "headcount": [
-      {
-        "kind": "job_postings",
-        "min": 2,
-        "max": null,
-        "detail": "2 live job posting(s) on MyCareersFuture (2026-11-12)",
-        "source": "MyCareersFuture job postings",
-        "date": "2026-11-12",
-        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
-        "text": "2 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings"
-      }
-    ],
+    "headcount": [],
     "revenue": [],
     "sites": {
       "count": 1,
@@ -184,24 +173,14 @@
   "evidence": {
     "activity": [
       {
-        "date": "2026-11-12",
-        "what": "2 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
-        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+        "date": "unknown",
+        "what": "restaurant moved from Robertson Walk (closed) to Shaw Centre, 1 Scotts Rd; run by The Hey Co",
+        "snapshot": "company-check/evidence/202042351M/2026-12-17-risk-shaw-move.md"
       }
     ],
     "adverse": [],
     "vendor": [],
-    "headcount": [
-      {
-        "kind": "job_postings",
-        "min": 2,
-        "max": null,
-        "detail": "2 live job posting(s) on MyCareersFuture (2026-11-12)",
-        "source": "MyCareersFuture job postings",
-        "date": "2026-11-12",
-        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
-      }
-    ],
+    "headcount": [],
     "revenue": [],
     "sites": [
       {
@@ -216,10 +195,10 @@
     "uen": "202042351M",
     "focus": "all",
     "website": {
-      "url": "https://fi-woodfire.com",
+      "url": "https://www.fi-woodfire.com",
       "shows_name": false,
       "shows_uen": false,
-      "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+      "snapshot": "company-check/evidence/202042351M/2026-12-17-all-website.md"
     },
     "premises": {
       "seen": true,
@@ -228,9 +207,13 @@
     },
     "notes": "Domain hint from MCF; site shows brand and 'Fi Thai Dining' only, so the link to this UEN rests on the MCF hint; web search budget ran out, so people, headcount and risk/MAS checks were not done (adverse and mas_alert left out).",
     "suspicious": [],
+    "mas_alert": false,
+    "mas_snapshot": "company-check/evidence/202042351M/2026-12-17-risk-mas-ial.md",
+    "adverse_snapshot": "company-check/evidence/202042351M/2026-12-17-risk-adverse-search.md",
     "searched": [
       "activity",
-      "headcount",
+      "adverse",
+      "mas_alert",
       "premises",
       "sites",
       "website"

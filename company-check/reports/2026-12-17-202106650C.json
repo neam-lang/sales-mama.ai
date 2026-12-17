@@ -11,7 +11,7 @@
   "registered": "2021-02-24",
   "ssic": "74191 ",
   "address": "637 VEERASAMY ROAD #02-117 Singapore 200637",
-  "verdict": "Registry OK - needs web check",
+  "verdict": "Likely legitimate",
   "score": 80,
   "reasons": [
     "Premises seen: no showroom or office address on the website; registered address is an HDB block unit, not checked",
@@ -119,8 +119,8 @@
     {
       "id": "R1",
       "check": "Adverse media / MAS alert",
-      "result": "unknown",
-      "detail": "not searched yet",
+      "result": "pass",
+      "detail": "none found",
       "source": "web"
     },
     {
@@ -190,8 +190,13 @@
     },
     "notes": "Website shows brand only, linked via aggregator; licences (BCA CR06, HDB, CaseTrust) per aggregator, unverified; web search budget ran out, so MCF postings, reviews/news and risk/MAS checks were not done (adverse and mas_alert left out).",
     "suspicious": [],
+    "mas_alert": false,
+    "mas_snapshot": "company-check/evidence/202106650C/2026-12-17-risk-mas-ial.md",
+    "adverse_snapshot": "company-check/evidence/202106650C/2026-12-17-risk-adverse-search.md",
     "searched": [
       "activity",
+      "adverse",
+      "mas_alert",
       "premises",
       "website"
     ]

@@ -1,0 +1,256 @@
+{
+  "query": "196200138N",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "196200138N",
+  "name": "NIPPON PAINT (SINGAPORE) COMPANY PRIVATE LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1962-08-27",
+  "ssic": "20221 MANUF VARNISHES & LACQUERS (INCL ENAMELS)",
+  "address": "1 FIRST LOK YANG ROAD Singapore 629728",
+  "verdict": "Verified",
+  "score": 90,
+  "reasons": [
+    "Adverse media / MAS alert: historic, subsidiary or undated: five employees charged (CPIB) with cheating the company of about S$370,000 via a contractor; company was the victim"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "196200138N by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-24 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1962-08-27 (64.3 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 62",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at the registered address 1 First Lok Yang Road, Jurong 629728 per company contact page (search snippet), with office hours",
+      "source": "company-check/evidence/196200138N/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "JobStreet Singapore company profile band (search snippet) · JobStreet, estimate",
+      "source": "company-check/evidence/196200138N/2026-12-17-all-jobstreet.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "info",
+      "detail": "registration expired 2026-05-01",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://nipponpaint.com.sg shows the legal name",
+      "source": "company-check/evidence/196200138N/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. Nippon Paint agreed to buy AkzoNobel's SE Asia decorative paints business (incl. Singapore, Vietnam); trade press says via Nippon Paint Singapore; close mid-2027",
+      "source": "company-check/evidence/196200138N/2026-12-17-all-akzonobel-deal.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "warn",
+      "detail": "historic, subsidiary or undated: five employees charged (CPIB) with cheating the company of about S$370,000 via a contractor; company was the victim",
+      "source": "company-check/evidence/196200138N/2026-12-17-all-risk.md"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Jurong (postal sector 62) (company site)",
+      "source": "company-check/evidence/196200138N/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 101,
+        "max": 1000,
+        "detail": "JobStreet Singapore company profile band (search snippet)",
+        "source": "JobStreet",
+        "date": "2026-12",
+        "estimate": true,
+        "snapshot": "company-check/evidence/196200138N/2026-12-17-all-jobstreet.md",
+        "text": "JobStreet Singapore company profile band (search snippet) · JobStreet, estimate"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Jurong (postal sector 62) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Nippon Paint Singapore HQ (First Lok Yang Road)",
+          "area": "Jurong (postal sector 62)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/196200138N/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-10-05",
+        "what": "Nippon Paint agreed to buy AkzoNobel's SE Asia decorative paints business (incl. Singapore, Vietnam); trade press says via Nippon Paint Singapore; close mid-2027",
+        "snapshot": "company-check/evidence/196200138N/2026-12-17-all-akzonobel-deal.md"
+      },
+      {
+        "date": "2026",
+        "what": "Colours of Fortune 2026 and Trend Beyond Colours 2026-27 campaigns; 2026 SGBP product certificate",
+        "snapshot": "company-check/evidence/196200138N/2026-12-17-all-website.md"
+      }
+    ],
+    "adverse": [
+      {
+        "what": "five employees charged (CPIB) with cheating the company of about S$370,000 via a contractor; company was the victim",
+        "date": "2023-11-22",
+        "about": "other",
+        "snapshot": "company-check/evidence/196200138N/2026-12-17-all-risk.md"
+      }
+    ],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "size_band",
+        "min": 101,
+        "max": 1000,
+        "detail": "JobStreet Singapore company profile band (search snippet)",
+        "source": "JobStreet",
+        "date": "2026-12",
+        "estimate": true,
+        "snapshot": "company-check/evidence/196200138N/2026-12-17-all-jobstreet.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Nippon Paint Singapore HQ (First Lok Yang Road)",
+        "area": "Jurong (postal sector 62)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/196200138N/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "196200138N",
+    "focus": "all",
+    "website": {
+      "url": "https://nipponpaint.com.sg",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/196200138N/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office at the registered address 1 First Lok Yang Road, Jurong 629728 per company contact page (search snippet), with office hours",
+      "snapshot": "company-check/evidence/196200138N/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "No Singapore revenue found; deal value USD 1.35bn is AkzoNobel's multi-country business, not this company. Group figures (NIPSEA 23,000+ staff) not counted. First Lok Yang site described as factory in 1965 history but current factory location not stated.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

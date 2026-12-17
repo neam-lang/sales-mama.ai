@@ -1,0 +1,198 @@
+{
+  "query": "195700184G",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "195700184G",
+  "name": "SUMMIT COMPANY (SINGAPORE) PRIVATE LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1957-12-20",
+  "ssic": "46461 ",
+  "address": "3 ANG MO KIO STREET 62 #06-28 LINK@AMK Singapore 569139",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Premises seen: only the registered Link@AMK unit in registry/aggregator listings; no contact page or map listing seen",
+    "Website identity: no website: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "195700184G by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-01 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1957-12-20 (69.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 56",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "only the registered Link@AMK unit in registry/aggregator listings; no contact page or map listing seen",
+      "source": "company-check/evidence/195700184G/2026-12-17-all-profile-licences.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "no website: name/UEN not shown",
+      "source": "company-check/evidence/195700184G/2026-12-17-all-profile-licences.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. annual return filed; holds HSA importer/wholesaler licences and Pureen-brand cosmetic notifications (aggregator)",
+      "source": "company-check/evidence/195700184G/2026-12-17-all-profile-licences.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-07-01",
+        "what": "annual return filed; holds HSA importer/wholesaler licences and Pureen-brand cosmetic notifications (aggregator)",
+        "snapshot": "company-check/evidence/195700184G/2026-12-17-all-profile-licences.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "195700184G",
+    "focus": "all",
+    "website": {
+      "url": null,
+      "shows_name": false,
+      "shows_uen": false,
+      "detail": "ussummit.com.sg (from aggregator) returned no content; related Malaysian site ussummit.pureen.com.my is the Malaysian sister company",
+      "snapshot": "company-check/evidence/195700184G/2026-12-17-all-profile-licences.md"
+    },
+    "premises": {
+      "seen": false,
+      "detail": "only the registered Link@AMK unit in registry/aggregator listings; no contact page or map listing seen",
+      "snapshot": "company-check/evidence/195700184G/2026-12-17-all-profile-licences.md"
+    },
+    "mas_alert": false,
+    "notes": "Aggregator officer counts (6->24->25) are ACRA officers, not employees, so not used; Summit Company (Malaysia) Sdn Bhd with six branches is a sister/related company, not counted; MAS-listed Summit International Pte Ltd is a different entity; no headcount or revenue found.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}

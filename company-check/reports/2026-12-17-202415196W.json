@@ -1,0 +1,197 @@
+{
+  "query": "202415196W",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202415196W",
+  "name": "ASD BUILDERS PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2024-04-17",
+  "ssic": "41009 ",
+  "address": "809 FRENCH ROAD #07-152 KITCHENER COMPLEX Singapore 200809",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [
+    "Premises seen: no contact page or map listing found; directory shows only the registered address at Kitchener Complex",
+    "Website identity: no website: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202415196W by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-05-07 (5 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2024-04-17 (2.7 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 20",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "no contact page or map listing found; directory shows only the registered address at Kitchener Complex",
+      "source": "company-check/evidence/202415196W/2026-12-17-all-registry-profile.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "pass",
+      "detail": "CR01 grade Single Grade, valid to 2027-05-01",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "no website: name/UEN not shown",
+      "source": "company-check/evidence/202415196W/2026-12-17-all-registry-profile.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. directory lists BCA CR01 minor construction works registration and bizSAFE Level 3 (undated, third-party)",
+      "source": "company-check/evidence/202415196W/2026-12-17-all-registry-profile.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-12",
+        "what": "directory lists BCA CR01 minor construction works registration and bizSAFE Level 3 (undated, third-party)",
+        "snapshot": "company-check/evidence/202415196W/2026-12-17-all-registry-profile.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "202415196W",
+    "focus": "all",
+    "website": {
+      "url": null,
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202415196W/2026-12-17-all-registry-profile.md"
+    },
+    "premises": {
+      "seen": false,
+      "detail": "no contact page or map listing found; directory shows only the registered address at Kitchener Complex",
+      "snapshot": "company-check/evidence/202415196W/2026-12-17-all-registry-profile.md"
+    },
+    "mas_alert": false,
+    "notes": "No own website or job postings; BCA and bizSAFE facts come from a third-party directory and were not verified on BCA's site. ADA Builders (on MOM demerit list) is a different company.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}

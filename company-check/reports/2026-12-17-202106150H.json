@@ -11,7 +11,7 @@
   "registered": "2021-02-19",
   "ssic": "74192 ",
   "address": "51 TAI SENG AVENUE #02-04 PIXEL RED Singapore 533941",
-  "verdict": "Registry OK - needs web check",
+  "verdict": "Verified",
   "score": 95,
   "reasons": [],
   "checks": [
@@ -116,8 +116,8 @@
     {
       "id": "R1",
       "check": "Adverse media / MAS alert",
-      "result": "unknown",
-      "detail": "not searched yet",
+      "result": "pass",
+      "detail": "none found",
       "source": "web"
     },
     {
@@ -211,6 +211,11 @@
         "date": "2026-07-15",
         "what": "annual return filed (aggregator)",
         "snapshot": "company-check/evidence/202106150H/2026-12-17-all-profile.md"
+      },
+      {
+        "date": "2025-03",
+        "what": "pre-approved PSG vendor (Digital Retail Ecommerce Solutions) on GoBusiness",
+        "snapshot": "company-check/evidence/202106150H/2026-12-17-risk-psg-vendor.md"
       }
     ],
     "adverse": [],
@@ -272,9 +277,14 @@
     },
     "notes": "Malaysia office may belong to a separate entity; size and revenue bands are unsourced aggregator estimates; web search budget ran out, so MCF postings, recent news and risk/MAS checks were not done (adverse and mas_alert left out).",
     "suspicious": [],
+    "mas_alert": false,
+    "mas_snapshot": "company-check/evidence/202106150H/2026-12-17-risk-mas-ial.md",
+    "adverse_snapshot": "company-check/evidence/202106150H/2026-12-17-risk-adverse-search.md",
     "searched": [
       "activity",
+      "adverse",
       "headcount",
+      "mas_alert",
       "premises",
       "revenue",
       "sites",

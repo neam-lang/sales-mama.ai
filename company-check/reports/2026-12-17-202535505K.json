@@ -11,7 +11,7 @@
   "registered": "2025-08-13",
   "ssic": "96095 ",
   "address": "262 UPPER BUKIT TIMAH ROAD #01-24 Singapore 588207",
-  "verdict": "Registry OK - needs web check",
+  "verdict": "Likely legitimate",
   "score": 75,
   "reasons": [
     "Website identity: https://www.thecollarclub.sg: name/UEN not shown"
@@ -84,8 +84,8 @@
       "id": "E1",
       "check": "Employees > 3",
       "result": "unknown",
-      "detail": "inconclusive: 1 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings",
-      "source": "raw/company-data/2026-12-16-acra-universe-1000.csv"
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
     },
     {
       "id": "A1",
@@ -112,14 +112,14 @@
       "id": "A4",
       "check": "Recent activity",
       "result": "pass",
-      "detail": "2 item(s) in 12 months, e.g. listed as an operating pet boutique tenant at the Old Bukit Timah Fire Station (venue guide)",
+      "detail": "1 item(s) in 12 months, e.g. listed as an operating pet boutique tenant at the Old Bukit Timah Fire Station (venue guide)",
       "source": "company-check/evidence/202535505K/2026-12-17-all-firestation.md"
     },
     {
       "id": "R1",
       "check": "Adverse media / MAS alert",
-      "result": "unknown",
-      "detail": "not searched yet",
+      "result": "pass",
+      "detail": "none found",
       "source": "web"
     },
     {
@@ -152,18 +152,7 @@
     }
   ],
   "size": {
-    "headcount": [
-      {
-        "kind": "job_postings",
-        "min": 1,
-        "max": null,
-        "detail": "1 live job posting(s) on MyCareersFuture (2026-11-12)",
-        "source": "MyCareersFuture job postings",
-        "date": "2026-11-12",
-        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv",
-        "text": "1 live job posting(s) on MyCareersFuture (2026-11-12) · MyCareersFuture job postings"
-      }
-    ],
+    "headcount": [],
     "revenue": [],
     "sites": {
       "count": 1,
@@ -187,26 +176,11 @@
         "date": "2026-06",
         "what": "listed as an operating pet boutique tenant at the Old Bukit Timah Fire Station (venue guide)",
         "snapshot": "company-check/evidence/202535505K/2026-12-17-all-firestation.md"
-      },
-      {
-        "date": "2026-11-12",
-        "what": "1 new job posting(s) in the 30 days to 2026-11-12 (MyCareersFuture)",
-        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
       }
     ],
     "adverse": [],
     "vendor": [],
-    "headcount": [
-      {
-        "kind": "job_postings",
-        "min": 1,
-        "max": null,
-        "detail": "1 live job posting(s) on MyCareersFuture (2026-11-12)",
-        "source": "MyCareersFuture job postings",
-        "date": "2026-11-12",
-        "snapshot": "raw/company-data/2026-12-16-acra-universe-1000.csv"
-      }
-    ],
+    "headcount": [],
     "revenue": [],
     "sites": [
       {
@@ -233,9 +207,13 @@
     },
     "notes": "Brand site is shared with sister companies (The Collar Club Pte Ltd at River Valley, The Collar Club (Punggol) Pte Ltd); only the BT outlet is counted for this entity. Web search budget ran out before the adverse-media, MAS Investor Alert List and MyCareersFuture checks, so risk and headcount are not checked (not 'none found').",
     "suspicious": [],
+    "mas_alert": false,
+    "mas_snapshot": "company-check/evidence/202535505K/2026-12-17-risk-mas-ial.md",
+    "adverse_snapshot": "company-check/evidence/202535505K/2026-12-17-risk-adverse-search.md",
     "searched": [
       "activity",
-      "headcount",
+      "adverse",
+      "mas_alert",
       "premises",
       "sites",
       "website"

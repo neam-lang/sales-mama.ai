@@ -1,0 +1,216 @@
+{
+  "query": "194700175Z",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "194700175Z",
+  "name": "ROBIN COMPANY (PRIVATE) LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1947-12-15",
+  "ssic": "52224 ",
+  "address": "80 MARINE PARADE ROAD #12-08 PARKWAY PARADE Singapore 449269",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "194700175Z by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-06-30 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1947-12-15 (79.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 44",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "11 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office unit at Parkway Parade listed with a business phone in a third-party directory; no map listing or yard/fleet location seen",
+      "source": "company-check/evidence/194700175Z/2026-12-17-all-directory-profile.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "https://robin-group.com: identity not checked",
+      "source": "company-check/evidence/194700175Z/2026-12-17-all-website-unreachable.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. annual return filed (directory, registry event)",
+      "source": "company-check/evidence/194700175Z/2026-12-17-all-directory-profile.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Marine Parade (postal sector 44) (Recordowl directory)",
+      "source": "company-check/evidence/194700175Z/2026-12-17-all-directory-profile.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Marine Parade (postal sector 44) (Recordowl directory)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Robin Company office",
+          "area": "Marine Parade (postal sector 44)",
+          "count": null,
+          "source": "Recordowl directory",
+          "snapshot": "company-check/evidence/194700175Z/2026-12-17-all-directory-profile.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-06-30",
+        "what": "annual return filed (directory, registry event)",
+        "snapshot": "company-check/evidence/194700175Z/2026-12-17-all-directory-profile.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Robin Company office",
+        "area": "Marine Parade (postal sector 44)",
+        "count": null,
+        "source": "Recordowl directory",
+        "snapshot": "company-check/evidence/194700175Z/2026-12-17-all-directory-profile.md"
+      }
+    ],
+    "uen": "194700175Z",
+    "focus": "all",
+    "website": {
+      "url": "https://robin-group.com",
+      "snapshot": "company-check/evidence/194700175Z/2026-12-17-all-website-unreachable.md",
+      "note": "Site did not load; name/UEN on site not confirmed."
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office unit at Parkway Parade listed with a business phone in a third-party directory; no map listing or yard/fleet location seen",
+      "snapshot": "company-check/evidence/194700175Z/2026-12-17-all-directory-profile.md"
+    },
+    "mas_alert": false,
+    "notes": "Website robin-group.com listed by a directory but unreadable (cert mismatch / 406), so shows_name is unconfirmed rather than false. A search summary called the 3-to-18 change 'headcount' but the directory says it is the officer count; not used. Related Robin group companies are separate entities.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites"
+    ]
+  }
+}

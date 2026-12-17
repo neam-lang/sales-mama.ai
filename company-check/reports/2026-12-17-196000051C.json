@@ -1,0 +1,247 @@
+{
+  "query": "196000051C",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "196000051C",
+  "name": "EASTERN NAVIGATION PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1960-05-25",
+  "ssic": "52222 SEA TRANSPORTATION, SHIP BUILDING CONTRACTORS",
+  "address": "3 PANDAN ROAD Singapore 609255",
+  "verdict": "Verified",
+  "score": 90,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "196000051C by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-14 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1960-05-25 (66.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 60",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "6 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "shipyard/office at the registered 3 Pandan Road address per website contact details",
+      "source": "company-check/evidence/196000051C/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "website states 400+ onshore and offshore employees (may include Batam yard/affiliates) · company site",
+      "source": "company-check/evidence/196000051C/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.easternnavigation.com/ shows the legal name",
+      "source": "company-check/evidence/196000051C/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. added multi-role vessel Ena Haven to its offshore fleet (Baird Maritime vessel review)",
+      "source": "company-check/evidence/196000051C/2026-12-17-all-activity.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): Pandan / Jurong East (609255) (company site)",
+      "source": "company-check/evidence/196000051C/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 400,
+        "max": null,
+        "detail": "website states 400+ onshore and offshore employees (may include Batam yard/affiliates)",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/196000051C/2026-12-17-all-website.md",
+        "text": "website states 400+ onshore and offshore employees (may include Batam yard/affiliates) · company site"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): Pandan / Jurong East (609255) (company site)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "Eastern Navigation Pandan Road shipyard",
+          "area": "Pandan / Jurong East (609255)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/196000051C/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-04-07",
+        "what": "added multi-role vessel Ena Haven to its offshore fleet (Baird Maritime vessel review)",
+        "snapshot": "company-check/evidence/196000051C/2026-12-17-all-activity.md"
+      },
+      {
+        "date": "2024-09",
+        "what": "ongoing Brunei Shell decommissioning support with ENA Habitat (company site)",
+        "snapshot": "company-check/evidence/196000051C/2026-12-17-all-website.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 400,
+        "max": null,
+        "detail": "website states 400+ onshore and offshore employees (may include Batam yard/affiliates)",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/196000051C/2026-12-17-all-website.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "Eastern Navigation Pandan Road shipyard",
+        "area": "Pandan / Jurong East (609255)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/196000051C/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "196000051C",
+    "focus": "all",
+    "website": {
+      "url": "https://www.easternnavigation.com/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/196000051C/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "shipyard/office at the registered 3 Pandan Road address per website contact details",
+      "snapshot": "company-check/evidence/196000051C/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "400+ headcount is the site's unqualified claim and may cover the Batam shipyard or affiliates (Eastern Towage, Pandan Shipyard share the address); Batam facility not counted as an SG site; aggregator bands (11-50, 51-200) and ZoomInfo revenue ~US$6.6m are modelled and not used; 2019 winding-up application was filed by the company as creditor.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}
