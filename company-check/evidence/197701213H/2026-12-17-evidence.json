@@ -1,0 +1,10 @@
+{"uen": "197701213H", "focus": "all",
+ "website": {"url": "https://www.asphoon.com", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197701213H/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "motorcycle shop/workshop at the registered address, 399 Changi Road, per company site and LTA workshop list of 1 July 2026", "snapshot": "company-check/evidence/197701213H/2026-12-17-all-lta-workshops.md"},
+ "sites": [{"kind": "outlet", "name": "A.S. Phoon Changi", "area": "Changi Road (419846)", "count": null, "source": "company site; LTA workshop list", "snapshot": "company-check/evidence/197701213H/2026-12-17-all-lta-workshops.md"},
+           {"kind": "outlet", "name": "A.S. Phoon Toh Guan", "area": "Toh Guan (608580)", "count": null, "source": "company site; LTA workshop list", "snapshot": "company-check/evidence/197701213H/2026-12-17-all-lta-workshops.md"}],
+ "activity": [{"date": "2026-07-01", "what": "both outlets included in LTA's ERP 2.0 workshop list", "snapshot": "company-check/evidence/197701213H/2026-12-17-all-lta-workshops.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "asphoon.com redirects to a GoDaddy-hosted page; matched by name, registered address and phone, no UEN shown. An older directory also lists Serangoon Road and Ubi branches, unconfirmed and not counted. No headcount, job postings or revenue found. MAS check was by web search, not the live list.",
+ "suspicious": []}

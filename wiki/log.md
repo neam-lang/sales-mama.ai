@@ -426,3 +426,5 @@
 - [2026-12-17 15:15] check | praveen | company-check/197700529N | Verified (90/100)
 - [2026-12-17 15:15] check | praveen | company-check/197700571K | Caution (70/100)
 - [2026-12-17 15:15] check | praveen | company-check/197701689C | Caution (70/100)
+- [2026-12-17 15:16] check | praveen | company-check/197700050C | Caution (80/100)
+- [2026-12-17 15:16] check | praveen | company-check/197701213H | Likely legitimate (80/100)
