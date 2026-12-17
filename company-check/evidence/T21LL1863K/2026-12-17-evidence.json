@@ -1,0 +1,9 @@
+{"uen": "T21LL1863K", "focus": "all",
+ "website": {"url": "https://www.herdsingapore.org", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/T21LL1863K/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "contact page gives an address in the Turf Club area (postal sector 28), not the registered one; current use not confirmed, and the site says it is on hiatus", "snapshot": "company-check/evidence/T21LL1863K/2026-12-17-all-website.md"},
+ "headcount": [{"kind": "team_page", "min": 5, "max": 5, "detail": "5 team members shown on the about page; employment status not stated", "source": "company site", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/T21LL1863K/2026-12-17-all-team-page.md"}],
+ "activity": [{"date": "2026-01-27", "what": "reported to be partnering with Riders Resort in Kulai, Malaysia, on retreats in 2026 (The Peak)", "snapshot": "company-check/evidence/T21LL1863K/2026-12-17-all-peak-partnership.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website carries an undated notice that HERD is on hiatus and not taking new clients or bookings, so it may not be trading. The site shows the trading name 'HERD Singapore', not the legal name; the raiSE directory ties the domain to HERD SG LLP (company-check/evidence/T21LL1863K/2026-12-17-all-raise-directory.md, search-result text only). The headcount date is the date read; the team page is undated. Home-based registration, so no outlets listed. No MyCareersFuture postings or revenue found. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

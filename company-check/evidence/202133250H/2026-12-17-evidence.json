@@ -1,0 +1,15 @@
+{"uen": "202133250H", "focus": "all",
+ "website": {"url": "https://www.jmsrogers.com/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202133250H/2026-12-17-all-company-website.md"},
+ "premises": {"seen": true, "detail": "office at the registered unit (33 Ubi Avenue 3 #07-34 Vertex) per the website's contact page", "snapshot": "company-check/evidence/202133250H/2026-12-17-all-company-website.md"},
+ "sites": [
+  {"kind": "office", "name": "JMS Rogers, Vertex #07-34", "area": "Ubi", "count": null, "source": "company site", "snapshot": "company-check/evidence/202133250H/2026-12-17-all-company-website.md"},
+  {"kind": "office", "name": "JMS Rogers, Oxley Bizhub 1 #10-45", "area": "Ubi", "count": null, "source": "company site; operating entity not stated", "snapshot": "company-check/evidence/202133250H/2026-12-17-all-company-website.md"}],
+ "activity": [
+  {"date": "2026-12-07", "what": "latest customer review shown on the website", "snapshot": "company-check/evidence/202133250H/2026-12-17-all-company-website.md"},
+  {"date": "2026-06-14", "what": "named in the news as the debt recovery agency representing investors in a loan dispute", "snapshot": "company-check/evidence/202133250H/2026-12-17-all-news-loan-dispute.md"}],
+ "adverse": [
+  {"what": "customer review alleges over S$10,000 collected on the client's behalf was not paid out after more than nine months (unverified; matched by brand name only, on the website tied to this company)", "date": "2026-11-09", "about": "company", "snapshot": "company-check/evidence/202133250H/2026-12-17-all-client-complaints.md"},
+  {"what": "customer review alleges S$16,000 paid with no result and mistreatment of a client's manager (unverified; matched by brand name only, on the website tied to this company)", "date": "2023-07-01", "about": "company", "snapshot": "company-check/evidence/202133250H/2026-12-17-all-client-complaints.md"}],
+ "mas_alert": false,
+ "notes": "The website shows only the JMS Rogers brand; it is tied to this entity by the matching registered unit and a directory matched by UEN (company-check/evidence/202133250H/2026-12-17-all-directory-profile.md). Adverse dates are the review dates. A 2014 news report about a former director of JMS Roger's Associates, a different and earlier company, is not counted: https://www.thestar.com.my/news/regional/2014/10/07/tables-turned-on-debt-collector-exclients-go-after-woman-demand-more-than-rm500000-owed-to-them. Search snippets showed a ZoomInfo band of 11-50 employees for the brand, not tied to this entity, so it is not counted. No revenue or MyCareersFuture postings found. The MAS alert check was by name through web search only; the MAS list itself could not be queried.",
+ "suspicious": []}

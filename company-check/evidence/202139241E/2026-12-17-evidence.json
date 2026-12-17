@@ -1,0 +1,8 @@
+{"uen": "202139241E", "focus": "all",
+ "website": {"url": "https://minstitute.com.sg/", "snapshot": "company-check/evidence/202139241E/2026-12-17-all-mall-listing.md"},
+ "premises": {"seen": true, "detail": "M Aesthetic Institute at the registered unit (Suntec City #02-355) per an undated third-party mall directory", "snapshot": "company-check/evidence/202139241E/2026-12-17-all-mall-listing.md"},
+ "sites": [{"kind": "site", "name": "M Aesthetic Institute, Suntec City #02-355", "area": "Suntec City / Marina Centre", "count": null, "source": "SingMalls directory (undated)", "snapshot": "company-check/evidence/202139241E/2026-12-17-all-mall-listing.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "minstitute.com.sg comes from the mall directory and did not load on 2026-12-17, so whether it shows the legal name or UEN is unknown. Another directory, matched by UEN, instead links the company to m-aesthetic.com.sg, the site of a medical clinic listed under a separate company, M Aesthetic Clinic Pte. Ltd. (company-check/evidence/202139241E/2026-12-17-all-directory-profile.md); the clinic is not counted here. No headcount, revenue, job postings or dated activity found. Adverse and MAS alert checks were by name through web search only; the MAS list itself could not be queried.",
+ "suspicious": []}

@@ -1,0 +1,7 @@
+{"uen": "202219605D", "focus": "all",
+ "premises": {"seen": true, "detail": "Emkore Clinic at the registered unit (#08-14 The Central) per two sponsored magazine features dated 2023-08-12; not confirmed as still operating in 2026", "snapshot": "company-check/evidence/202219605D/2026-12-17-all-herworld-feature.md"},
+ "sites": [{"kind": "clinic", "name": "Emkore Clinic, SOHO 1 @ The Central (as of August 2023)", "area": "Clarke Quay / Eu Tong Sen Street", "count": null, "source": "Her World sponsored feature, 2023-08-12", "snapshot": "company-check/evidence/202219605D/2026-12-17-all-herworld-feature.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No working company website found: emkoreclinic.sg, the domain a directory lists for this UEN, now redirects to a third-party health directory that does not mention Emkore (company-check/evidence/202219605D/2026-12-17-all-domain-redirect.md), so no website is recorded. No activity found in the last 12 months; the latest dated item is August 2023, so it is unclear whether the clinic still operates. No headcount, revenue or MyCareersFuture posting found. Emkore Limited (emkore.com, software) and the ceased Emcore Clinic are not treated as this company. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

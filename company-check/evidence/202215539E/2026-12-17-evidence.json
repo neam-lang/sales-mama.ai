@@ -1,0 +1,105 @@
+{
+ "uen": "202215539E",
+ "focus": "all",
+ "website": {
+  "url": "https://n9offices.com.sg/",
+  "shows_name": false,
+  "shows_uen": false,
+  "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+ },
+ "premises": {
+  "seen": true,
+  "detail": "website lists a coworking centre at the registered address, The Adelphi #B1-32",
+  "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+ },
+ "sites": [
+  {
+   "kind": "site",
+   "name": "N9 Offices Airview Building",
+   "area": "Tanjong Pagar / Peck Seah Street",
+   "count": null,
+   "source": "company site",
+   "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+  },
+  {
+   "kind": "site",
+   "name": "N9 Offices The Adelphi",
+   "area": "City Hall / Coleman Street",
+   "count": null,
+   "source": "company site",
+   "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+  },
+  {
+   "kind": "site",
+   "name": "N9 Offices Bedok",
+   "area": "Bedok North Avenue 1",
+   "count": null,
+   "source": "company site",
+   "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+  },
+  {
+   "kind": "site",
+   "name": "N9 Offices Chinatown Point",
+   "area": "Chinatown / New Bridge Road",
+   "count": null,
+   "source": "company site",
+   "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+  },
+  {
+   "kind": "site",
+   "name": "N9 Offices UE Square",
+   "area": "River Valley / Clemenceau Avenue",
+   "count": null,
+   "source": "company site",
+   "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+  },
+  {
+   "kind": "site",
+   "name": "N9 Offices Smith Street",
+   "area": "Chinatown / Smith Street",
+   "count": null,
+   "source": "company site",
+   "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+  },
+  {
+   "kind": "site",
+   "name": "N9 Offices Vidacity (One-North)",
+   "area": "one-north / Ayer Rajah Crescent",
+   "count": null,
+   "source": "company site",
+   "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+  },
+  {
+   "kind": "site",
+   "name": "N9 Offices Vidacity (Pasir Ris)",
+   "area": "Pasir Ris",
+   "count": null,
+   "source": "company site",
+   "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+  },
+  {
+   "kind": "site",
+   "name": "N9 Offices Woods Square Solo 1",
+   "area": "Woodlands",
+   "count": null,
+   "source": "company site",
+   "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+  }
+ ],
+ "activity": [
+  {
+   "date": "2026-11-06",
+   "what": "three private offices listed for rent at The Adelphi on an office marketplace (search snippet)",
+   "snapshot": "company-check/evidence/202215539E/2026-12-17-all-building-listing.md"
+  },
+  {
+   "date": "2026-03-16",
+   "what": "N9 Offices app updated on the App Store (year inferred from release order)",
+   "snapshot": "company-check/evidence/202215539E/2026-12-17-all-app-store.md"
+  }
+ ],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The site shows only the brand name; it is tied to this company by the registered address and by the App Store entry, which names N9 Offices Pte Ltd and links to the site. The site does not say which legal entity runs each of the nine centres. One undated operations executive posting under the legal name was seen in a search snippet (company-check/evidence/202215539E/2026-12-17-all-job-listing.md) and not counted as headcount. No headcount, revenue or news found. Adverse and MAS checks were by name through web search only; the MAS list itself could not be queried.",
+ "suspicious": []
+}

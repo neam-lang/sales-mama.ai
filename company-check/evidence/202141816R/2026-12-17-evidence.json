@@ -1,0 +1,7 @@
+{"uen": "202141816R", "focus": "all",
+ "premises": {"seen": true, "detail": "landlord's tenant directory lists 'M&M SJ Holding' at #03-04, the registered unit (search-result text only, undated; not visible on the live page)", "snapshot": "company-check/evidence/202141816R/2026-12-17-all-landlord-directory.md"},
+ "sites": [{"kind": "site", "name": "Orchard Rendezvous Hotel #03-04", "area": "Tanglin/Orchard", "count": null, "source": "landlord tenant directory (search-result text)", "snapshot": "company-check/evidence/202141816R/2026-12-17-all-landlord-directory.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No website or trading brand found. The premises match is by name (listed as 'Holding', singular) and unit number, not UEN. Pilates studios at other units in the same building (#04-16, #05-08 to 10) were not linked to this company and not counted. No job postings, headcount, revenue or recent activity found. Adverse and MAS alert checks were by name in one combined web search; the MAS list itself was not queried.",
+ "suspicious": []}
