@@ -1,0 +1,6 @@
+{"uen": "202534450H", "focus": "all",
+ "premises": {"seen": false, "detail": "Only a registry-copy directory entry was found; nothing seen confirms an operating office at the registered address", "snapshot": "company-check/evidence/202534450H/2026-12-17-all-directory.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No website, headcount, job postings, revenue, sites or activity found for this entity. The name matches US-listed T1 Energy Inc (solar), but no source read confirms that it is the parent; the US company's subsidiary list could not be opened. Searches also returned short-seller allegations and shareholder-claim notices about T1 Energy Inc; the one article opened does not name this entity, so none is recorded as adverse here. MAS alert check was by web search, not a direct list query.",
+ "suspicious": []}

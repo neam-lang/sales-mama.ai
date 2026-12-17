@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/chang-sheng-204-pte-ltd
+- Item date: 2026-11-26 (record last changed, per page); read 2026-12-17
+- Headline: Directory entry for Chang Sheng 204 Pte. Ltd.
+- Summary: Matched by UEN; formerly Birdie Fnb 204. Says the company runs a coffee shop, Chang Sheng Eating Place, at Block 204 Bedok North Street 1, and shows three Singapore Food Agency licence records under it. Lists 22 live entities at the registered Admiralty Street unit. No official website given.
+- Supports: P4 premises, S2 sites

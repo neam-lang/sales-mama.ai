@@ -1,0 +1,6 @@
+{"uen": "202407963W", "focus": "all",
+ "premises": {"seen": false, "detail": "no operating premises found; a directory says the registered address is a corporate services firm's office shared by 170 live entities", "snapshot": "company-check/evidence/202407963W/2026-12-17-all-recordowl-listing.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Very little public presence: no website, activity, MyCareersFuture postings, headcount, revenue or sites found. The activity code is telecom resale; a web search did not show the company on IMDA licensee pages, but the lists themselves were not checked, so licence status is unknown. MAS alert check was by web search only.",
+ "suspicious": []}

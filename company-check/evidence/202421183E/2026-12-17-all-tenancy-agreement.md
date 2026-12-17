@@ -1,0 +1,5 @@
+- URL: https://www.lawinsider.com/contracts/9csHYxTF1Kq
+- Item date: 2025-02-21 (filed with the US SEC)
+- Headline: Office tenancy agreement naming BGIN Technologies Pte. Ltd. as tenant
+- Summary: Undated 2025 tenancy between Kian Huat Metal Pte Ltd and the company, for office use, filed as an exhibit to the parent's share listing papers. The leased address is redacted; Midview City appears only as the tenant's own address.
+- Supports: P4 premises

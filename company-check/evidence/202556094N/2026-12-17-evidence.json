@@ -1,0 +1,6 @@
+{"uen": "202556094N", "focus": "all",
+ "premises": {"seen": false, "detail": "no website, business or map listing found for the International Plaza registered address", "snapshot": "company-check/evidence/202556094N/2026-12-17-all-search.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No public web footprint found (no website, job postings, news or size data); similarly named firms are different companies. MAS alert check was by web search only: the list page opened but showed no entries, so the list itself was not read.",
+ "suspicious": []}

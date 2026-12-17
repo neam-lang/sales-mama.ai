@@ -1,0 +1,5 @@
+- URL: https://www.goodfirms.co/company/mak-logistic
+- Item date: unknown; seen 2026-12-17 in search results only
+- Headline: Directory listing for MAK Logistic
+- Summary: A directory lists MAK Logistic, a Singapore warehouse manpower and logistics firm, in another unit at 21 Woodlands Close, the same building Routesync's website gives. Nothing read states how the two are connected, so none of MAK Logistic's clients, staff or sites are counted for Routesync.
+- Supports: P4 premises (context only)

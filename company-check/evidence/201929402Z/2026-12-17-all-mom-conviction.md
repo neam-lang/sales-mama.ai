@@ -1,0 +1,5 @@
+- URL: https://www.mom.gov.sg/newsroom/press-releases/2025/0725-two-individuals-convicted-for-failing-to-pay-salaries-to-employees
+- Item date: 2025-07-25
+- Headline: Two individuals convicted for failing to pay salaries to employees
+- Summary: MOM says the director and general manager of Royal Cuisine Group Pte Ltd and two related companies were convicted and fined S$72,000 each. About S$432,000 was owed to 103 employees across the three companies for August to December 2022; S$73,000 was later paid. Landlords closed the premises in December 2022 over rent arrears. Matched by exact legal name.
+- Supports: R1 adverse, P4 premises

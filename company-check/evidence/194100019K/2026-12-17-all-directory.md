@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/industry/G/46/4656/46562?page=3
+- Item date: unknown; seen 2026-12-17 in search results only
+- Headline: Directory list of Singapore companies under SSIC 46562
+- Summary: Matched by UEN in a search summary. A third-party directory lists Guan Hoe Company (Malaya) Private Limited as live and registered in 1941. It is an industry listing of registry data; despite the site's name, the summary shows no warning against the company. No website or operating address was shown.
+- Supports: P4 premises (no operating premises shown)

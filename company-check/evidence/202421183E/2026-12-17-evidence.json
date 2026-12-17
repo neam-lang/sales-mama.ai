@@ -1,0 +1,8 @@
+{"uen": "202421183E", "focus": "all",
+ "website": {"url": "http://www.bgin.com/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202421183E/2026-12-17-all-website.md"},
+ "premises": {"seen": false, "detail": "A directory says 387 live entities share the registered Midview City unit, so it may be a registered-office address. A 2025 office tenancy names the company as tenant, but the leased address is redacted", "snapshot": "company-check/evidence/202421183E/2026-12-17-all-recordowl-listing.md"},
+ "activity": [{"date": "2026-04-17", "what": "received a S$25 million capital injection from a group company (parent's 2025 annual report)", "snapshot": "company-check/evidence/202421183E/2026-12-17-all-annual-report-2025.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "bgin.com is the group site (BGIN Blockchain Limited, Nasdaq: BGIN); only its home page was read. Group only, not this entity: 2025 revenue of US$67.4 million and net loss of US$177.0 million (unaudited), and US law firms announced shareholder investigations into the listed parent from December 2025, with no finding seen. The group's Paya Lebar Square office is not tied to this entity, so it is not counted as a site. Only parts of the annual report were read; no headcount, revenue or job postings for this entity found. MAS check was by web search, not a direct list query.",
+ "suspicious": []}

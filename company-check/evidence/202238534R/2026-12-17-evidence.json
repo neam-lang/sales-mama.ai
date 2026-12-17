@@ -1,0 +1,6 @@
+{"uen": "202238534R", "focus": "all",
+ "premises": {"seen": false, "detail": "a directory says the registered address moved on 19 Nov 2026 from South Beach Tower to 5 Shenton Way #12-01, UIC Building, a unit shared by 563 live entities and possibly a virtual or registered office; no operating premises found", "snapshot": "company-check/evidence/202238534R/2026-12-17-all-recordowl-profile.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The address supplied for this check (South Beach Tower) may be out of date; confirm the reported 19 Nov 2026 move on BizFile. No website confirmed for the Singapore entity: the directory lists bbmsl.com, but the pages read belong to BBMSL Limited (Hong Kong) and name neither this company nor its UEN (snapshot company-check/evidence/202238534R/2026-12-17-all-bbmsl-group-site.md). December 2024 trade news names Singapore only as a planned market for the group's AbbyPay venture (snapshot company-check/evidence/202238534R/2026-12-17-all-abbypay-launch.md). No Singapore headcount, revenue, job postings, sites or activity within 12 months found. Adverse and MAS results mean nothing surfaced in web searches by name; the MAS list was not queried, and no MAS licence was confirmed either way.",
+ "suspicious": []}

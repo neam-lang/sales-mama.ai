@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/bgin-technologies-pte-ltd
+- Item date: unknown; read 2026-12-17
+- Headline: Directory entry for BGIN Technologies Pte. Ltd.
+- Summary: Matched by UEN. Links the company to bgin.com. Says 387 live entities share the registered Midview City unit, so it may be a virtual or registered-office address. Mentions a 2025 patent application on cooling multi-chip blockchain servers, now refused, and Singapore Business Federation membership.
+- Supports: P4 premises, A3 website

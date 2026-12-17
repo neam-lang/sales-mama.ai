@@ -1,0 +1,5 @@
+- URL: https://acrawatch.sg/company/routesync-logistics-pte-ltd
+- Item date: unknown; seen 2026-12-17 in search results only (the page itself returned an error)
+- Headline: Directory entry for Routesync Logistics Pte. Ltd.
+- Summary: Registry-copy entry matched by UEN in a search summary, showing the company as active. It does not show that an operating office exists. Adverse searches by name returned only this entry and unrelated firms or general police advisories.
+- Supports: R1 adverse (none found)

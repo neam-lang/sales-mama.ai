@@ -1,0 +1,6 @@
+{"uen": "194100019K", "focus": "all",
+ "premises": {"seen": false, "detail": "No business or map listing for this company at the registered Kaki Bukit address was found; only a registry-copy directory entry", "snapshot": "company-check/evidence/194100019K/2026-12-17-all-directory.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No website, headcount, job postings, revenue, sites or activity found. Similar names were not counted: Guan Hoe Cheong Trading Company (a separate Singapore partnership with its own UEN) and Guan Hoe Co (PG) Sdn Bhd (Penang); no link to either was found. The directory entry sits on a site called scam.sg, but it is an industry listing, not a warning. MAS alert check was by web search, not a direct list query.",
+ "suspicious": []}

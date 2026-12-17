@@ -1,0 +1,5 @@
+- URL: http://www.bgin.com/
+- Item date: 2026-11-10 (latest news item); read 2026-12-17
+- Headline: BGIN group website
+- Summary: Group site of Nasdaq-listed BGIN Blockchain Limited. The home page does not show BGIN Technologies Pte. Ltd. or its UEN. The Singapore address given is at Paya Lebar Square, not the Sin Ming Lane registered address.
+- Supports: A3 website, P4 premises

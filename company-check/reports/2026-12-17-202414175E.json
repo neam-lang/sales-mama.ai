@@ -1,0 +1,195 @@
+{
+  "query": "202414175E",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202414175E",
+  "name": "HOOPI HOLDINGS PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2024-04-11",
+  "ssic": "64202 ",
+  "address": "9 RAFFLES PLACE #18-21 REPUBLIC PLAZA Singapore 048619",
+  "verdict": "Likely legitimate",
+  "score": 60,
+  "reasons": [
+    "Accounts due: accounts were due 2026-07-31",
+    "Physical or virtual: 385 live entities share this address: corporate secretary or virtual office",
+    "Premises seen: no operating premises in Singapore found; a directory says the registered address is a corporate services firm's office shared by 382 live entities"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202414175E by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2025-10-03 (12 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "warn",
+      "detail": "accounts were due 2026-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2024-04-11 (2.7 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 04",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "385 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "no operating premises in Singapore found; a directory says the registered address is a corporate services firm's office shared by 382 live entities",
+      "source": "company-check/evidence/202414175E/2026-12-17-all-recordowl-listing.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "https://hoopi.xyz: identity not checked",
+      "source": "company-check/evidence/202414175E/2026-12-17-all-app-store-listing.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. two trademark applications filed, pending (per RecordOwl)",
+      "source": "company-check/evidence/202414175E/2026-12-17-all-recordowl-listing.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-06-04",
+        "what": "two trademark applications filed, pending (per RecordOwl)",
+        "snapshot": "company-check/evidence/202414175E/2026-12-17-all-recordowl-listing.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "202414175E",
+    "focus": "all",
+    "website": {
+      "url": "https://hoopi.xyz",
+      "snapshot": "company-check/evidence/202414175E/2026-12-17-all-app-store-listing.md"
+    },
+    "premises": {
+      "seen": false,
+      "detail": "no operating premises in Singapore found; a directory says the registered address is a corporate services firm's office shared by 382 live entities",
+      "snapshot": "company-check/evidence/202414175E/2026-12-17-all-recordowl-listing.md"
+    },
+    "mas_alert": false,
+    "notes": "hoopi.xyz refused access (403), so whether it shows the legal name or UEN is unknown; the link rests on RecordOwl (by UEN) and the App Store listing (by name). The app's seller is Hoopi Technology Sdn. Bhd. (Malaysia), and e27 puts the group's headquarters in Malaysia. Group figure only, not entity revenue: nearly US$2.25 million platform sales claimed by February 2025. The app's latest version shows 4 December without a year, so it is not counted as activity. No MyCareersFuture postings, headcount, revenue or sites found. MAS alert check was by web search only.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises"
+    ]
+  }
+}

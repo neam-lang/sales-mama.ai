@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/meisheng-pte-ltd
+- Item date: unknown; read 2026-12-17
+- Headline: Directory entry for Meisheng Pte. Ltd., registered at the same unit
+- Summary: Covers a different company (UEN 202341351G) at the same Paya Lebar Square unit, #11-47. Says 60 live entities are registered there, so the unit may be a registered or virtual office. Lists Meisheng Technology Pte. Ltd. only as a similar name, with no connection stated.
+- Supports: P4 premises

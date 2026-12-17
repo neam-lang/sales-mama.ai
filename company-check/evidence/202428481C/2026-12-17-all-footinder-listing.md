@@ -1,0 +1,5 @@
+- URL: https://en.footinder.app/places/65645b29a48ff2ef07099e1f
+- Item date: unknown; read 2026-12-17
+- Headline: Food app listing for a coffee shop at 204 Bedok North Street 1
+- Summary: Shows a coffee shop at the same Bedok North unit under another name, Shiweitian Coffee Shop, and does not mention Chang Sheng. It confirms a coffee shop at the unit; the different name may be from an earlier operator, but the page does not say.
+- Supports: P4 premises

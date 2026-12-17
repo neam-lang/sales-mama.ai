@@ -1,0 +1,5 @@
+- URL: https://www.routesynclogistics.com/ (also /about/ and /contact/)
+- Item date: unknown (footer copyright 2026); read 2026-12-17
+- Headline: Routesync Logistics company website
+- Summary: Site states the legal name but no UEN. Offers warehouse manpower and temperature-controlled transport for chocolate and frozen food makers. Gives a Woodlands Close unit as its address, not the registered Raffles Quay one. Claims over 13 years of experience, though the UEN was issued in 2025. A customer testimonial names a different firm, MAK Logistic.
+- Supports: A3 website, P4 premises, S2 sites

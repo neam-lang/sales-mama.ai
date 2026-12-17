@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/grand-place-holding-asia-pacific-pte-ltd
+- Item date: 2026-11-26 (record last changed, per page); read 2026-12-17
+- Headline: Directory entry for Grand-Place Holding Asia Pacific Pte. Ltd.
+- Summary: Matched by UEN. Describes the company as the joint venture partner of Puratos Group in Puratos Grand-Place Indochina. Says 119 live entities share the registered International Plaza unit, so it may be a virtual or registered-office address. Shows a Singapore Business Federation membership record.
+- Supports: P4 premises

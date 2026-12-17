@@ -1,0 +1,5 @@
+- URL: https://mothership.sg/2022/12/royal-cuisine-group-close-complaints
+- Item date: 2022-12-28
+- Headline: Sudden closure of S'pore catering company leaves workers unpaid and S$20,000 of orders unfulfilled
+- Summary: The group's 15-plus catering brands stopped operating in late November 2022. The consumer association received 64 complaints between 25 November and 21 December, 37 of them about Royal Cuisine Group. By 23 December, 87 former employees had filed salary claims. Matched by name only; no UEN is given.
+- Supports: R1 adverse

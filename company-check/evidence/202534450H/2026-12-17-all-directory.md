@@ -1,0 +1,5 @@
+- URL: https://acrawatch.sg/company/t1-energy-singapore-pte-ltd
+- Item date: unknown; seen 2026-12-17 in search results only (the page itself returned an error)
+- Headline: Directory entry for T1 Energy Singapore Pte. Ltd.
+- Summary: Matched by UEN in a search summary. The directory lists the company as active, registered in August 2025, with solar cell manufacturing as its main activity and solar wafers as its second. It is a registry copy, so it does not show that an operating office exists.
+- Supports: P4 premises (no operating premises shown)

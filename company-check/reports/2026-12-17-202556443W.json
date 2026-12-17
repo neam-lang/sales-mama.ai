@@ -1,0 +1,214 @@
+{
+  "query": "202556443W",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202556443W",
+  "name": "ROUTESYNC LOGISTICS PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2025-12-20",
+  "ssic": "52101 ",
+  "address": "16 RAFFLES QUAY #41-01 HONG LEONG BUILDING Singapore 048581",
+  "verdict": "Likely legitimate",
+  "score": 50,
+  "reasons": [
+    "Age: new company: registered 2025-12-20 (12 months)",
+    "Physical or virtual: 352 live entities share this address: corporate secretary or virtual office"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202556443W by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "incorporated 2025-12-20 (12 months): first annual return not due",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "warn",
+      "detail": "new company: registered 2025-12-20 (12 months)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 04",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "352 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "own website gives a unit at 21 Woodlands Close, not the registered Raffles Quay address; no independent listing confirms it",
+      "source": "company-check/evidence/202556443W/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.routesynclogistics.com/ shows the legal name",
+      "source": "company-check/evidence/202556443W/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): Woodlands (company site)",
+      "source": "company-check/evidence/202556443W/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): Woodlands (company site)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "Routesync Logistics, 21 Woodlands Close",
+          "area": "Woodlands",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202556443W/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "Routesync Logistics, 21 Woodlands Close",
+        "area": "Woodlands",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202556443W/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "202556443W",
+    "focus": "all",
+    "website": {
+      "url": "https://www.routesynclogistics.com/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202556443W/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "own website gives a unit at 21 Woodlands Close, not the registered Raffles Quay address; no independent listing confirms it",
+      "snapshot": "company-check/evidence/202556443W/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Website matched by legal name only (no UEN shown). It claims over 13 years of experience although the UEN was issued in 2025, and a customer testimonial names another firm, MAK Logistic, which a directory lists in the same Woodlands Close building; no source explains the link, so treat testimonials and experience claims as unverified. No headcount, job postings, revenue or dated activity found. MAS alert check was by web search, not a direct list query.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

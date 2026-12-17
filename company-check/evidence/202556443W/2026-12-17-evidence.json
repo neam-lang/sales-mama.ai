@@ -1,0 +1,8 @@
+{"uen": "202556443W", "focus": "all",
+ "website": {"url": "https://www.routesynclogistics.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202556443W/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "own website gives a unit at 21 Woodlands Close, not the registered Raffles Quay address; no independent listing confirms it", "snapshot": "company-check/evidence/202556443W/2026-12-17-all-website.md"},
+ "sites": [{"kind": "site", "name": "Routesync Logistics, 21 Woodlands Close", "area": "Woodlands", "count": null, "source": "company site", "snapshot": "company-check/evidence/202556443W/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website matched by legal name only (no UEN shown). It claims over 13 years of experience although the UEN was issued in 2025, and a customer testimonial names another firm, MAK Logistic, which a directory lists in the same Woodlands Close building; no source explains the link, so treat testimonials and experience claims as unverified. No headcount, job postings, revenue or dated activity found. MAS alert check was by web search, not a direct list query.",
+ "suspicious": []}

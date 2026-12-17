@@ -1,0 +1,9 @@
+{"uen": "202407000W", "focus": "all",
+ "premises": {"seen": true, "detail": "restaurant premises, not the registered office: Steak Sudaku at 107 Killiney Road is listed under this UEN; the registered address is flagged by a directory as possibly virtual (239 live entities at the unit)", "snapshot": "company-check/evidence/202407000W/2026-12-17-all-recordowl-listing.md"},
+ "sites": [
+  {"kind": "outlet", "name": "Steak Sudaku Killiney Road", "area": "Killiney", "count": null, "source": "RecordOwl licence listing", "snapshot": "company-check/evidence/202407000W/2026-12-17-all-recordowl-listing.md"},
+  {"kind": "outlet", "name": "Steak Sudaku Beach Road", "area": "Beach Road", "count": null, "source": "company press release, April 2025 (announced opening)", "snapshot": "company-check/evidence/202407000W/2026-12-17-all-beach-road-outlet.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Wholly owned by General Omi Beef Trading Co., Ltd. (Japan) per its press release. A third Steak Sudaku at 3 Boon Tat Street (Telok Ayer) is called a franchise store, so it is not counted. A December 2025 review still names all three outlets; current status not confirmed. No official website, MyCareersFuture postings, headcount or revenue found, and no news confirmed as dated within 12 months. MAS alert check was by web search only.",
+ "suspicious": []}

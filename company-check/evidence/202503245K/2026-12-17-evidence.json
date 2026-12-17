@@ -1,0 +1,6 @@
+{"uen": "202503245K", "focus": "all",
+ "premises": {"seen": false, "detail": "only a directory repeating the registered Cendex Centre unit, which it says is shared by five live entities; no independent sign of operations there", "snapshot": "company-check/evidence/202503245K/2026-12-17-all-recordowl-profile.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No website confirmed. The directory lists jd.com.sg, but that site names JD Technology Pte Ltd (corporate gifts), has 2024 content that predates this company's January 2025 incorporation, and shares a phone number with a different company, JDTS Technology Pte. Ltd. (UEN 202101719C); treat the match as doubtful (snapshots company-check/evidence/202503245K/2026-12-17-all-jd-com-sg-site.md and company-check/evidence/202503245K/2026-12-17-all-recordowl-jdts.md). No headcount, revenue, job postings, sites or recent activity found. Several similar names exist, including JD Technology Pte Ltd (UEN 198601719H); none is counted. Adverse and MAS results mean nothing surfaced in web searches by name; the MAS list itself was not queried.",
+ "suspicious": []}

@@ -1,0 +1,8 @@
+{"uen": "202414175E", "focus": "all",
+ "website": {"url": "https://hoopi.xyz", "snapshot": "company-check/evidence/202414175E/2026-12-17-all-app-store-listing.md"},
+ "premises": {"seen": false, "detail": "no operating premises in Singapore found; a directory says the registered address is a corporate services firm's office shared by 382 live entities", "snapshot": "company-check/evidence/202414175E/2026-12-17-all-recordowl-listing.md"},
+ "activity": [{"date": "2026-06-04", "what": "two trademark applications filed, pending (per RecordOwl)", "snapshot": "company-check/evidence/202414175E/2026-12-17-all-recordowl-listing.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "hoopi.xyz refused access (403), so whether it shows the legal name or UEN is unknown; the link rests on RecordOwl (by UEN) and the App Store listing (by name). The app's seller is Hoopi Technology Sdn. Bhd. (Malaysia), and e27 puts the group's headquarters in Malaysia. Group figure only, not entity revenue: nearly US$2.25 million platform sales claimed by February 2025. The app's latest version shows 4 December without a year, so it is not counted as activity. No MyCareersFuture postings, headcount, revenue or sites found. MAS alert check was by web search only.",
+ "suspicious": []}

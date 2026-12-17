@@ -1,0 +1,5 @@
+- URL: https://mustsharenews.com/royal-cuisine-group/
+- Item date: 2022-12-29
+- Headline: MOM Investigates Royal Cuisine Group For Allegedly Owing Salaries, 87 Ex-Employees Lodge Reports
+- Summary: Reports that the manpower ministry was investigating possible Employment Act breaches. Former staff alleged months of unpaid salary and CPF contributions, and suppliers were reportedly unpaid. An online listing showed the business as permanently closed. Matched by name only; no UEN is given.
+- Supports: R1 adverse, P4 premises

@@ -1,0 +1,5 @@
+- URL: https://www.foodsafetynews.com/2024/05/caterers-license-revoked-in-singapore-due-to-food-safety-issues
+- Item date: 2024-05-15
+- Headline: Caterer's license revoked in Singapore due to food safety issues
+- Summary: The food agency cancelled Sakura Buffet's licence and advised consumers not to order from 12 linked web-based businesses. One is listed as "Royal Cuisine Group / The Garden Kitchen Pte". The article reports no separate licence action against that business. Name match only; it may refer to a different legal entity.
+- Supports: R1 adverse (context, entity unconfirmed)

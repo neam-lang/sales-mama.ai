@@ -1,0 +1,184 @@
+{
+  "query": "202238534R",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202238534R",
+  "name": "BBMSL (SINGAPORE) PRIVATE LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2022-10-31",
+  "ssic": "66195 ",
+  "address": "38 BEACH ROAD #29-11 SOUTH BEACH TOWER Singapore 189767",
+  "verdict": "Caution",
+  "score": 50,
+  "reasons": [
+    "Annual return: last filed never; more than 13 months before the 2026-10-14 data",
+    "Accounts due: accounts were due 2024-10-31",
+    "Premises seen: a directory says the registered address moved on 19 Nov 2026 from South Beach Tower to 5 Shenton Way #12-01, UIC Building, a unit shared by 563 live entities and possibly a virtual or registered office; no operating premises found"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202238534R by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "fail",
+      "detail": "last filed never; more than 13 months before the 2026-10-14 data",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "warn",
+      "detail": "accounts were due 2024-10-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2022-10-31 (4.1 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 18",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "5 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "a directory says the registered address moved on 19 Nov 2026 from South Beach Tower to 5 Shenton Way #12-01, UIC Building, a unit shared by 563 live entities and possibly a virtual or registered office; no operating premises found",
+      "source": "company-check/evidence/202238534R/2026-12-17-all-recordowl-profile.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "202238534R",
+    "focus": "all",
+    "premises": {
+      "seen": false,
+      "detail": "a directory says the registered address moved on 19 Nov 2026 from South Beach Tower to 5 Shenton Way #12-01, UIC Building, a unit shared by 563 live entities and possibly a virtual or registered office; no operating premises found",
+      "snapshot": "company-check/evidence/202238534R/2026-12-17-all-recordowl-profile.md"
+    },
+    "mas_alert": false,
+    "notes": "The address supplied for this check (South Beach Tower) may be out of date; confirm the reported 19 Nov 2026 move on BizFile. No website confirmed for the Singapore entity: the directory lists bbmsl.com, but the pages read belong to BBMSL Limited (Hong Kong) and name neither this company nor its UEN (snapshot company-check/evidence/202238534R/2026-12-17-all-bbmsl-group-site.md). December 2024 trade news names Singapore only as a planned market for the group's AbbyPay venture (snapshot company-check/evidence/202238534R/2026-12-17-all-abbypay-launch.md). No Singapore headcount, revenue, job postings, sites or activity within 12 months found. Adverse and MAS results mean nothing surfaced in web searches by name; the MAS list was not queried, and no MAS licence was confirmed either way.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises"
+    ]
+  }
+}

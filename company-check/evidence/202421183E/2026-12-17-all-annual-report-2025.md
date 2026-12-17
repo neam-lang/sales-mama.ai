@@ -1,0 +1,5 @@
+- URL: https://www.sec.gov/Archives/edgar/data/0001945565/000121390026048532/ea0287441-20f_bgin.htm
+- Item date: 2026-04-28 (filed with the US SEC)
+- Headline: BGIN Blockchain Limited annual report (Form 20-F) for 2025
+- Summary: Describes Bgin Technologies Pte Ltd as an indirect wholly owned Singapore subsidiary, incorporated 27 May 2024, that sells group mining machines and coordinates their assembly by outside partners. A group company put S$25 million into it on 17 April 2026. No staff or revenue figure for this entity was found in the parts read.
+- Supports: A4 activity, A3 website
