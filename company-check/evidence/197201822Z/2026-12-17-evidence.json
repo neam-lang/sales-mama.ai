@@ -1,0 +1,11 @@
+{"uen": "197201822Z", "focus": "all",
+ "premises": {"seen": false, "detail": "registered unit at CT Hub 2, Lavender Street (commercial building); no site or map listing confirms activity there", "snapshot": "company-check/evidence/197201822Z/2026-12-17-all-charity-register.md"},
+ "headcount": [{"kind": "stated", "min": 8, "max": 8, "detail": "8 employees in FY2025 charity annual return, as shown by a third-party copy of Charity Portal data",
+                "source": "Commissioner of Charities data via recordowl.com", "date": "2025", "estimate": false, "snapshot": "company-check/evidence/197201822Z/2026-12-17-all-charity-register.md"}],
+ "revenue": [{"min": 686432, "max": 686432, "currency": "SGD", "year": 2025, "detail": "FY2025 charity income (not trading revenue), per third-party copy of Charity Portal data",
+              "source": "Commissioner of Charities data via recordowl.com", "estimate": false, "snapshot": "company-check/evidence/197201822Z/2026-12-17-all-charity-register.md"}],
+ "activity": [{"date": "2025", "what": "filed FY2025 charity annual return (income and staff reported); earlier filings marked late", "snapshot": "company-check/evidence/197201822Z/2026-12-17-all-charity-register.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Non-profit religious charity, not a trading business; figures come from an aggregator of Charity Portal data and FY2025 expenditure of zero looks incomplete; no website found.",
+ "suspicious": []}

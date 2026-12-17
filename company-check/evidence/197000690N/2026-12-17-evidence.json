@@ -1,0 +1,9 @@
+{"uen": "197000690N", "focus": "all",
+ "premises": {"seen": true, "detail": "industrial building named C & P Hub 3 at the registered Penjuru Lane address (sector 60), per property portals", "snapshot": "company-check/evidence/197000690N/2026-12-17-all-premises.md"},
+ "headcount": [{"kind": "job_postings", "min": 1, "max": null, "detail": "1 property management officer opening on FoundIt, about Nov 2026; none found on MyCareersFuture via search", "source": "FoundIt", "date": "2026-11", "estimate": false, "snapshot": "company-check/evidence/197000690N/2026-12-17-all-jobs.md"}],
+ "sites": [{"kind": "warehouse", "name": "C & P Hub 3, 46 Penjuru Lane", "area": "Penjuru / Jurong (60)", "count": null, "source": "property portals", "snapshot": "company-check/evidence/197000690N/2026-12-17-all-premises.md"}],
+ "activity": [{"date": "2026-11", "what": "advertised a property management officer role (FoundIt)", "snapshot": "company-check/evidence/197000690N/2026-12-17-all-jobs.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No own website found. EMIS (paywalled teaser) shows a modelled ~225 employees and a 2024 revenue fall, likely group-level and unverified, so not counted. C & P Logistics Hub 1 and 2 on Penjuru Lane share the brand but ownership unconfirmed. Group has many C & P subsidiaries at the same address.",
+ "suspicious": []}

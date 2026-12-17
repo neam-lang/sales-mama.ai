@@ -1,0 +1,29 @@
+{
+ "uen": "197100368D",
+ "focus": "all",
+ "website": {
+  "url": "https://www.supremeh.com.sg",
+  "shows_name": false,
+  "shows_uen": false,
+  "snapshot": "company-check/evidence/197100368D/2026-12-17-all-website.md"
+ },
+ "premises": {
+  "seen": true,
+  "detail": "operating hotel 'Hotel Supreme' at the registered 15 Kramat Road address per many booking and venue listings",
+  "snapshot": "company-check/evidence/197100368D/2026-12-17-all-listings.md"
+ },
+ "sites": [
+  {
+   "kind": "site",
+   "name": "Hotel Supreme (hotel)",
+   "area": "Orchard / Kramat Road (postal sector 22)",
+   "count": null,
+   "source": "booking and venue listings",
+   "snapshot": "company-check/evidence/197100368D/2026-12-17-all-listings.md"
+  }
+ ],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website and listings show the trading name only, so the link to the legal entity rests on the matching registered address and name. A venue listing states 86 rooms (not headcount). No staff, revenue, jobs or news found.",
+ "suspicious": []
+}
