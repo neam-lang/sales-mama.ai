@@ -1,0 +1,7 @@
+{"uen": "202342015M", "focus": "all",
+ "premises": {"seen": true, "detail": "retail outlet at 187C Marsiling Road #01-06 in a third-party directory, based on a tobacco retail licence valid to 2025-11-26; whether it still trades there is not confirmed", "snapshot": "company-check/evidence/202342015M/2026-12-17-all-business-directory.md"},
+ "sites": [{"kind": "outlet", "name": "New Greatmart", "area": "Marsiling, Woodlands (postal sector 73)", "count": null, "source": "RecordOwl, citing tobacco retail licence data valid 2024-11-27 to 2025-11-26", "snapshot": "company-check/evidence/202342015M/2026-12-17-all-business-directory.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Address differs from the input: the directory reports the registered address moved from 187C Marsiling Road to 246 Balestier Road on 2026-11-28; confirm against ACRA. No evidence of a store at Balestier Road was found, and the Marsiling outlet evidence ends in November 2025, so current trading is unconfirmed. Search summaries of the same directory gave opening hours and a headcount of 2 to 3, but the page read showed neither, only an officer count, so no headcount is recorded. No website, revenue or dated activity in the last 12 months found; a MyCareersFuture web search returned no postings. Adverse and MAS alert checks were by name through web search; the MAS list itself was not queried. The HSA suspended and revoked tobacco licence page was read and had no entry for this company (company-check/evidence/202342015M/2026-12-17-all-hsa-suspended-list.md).",
+ "suspicious": []}

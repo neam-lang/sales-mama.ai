@@ -1,0 +1,204 @@
+{
+  "query": "202317907Z",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202317907Z",
+  "name": "THE FLUFFY CHEF PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2023-05-09",
+  "ssic": "56111 RESTAURANT",
+  "address": "47 ARAB STREET Singapore 199744",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202317907Z by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2025-11-28 (11 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-11-30",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2023-05-09 (3.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 19",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "6 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "The Fluffy Chef restaurant at 47 Arab Street, the registered address, per a November 2023 food-media feature; current operation not confirmed",
+      "source": "company-check/evidence/202317907Z/2026-12-17-all-confirmgood-feature.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Arab Street (ConfirmGood feature, 2023-11-29)",
+      "source": "company-check/evidence/202317907Z/2026-12-17-all-confirmgood-feature.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Arab Street (ConfirmGood feature, 2023-11-29)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "The Fluffy Chef, Arab Street",
+          "area": "Arab Street",
+          "count": null,
+          "source": "ConfirmGood feature, 2023-11-29",
+          "snapshot": "company-check/evidence/202317907Z/2026-12-17-all-confirmgood-feature.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "The Fluffy Chef, Arab Street",
+        "area": "Arab Street",
+        "count": null,
+        "source": "ConfirmGood feature, 2023-11-29",
+        "snapshot": "company-check/evidence/202317907Z/2026-12-17-all-confirmgood-feature.md"
+      }
+    ],
+    "uen": "202317907Z",
+    "focus": "all",
+    "premises": {
+      "seen": true,
+      "detail": "The Fluffy Chef restaurant at 47 Arab Street, the registered address, per a November 2023 food-media feature; current operation not confirmed",
+      "snapshot": "company-check/evidence/202317907Z/2026-12-17-all-confirmgood-feature.md"
+    },
+    "mas_alert": false,
+    "notes": "Matched by exact name and registered address; no source shows the UEN. Latest dated item found is from August 2024 (company-check/evidence/202317907Z/2026-12-17-all-halaltrip-award.md), so no activity within 12 months was found and the restaurant may or may not still be open. No official website confirmed: thefluffychef.com returned 403, so its owner is unknown. No headcount, revenue or job postings found. mas_alert is from a web search by name with no hit; the live MAS list was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites"
+    ]
+  }
+}

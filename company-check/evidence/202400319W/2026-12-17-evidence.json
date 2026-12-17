@@ -1,0 +1,8 @@
+{"uen": "202400319W", "focus": "all",
+ "website": {"url": "https://synergyclinic.sg/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202400319W/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "clinic at the given address, 10 Sinaran Drive #11-34, per its own website", "snapshot": "company-check/evidence/202400319W/2026-12-17-all-website.md"},
+ "sites": [{"kind": "clinic", "name": "Synergy Aesthetics Clinic", "area": "Novena", "count": null, "source": "company site", "snapshot": "company-check/evidence/202400319W/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website shows the trading name 'Synergy Aesthetics Clinic' but not the full legal name or UEN; it was matched by the identical unit number and by a directory that lists it under this UEN (company-check/evidence/202400319W/2026-12-17-all-directory-profile.md). Parts of the site look like unedited template text. synergyaestheticsclinic.com, named on a Trustpilot page with no reviews, gave a 404 and its link to this company is unconfirmed. The licence number comes from the directory, not checked with MOH. No headcount, revenue, MyCareersFuture posting or dated activity found. Adverse and MAS checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

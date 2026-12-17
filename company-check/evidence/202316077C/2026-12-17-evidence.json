@@ -1,0 +1,9 @@
+{"uen": "202316077C", "focus": "all",
+ "website": {"url": "https://playpan.co", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202316077C/2026-12-17-all-playpan-website.md"},
+ "premises": {"seen": true, "detail": "Glass Dome event venue, 28 China Street, Far East Square, per the PlayPan site; not the registered address", "snapshot": "company-check/evidence/202316077C/2026-12-17-all-playpan-website.md"},
+ "sites": [{"kind": "site", "name": "Glass Dome", "area": "Far East Square", "count": null, "source": "company site", "snapshot": "company-check/evidence/202316077C/2026-12-17-all-glass-dome-website.md"}],
+ "activity": [{"date": "2026-06-17", "what": "Art of Citymaking Festival scheduled at Glass Dome, the venue PlayPan runs (third-party guide, search-result text; PlayPan's role not stated)", "snapshot": "company-check/evidence/202316077C/2026-12-17-all-citymaking-festival.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The PlayPan sites are matched by the distinctive name and the event-venue activity only: the pages read show neither the legal name, the UEN nor the Short Street address, so confirm which entity runs the venue. PlayPan's earlier takeover of Peace Centre (2023 to January 2024) has ended and is not counted as a site. No headcount, revenue or job postings found. mas_alert is from a web search by name with no hit; the live MAS list was not queried.",
+ "suspicious": []}

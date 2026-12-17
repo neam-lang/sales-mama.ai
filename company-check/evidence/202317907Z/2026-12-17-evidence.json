@@ -1,0 +1,7 @@
+{"uen": "202317907Z", "focus": "all",
+ "premises": {"seen": true, "detail": "The Fluffy Chef restaurant at 47 Arab Street, the registered address, per a November 2023 food-media feature; current operation not confirmed", "snapshot": "company-check/evidence/202317907Z/2026-12-17-all-confirmgood-feature.md"},
+ "sites": [{"kind": "outlet", "name": "The Fluffy Chef, Arab Street", "area": "Arab Street", "count": null, "source": "ConfirmGood feature, 2023-11-29", "snapshot": "company-check/evidence/202317907Z/2026-12-17-all-confirmgood-feature.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Matched by exact name and registered address; no source shows the UEN. Latest dated item found is from August 2024 (company-check/evidence/202317907Z/2026-12-17-all-halaltrip-award.md), so no activity within 12 months was found and the restaurant may or may not still be open. No official website confirmed: thefluffychef.com returned 403, so its owner is unknown. No headcount, revenue or job postings found. mas_alert is from a web search by name with no hit; the live MAS list was not queried.",
+ "suspicious": []}

@@ -1,0 +1,218 @@
+{
+  "query": "202326073R",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202326073R",
+  "name": "AMAN LOGISTIC PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2023-07-04",
+  "ssic": "52292 FREIGHT FORWARDING, PACKING AND CRATING SERVICES",
+  "address": "7030 ANG MO KIO AVENUE 5 #1-18 NORTHSTAR @ AMK Singapore 569880",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202326073R by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-17 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2023-07-04 (3.5 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 56",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "website contact section gives the registered address, unit #01-18 at Northstar @ AMK",
+      "source": "company-check/evidence/202326073R/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://aman-logistic.com shows the UEN",
+      "source": "company-check/evidence/202326073R/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. moved from Kallang Way to the Ang Mo Kio unit (third-party directory timeline)",
+      "source": "company-check/evidence/202326073R/2026-12-17-all-recordowl.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Ang Mo Kio (company site)",
+      "source": "company-check/evidence/202326073R/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Ang Mo Kio (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "AMAN Logistic, Northstar @ AMK",
+          "area": "Ang Mo Kio",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202326073R/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-10-25",
+        "what": "moved from Kallang Way to the Ang Mo Kio unit (third-party directory timeline)",
+        "snapshot": "company-check/evidence/202326073R/2026-12-17-all-recordowl.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "AMAN Logistic, Northstar @ AMK",
+        "area": "Ang Mo Kio",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202326073R/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "202326073R",
+    "focus": "all",
+    "website": {
+      "url": "https://aman-logistic.com",
+      "shows_name": true,
+      "shows_uen": true,
+      "snapshot": "company-check/evidence/202326073R/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "website contact section gives the registered address, unit #01-18 at Northstar @ AMK",
+      "snapshot": "company-check/evidence/202326073R/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Website claims service since 2000, but this entity was incorporated in July 2023; no explanation found. A directory says M.A.N. International Pte. Ltd. shares the website and unit; common ownership not shown. No job postings found; headcount and revenue unknown. A blog warning about 'Crypto Aman Management Ltd' concerns a different name. mas_alert is based on web search only, not a lookup in the MAS list itself.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "uen": "202326073R",
+  "focus": "all",
+  "website": {"url": "https://aman-logistic.com", "shows_name": true, "shows_uen": true, "snapshot": "company-check/evidence/202326073R/2026-12-17-all-website.md"},
+  "premises": {"seen": true, "detail": "website contact section gives the registered address, unit #01-18 at Northstar @ AMK", "snapshot": "company-check/evidence/202326073R/2026-12-17-all-website.md"},
+  "sites": [{"kind": "office", "name": "AMAN Logistic, Northstar @ AMK", "area": "Ang Mo Kio", "count": null, "source": "company site", "snapshot": "company-check/evidence/202326073R/2026-12-17-all-website.md"}],
+  "activity": [{"date": "2026-10-25", "what": "moved from Kallang Way to the Ang Mo Kio unit (third-party directory timeline)", "snapshot": "company-check/evidence/202326073R/2026-12-17-all-recordowl.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Website claims service since 2000, but this entity was incorporated in July 2023; no explanation found. A directory says M.A.N. International Pte. Ltd. shares the website and unit; common ownership not shown. No job postings found; headcount and revenue unknown. A blog warning about 'Crypto Aman Management Ltd' concerns a different name. mas_alert is based on web search only, not a lookup in the MAS list itself.",
+  "suspicious": []
+}

@@ -1,0 +1,189 @@
+{
+  "query": "202331793Z",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202331793Z",
+  "name": "AIM RECRUIT CONSULTANCY PTE. LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2023-08-08",
+  "ssic": "78104 ",
+  "address": "111 NORTH BRIDGE ROAD #21-01 PENINSULA PLAZA Singapore 179098",
+  "verdict": "Likely legitimate",
+  "score": 60,
+  "reasons": [
+    "Physical or virtual: 675 live entities share this address: corporate secretary or virtual office",
+    "Premises seen: only registry-derived directory listings repeat the Peninsula Plaza address; no contact page or map listing seen"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202331793Z by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-02-28 (7 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-02-28",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2023-08-08 (3.4 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 17",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "675 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "only registry-derived directory listings repeat the Peninsula Plaza address; no contact page or map listing seen",
+      "source": "web"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. job listing for an engineering role in Tuas posted under the company name (date and text from a search result; page returned 404)",
+      "source": "company-check/evidence/202331793Z/2026-12-17-all-job-listing.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-04-14",
+        "what": "job listing for an engineering role in Tuas posted under the company name (date and text from a search result; page returned 404)",
+        "snapshot": "company-check/evidence/202331793Z/2026-12-17-all-job-listing.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "202331793Z",
+    "focus": "all",
+    "premises": {
+      "seen": false,
+      "detail": "only registry-derived directory listings repeat the Peninsula Plaza address; no contact page or map listing seen"
+    },
+    "mas_alert": false,
+    "notes": "No official website found; one guessed domain (aimrecruit.com.sg) did not resolve. aimrecruit.com appears to be a UK firm and is not this company. Many job listings under this name appear on aggregators, but the business is registered as an employment agency, so they may be client vacancies and are not counted as headcount; a MyCareersFuture web search returned no posting page. No headcount or revenue found. Employment agency licence status is unknown: no licence number was seen and the MOM EA Directory was not queried. Adverse and MAS alert checks were by name through web search, plus one profile matched by UEN (company-check/evidence/202331793Z/2026-12-17-all-scam-sg-profile.md); the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises"
+    ]
+  }
+}

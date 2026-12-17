@@ -1,0 +1,8 @@
+{"uen": "202345096N", "focus": "all",
+ "website": {"url": "https://banyanenergy.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202345096N/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office at the registered address, 9 Temasek Boulevard #41-01, per the company contact page", "snapshot": "company-check/evidence/202345096N/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "Banyan Energy office", "area": "Suntec City", "count": null, "source": "company site", "snapshot": "company-check/evidence/202345096N/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "UEN not seen on the home and contact pages; the LEI record ties the domain to the UEN, and that LEI registration is lapsed (company-check/evidence/202345096N/2026-12-17-all-lei-record.md). One undated job listing on an aggregator (company-check/evidence/202345096N/2026-12-17-all-job-listing.md) is not counted as headcount or recent activity. No MyCareersFuture posting, revenue or dated activity found. Search hits on the Sembcorp Banyan energy storage system were not treated as this company. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

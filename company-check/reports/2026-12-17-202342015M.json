@@ -1,0 +1,204 @@
+{
+  "query": "202342015M",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202342015M",
+  "name": "NEW GREATMART PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2023-10-20",
+  "ssic": "47102 ",
+  "address": "187C MARSILING ROAD #01-06 Singapore 733187",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202342015M by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-04-30 (5 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-04-30",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2023-10-20 (3.2 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 73",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "retail outlet at 187C Marsiling Road #01-06 in a third-party directory, based on a tobacco retail licence valid to 2025-11-26; whether it still trades there is not confirmed",
+      "source": "company-check/evidence/202342015M/2026-12-17-all-business-directory.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Marsiling, Woodlands (postal sector 73) (RecordOwl, citing tobacco retail licence data valid 2024-11-)",
+      "source": "company-check/evidence/202342015M/2026-12-17-all-business-directory.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Marsiling, Woodlands (postal sector 73) (RecordOwl, citing tobacco retail licence data valid 2024-11-)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "New Greatmart",
+          "area": "Marsiling, Woodlands (postal sector 73)",
+          "count": null,
+          "source": "RecordOwl, citing tobacco retail licence data valid 2024-11-27 to 2025-11-26",
+          "snapshot": "company-check/evidence/202342015M/2026-12-17-all-business-directory.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "New Greatmart",
+        "area": "Marsiling, Woodlands (postal sector 73)",
+        "count": null,
+        "source": "RecordOwl, citing tobacco retail licence data valid 2024-11-27 to 2025-11-26",
+        "snapshot": "company-check/evidence/202342015M/2026-12-17-all-business-directory.md"
+      }
+    ],
+    "uen": "202342015M",
+    "focus": "all",
+    "premises": {
+      "seen": true,
+      "detail": "retail outlet at 187C Marsiling Road #01-06 in a third-party directory, based on a tobacco retail licence valid to 2025-11-26; whether it still trades there is not confirmed",
+      "snapshot": "company-check/evidence/202342015M/2026-12-17-all-business-directory.md"
+    },
+    "mas_alert": false,
+    "notes": "Address differs from the input: the directory reports the registered address moved from 187C Marsiling Road to 246 Balestier Road on 2026-11-28; confirm against ACRA. No evidence of a store at Balestier Road was found, and the Marsiling outlet evidence ends in November 2025, so current trading is unconfirmed. Search summaries of the same directory gave opening hours and a headcount of 2 to 3, but the page read showed neither, only an officer count, so no headcount is recorded. No website, revenue or dated activity in the last 12 months found; a MyCareersFuture web search returned no postings. Adverse and MAS alert checks were by name through web search; the MAS list itself was not queried. The HSA suspended and revoked tobacco licence page was read and had no entry for this company (company-check/evidence/202342015M/2026-12-17-all-hsa-suspended-list.md).",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites"
+    ]
+  }
+}

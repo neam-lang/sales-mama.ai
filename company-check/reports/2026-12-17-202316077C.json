@@ -1,0 +1,220 @@
+{
+  "query": "202316077C",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202316077C",
+  "name": "PLAYPAN PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2023-04-26",
+  "ssic": "82303 MANAGING EVENT VENUES",
+  "address": "1 SHORT STREET Singapore 188218",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Website identity: https://playpan.co: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202316077C by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-06-11 (4 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-11-25",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2023-04-26 (3.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 18",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Glass Dome event venue, 28 China Street, Far East Square, per the PlayPan site; not the registered address",
+      "source": "company-check/evidence/202316077C/2026-12-17-all-playpan-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://playpan.co: name/UEN not shown",
+      "source": "company-check/evidence/202316077C/2026-12-17-all-playpan-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. Art of Citymaking Festival scheduled at Glass Dome, the venue PlayPan runs (third-party guide, search-result text; PlayPan's role not stated)",
+      "source": "company-check/evidence/202316077C/2026-12-17-all-citymaking-festival.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): Far East Square (company site)",
+      "source": "company-check/evidence/202316077C/2026-12-17-all-glass-dome-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): Far East Square (company site)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "Glass Dome",
+          "area": "Far East Square",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202316077C/2026-12-17-all-glass-dome-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-06-17",
+        "what": "Art of Citymaking Festival scheduled at Glass Dome, the venue PlayPan runs (third-party guide, search-result text; PlayPan's role not stated)",
+        "snapshot": "company-check/evidence/202316077C/2026-12-17-all-citymaking-festival.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "Glass Dome",
+        "area": "Far East Square",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202316077C/2026-12-17-all-glass-dome-website.md"
+      }
+    ],
+    "uen": "202316077C",
+    "focus": "all",
+    "website": {
+      "url": "https://playpan.co",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202316077C/2026-12-17-all-playpan-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Glass Dome event venue, 28 China Street, Far East Square, per the PlayPan site; not the registered address",
+      "snapshot": "company-check/evidence/202316077C/2026-12-17-all-playpan-website.md"
+    },
+    "mas_alert": false,
+    "notes": "The PlayPan sites are matched by the distinctive name and the event-venue activity only: the pages read show neither the legal name, the UEN nor the Short Street address, so confirm which entity runs the venue. PlayPan's earlier takeover of Peace Centre (2023 to January 2024) has ended and is not counted as a site. No headcount, revenue or job postings found. mas_alert is from a web search by name with no hit; the live MAS list was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}
