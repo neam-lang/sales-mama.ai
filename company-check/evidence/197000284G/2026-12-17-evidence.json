@@ -1,0 +1,6 @@
+{"uen": "197000284G", "focus": "all", "date": "2026-12-17",
+ "premises": {"seen": false, "detail": "EMIS profile repeats the registered address at The Heeren; no contact page, warehouse or map listing for this company was found", "snapshot": "company-check/evidence/197000284G/2026-12-17-all-emis-profile.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No official website found. atlasice.com.my is a Malaysian ice group that does not mention this company, so it is not counted. EMIS puts absolute revenue and headcount behind a paywall (a search summary said below 50 staff, estimated, but the fetched page did not show it). No MyCareersFuture postings or recent news found by search. Adverse check was by name through web search. MAS Investor Alert List search for 'atlas ice' returned 0 results on 2026-12-17 (company-check/evidence/197000284G/2026-12-17-all-mas-ial-search.md).",
+ "suspicious": []}

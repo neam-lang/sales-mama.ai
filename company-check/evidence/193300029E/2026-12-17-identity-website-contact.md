@@ -1,0 +1,5 @@
+- URL: https://www.americanlloyd.com/contact-us/
+- Item date: unknown (site footer says 2018; seen 2026-12-17)
+- Headline: Contact page of American Lloyd Travel Services Pte Ltd
+- Summary: The company's site shows its legal name and TA00047, which appears to be its travel agent licence number. The office given is 25 Playfair Road #02-01, Singapore 367990, with office and after-hours phone lines. This differs from the registered address on Thomson Road. No UEN was seen on the home, about or contact pages.
+- Supports: A3 website, P4 premises, S2 sites

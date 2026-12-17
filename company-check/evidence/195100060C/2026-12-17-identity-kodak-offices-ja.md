@@ -1,0 +1,5 @@
+- URL: https://www.kodak.com/ja/print/page/print-offices/
+- Item date: unknown (seen 2026-12-17)
+- Headline: Kodak print offices worldwide (Japanese-language page)
+- Summary: The parent group's Japanese office list still shows a Singapore office at 151 Lorong Chuan #05-01, New Tech Park, without naming the legal entity. The English version of the list no longer shows Singapore, so this entry looks outdated. It does not match the registered address at Republic Plaza.
+- Supports: P4 premises (inconclusive; not counted)

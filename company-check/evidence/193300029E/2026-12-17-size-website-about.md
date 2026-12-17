@@ -1,0 +1,5 @@
+- URL: https://www.americanlloyd.com/about-us/
+- Item date: unknown (site footer says 2018; seen 2026-12-17)
+- Headline: About us, American Lloyd Travel Services
+- Summary: The company says it dates from December 1933 and handles corporate, group and leisure travel. It gives staff as close to 30 in the body text and over 30 in the footer, and claims yearly turnover above S$55 million. Neither figure carries a year, and the 2018 footer suggests they may be old.
+- Supports: E1 employees, S1 revenue

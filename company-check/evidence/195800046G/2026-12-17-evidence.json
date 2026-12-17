@@ -1,0 +1,7 @@
+{"uen": "195800046G", "focus": "all",
+ "website": {"url": "https://shawcentre.sg", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/195800046G/2026-12-17-all-shawcentre-website.md"},
+ "headcount": [{"kind": "size_band", "min": null, "max": 49, "detail": "RecordOwl estimates a workforce of fewer than 50; modelled, basis not stated", "source": "RecordOwl", "date": "2026-12", "estimate": true, "snapshot": "company-check/evidence/195800046G/2026-12-17-all-recordowl-listing.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website is listed for this UEN by RecordOwl; only its home page was read, and it names Shaw Foundation, not this company. RecordOwl describes the company as owner of Shaw House and Shaw Centre, while a Wikipedia search snippet gives the owner as Shaw Organisation, so the buildings are not counted as sites. Operating premises not confirmed beyond the registered address. The headcount date is when the page was read. No job postings, revenue or recent activity found for this entity. Adverse and MAS alert list checked by name through web search only.",
+ "suspicious": []}

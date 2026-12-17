@@ -1,0 +1,9 @@
+{"uen": "202631039W", "focus": "all",
+ "premises": {"seen": false, "detail": "Registered address moved on 2026-12-15 from the Woodlands BizHub unit to Tuas View Square, Singapore 637071, per a registry-derived directory page; no own website or business listing was found at either address", "snapshot": "company-check/evidence/202631039W/2026-12-17-all-recordowl-listing.md"},
+ "headcount": [{"kind": "job_postings", "min": 2, "max": null, "detail": "2 open Supervisor postings dated 2026-12-17 with separate job links, seen through RecordOwl; near-identical, original postings not opened", "source": "MyCareersFuture via RecordOwl", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/202631039W/2026-12-17-all-job-postings.md"}],
+ "activity": [{"date": "2026-12-17", "what": "advertised two full-time Supervisor roles in the Tuas and Jurong area (MyCareersFuture, seen through RecordOwl)", "snapshot": "company-check/evidence/202631039W/2026-12-17-all-job-postings.md"},
+  {"date": "2026-12-15", "what": "changed registered address from Woodlands BizHub to Tuas View Square", "snapshot": "company-check/evidence/202631039W/2026-12-17-all-recordowl-listing.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The address supplied for this check (Woodlands BizHub) appears out of date since 2026-12-15; confirm on BizFile. Job postings count open roles, not staff employed. No website, revenue or operating site found. Registered 2026-07-08. Scam.SG shows no reports as of 2026-09-17 (company-check/evidence/202631039W/2026-12-17-all-scamsg-profile.md). Adverse check was by web search. MAS Investor Alert List search for 'sx builders' on mas.gov.sg returned 0 results on 2026-12-17 (company-check/evidence/202631039W/2026-12-17-all-mas-ial-search.md).",
+ "suspicious": []}

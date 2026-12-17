@@ -1,0 +1,219 @@
+{
+  "query": "202631039W",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202631039W",
+  "name": "SX BUILDERS PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2026-07-08",
+  "ssic": "41001 ",
+  "address": "190 WOODLANDS INDUSTRIAL PARK E5 #05-07 WOODLANDS BIZHUB Singapore 757516",
+  "verdict": "Likely legitimate",
+  "score": 65,
+  "reasons": [
+    "Age: new company: registered 2026-07-08 (5 months)",
+    "Premises seen: Registered address moved on 2026-12-15 from the Woodlands BizHub unit to Tuas View Square, Singapore 637071, per a registry-derived directory page; no own website or business listing was found at either address"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202631039W by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "incorporated 2026-07-08 (5 months): first annual return not due",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-01-13",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "warn",
+      "detail": "new company: registered 2026-07-08 (5 months)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 75",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "8 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "Registered address moved on 2026-12-15 from the Woodlands BizHub unit to Tuas View Square, Singapore 637071, per a registry-derived directory page; no own website or business listing was found at either address",
+      "source": "company-check/evidence/202631039W/2026-12-17-all-recordowl-listing.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "inconclusive: 2 open Supervisor postings dated 2026-12-17 with separate job links, seen through RecordOwl; near-identical, original postings not opened · MyCareersFuture via RecordOwl",
+      "source": "company-check/evidence/202631039W/2026-12-17-all-job-postings.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. advertised two full-time Supervisor roles in the Tuas and Jurong area (MyCareersFuture, seen through RecordOwl)",
+      "source": "company-check/evidence/202631039W/2026-12-17-all-job-postings.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 2,
+        "max": null,
+        "detail": "2 open Supervisor postings dated 2026-12-17 with separate job links, seen through RecordOwl; near-identical, original postings not opened",
+        "source": "MyCareersFuture via RecordOwl",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202631039W/2026-12-17-all-job-postings.md",
+        "text": "2 open Supervisor postings dated 2026-12-17 with separate job links, seen through RecordOwl; near-identical, original postings not opened · MyCareersFuture via RecordOwl"
+      }
+    ],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-12-17",
+        "what": "advertised two full-time Supervisor roles in the Tuas and Jurong area (MyCareersFuture, seen through RecordOwl)",
+        "snapshot": "company-check/evidence/202631039W/2026-12-17-all-job-postings.md"
+      },
+      {
+        "date": "2026-12-15",
+        "what": "changed registered address from Woodlands BizHub to Tuas View Square",
+        "snapshot": "company-check/evidence/202631039W/2026-12-17-all-recordowl-listing.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "job_postings",
+        "min": 2,
+        "max": null,
+        "detail": "2 open Supervisor postings dated 2026-12-17 with separate job links, seen through RecordOwl; near-identical, original postings not opened",
+        "source": "MyCareersFuture via RecordOwl",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202631039W/2026-12-17-all-job-postings.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [],
+    "uen": "202631039W",
+    "focus": "all",
+    "premises": {
+      "seen": false,
+      "detail": "Registered address moved on 2026-12-15 from the Woodlands BizHub unit to Tuas View Square, Singapore 637071, per a registry-derived directory page; no own website or business listing was found at either address",
+      "snapshot": "company-check/evidence/202631039W/2026-12-17-all-recordowl-listing.md"
+    },
+    "mas_alert": false,
+    "notes": "The address supplied for this check (Woodlands BizHub) appears out of date since 2026-12-15; confirm on BizFile. Job postings count open roles, not staff employed. No website, revenue or operating site found. Registered 2026-07-08. Scam.SG shows no reports as of 2026-09-17 (company-check/evidence/202631039W/2026-12-17-all-scamsg-profile.md). Adverse check was by web search. MAS Investor Alert List search for 'sx builders' on mas.gov.sg returned 0 results on 2026-12-17 (company-check/evidence/202631039W/2026-12-17-all-mas-ial-search.md).",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises"
+    ]
+  }
+}

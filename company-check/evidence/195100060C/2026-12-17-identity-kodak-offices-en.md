@@ -1,0 +1,5 @@
+- URL: https://www.kodak.com/en/print/page/print-offices/
+- Item date: 2026 (footer copyright year)
+- Headline: Kodak print offices worldwide (English page)
+- Summary: The parent group's English office list covers China, Australia, Japan, India and South Korea in Asia Pacific. No Singapore office or Singapore entity is listed.
+- Supports: P4 premises (not seen)

@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/193300029E/american-lloyd-travel-services-pte-ltd
+- Item date: 2026-10-07 (last scan shown on page)
+- Headline: American Lloyd Travel Services Pte Ltd, directory profile
+- Summary: Third-party directory profile matched by UEN. It lists americanlloyd.com as the website and the same main phone number as the company's contact page. It shows the Thomson Road registered address and no community reviews, flags or scam reports at the scan date. The profile is unclaimed.
+- Supports: A3 website, R1 adverse (none found)

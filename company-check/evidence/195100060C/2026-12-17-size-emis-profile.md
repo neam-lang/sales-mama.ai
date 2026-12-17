@@ -1,0 +1,5 @@
+- URL: https://www.emis.com/php/company-profile/SG/Kodak__Singapore__Pte_Limited_en_16582981.html
+- Item date: 2026-08-14 (last updated)
+- Headline: Kodak (Singapore) Pte. Limited, EMIS profile
+- Summary: Business database entry matched by legal name and registered address at Republic Plaza, classed under printing services. It reports 2025 net sales up 1.39% on the year before. Absolute revenue and staff numbers are sold separately and were not seen. No company website is listed.
+- Supports: S1 revenue (growth only, no amount)

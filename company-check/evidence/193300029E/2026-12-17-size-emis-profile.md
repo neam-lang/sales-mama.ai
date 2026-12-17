@@ -1,0 +1,5 @@
+- URL: https://www.emis.cn/php/company-profile/SG/American_Lloyd_Travel_Services_Pte_Ltd_en_7031415.html
+- Item date: 2026-06-14 (last updated)
+- Headline: American Lloyd Travel Services Pte Ltd, EMIS profile
+- Summary: Business database entry for the company at the Thomson Road registered address, classed as a mainly outbound travel agency. It reports net sales up about 19% in its latest data, for 2025. Absolute revenue and staff numbers are sold separately and were not seen.
+- Supports: S1 revenue (growth only, no amount)

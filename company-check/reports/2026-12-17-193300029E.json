@@ -1,0 +1,261 @@
+{
+  "query": "193300029E",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "193300029E",
+  "name": "AMERICAN LLOYD TRAVEL SERVICES PTE LTD",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1933-12-12",
+  "ssic": "79102 CORP TRAVEL MGT, IN/OUTBOUND TOUR OPERATORS, EVENTS, INCENTIVES & EDU GRP MGT",
+  "address": "510 THOMSON ROAD #08-00 SLF BUILDING Singapore 298135",
+  "verdict": "Likely legitimate",
+  "score": 70,
+  "reasons": [
+    "Physical or virtual: 52 live entities share this address: likely a registered-address service"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "193300029E by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-05-21 (5 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1933-12-12 (93.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 29",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "52 live entities share this address: likely a registered-address service",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at 25 Playfair Road #02-01 per the company's contact page; not the registered address on Thomson Road",
+      "source": "company-check/evidence/193300029E/2026-12-17-identity-website-contact.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "company site says 'over 30 staff' in the footer but 'close to 30' on the about page; undated, site footer 2018 · company site",
+      "source": "company-check/evidence/193300029E/2026-12-17-size-website-about.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.americanlloyd.com shows the legal name",
+      "source": "company-check/evidence/193300029E/2026-12-17-identity-website-contact.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "info",
+      "detail": "S$55M (company site)",
+      "source": "company-check/evidence/193300029E/2026-12-17-size-website-about.md"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Playfair Road (postal 367990) (company site)",
+      "source": "company-check/evidence/193300029E/2026-12-17-identity-website-contact.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 30,
+        "max": null,
+        "detail": "company site says 'over 30 staff' in the footer but 'close to 30' on the about page; undated, site footer 2018",
+        "source": "company site",
+        "date": null,
+        "estimate": false,
+        "snapshot": "company-check/evidence/193300029E/2026-12-17-size-website-about.md",
+        "text": "company site says 'over 30 staff' in the footer but 'close to 30' on the about page; undated, site footer 2018 · company site"
+      }
+    ],
+    "revenue": [
+      {
+        "min": 55000000,
+        "max": null,
+        "currency": "SGD",
+        "year": null,
+        "detail": "self-reported annual turnover above S$55 million; no year given, site footer 2018",
+        "source": "company site",
+        "estimate": false,
+        "snapshot": "company-check/evidence/193300029E/2026-12-17-size-website-about.md",
+        "text": "S$55M (company site)"
+      }
+    ],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Playfair Road (postal 367990) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "American Lloyd Travel Services office",
+          "area": "Playfair Road (postal 367990)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/193300029E/2026-12-17-identity-website-contact.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 30,
+        "max": null,
+        "detail": "company site says 'over 30 staff' in the footer but 'close to 30' on the about page; undated, site footer 2018",
+        "source": "company site",
+        "date": null,
+        "estimate": false,
+        "snapshot": "company-check/evidence/193300029E/2026-12-17-size-website-about.md"
+      }
+    ],
+    "revenue": [
+      {
+        "min": 55000000,
+        "max": null,
+        "currency": "SGD",
+        "year": null,
+        "detail": "self-reported annual turnover above S$55 million; no year given, site footer 2018",
+        "source": "company site",
+        "estimate": false,
+        "snapshot": "company-check/evidence/193300029E/2026-12-17-size-website-about.md"
+      }
+    ],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "American Lloyd Travel Services office",
+        "area": "Playfair Road (postal 367990)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/193300029E/2026-12-17-identity-website-contact.md"
+      }
+    ],
+    "uen": "193300029E",
+    "focus": "all",
+    "website": {
+      "url": "https://www.americanlloyd.com",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/193300029E/2026-12-17-identity-website-contact.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office at 25 Playfair Road #02-01 per the company's contact page; not the registered address on Thomson Road",
+      "snapshot": "company-check/evidence/193300029E/2026-12-17-identity-website-contact.md"
+    },
+    "mas_alert": false,
+    "notes": "Site matched by legal name, plus a UEN-matched directory profile giving the same domain and phone. UEN not seen on the three site pages read. Headcount and turnover are undated and may be years old. Playfair Road may be a former office: the site looks unmaintained since 2018 and the registered address differs. EMIS (updated 2026-06-14) reports 2025 net sales growth of about 19% but no amount. No dated activity within 12 months found (news and job searches ran). Singapore Airlines and STB agent lists name the company in search results, but the files did not load. The MAS result means no entry surfaced in web search; the list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "revenue",
+      "sites",
+      "website"
+    ]
+  }
+}

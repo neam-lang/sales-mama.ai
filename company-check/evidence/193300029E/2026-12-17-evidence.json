@@ -1,0 +1,13 @@
+{
+  "uen": "193300029E",
+  "focus": "all",
+  "website": {"url": "https://www.americanlloyd.com", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/193300029E/2026-12-17-identity-website-contact.md"},
+  "premises": {"seen": true, "detail": "office at 25 Playfair Road #02-01 per the company's contact page; not the registered address on Thomson Road", "snapshot": "company-check/evidence/193300029E/2026-12-17-identity-website-contact.md"},
+  "headcount": [{"kind": "stated", "min": 30, "max": null, "detail": "company site says 'over 30 staff' in the footer but 'close to 30' on the about page; undated, site footer 2018", "source": "company site", "date": null, "estimate": false, "snapshot": "company-check/evidence/193300029E/2026-12-17-size-website-about.md"}],
+  "revenue": [{"min": 55000000, "max": null, "currency": "SGD", "year": null, "detail": "self-reported annual turnover above S$55 million; no year given, site footer 2018", "source": "company site", "estimate": false, "snapshot": "company-check/evidence/193300029E/2026-12-17-size-website-about.md"}],
+  "sites": [{"kind": "office", "name": "American Lloyd Travel Services office", "area": "Playfair Road (postal 367990)", "count": null, "source": "company site", "snapshot": "company-check/evidence/193300029E/2026-12-17-identity-website-contact.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Site matched by legal name, plus a UEN-matched directory profile giving the same domain and phone. UEN not seen on the three site pages read. Headcount and turnover are undated and may be years old. Playfair Road may be a former office: the site looks unmaintained since 2018 and the registered address differs. EMIS (updated 2026-06-14) reports 2025 net sales growth of about 19% but no amount. No dated activity within 12 months found (news and job searches ran). Singapore Airlines and STB agent lists name the company in search results, but the files did not load. The MAS result means no entry surfaced in web search; the list itself was not queried.",
+  "suspicious": []
+}

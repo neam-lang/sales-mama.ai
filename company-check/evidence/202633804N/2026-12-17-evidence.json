@@ -1,0 +1,8 @@
+{"uen": "202633804N", "focus": "all",
+ "premises": {"seen": true, "detail": "Tagvenue lists 'Grand Note Studio', a music and performance venue for hire, at the exact registered unit (#02-10 LTC Building C); matched by near-identical name and unit, not by UEN", "snapshot": "company-check/evidence/202633804N/2026-12-17-all-tagvenue-venue.md"},
+ "sites": [{"kind": "site", "name": "Grand Note Studio", "area": "Ubi / MacPherson (postal sector 40)", "count": null, "source": "Tagvenue listing", "snapshot": "company-check/evidence/202633804N/2026-12-17-all-tagvenue-venue.md"}],
+ "activity": [{"date": "2026-08", "what": "host of the Grand Note Studio listing joined the Tagvenue venue-hire marketplace (month only; listing date not shown)", "snapshot": "company-check/evidence/202633804N/2026-12-17-all-tagvenue-room.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No own website, MyCareersFuture posting, headcount or revenue found. Registered 2026-07-25. The venue listing spells the name 'Grand Note Studio' and gives no legal name or UEN; the link rests on the name, the exact unit and the venue-operation activity (company-check/evidence/202633804N/2026-12-17-all-recordowl-listing.md). It shows Music Brio Studio as the manager's affiliation; the relationship to this company is not stated. Scam.SG shows no reports as of 2026-09-17 (company-check/evidence/202633804N/2026-12-17-all-scamsg-profile.md). Adverse check was by web search on both spellings. MAS Investor Alert List searches for 'grandnote' and 'grand note' on mas.gov.sg returned 0 results on 2026-12-17 (company-check/evidence/202633804N/2026-12-17-all-mas-ial-search.md).",
+ "suspicious": []}
