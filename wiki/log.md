@@ -952,3 +952,6 @@
 - [2026-12-17 17:20] check | praveen | company-check/202622164N | Likely legitimate (65/100)
 - [2026-12-17 17:20] check | praveen | company-check/202622734D | Caution (60/100)
 - [2026-12-17 17:20] check | praveen | company-check/202622771C | Caution (60/100)
+- [2026-12-17 17:20] check | praveen | company-check/202621652R | Caution (60/100)
+- [2026-12-17 17:20] check | praveen | company-check/202622429C | Caution (60/100)
+- [2026-12-17 17:20] check | praveen | company-check/202624164G | Caution (60/100)
