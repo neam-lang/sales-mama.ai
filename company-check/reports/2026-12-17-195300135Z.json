@@ -10,7 +10,7 @@
   "entity_type": "Local Company",
   "registered": "1953-12-24",
   "ssic": "46900 ",
-  "address": "20 DUBLIN ROAD Singapore 239809",
+  "address": "Private residential address, postal sector 23",
   "verdict": "Caution",
   "score": 70,
   "reasons": [
@@ -77,7 +77,7 @@
       "id": "P4",
       "check": "Premises seen",
       "result": "pass",
-      "detail": "NHB heritage page (info as of 2019) says the Lim Teck Lee Building, Circular Road (Boat Quay), is the company's office; registered address is now 20 Dublin Road",
+      "detail": "NHB heritage page (info as of 2019) says the Lim Teck Lee Building, Circular Road (Boat Quay), is the company's office; registered address is now a private residential address, postal sector 23",
       "source": "company-check/evidence/195300135Z/2026-12-17-all-heritage-premises.md"
     },
     {
@@ -174,11 +174,11 @@
     },
     "premises": {
       "seen": true,
-      "detail": "NHB heritage page (info as of 2019) says the Lim Teck Lee Building, Circular Road (Boat Quay), is the company's office; registered address is now 20 Dublin Road",
+      "detail": "NHB heritage page (info as of 2019) says the Lim Teck Lee Building, Circular Road (Boat Quay), is the company's office; registered address is now a private residential address, postal sector 23",
       "snapshot": "company-check/evidence/195300135Z/2026-12-17-all-heritage-premises.md"
     },
     "mas_alert": false,
-    "notes": "No live website, no job postings, no headcount/revenue/site figures, no activity within 12 months found; heritage premises info dates from 2019 and may be outdated after the move of the registered office to Dublin Road; sister entities (Lim Teck Lee Land, Lim Teck Lee Investments) not counted.",
+    "notes": "No live website, no job postings, no headcount/revenue/site figures, no activity within 12 months found; heritage premises info dates from 2019 and may be outdated after the move of the registered office to a residential address; sister entities (Lim Teck Lee Land, Lim Teck Lee Investments) not counted.",
     "suspicious": [],
     "searched": [
       "adverse",

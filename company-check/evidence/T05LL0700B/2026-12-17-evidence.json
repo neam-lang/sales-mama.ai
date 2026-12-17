@@ -1,0 +1,23 @@
+{
+  "uen": "T05LL0700B",
+  "focus": "all",
+  "premises": {
+    "seen": true,
+    "detail": "Ubi Centre, 57 Ubi Avenue 1 #07-01 Unit C per third-party course directory (registered address is #07-01B, same building and floor)",
+    "snapshot": "company-check/evidence/T05LL0700B/2026-12-17-all-course-directory.md"
+  },
+  "sites": [
+    {
+      "kind": "office",
+      "name": "A&A Consulting and Services, Ubi Centre",
+      "area": "Ubi (408936)",
+      "count": null,
+      "source": "Coursetakers directory",
+      "snapshot": "company-check/evidence/T05LL0700B/2026-12-17-all-course-directory.md"
+    }
+  ],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "No official website found. Listings show unit 07-01C while the registered unit is 07-01B. No headcount, job postings, revenue or dated activity in the last 12 months found. SFA training provider lists returned 404, so approved-trainer status was not checked. MAS alert and adverse checks were by web search only; police cases seen concern other A&A-named companies.",
+  "suspicious": []
+}

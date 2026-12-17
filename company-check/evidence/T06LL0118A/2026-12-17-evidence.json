@@ -1,0 +1,13 @@
+{
+  "uen": "T06LL0118A",
+  "focus": "all",
+  "premises": {
+    "seen": false,
+    "detail": "Only registry-style directories show the Foch Road address, with a phone number; no independent map, clinic-directory or company page was confirmed",
+    "snapshot": "company-check/evidence/T06LL0118A/2026-12-17-all-directory-listing.md"
+  },
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "No official website found. No job postings, headcount, news or activity found. One search summary mentioned a directory revenue band under S$1 million, but a second search contradicted it and the sgpgrid pages returned 403, so it is not counted. Adverse and MAS alert checks were by web search on the name only; the MAS list itself was not queried.",
+  "suspicious": []
+}

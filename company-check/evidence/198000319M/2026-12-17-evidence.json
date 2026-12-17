@@ -1,0 +1,6 @@
+{"uen": "198000319M", "focus": "all",
+ "premises": {"seen": false, "detail": "the registered address is the contact office of the listed parent, Sing Holdings Limited, per the parent's website; this company is not named there", "snapshot": "company-check/evidence/198000319M/2026-12-17-all-group-site.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Named as a subsidiary of SGX-listed Sing Holdings Limited in a third-party profile. No website, headcount, revenue, sites, job postings or dated activity found for this entity itself. The group's North Gaia executive condominium is in Yishun, but no source read says this entity developed it, so it is not counted. Group FY2025 profit of S$142.3 million is the parent's. SGX annual report returned 403. The parent disclosed a 2022 defects action over a dissolved subsidiary (CED), a different entity. MAS check is by web search, list not opened.",
+ "suspicious": []}

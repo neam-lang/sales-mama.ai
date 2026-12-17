@@ -10,11 +10,11 @@
   "entity_type": "Local Company",
   "registered": "1968-04-29",
   "ssic": "68103 LETTING OF SELF-OWNED PROPERTIES FOR RENTAL INCOME",
-  "address": "10 SIMS AVENUE EAST #03-01 EUNOS GREEN Singapore 416558",
+  "address": "Private residential address, postal sector 41",
   "verdict": "Caution",
   "score": 70,
   "reasons": [
-    "Premises seen: no website, business or map listing found showing operating premises; registered unit in postal sector 41 (Sims Avenue East) not verified as a business premises"
+    "Premises seen: no website, business or map listing found showing operating premises; registered unit in postal sector 41 not verified as a business premises"
   ],
   "checks": [
     {
@@ -77,7 +77,7 @@
       "id": "P4",
       "check": "Premises seen",
       "result": "warn",
-      "detail": "no website, business or map listing found showing operating premises; registered unit in postal sector 41 (Sims Avenue East) not verified as a business premises",
+      "detail": "no website, business or map listing found showing operating premises; registered unit in postal sector 41 not verified as a business premises",
       "source": "company-check/evidence/196800166M/2026-12-17-all-registry-listings.md"
     },
     {
@@ -167,7 +167,7 @@
     "focus": "all",
     "premises": {
       "seen": false,
-      "detail": "no website, business or map listing found showing operating premises; registered unit in postal sector 41 (Sims Avenue East) not verified as a business premises",
+      "detail": "no website, business or map listing found showing operating premises; registered unit in postal sector 41 not verified as a business premises",
       "snapshot": "company-check/evidence/196800166M/2026-12-17-all-registry-listings.md"
     },
     "mas_alert": false,
