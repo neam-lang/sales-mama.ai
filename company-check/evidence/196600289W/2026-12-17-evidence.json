@@ -1,0 +1,9 @@
+{"uen": "196600289W", "focus": "all",
+ "website": {"url": "https://www.getronics.com/policy/affiliates", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/196600289W/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office at the registered 351 Braddell Road #03-04 address per group affiliates and office-locations pages", "snapshot": "company-check/evidence/196600289W/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "Getronics Singapore office, 351 On Braddell", "area": "Braddell (579713)", "count": null, "source": "company site", "snapshot": "company-check/evidence/196600289W/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-05-19", "what": "Getronics hiring a technical support engineer in Singapore (job board snippet; entity not named)", "snapshot": "company-check/evidence/196600289W/2026-12-17-all-jobs.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Singapore unit of the global Getronics group; group figures (4,000+ staff, Indeed band 1,001-5,000) are group-wide and not counted. Job postings under the legal name exist on GrabJobs/foundit but are undated, so no count. A Panjiva Ubi address may be an old or different entity.",
+ "suspicious": []}

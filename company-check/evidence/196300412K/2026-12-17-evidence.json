@@ -1,0 +1,8 @@
+{"uen": "196300412K", "focus": "all",
+ "website": {"url": "https://www.uitc.com.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/196300412K/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "Singapore office at the registered Tai Seng Street (Sakae Building) address per company contact page", "snapshot": "company-check/evidence/196300412K/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "UITC Singapore office", "area": "Tai Seng (53)", "count": null, "source": "company site", "snapshot": "company-check/evidence/196300412K/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Pharma distributor; site mentions Malaysia and Hong Kong branches (separate entities, not counted). Subsidiary Fung & Goh Pharmaceutical Products per aggregator only. No headcount, revenue, MCF postings or dated activity found.",
+ "suspicious": []}

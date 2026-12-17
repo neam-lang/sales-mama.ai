@@ -1,0 +1,9 @@
+{"uen": "196700431Z", "focus": "all",
+ "website": {"url": "https://www.tgbgroup.com.my/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/196700431Z/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "Singapore office at the registered 95 Amoy Street address per group website contact section", "snapshot": "company-check/evidence/196700431Z/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "TGB Singapore office, Amoy Street", "area": "Tanjong Pagar / Telok Ayer (069915)", "count": null, "source": "company site (group)", "snapshot": "company-check/evidence/196700431Z/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-03-30", "what": "listed as holding 27.37% of Asia Vets Holdings Ltd (directory profile)", "snapshot": "company-check/evidence/196700431Z/2026-12-17-all-directory-profile.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website is the TGB Group site (.com.my), names 'Tan Gee Beng Pte Ltd' not the full legal form, last updated c.2020; Penang sales office and Celesta Residency project are group/Malaysian, not counted; group assets >S$206m (no year) is group-level and unverified; no headcount, revenue or job postings found.",
+ "suspicious": []}

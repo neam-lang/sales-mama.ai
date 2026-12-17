@@ -1,0 +1,11 @@
+{"uen": "197000629D", "focus": "all",
+ "website": {"url": "https://shawtower.com.sg", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197000629D/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office at the registered address (Suntec Tower 2) per website contact section", "snapshot": "company-check/evidence/197000629D/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "Shaw Towers Realty office, Suntec Tower 2", "area": "Marina Centre (03)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197000629D/2026-12-17-all-website.md"},
+           {"kind": "site", "name": "Shaw Tower, 100 Beach Road (owned commercial building)", "area": "Beach Road (18)", "count": null, "source": "EdgeProp news", "snapshot": "company-check/evidence/197000629D/2026-12-17-all-news.md"}],
+ "activity": [{"date": "2026-07-06", "what": "redeveloped Shaw Tower received TOP, about 60% leased, Allianz anchor tenant (EdgeProp)", "snapshot": "company-check/evidence/197000629D/2026-12-17-all-news.md"},
+              {"date": "2026", "what": "Shaw Tower won EPEA 2026 Top Office Development award (EdgeProp)", "snapshot": "company-check/evidence/197000629D/2026-12-17-all-news.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Subsidiary of Shaw Foundation Hong Kong / Sir Run Run Shaw Charitable Trust; one news report says the Foundation owns the building. Website is co-operated with Lendlease Retail. No headcount or revenue found; JobStreet page blocked (403).",
+ "suspicious": []}

@@ -1,0 +1,11 @@
+{"uen": "196400295Z", "focus": "all",
+ "website": {"url": "https://www.amcor.com", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/196400295Z/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "Tuas healthcare packaging plant (group news 2021); job postings place staff at the Tuas Bay Drive registered address", "snapshot": "company-check/evidence/196400295Z/2026-12-17-all-jobs.md"},
+ "headcount": [{"kind": "job_postings", "min": 4, "max": null, "detail": "4 distinct InternSG postings naming the legal entity, Jan-Mar 2026", "source": "InternSG", "date": "2026-03", "estimate": false, "snapshot": "company-check/evidence/196400295Z/2026-12-17-all-jobs.md"}],
+ "sites": [{"kind": "factory", "name": "Amcor healthcare packaging plant, Tuas", "area": "Tuas (63)", "count": null, "source": "company site", "snapshot": "company-check/evidence/196400295Z/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-03-18", "what": "hiring Customer Service Associate at Tuas (InternSG)", "snapshot": "company-check/evidence/196400295Z/2026-12-17-all-jobs.md"},
+              {"date": "2026-01-20", "what": "hiring QA Inspector at Tuas (InternSG)", "snapshot": "company-check/evidence/196400295Z/2026-12-17-all-jobs.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Singapore subsidiary of Amcor plc; group site names only the parent. Group figure of 41,000 staff (FY2023) excluded. Overseas group safety/pollution cases not about this entity. Plant opening dated 2021, outside 12-month window.",
+ "suspicious": []}
