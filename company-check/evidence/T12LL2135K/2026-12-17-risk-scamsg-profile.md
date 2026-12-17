@@ -1,0 +1,5 @@
+- URL: https://scam.sg/companies/T12LL2135K/flex-healthcare-llp
+- Item date: 2026-12-15 (last scan shown)
+- Headline: Scam.SG profile of FLEX HEALTHCARE LLP
+- Summary: This third-party directory, matched by UEN, shows the LLP as live, registered in December 2012, in management consultancy, with Flex Management Consultancy as an earlier name. It lists no website, job openings, user reviews or scam reports. The profile is built from registry data and is unclaimed by the company.
+- Supports: R1 adverse (none reported), A3 website (none listed)

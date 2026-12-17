@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/brm-strategic-llp
+- Item date: 2026-12-15 (record last changed, per the page)
+- Headline: RecordOwl profile of BRM Strategic LLP
+- Summary: A third-party directory, matched by UEN, links the LLP to brmstrategic.com and shows it live since July 2013. The registered address moved to the Clemenceau Avenue unit in April 2026; the page says about 205 other entities share that unit, mostly through a corporate secretary. No jobs or government awards are listed.
+- Supports: A3 website, P4 premises (shared registered address, not an operating office)

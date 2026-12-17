@@ -1,0 +1,5 @@
+- URL: https://sgpgrid.com/company-details/happier-singapore-llp
+- Item date: unknown
+- Headline: Happier Singapore LLP directory page
+- Summary: Directory entry under the exact legal name, describing an employee and customer engagement events business and giving a revenue band below S$1 million. No year or method was visible. The page refused the fetch, so this rests on the search result; the UEN was not seen.
+- Supports: S1 revenue (third-party estimate)

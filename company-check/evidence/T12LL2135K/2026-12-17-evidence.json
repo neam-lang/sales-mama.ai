@@ -1,0 +1,9 @@
+{
+  "uen": "T12LL2135K",
+  "focus": "all",
+  "premises": {"seen": false, "detail": "a directory says the registered unit is a virtual office run by VOFFICE Service, shared by about 3,266 live entities; no operating premises found", "snapshot": "company-check/evidence/T12LL2135K/2026-12-17-identity-recordowl-profile.md"},
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "No confirmed website, job posting, headcount, revenue or activity within 12 months found. One directory lists hill-rom.com as the website and describes a Flex Logistics healthcare supply business; neither could be tied to this LLP, so neither is counted. Another directory profile shows no scam reports as of 2026-12-15 (snapshot company-check/evidence/T12LL2135K/2026-12-17-risk-scamsg-profile.md). The Flex contract manufacturer, Flex Medical Sales and Marketing, and Flex Physiotherapy and Pilates are other entities. Adverse and MAS results mean nothing surfaced in web searches by name; the MAS list page loaded without its entries, so the list itself was not checked.",
+  "suspicious": []
+}

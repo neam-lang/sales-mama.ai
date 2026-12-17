@@ -1,0 +1,9 @@
+{
+  "uen": "T09LL0014H",
+  "focus": "all",
+  "premises": {"seen": false, "detail": "no company site, business listing or map listing at the registered unit surfaced; only a directory profile repeating registry data", "snapshot": "company-check/evidence/T09LL0014H/2026-12-17-risk-scamsg-profile.md"},
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Very little public footprint: no website, headcount, revenue, sites, MyCareersFuture posting or activity within 12 months found. Its Ministry of Manpower employment agency licence status is unconfirmed: the licence directory was not queried, and it is not on the ministry's June 2025 list of agencies offering transfer services, which covers only that service. Lion City Recruitment Pte Ltd is a different legal entity and was not counted. The adverse and MAS results mean nothing surfaced in one web search by name; the MAS list itself was not queried.",
+  "suspicious": []
+}

@@ -1,0 +1,221 @@
+{
+  "query": "T16LL0706H",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T16LL0706H",
+  "name": "HAPPIER SINGAPORE LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2016-04-12",
+  "ssic": "94993 FACE PAINTING & BALLOON SCULPTING",
+  "address": "3 TEMASEK AVENUE #21- CENTENNIAL TOWER Singapore 039190",
+  "verdict": "Likely legitimate",
+  "score": 60,
+  "reasons": [
+    "Physical or virtual: 152 live entities share this address: corporate secretary or virtual office",
+    "Premises seen: the website pages read give phone, email and WhatsApp only, no address",
+    "Website identity: https://www.happier.sg/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T16LL0706H by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-08-20",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2016-04-12 (10.7 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 03",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "152 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "the website pages read give phone, email and WhatsApp only, no address",
+      "source": "web"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.happier.sg/: name/UEN not shown",
+      "source": "company-check/evidence/T16LL0706H/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. blog post on happier.sg about team bonding formats (brand match; operating entity not confirmed)",
+      "source": "company-check/evidence/T16LL0706H/2026-12-17-all-website.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "info",
+      "detail": "S$1M (SGPGrid, estimate)",
+      "source": "company-check/evidence/T16LL0706H/2026-12-17-all-sgpgrid.md"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [
+      {
+        "min": null,
+        "max": 1000000,
+        "currency": "SGD",
+        "year": null,
+        "detail": "directory band below S$1 million; year and method unknown; matched by exact legal name, from a search result",
+        "source": "SGPGrid",
+        "estimate": true,
+        "snapshot": "company-check/evidence/T16LL0706H/2026-12-17-all-sgpgrid.md",
+        "text": "S$1M (SGPGrid, estimate)"
+      }
+    ],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-05-22",
+        "what": "blog post on happier.sg about team bonding formats (brand match; operating entity not confirmed)",
+        "snapshot": "company-check/evidence/T16LL0706H/2026-12-17-all-website.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [
+      {
+        "min": null,
+        "max": 1000000,
+        "currency": "SGD",
+        "year": null,
+        "detail": "directory band below S$1 million; year and method unknown; matched by exact legal name, from a search result",
+        "source": "SGPGrid",
+        "estimate": true,
+        "snapshot": "company-check/evidence/T16LL0706H/2026-12-17-all-sgpgrid.md"
+      }
+    ],
+    "sites": [],
+    "uen": "T16LL0706H",
+    "focus": "all",
+    "website": {
+      "url": "https://www.happier.sg/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T16LL0706H/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": false,
+      "detail": "the website pages read give phone, email and WhatsApp only, no address"
+    },
+    "mas_alert": false,
+    "notes": "The website shows the brand Happier Singapore, not the LLP name or UEN. RecordOwl gives the same site as the official website of a different LLP, Happy San LLP (T15LL1984B; 2026-12-17-all-recordowl-happy-san.md), so the operator is unconfirmed. Ask the company which entity contracts. Happy San's staff figures are not counted. No headcount, postings or sites found. MAS alert checked by web search only.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "revenue",
+      "website"
+    ]
+  }
+}

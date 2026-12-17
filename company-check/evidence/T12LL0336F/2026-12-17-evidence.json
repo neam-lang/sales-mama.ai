@@ -1,0 +1,7 @@
+{"uen": "T12LL0336F", "focus": "all", "date": "2026-12-17",
+ "website": {"url": "https://wevents.com.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T12LL0336F/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "Contact page gives the registered building, Northstar @ AMK, without a unit. RecordOwl describes the registered unit as a virtual office with 678 other entities, so a staffed office there is not confirmed", "snapshot": "company-check/evidence/T12LL0336F/2026-12-17-all-contact.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Virtual-office claim is from RecordOwl only (company-check/evidence/T12LL0336F/2026-12-17-all-recordowl-listing.md), so the address was not counted as an operating site. No headcount, job postings, revenue or dated activity in the last 12 months found; the website pages read are undated. Adverse check was by name through web search; the Scam.SG listing, matched by UEN, shows no reports (company-check/evidence/T12LL0336F/2026-12-17-all-scamsg-listing.md). MAS Investor Alert List search for 'wevents' returned 0 results (company-check/evidence/T12LL0336F/2026-12-17-all-mas-ial-search.md).",
+ "suspicious": []}

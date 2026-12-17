@@ -1,0 +1,10 @@
+{
+  "uen": "T13LL1325A",
+  "focus": "all",
+  "website": {"url": "https://brmstrategic.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T13LL1325A/2026-12-17-identity-brmstrategic-site.md"},
+  "premises": {"seen": false, "detail": "no address on the company's contact page; a directory says the registered unit is shared with about 205 other entities, mostly through a corporate secretary", "snapshot": "company-check/evidence/T13LL1325A/2026-12-17-identity-recordowl-profile.md"},
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Legal name is on the about and contact pages; the home page shows the brand only. UEN check covers the home, about and contact pages. BCA QS-04 registration is the company's own claim, repeated by a directory, and was not checked against BCA. A directory dates the move to the current registered address to April 2026. No headcount, job posting, revenue or business activity within 12 months found. Adverse and MAS results mean nothing surfaced in web searches by name; the MAS list itself was not queried. BRM Precious Metals Recycling Pte. Ltd. is a different company.",
+  "suspicious": []
+}

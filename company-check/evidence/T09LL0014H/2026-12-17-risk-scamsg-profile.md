@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/T09LL0014H/lion-city-employment-agency-llp
+- Item date: 2026-12-04 (last update shown on page)
+- Headline: Lion City Employment Agency LLP, directory profile
+- Summary: Third-party directory profile matched by UEN. It shows a live partnership formed on 4 January 2009 at Ubi Techpark, with an unconfirmed phone number and no website given. No reviews, flags or scam reports were recorded at the update date. The address is shared by many registered entities. The profile is unclaimed.
+- Supports: R1 adverse (none found), A3 website (none listed)

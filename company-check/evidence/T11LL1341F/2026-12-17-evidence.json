@@ -1,0 +1,10 @@
+{"uen": "T11LL1341F", "focus": "all", "date": "2026-12-17",
+ "website": {"url": "https://www.soundzipper.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T11LL1341F/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "Office at the registered 5 Shenton Way #10-01 address per the contact page, visits by appointment", "snapshot": "company-check/evidence/T11LL1341F/2026-12-17-all-contact.md"},
+ "headcount": [{"kind": "team_page", "min": 5, "max": null, "detail": "5 team members profiled on the about-us page; no total stated and the page is undated", "source": "company site", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/T11LL1341F/2026-12-17-all-about-us.md"}],
+ "sites": [{"kind": "office", "name": "Soundzipper office", "area": "Shenton Way", "count": null, "source": "company site", "snapshot": "company-check/evidence/T11LL1341F/2026-12-17-all-contact.md"}],
+ "activity": [{"date": "2026-08-10", "what": "newest of at least five blog posts published since 16 July 2026 profiling people and their acoustic work", "snapshot": "company-check/evidence/T11LL1341F/2026-12-17-all-blog.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The legal name appears on the site's privacy policy page. Headcount date is the date viewed. The careers page lists at least 4 undated openings (company-check/evidence/T11LL1341F/2026-12-17-all-careers.md). An Archello directory entry seen in search gives an Ubi Road 2 address, which the current site does not list, so it was not counted. No MyCareersFuture postings or revenue found. Adverse check was by name through web search; the Scam.SG listing, matched by UEN, shows no reports (company-check/evidence/T11LL1341F/2026-12-17-all-scamsg-listing.md). MAS Investor Alert List search for 'soundzipper' returned 0 results (company-check/evidence/T11LL1341F/2026-12-17-all-mas-ial-search.md).",
+ "suspicious": []}

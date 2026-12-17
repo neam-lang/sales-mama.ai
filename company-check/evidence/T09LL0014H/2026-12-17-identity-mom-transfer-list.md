@@ -1,0 +1,5 @@
+- URL: https://www.mom.gov.sg/-/media/mom/documents/employment-agencies/employment-agencies-that-offer-transfer-services.pdf
+- Item date: 2025-06-03
+- Headline: Ministry of Manpower list of employment agencies offering transfer services
+- Summary: A ten-page government list of agencies that offer transfer services, current to 3 June 2025. A text search of the whole file found no agency with "Lion" in its name. The list covers only agencies offering that service, so absence does not show whether this company holds an employment agency licence.
+- Supports: A4 activity (no listing found)

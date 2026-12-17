@@ -1,0 +1,5 @@
+- URL: https://pwc.com/gx/en/about/office-locations/singapore.html
+- Item date: unknown (seen 2026-12-17)
+- Headline: PwC office locations in Singapore
+- Summary: Seen only as a search-result excerpt. PwC's office page gives its Singapore office as 7 Straits View, Marina One East Tower, Level 12, which matches this partnership's registered address. The excerpt refers to PwC Singapore generally and does not name PricewaterhouseCoopers Services LLP.
+- Supports: P4 premises

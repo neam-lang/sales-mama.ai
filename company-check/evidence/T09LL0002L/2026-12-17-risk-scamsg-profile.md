@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/T09LL0002L/pricewaterhousecoopers-services-llp
+- Item date: 2026-12-04 (last update shown on page)
+- Headline: PricewaterhouseCoopers Services LLP, directory profile
+- Summary: Third-party directory profile matched by UEN. It shows a live partnership formed on 1 January 2009 at Marina One East Tower and links it to pwc.com/sg. No flags or scam reports were recorded at the update date. The profile is built from public data and has not been claimed.
+- Supports: R1 adverse (none found), A3 website (link to UEN)

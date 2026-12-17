@@ -1,0 +1,9 @@
+{"uen": "T16LL0706H", "focus": "all",
+ "website": {"url": "https://www.happier.sg/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/T16LL0706H/2026-12-17-all-website.md"},
+ "premises": {"seen": false, "detail": "the website pages read give phone, email and WhatsApp only, no address"},
+ "revenue": [{"min": null, "max": 1000000, "currency": "SGD", "year": null, "detail": "directory band below S$1 million; year and method unknown; matched by exact legal name, from a search result", "source": "SGPGrid", "estimate": true, "snapshot": "company-check/evidence/T16LL0706H/2026-12-17-all-sgpgrid.md"}],
+ "activity": [{"date": "2026-05-22", "what": "blog post on happier.sg about team bonding formats (brand match; operating entity not confirmed)", "snapshot": "company-check/evidence/T16LL0706H/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website shows the brand Happier Singapore, not the LLP name or UEN. RecordOwl gives the same site as the official website of a different LLP, Happy San LLP (T15LL1984B; 2026-12-17-all-recordowl-happy-san.md), so the operator is unconfirmed. Ask the company which entity contracts. Happy San's staff figures are not counted. No headcount, postings or sites found. MAS alert checked by web search only.",
+ "suspicious": []}

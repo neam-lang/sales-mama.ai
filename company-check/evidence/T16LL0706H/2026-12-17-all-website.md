@@ -1,0 +1,5 @@
+- URL: https://www.happier.sg/
+- Item date: 2026-05-22 (latest dated post on the page)
+- Headline: Happier Singapore homepage
+- Summary: Event and party planning site trading as Happier Singapore, offering entertainers, decor and corporate events. Copyright runs 2014 to 2026 and two blog posts are dated May 2026. The three pages read show no legal name, UEN, business address or team size, so which legal entity runs the site is not confirmed.
+- Supports: A3 website, A4 activity

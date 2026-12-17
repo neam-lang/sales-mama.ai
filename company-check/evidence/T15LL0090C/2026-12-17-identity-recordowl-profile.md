@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/iothing-llp
+- Item date: unknown (seen 2026-12-17)
+- Headline: RecordOwl profile of IOTHING LLP
+- Summary: A third-party directory, matched by UEN, shows the LLP live since January 2015 in electronics-related industrial design. It says the registered Midview City unit is a virtual office run by VOFFICE Service and shared by about 3,266 live entities. No website, job openings or government awards are listed.
+- Supports: P4 premises (virtual office), A3 website (none listed)

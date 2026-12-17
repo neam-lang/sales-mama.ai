@@ -1,0 +1,5 @@
+- URL: https://www.pwc.com/sg/en/tax-newsbites/assets/tax-newsbites-201505.pdf
+- Item date: 2015-05 (from the file name)
+- Headline: PwC Singapore tax newsletter, copyright notice
+- Summary: Seen only as a search-result excerpt; the PDF itself was not opened. The newsletter's copyright notice says the PwC name refers to PricewaterhouseCoopers Services LLP or, depending on context, the wider PwC network. This ties the exact legal name to the PwC Singapore website, though the document is old.
+- Supports: A3 website

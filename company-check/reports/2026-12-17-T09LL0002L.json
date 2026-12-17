@@ -1,0 +1,186 @@
+{
+  "query": "T09LL0002L",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T09LL0002L",
+  "name": "PRICEWATERHOUSECOOPERS SERVICES LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2009-01-01",
+  "ssic": "70209 ",
+  "address": "7 STRAITS VIEW #12-00 MARINA ONE EAST TOWER Singapore 018936",
+  "verdict": "Caution",
+  "score": 55,
+  "reasons": [
+    "Physical or virtual: 152 live entities share this address: corporate secretary or virtual office"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T09LL0002L by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-12-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2009-01-01 (18.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 01",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "152 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "PwC's Singapore office is at the registered address (7 Straits View, Marina One East Tower, Level 12) per a search excerpt of its office page; this LLP is not named there",
+      "source": "company-check/evidence/T09LL0002L/2026-12-17-identity-pwc-singapore-office.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "https://www.pwc.com/sg: identity not checked",
+      "source": "company-check/evidence/T09LL0002L/2026-12-17-identity-pwc-tax-newsbites-2015.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "T09LL0002L",
+    "focus": "all",
+    "website": {
+      "url": "https://www.pwc.com/sg",
+      "snapshot": "company-check/evidence/T09LL0002L/2026-12-17-identity-pwc-tax-newsbites-2015.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "PwC's Singapore office is at the registered address (7 Straits View, Marina One East Tower, Level 12) per a search excerpt of its office page; this LLP is not named there",
+      "snapshot": "company-check/evidence/T09LL0002L/2026-12-17-identity-pwc-singapore-office.md"
+    },
+    "mas_alert": false,
+    "notes": "One of several PwC Singapore entities; do not confuse with PricewaterhouseCoopers LLP (T09LL0001D). The PwC Singapore site refused page fetches, so whether it shows the legal name or UEN today is unknown; a search excerpt of a 2015 newsletter does name this LLP, and a UEN-matched scam.sg profile links it to the site. Staff and partner figures found are for PwC Singapore or PricewaterhouseCoopers LLP and were not counted. No headcount, revenue, site list, activity or job posting found naming this LLP. A trade article on PwC in Singapore (International Tax Review) surfaced but was not opened; nothing seen ties it to this LLP. The adverse and MAS results mean nothing surfaced in one web search by name; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises"
+    ]
+  }
+}

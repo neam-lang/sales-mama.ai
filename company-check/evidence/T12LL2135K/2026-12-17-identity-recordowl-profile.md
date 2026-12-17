@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/flex-healthcare-llp
+- Item date: unknown (seen 2026-12-17)
+- Headline: RecordOwl profile of FLEX HEALTHCARE LLP
+- Summary: A third-party directory, matched by UEN, shows the LLP live and says its registered unit at Midview City is a virtual office run by VOFFICE Service, shared by about 3,266 live entities. Its description mentions healthcare supply-chain services by Flex Logistics, and its website field points to an unrelated medical-equipment brand, so both look unreliable.
+- Supports: P4 premises (virtual office), A3 website (none reliable)

@@ -1,0 +1,196 @@
+{
+  "query": "T12LL1126K",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T12LL1126K",
+  "name": "KLOGE LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2012-07-06",
+  "ssic": "63203 ",
+  "address": "8 MARINA BOULEVARD #11-00 MARINA BAY FINANCIAL CENTRE Singapore 018981",
+  "verdict": "Likely legitimate",
+  "score": 65,
+  "reasons": [
+    "Physical or virtual: 87 live entities share this address: likely a registered-address service"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T12LL1126K by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-12-22",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2012-07-06 (14.4 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 01",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "87 live entities share this address: likely a registered-address service",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "contact page gives Level 11, 8 Marina Boulevard, matching the registered address; visits by appointment only",
+      "source": "company-check/evidence/T12LL1126K/2026-12-17-identity-cmfas-contact.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.cmfas.com.sg/ shows the UEN",
+      "source": "company-check/evidence/T12LL1126K/2026-12-17-identity-cmfas-contact.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. CMFAS Academy site is maintained: it comments on a regulator action of this date (the date is the event's, not the page edit's)",
+      "source": "company-check/evidence/T12LL1126K/2026-12-17-people-cmfas-home.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-09-30",
+        "what": "CMFAS Academy site is maintained: it comments on a regulator action of this date (the date is the event's, not the page edit's)",
+        "snapshot": "company-check/evidence/T12LL1126K/2026-12-17-people-cmfas-home.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "T12LL1126K",
+    "focus": "all",
+    "website": {
+      "url": "https://www.cmfas.com.sg/",
+      "shows_name": true,
+      "shows_uen": true,
+      "snapshot": "company-check/evidence/T12LL1126K/2026-12-17-identity-cmfas-contact.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "contact page gives Level 11, 8 Marina Boulevard, matching the registered address; visits by appointment only",
+      "snapshot": "company-check/evidence/T12LL1126K/2026-12-17-identity-cmfas-contact.md"
+    },
+    "mas_alert": false,
+    "notes": "The CMFAS Academy brand is owned by CMFAS EDTECH LLC (US); KLOGE LLP handles corporate sales, invoicing, customer service and collections. Legal name and UEN are on the contact page, not the home page. kloge.com redirects to this site. No headcount, job posting or revenue found. The premises evidence is the company's own contact page only. Adverse and MAS results mean nothing surfaced in web searches for Kloge and CMFAS Academy; the MAS list itself was not queried. A 2026 fraudulent CMFAS course reported in the news misused the names of IBF and MAS; the search result did not name this company.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}

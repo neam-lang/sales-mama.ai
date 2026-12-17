@@ -1,0 +1,5 @@
+- URL: https://brmstrategic.com/about-us.html
+- Item date: unknown (seen 2026-12-17)
+- Headline: BRM Strategic LLP website, about and contact pages
+- Summary: The site names BRM Strategic LLP in full and describes a quantity surveying firm focused on measurement and take-off for architects, owners and contractors. It claims BCA registration under QS-04. The contact page offers an email and a form but shows no address, phone or UEN. No staff number or dated project is given.
+- Supports: A3 website

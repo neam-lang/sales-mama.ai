@@ -1,0 +1,6 @@
+{"uen": "201923188E", "focus": "all", "date": "2026-12-17",
+ "premises": {"seen": false, "detail": "No business or map listing found for an operating office. A registry-based listing repeats the registered Collyer Quay address and says 1,039 other entities share it", "snapshot": "company-check/evidence/201923188E/2026-12-17-all-scamsg-listing.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No confirmed website found: idtechnovations.com only redirects to a /lander page and shows no company details, so it was not used. Scam.SG (matched by UEN) gives the former name ISBC Innovations; 2021 press items describe an RFID firm of that name setting up in Singapore (company-check/evidence/201923188E/2026-12-17-all-isbc-venture-block.md, company-check/evidence/201923188E/2026-12-17-all-isbc-hq-news.md), but give no UEN, and isbc.com was not checked. No job postings, headcount, revenue, sites or activity in the last 12 months found by name. Adverse searches were by current and former name; MAS Investor Alert List search for 'technovations' returned 0 results (company-check/evidence/201923188E/2026-12-17-all-mas-ial-search.md), former name not searched there.",
+ "suspicious": []}
