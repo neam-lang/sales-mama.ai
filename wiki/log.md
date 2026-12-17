@@ -404,3 +404,7 @@
 - [2026-12-17 15:12] check | praveen | company-check/197500601H | Likely legitimate (75/100)
 - [2026-12-17 15:12] check | praveen | company-check/197602460C | Caution (70/100)
 - [2026-12-17 15:12] check | praveen | company-check/197600505C | Likely legitimate (75/100)
+- [2026-12-17 15:12] check | praveen | company-check/197500753H | Caution (70/100)
+- [2026-12-17 15:12] check | praveen | company-check/197601505W | Caution (70/100)
+- [2026-12-17 15:12] check | praveen | company-check/197602479M | Caution (70/100)
+- [2026-12-17 15:12] check | praveen | company-check/197700323Z | Caution (70/100)

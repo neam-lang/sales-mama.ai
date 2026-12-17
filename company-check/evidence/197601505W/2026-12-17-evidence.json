@@ -1,0 +1,7 @@
+{"uen": "197601505W", "focus": "all",
+ "website": {"url": "https://www.weehoecheng.com", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/197601505W/2026-12-17-all-website.md"},
+ "premises": {"seen": false, "detail": "11 Loyang Walk is shown as the headquarters of Wee Hoe Cheng Chemicals Pte Ltd, a separately named company; no source seen places this entity's own operations there", "snapshot": "company-check/evidence/197601505W/2026-12-17-all-website.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website names Wee Hoe Cheng Chemicals Pte Ltd, not this legal entity; the shared name and address suggest a related company, but no source confirms it. Group-level only: Johor factory and Jakarta sales office belong to other entities. An Alibaba profile says the group started as Wee Hoe Cheng Pte Ltd (name match only). No headcount, revenue, dated recent activity or MyCareersFuture postings found. Adverse and MAS checks were by web search only.",
+ "suspicious": []}

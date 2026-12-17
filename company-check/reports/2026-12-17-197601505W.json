@@ -1,0 +1,190 @@
+{
+  "query": "197601505W",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197601505W",
+  "name": "WEE HOE CHENG PRIVATE LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1976-07-21",
+  "ssic": "10799 ",
+  "address": "NO. 11 LOYANG WALK Singapore 508794",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [
+    "Premises seen: 11 Loyang Walk is shown as the headquarters of Wee Hoe Cheng Chemicals Pte Ltd, a separately named company; no source seen places this entity's own operations there",
+    "Website identity: https://www.weehoecheng.com: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197601505W by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-05-12 (5 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-05-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1976-07-21 (50.4 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 50",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "6 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "11 Loyang Walk is shown as the headquarters of Wee Hoe Cheng Chemicals Pte Ltd, a separately named company; no source seen places this entity's own operations there",
+      "source": "company-check/evidence/197601505W/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.weehoecheng.com: name/UEN not shown",
+      "source": "company-check/evidence/197601505W/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "197601505W",
+    "focus": "all",
+    "website": {
+      "url": "https://www.weehoecheng.com",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/197601505W/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": false,
+      "detail": "11 Loyang Walk is shown as the headquarters of Wee Hoe Cheng Chemicals Pte Ltd, a separately named company; no source seen places this entity's own operations there",
+      "snapshot": "company-check/evidence/197601505W/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "The website names Wee Hoe Cheng Chemicals Pte Ltd, not this legal entity; the shared name and address suggest a related company, but no source confirms it. Group-level only: Johor factory and Jakarta sales office belong to other entities. An Alibaba profile says the group started as Wee Hoe Cheng Pte Ltd (name match only). No headcount, revenue, dated recent activity or MyCareersFuture postings found. Adverse and MAS checks were by web search only.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}

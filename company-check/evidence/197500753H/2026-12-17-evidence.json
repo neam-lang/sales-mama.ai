@@ -1,0 +1,10 @@
+{"uen": "197500753H", "focus": "all",
+ "premises": {"seen": false, "detail": "no operating premises found in public sources; registered address in postal sector 68 may be a residential block, so it was not searched", "snapshot": "company-check/evidence/197500753H/2026-12-17-all-directory.md"},
+ "headcount": [],
+ "revenue": [],
+ "sites": [],
+ "activity": [],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No website, news, job postings, staff or revenue figures found; only directory pages (UEN match). Whether the registered address is residential is unconfirmed, so only the postal sector is stored. Similarly named firms (e.g. Lim Air-Con Engineering Services) are different entities. MAS check was by web search only, no name hit; the live list was not viewed.",
+ "suspicious": []}
