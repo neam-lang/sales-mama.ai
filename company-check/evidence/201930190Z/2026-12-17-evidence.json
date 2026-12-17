@@ -1,0 +1,8 @@
+{"uen": "201930190Z", "focus": "all",
+ "website": {"url": "https://www.edoovo.com", "shows_name": true, "shows_uen": true, "snapshot": "company-check/evidence/201930190Z/2026-12-17-identity-privacy-policy.md"},
+ "premises": {"seen": true, "detail": "Registered address given on the company's own privacy policy (last updated 2022-11-17); the contact page shows no address and no independent listing was found", "snapshot": "company-check/evidence/201930190Z/2026-12-17-identity-privacy-policy.md"},
+ "activity": [{"date": "2026-10-12", "what": "Student app version 1.4.5 released under the exact legal name (App Store shows day and month; year inferred from version order)", "snapshot": "company-check/evidence/201930190Z/2026-12-17-people-app-store.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site footer says 'EDOOVO Pte. Ltd.' while the privacy policy names EDOOVO International Pte. Ltd. with this UEN; whether the footer is shorthand or another entity is not known. Classes are online and no physical centres were found. Latest blog post is 2024-04-23. No MyCareersFuture postings (web search only), headcount or revenue found. MAS alert list checked by web search only, not the live list.",
+ "suspicious": []}

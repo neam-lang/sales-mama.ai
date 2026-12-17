@@ -1,0 +1,8 @@
+{"uen": "201924080Z", "focus": "all",
+ "website": {"url": "https://www.marianslactationboost.com/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/201924080Z/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "third-party place listing shows the trading name Marian's Lactation Boost at the registered unit; listing date unknown", "snapshot": "company-check/evidence/201924080Z/2026-12-17-all-premises.md"},
+ "sites": [{"kind": "site", "name": "Marian's Lactation Boost", "area": "Jalan Lokam (postal sector 53)", "count": null, "source": "Wanderlog place listing", "snapshot": "company-check/evidence/201924080Z/2026-12-17-all-premises.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website uses the trading name only; the link to this UEN rests on name, products and the matching unit. Home and about pages read; the blog did not render and guessed contact and stockist pages returned 404, so dated activity and stockists are unknown. Site says founded 2015, before this company's UEN year of 2019. No job postings, headcount or revenue found. MAS list checked by web search only.",
+ "suspicious": []}

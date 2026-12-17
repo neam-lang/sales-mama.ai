@@ -1,0 +1,5 @@
+- URL: https://edoovo.com/privacy-policy/
+- Item date: 2022-11-17 (policy last updated)
+- Headline: EDOOVO privacy policy
+- Summary: The site's policy names EDOOVO International Pte. Ltd., company number 201930190Z, as the party responsible for data, and gives 2 MacTaggart Road #05-01, Khong Guan Building, for its data protection officer. Both match the register. The site footer instead carries "EDOOVO Pte. Ltd." with a 2026 copyright year.
+- Supports: A3 website, P4 premises

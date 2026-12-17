@@ -1,0 +1,194 @@
+{
+  "query": "201930190Z",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "201930190Z",
+  "name": "EDOOVO INTERNATIONAL PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2019-09-11",
+  "ssic": "85509 ONLINE TUITION AND ENRICHMENT SERVICES",
+  "address": "2 MACTAGGART ROAD #05-01 KHONG GUAN BUILDING Singapore 368078",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "201930190Z by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-03 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2019-09-11 (7.3 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 36",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "6 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Registered address given on the company's own privacy policy (last updated 2022-11-17); the contact page shows no address and no independent listing was found",
+      "source": "company-check/evidence/201930190Z/2026-12-17-identity-privacy-policy.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.edoovo.com shows the UEN",
+      "source": "company-check/evidence/201930190Z/2026-12-17-identity-privacy-policy.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. Student app version 1.4.5 released under the exact legal name (App Store shows day and month; year inferred from version order)",
+      "source": "company-check/evidence/201930190Z/2026-12-17-people-app-store.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-10-12",
+        "what": "Student app version 1.4.5 released under the exact legal name (App Store shows day and month; year inferred from version order)",
+        "snapshot": "company-check/evidence/201930190Z/2026-12-17-people-app-store.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "201930190Z",
+    "focus": "all",
+    "website": {
+      "url": "https://www.edoovo.com",
+      "shows_name": true,
+      "shows_uen": true,
+      "snapshot": "company-check/evidence/201930190Z/2026-12-17-identity-privacy-policy.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Registered address given on the company's own privacy policy (last updated 2022-11-17); the contact page shows no address and no independent listing was found",
+      "snapshot": "company-check/evidence/201930190Z/2026-12-17-identity-privacy-policy.md"
+    },
+    "mas_alert": false,
+    "notes": "Site footer says 'EDOOVO Pte. Ltd.' while the privacy policy names EDOOVO International Pte. Ltd. with this UEN; whether the footer is shorthand or another entity is not known. Classes are online and no physical centres were found. Latest blog post is 2024-04-23. No MyCareersFuture postings (web search only), headcount or revenue found. MAS alert list checked by web search only, not the live list.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}

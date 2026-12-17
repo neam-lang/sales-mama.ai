@@ -1,0 +1,5 @@
+- URL: https://edoovo.com/contact-us/
+- Item date: unknown
+- Headline: EDOOVO contact page
+- Summary: Lists a business enquiry email, a WhatsApp link and weekday office hours, but no street address, UEN or list of centres. The footer uses the name EDOOVO Pte. Ltd., not the registered name.
+- Supports: A3 website

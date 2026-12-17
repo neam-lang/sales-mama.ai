@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/q-digital-pte-ltd
+- Item date: unknown
+- Headline: Q Digital Pte. Ltd. directory listing (read from the search excerpt only)
+- Summary: The search excerpt matches the UEN, phone accessory retail and the Yishun registered unit, and says no social media presence was found. Its blurb calls the business a digital studio, which conflicts. When fetched, this URL showed a different company, Q-Digital Pte. Ltd. (UEN 201821866D), so nothing from the fetched page is used.
+- Supports: A3 website (none found), P4 premises (registry address only)

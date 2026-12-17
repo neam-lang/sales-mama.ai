@@ -1,0 +1,5 @@
+- URL: https://apps.apple.com/kr/app/edoovo-student/id1623770131
+- Item date: 2026-10-12 (latest version; page shows day and month only, year inferred from the version order)
+- Headline: EDOOVO - Student app listing (Apple App Store)
+- Summary: The listing names EDOOVO International Pte. Ltd. as provider. Version 1.4.5 is the latest, and ten releases follow the last one dated December 2025, which suggests regular maintenance through 2026. Match is by exact legal name.
+- Supports: A4 activity

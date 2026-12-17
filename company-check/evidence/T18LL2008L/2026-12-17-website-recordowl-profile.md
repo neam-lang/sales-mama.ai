@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/fu-xiang-funeral-services-llp
+- Item date: 2026-12-15 (record last changed, per the page)
+- Headline: Fu Xiang Funeral Services LLP profile (RecordOwl)
+- Summary: Third-party company directory, matched by UEN. Says no official website is listed, and links two Facebook pages. Describes funeral arrangements for several religions, cremation and burial bookings, embalming and tentage. Shows no news items and no job listings.
+- Supports: A3 website, A4 activity

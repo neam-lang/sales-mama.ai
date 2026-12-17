@@ -1,0 +1,5 @@
+- URL: https://thenewageparents.com/edoovo-online-learning-platform-for-kids/
+- Item date: unknown (refers to 2023 awards)
+- Headline: EDOOVO International, TNAP Awards 2023
+- Summary: Sponsored article stating that EDOOVO International Pte. Ltd. won a 2023 parenting-site education award for multi-subject online enrichment. Gives no staff numbers or address. Older than 12 months, so background only.
+- Supports: A4 activity (background)

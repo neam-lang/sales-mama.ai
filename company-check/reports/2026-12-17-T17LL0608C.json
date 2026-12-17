@@ -1,0 +1,218 @@
+{
+  "query": "T17LL0608C",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T17LL0608C",
+  "name": "EDUFIRST LEARNING CENTRE LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2017-03-25",
+  "ssic": "85609 ",
+  "address": "405C FERNVALE LANE #01-103 FERN SPRING Singapore 793405",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T17LL0608C by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-10-02",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2017-03-25 (9.7 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 79",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "8 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "the brand's own locations page lists the registered address, 405C Fernvale Lane #01-103, as its Sengkang 1 (Fernvale) branch",
+      "source": "company-check/evidence/T17LL0608C/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.edufirst.com.sg/ shows the legal name",
+      "source": "company-check/evidence/T17LL0608C/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. published a blog post on choosing a primary school tuition centre (own site)",
+      "source": "company-check/evidence/T17LL0608C/2026-12-17-all-website.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Fernvale, Sengkang (company site)",
+      "source": "company-check/evidence/T17LL0608C/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Fernvale, Sengkang (company site)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "EduFirst Sengkang 1 (Fernvale)",
+          "area": "Fernvale, Sengkang",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/T17LL0608C/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-11-20",
+        "what": "published a blog post on choosing a primary school tuition centre (own site)",
+        "snapshot": "company-check/evidence/T17LL0608C/2026-12-17-all-website.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "EduFirst Sengkang 1 (Fernvale)",
+        "area": "Fernvale, Sengkang",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/T17LL0608C/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "T17LL0608C",
+    "focus": "all",
+    "website": {
+      "url": "https://www.edufirst.com.sg/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T17LL0608C/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "the brand's own locations page lists the registered address, 405C Fernvale Lane #01-103, as its Sengkang 1 (Fernvale) branch",
+      "snapshot": "company-check/evidence/T17LL0608C/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "The site shows the brand name without 'LLP'; a third-party profile matched by UEN links the domain. The brand states 28 outlets, but not which entity runs each, and several related-looking entities share the registered unit (EDUFIRST LC, ED1 to ED4 Pte Ltd, EDONE LLP), so only the outlet at the registered address is counted. One unverified anonymous Glassdoor review (2025-12, brand name only) criticises pay transparency; not counted as adverse. Job listings under the LLP's name were older than 12 months or undated, so not counted. No staff number or revenue found. The MAS check was a web search only; the list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}
