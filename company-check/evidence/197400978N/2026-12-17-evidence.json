@@ -1,0 +1,9 @@
+{"uen": "197400978N", "focus": "all",
+ "website": {"url": "https://www.shcp.com.sg", "snapshot": "company-check/evidence/197400978N/2026-12-17-all-website.md"},
+ "premises": {"seen": false, "detail": "industrial address at Tanjong Penjuru (postal sector 60) given only by third-party profiles; no contact page or map listing read", "snapshot": "company-check/evidence/197400978N/2026-12-17-all-profile-risk.md"},
+ "headcount": [],
+ "activity": [{"date": "2026-04", "what": "US import records list vinyl ester resin shipments from Singapore Highpolymer Chemical, Jan-Apr 2026 (trade-data snippet, name match)", "snapshot": "company-check/evidence/197400978N/2026-12-17-all-activity-trade.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Website content could not be read (security filter / minimal page), so shows_name and shows_uen are unknown. JobStreet company page exists (403 on fetch) so no size band taken. No MyCareersFuture postings surfaced via search. Scam.sg lists 33 ACRA officers, which is not headcount.",
+ "suspicious": []}

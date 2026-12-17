@@ -1,0 +1,9 @@
+{"uen": "197400947E", "focus": "all",
+ "website": {"url": "https://www.jickson.com", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197400947E/2026-12-17-all-website.md"},
+ "premises": {"seen": false, "detail": "website shows phone and email but no street address; only third-party directories give the Loyang Industrial Estate registered address", "snapshot": "company-check/evidence/197400947E/2026-12-17-all-profile-risk.md"},
+ "headcount": [],
+ "activity": [],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site shows 'Jickson Corporation' without the 'Private Limited' suffix; it says Jickson is a wholly owned subsidiary tied to Pacific Packaging (Far East) Pte Ltd (UEN 197001041K, a separate entity). A Senior/Sales Manager (Major Retail) job ad was seen on jobleads.com but its date and employer UEN were not confirmed, so not counted. No MyCareersFuture postings surfaced via search.",
+ "suspicious": []}
