@@ -823,3 +823,7 @@
 - [2026-12-17 17:03] check | praveen | company-check/202597111D | Caution (70/100)
 - [2026-12-17 17:03] check | praveen | company-check/202555691M | Caution (70/100)
 - [2026-12-17 17:03] check | praveen | company-check/202619430M | Caution (60/100)
+- [2026-12-17 17:03] check | praveen | company-check/202554581H | Caution (70/100)
+- [2026-12-17 17:03] check | praveen | company-check/53515029J | Caution (70/100)
+- [2026-12-17 17:03] check | praveen | company-check/202624937W | Caution (60/100)
+- [2026-12-17 17:03] check | praveen | company-check/202629608H | Caution (60/100)

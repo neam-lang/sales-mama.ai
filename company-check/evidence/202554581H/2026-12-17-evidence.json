@@ -1,0 +1,6 @@
+{"uen": "202554581H", "focus": "all",
+ "premises": {"seen": false, "detail": "no business or map listing for this company found in search; a third-party directory counts 2,290 other entities at the registered address", "snapshot": "company-check/evidence/202554581H/2026-12-17-all-scamsg-profile.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No website, job postings, headcount, revenue, sites or activity found. Grange Logistics Ltd in the UK has no confirmed link and was not counted. Adverse and MAS checks were web searches by name; the live MAS list was not queried.",
+ "suspicious": []}
