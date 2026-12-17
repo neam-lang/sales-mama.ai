@@ -1,0 +1,5 @@
+{"uen": "202631508C", "focus": "all",
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Likely but unconfirmed website: sequence.sg has a Business Brokerage unit at the same address, but the pages read (home, brokerage, about, terms of use) name only Sequence Business Services Pte. Ltd. (UEN 202346260R), a different company, and never this entity or its UEN. It is therefore not recorded as this company's website, and its listing and mandate figures are not counted. The site says its brokerage platform is coming soon and that it is not regulated by MAS. This entity was incorporated 2026-07-11; no headcount, job postings, revenue, sites or dated activity found for it. RecordOwl counts 50 other live entities at the registered unit, which suggests a registered office. Adverse news was checked by name through web search only; the MAS alert list search returned no entry for the name. Snapshots: 2026-12-17-all-sequence-sg-brokerage-page.md, 2026-12-17-all-recordowl-listing.md, 2026-12-17-all-recordowl-same-unit-company.md, 2026-12-17-all-mas-alert-search.md.",
+ "suspicious": []}

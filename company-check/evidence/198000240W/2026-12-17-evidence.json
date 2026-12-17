@@ -1,0 +1,9 @@
+{
+  "uen": "198000240W",
+  "focus": "all",
+  "activity": [{"date": "2026-06-02", "what": "Listed as a 100% Singapore subsidiary of SGX-listed The Hour Glass Limited at 31 March 2026, under retail and distribution of watches and jewellery (parent's FY2026 annual report, note 16). This is a listing in the parent's accounts, not evidence of the company's own trading.", "snapshot": "company-check/evidence/198000240W/2026-12-17-people-hour-glass-ar2026.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Parent link matched by exact legal name and watch-retail activity; the report shows no UEN. No website of its own, operating premises, job postings, headcount, revenue or outlets found for this entity. The registered Cecil Street address was not confirmed by any page read; the parent's registered office is 302 Orchard Road. Group context only, not this entity: the parent's FY2026 report states 228 employees in its Singapore operations at 31 March 2026, and its boutiques were not linked to this company by any page read. The S$500,000 in the report is the parent's carrying value of its investment, not revenue. Adverse search was by name only and found nothing about this company. The MAS result means no entry surfaced in web search; the list itself was not queried. Look-alike sites: none surfaced, but no dedicated search was run.",
+  "suspicious": []
+}

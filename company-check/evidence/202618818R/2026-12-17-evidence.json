@@ -1,0 +1,8 @@
+{"uen": "202618818R", "focus": "all",
+ "website": {"url": "https://whimsigirl.sg", "shows_name": true, "shows_uen": true, "snapshot": "company-check/evidence/202618818R/2026-12-17-all-whimsigirl-terms.md"},
+ "premises": {"seen": false, "detail": "the store's terms give the registered unit, which a directory identifies as a virtual office shared by 592 live entities", "snapshot": "company-check/evidence/202618818R/2026-12-17-all-recordowl-listing.md"},
+ "activity": [{"date": "2026-12-15", "what": "Singapore online store is live in SGD; its privacy policy was last updated on this date", "snapshot": "company-check/evidence/202618818R/2026-12-17-all-whimsigirl-store.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Trades as Whimsigirl; the link is confirmed by legal name and UEN in the store's terms of service (not on the home or contact page). Incorporated 2026-04-28. The brand is Malaysian and has had shops in Kuala Lumpur, which are not this entity's sites; a Malaysian sister business is likely but its legal name was not found. No Singapore headcount, job postings, revenue or physical outlet found. Not on the MOM demerit points list accurate as at 2026-12-17 (checked by UEN and name). Other adverse checks and the MAS alert list were through web search only, by legal name and by Whimsigirl; the MAS list itself was not queried. Scam reports about similarly named stores such as Whimsyard are about other sites. Other snapshots: 2026-12-17-all-whimsigirl-brand.md, 2026-12-17-all-mom-demerit-list.md.",
+ "suspicious": []}

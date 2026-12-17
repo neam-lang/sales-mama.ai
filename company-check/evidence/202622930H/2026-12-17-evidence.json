@@ -1,0 +1,6 @@
+{"uen": "202622930H", "focus": "all",
+ "premises": {"seen": true, "detail": "registered unit is the corporate office shown on UOL Group's contact page; this entity is not named there", "snapshot": "company-check/evidence/202622930H/2026-12-17-all-uol-contact.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Appears to be a development vehicle of SGX-listed UOL Group: UOL's Rule 706A filing for the period to 2026-06-30 lists it (seen through search results only; the shareholding split was not visible). No website of its own, headcount, job postings, revenue, project site or activity found; no land award or project could be tied to this entity, so UOL group projects are not counted. Other Secure Venture Development companies (Horizon, Breeze, Dandelion, Alexandra, No. 1) are separate entities. Adverse news and the MAS alert list were checked by name through web search only; the search did not return the MAS list entries themselves. Other snapshots: 2026-12-17-all-uol-706a.md, 2026-12-17-all-recordowl-listing.md, 2026-12-17-all-scamsg-listing.md.",
+ "suspicious": []}

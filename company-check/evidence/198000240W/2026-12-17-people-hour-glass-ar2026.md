@@ -1,0 +1,5 @@
+- URL: https://img.thehourglass.com/uploads/2026/06/FY2026_Annual-Report-1.pdf
+- Item date: 2026-06-02 (accounts authorised for issue; released on SGX 2026-06-29)
+- Headline: The Hour Glass Limited Annual Report 2026, note 16, investment in subsidiaries (page 113)
+- Summary: Lists Dynasty Watch Pte Ltd, Singapore, as 100% held by the listed parent at 31 March 2026 and 2025. It is grouped under retail and distribution of watches, jewellery and related products, with a carrying value of S$500,000. No revenue, staff or boutiques are given for the subsidiary. Matched by exact legal name; no UEN shown.
+- Supports: A4 activity (group ownership context)

@@ -1,0 +1,184 @@
+{
+  "query": "198000240W",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "198000240W",
+  "name": "DYNASTY WATCH PTE LTD",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1980-01-19",
+  "ssic": "47733 ",
+  "address": "138 CECIL STREET #18-00 CECIL COURT Singapore 069538",
+  "verdict": "Caution",
+  "score": 40,
+  "reasons": [
+    "Annual return: last filed 2025-09-08; more than 13 months before the 2026-10-14 data",
+    "Physical or virtual: 107 live entities share this address: corporate secretary or virtual office"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "198000240W by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "fail",
+      "detail": "last filed 2025-09-08; more than 13 months before the 2026-10-14 data",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-10-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1980-01-19 (46.9 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 06",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "107 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. Listed as a 100% Singapore subsidiary of SGX-listed The Hour Glass Limited at 31 March 2026, under retail and distribution of watches and jewellery (parent's FY2026 annual report, note 16). This is a listing in the parent's accounts, not evidence of the company's own trading.",
+      "source": "company-check/evidence/198000240W/2026-12-17-people-hour-glass-ar2026.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-06-02",
+        "what": "Listed as a 100% Singapore subsidiary of SGX-listed The Hour Glass Limited at 31 March 2026, under retail and distribution of watches and jewellery (parent's FY2026 annual report, note 16). This is a listing in the parent's accounts, not evidence of the company's own trading.",
+        "snapshot": "company-check/evidence/198000240W/2026-12-17-people-hour-glass-ar2026.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "198000240W",
+    "focus": "all",
+    "mas_alert": false,
+    "notes": "Parent link matched by exact legal name and watch-retail activity; the report shows no UEN. No website of its own, operating premises, job postings, headcount, revenue or outlets found for this entity. The registered Cecil Street address was not confirmed by any page read; the parent's registered office is 302 Orchard Road. Group context only, not this entity: the parent's FY2026 report states 228 employees in its Singapore operations at 31 March 2026, and its boutiques were not linked to this company by any page read. The S$500,000 in the report is the parent's carrying value of its investment, not revenue. Adverse search was by name only and found nothing about this company. The MAS result means no entry surfaced in web search; the list itself was not queried. Look-alike sites: none surfaced, but no dedicated search was run.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert"
+    ]
+  }
+}
