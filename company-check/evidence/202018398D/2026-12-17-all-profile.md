@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/202018398D/kasa-singapore-pte-ltd
+- Item date: 2026-10-07 (status date on the page)
+- Headline: Directory profile for Kasa Singapore Pte. Ltd.
+- Summary: Unclaimed directory profile, matched by UEN. No user reports or flags were recorded, and no website or job listings are shown. It says 347 other entities share the registered Guoco Tower address, which it describes as typical of serviced offices.
+- Supports: P4 premises, R1 adverse (none recorded)

@@ -1,0 +1,183 @@
+{
+  "query": "202037603W",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202037603W",
+  "name": "ARK CHARTERING PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2020-11-20",
+  "ssic": "50021 ",
+  "address": "7500A BEACH ROAD #05-319 THE PLAZA Singapore 199591",
+  "verdict": "Caution",
+  "score": 55,
+  "reasons": [
+    "Physical or virtual: 228 live entities share this address: corporate secretary or virtual office",
+    "Premises seen: no operating office seen; the registered unit at The Plaza is shared with many registered entities and one directory says it may be a virtual or registered-office address"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202037603W by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-06 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2020-11-20 (6.1 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 19",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "228 live entities share this address: corporate secretary or virtual office",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "no operating office seen; the registered unit at The Plaza is shared with many registered entities and one directory says it may be a virtual or registered-office address",
+      "source": "company-check/evidence/202037603W/2026-12-17-identity-recordowl-profile.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "202037603W",
+    "focus": "all",
+    "premises": {
+      "seen": false,
+      "detail": "no operating office seen; the registered unit at The Plaza is shared with many registered entities and one directory says it may be a virtual or registered-office address",
+      "snapshot": "company-check/evidence/202037603W/2026-12-17-identity-recordowl-profile.md"
+    },
+    "mas_alert": false,
+    "notes": "No company website, news, dated activity, headcount, revenue, operating site or MyCareersFuture posting found; only third-party directory profiles. Directories disagree on how many entities share the address (238 live per RecordOwl, about 2,700 per scam.sg). Ark Tankers Pte Ltd and ARC Ship Management & Chartering Pte. Ltd. are different companies and were not counted. The adverse and MAS results mean nothing surfaced in web searches by name; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises"
+    ]
+  }
+}

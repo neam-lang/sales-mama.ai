@@ -1,0 +1,214 @@
+{
+  "query": "202033662W",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202033662W",
+  "name": "TAYLOR MARITIME PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2020-10-22",
+  "ssic": "52226 PROVISION OF COMMERCIAL AND OPERATIONAL SHIP MANAGEMENT SERVICES",
+  "address": "23 CHURCH STREET #07-00 CAPITAL SQUARE Singapore 049481",
+  "verdict": "Caution",
+  "score": 55,
+  "reasons": [
+    "Physical or virtual: 45 live entities share this address: likely a registered-address service",
+    "Website identity: https://taylormaritime.com/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202033662W by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2025-10-28 (12 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-10-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2020-10-22 (6.2 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 04",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "45 live entities share this address: likely a registered-address service",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "group's Singapore office at Capital Square level 7, 23 Church Street, matching the registered building and floor; the page does not say which entity occupies it",
+      "source": "company-check/evidence/202033662W/2026-12-17-identity-taylormaritime-contact.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://taylormaritime.com/: name/UEN not shown",
+      "source": "company-check/evidence/202033662W/2026-12-17-identity-taylormaritime-contact.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Church Street (postal sector 04) (group website)",
+      "source": "company-check/evidence/202033662W/2026-12-17-identity-taylormaritime-contact.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Church Street (postal sector 04) (group website)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "Taylor Maritime Singapore office, Capital Square",
+          "area": "Church Street (postal sector 04)",
+          "count": null,
+          "source": "group website",
+          "snapshot": "company-check/evidence/202033662W/2026-12-17-identity-taylormaritime-contact.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "Taylor Maritime Singapore office, Capital Square",
+        "area": "Church Street (postal sector 04)",
+        "count": null,
+        "source": "group website",
+        "snapshot": "company-check/evidence/202033662W/2026-12-17-identity-taylormaritime-contact.md"
+      }
+    ],
+    "uen": "202033662W",
+    "focus": "all",
+    "website": {
+      "url": "https://taylormaritime.com/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202033662W/2026-12-17-identity-taylormaritime-contact.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "group's Singapore office at Capital Square level 7, 23 Church Street, matching the registered building and floor; the page does not say which entity occupies it",
+      "snapshot": "company-check/evidence/202033662W/2026-12-17-identity-taylormaritime-contact.md"
+    },
+    "mas_alert": false,
+    "notes": "Important context: the London-listed Taylor Maritime Limited announced on 2026-03-20 that it is selling its assets and winding down (snapshot 2026-12-17-people-group-wind-down.md); no source says what happens to this Singapore company. The site is the group's and names the parent, not this Pte. Ltd.; the link rests on the name plus the matching address and floor, and no source read states the ownership. Directories also list a separate Taylor Maritime (SG) Pte Ltd at Millenia Tower, which was not counted. No headcount, revenue, entity-level activity or MyCareersFuture posting found; the JobStreet page did not load. The adverse and MAS results mean nothing surfaced in web searches by name; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

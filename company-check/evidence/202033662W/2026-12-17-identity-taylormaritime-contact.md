@@ -1,0 +1,5 @@
+- URL: https://taylormaritime.com/contact
+- Item date: unknown (seen 2026-12-17)
+- Headline: Taylor Maritime group contact page
+- Summary: The shipping group's site lists a Singapore office on level 7 of Capital Square, 23 Church Street, which matches the registered building and floor. It names the listed parent, Taylor Maritime Limited, but not the Singapore private company. A subsidiary, Island View Shipping, is shown at the same Singapore address.
+- Supports: A3 website, P4 premises, S2 sites

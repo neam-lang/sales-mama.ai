@@ -1,0 +1,7 @@
+{"uen": "201936560W", "focus": "all", "date": "2026-12-17",
+ "premises": {"seen": false, "detail": "No company page, business listing or map listing shows an operating office; only registry-based listings repeat the registered Uni-Tech Centre address", "snapshot": "company-check/evidence/201936560W/2026-12-17-all-recordowl-listing.md"},
+ "activity": [{"date": "2026-09", "what": "Moved its registered office to Uni-Tech Centre, per RecordOwl (third-party registry data, matched by UEN)", "snapshot": "company-check/evidence/201936560W/2026-12-17-all-recordowl-listing.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No website found: staffbeyond.com belongs to an unrelated US company, Staff Beyond LLC. RecordOwl lists a Facebook page, which was not opened, and a live MOM employment agency licence, 20C0143, with no demerit points; this was not confirmed on the MOM directory. Its placement counts are workers placed with clients, not the company's own headcount. No headcount, revenue, sites or job postings found by name. Adverse searches were by name; the Scam.SG listing, matched by UEN, shows no reports (company-check/evidence/201936560W/2026-12-17-all-scamsg-listing.md). MAS Investor Alert List search for 'staffbeyond' returned 0 results (company-check/evidence/201936560W/2026-12-17-all-mas-ial-search.md).",
+ "suspicious": []}

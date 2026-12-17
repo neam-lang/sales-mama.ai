@@ -1,0 +1,5 @@
+- URL: https://edgeprop.sg/property-news/kasa-gets-ready-launch-fractional-investing-singapore-properties
+- Item date: 2022-04-22
+- Headline: Kasa gets ready to launch fractional investing of Singapore properties
+- Summary: Property news reports that Kasa Singapore held MAS capital markets services and recognised market operator licences and planned fractional property offerings for accredited and institutional investors. Matched by name, not UEN. Whether the licences are still held was not confirmed.
+- Supports: A4 activity (older than 12 months, context only)

@@ -1,0 +1,9 @@
+{
+  "uen": "202037603W",
+  "focus": "all",
+  "premises": {"seen": false, "detail": "no operating office seen; the registered unit at The Plaza is shared with many registered entities and one directory says it may be a virtual or registered-office address", "snapshot": "company-check/evidence/202037603W/2026-12-17-identity-recordowl-profile.md"},
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "No company website, news, dated activity, headcount, revenue, operating site or MyCareersFuture posting found; only third-party directory profiles. Directories disagree on how many entities share the address (238 live per RecordOwl, about 2,700 per scam.sg). Ark Tankers Pte Ltd and ARC Ship Management & Chartering Pte. Ltd. are different companies and were not counted. The adverse and MAS results mean nothing surfaced in web searches by name; the MAS list itself was not queried.",
+  "suspicious": []
+}

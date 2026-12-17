@@ -1,0 +1,191 @@
+{
+  "query": "201936560W",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "201936560W",
+  "name": "STAFFBEYOND AGENCY SERVICES PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2019-10-31",
+  "ssic": "78104 ",
+  "address": "55 TOH GUAN ROAD EAST #3-06 UNI-TECH CENTRE Singapore 608601",
+  "verdict": "Likely legitimate",
+  "score": 60,
+  "reasons": [
+    "Physical or virtual: 25 live entities share this address: likely a registered-address service",
+    "Premises seen: No company page, business listing or map listing shows an operating office; only registry-based listings repeat the registered Uni-Tech Centre address"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "201936560W by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-22 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2019-10-31 (7.1 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 60",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "warn",
+      "detail": "25 live entities share this address: likely a registered-address service",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "No company page, business listing or map listing shows an operating office; only registry-based listings repeat the registered Uni-Tech Centre address",
+      "source": "company-check/evidence/201936560W/2026-12-17-all-recordowl-listing.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. Moved its registered office to Uni-Tech Centre, per RecordOwl (third-party registry data, matched by UEN)",
+      "source": "company-check/evidence/201936560W/2026-12-17-all-recordowl-listing.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-09",
+        "what": "Moved its registered office to Uni-Tech Centre, per RecordOwl (third-party registry data, matched by UEN)",
+        "snapshot": "company-check/evidence/201936560W/2026-12-17-all-recordowl-listing.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "201936560W",
+    "focus": "all",
+    "date": "2026-12-17",
+    "premises": {
+      "seen": false,
+      "detail": "No company page, business listing or map listing shows an operating office; only registry-based listings repeat the registered Uni-Tech Centre address",
+      "snapshot": "company-check/evidence/201936560W/2026-12-17-all-recordowl-listing.md"
+    },
+    "mas_alert": false,
+    "notes": "No website found: staffbeyond.com belongs to an unrelated US company, Staff Beyond LLC. RecordOwl lists a Facebook page, which was not opened, and a live MOM employment agency licence, 20C0143, with no demerit points; this was not confirmed on the MOM directory. Its placement counts are workers placed with clients, not the company's own headcount. No headcount, revenue, sites or job postings found by name. Adverse searches were by name; the Scam.SG listing, matched by UEN, shows no reports (company-check/evidence/201936560W/2026-12-17-all-scamsg-listing.md). MAS Investor Alert List search for 'staffbeyond' returned 0 results (company-check/evidence/201936560W/2026-12-17-all-mas-ial-search.md).",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises"
+    ]
+  }
+}

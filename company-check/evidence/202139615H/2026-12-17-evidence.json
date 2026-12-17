@@ -1,0 +1,7 @@
+{"uen": "202139615H", "focus": "all",
+ "website": {"url": "https://polemos.io", "snapshot": "company-check/evidence/202139615H/2026-12-17-all-recordowl-listing.md"},
+ "premises": {"seen": false, "detail": "no operating premises seen; the directory page counts 203 live entities at the registered unit, which suggests a shared or registered-office address", "snapshot": "company-check/evidence/202139615H/2026-12-17-all-recordowl-listing.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "polemos.io comes from the directory page; neither it nor the www address resolved on 2026-12-17, so name and UEN display are unknown. No activity found in the last 12 months; the latest item found is the June 2025 token launch (2026-12-17-all-token-launch.md), under the brand name only. A search snippet of an investor's jobs page gives the Polemos brand 11-50 employees, undated and not tied to this entity; the page itself returned 404. Sources disagree on headquarters (Singapore or Sydney). No MyCareersFuture postings or revenue found. Adverse and MAS alert list checked by name through web search only.",
+ "suspicious": []}

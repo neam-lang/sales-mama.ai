@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/202033662W/taylor-maritime-pte-ltd
+- Item date: 2026-12-04 (last scan shown on page)
+- Headline: Taylor Maritime Pte. Ltd., directory profile
+- Summary: Third-party directory profile matched by UEN. It shows a live company incorporated on 22 October 2020 with no former names. No flags or scam reports were recorded at the scan date. The profile is unclaimed and links no website.
+- Supports: R1 adverse (none found)

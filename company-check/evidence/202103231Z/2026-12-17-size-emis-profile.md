@@ -1,0 +1,5 @@
+- URL: https://www.emis.cn/php/company-profile/SG/Singapore_Intelligent_Logistics_Technology_Pte_Ltd_en_16584445.html
+- Item date: 2026-10-14 (last updated date on the page)
+- Headline: EMIS profile of Singapore Intelligent Logistics Technology Pte. Ltd.
+- Summary: A business database, matched by name and address, describes the company as building software and data tools for logistics and supply chains. It shows net sales down 2.17% in its latest figures, for 2025. The sales amount and staff number are only in the paid report, and no website is listed.
+- Supports: S1 revenue (trend only, no amount)

@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/singapore-intelligent-logistics-technology-pte-ltd
+- Item date: unknown (seen 2026-12-17)
+- Headline: RecordOwl profile of SINGAPORE INTELLIGENT LOGISTICS TECHNOLOGY PTE. LTD.
+- Summary: A third-party directory, matched by UEN, shows a live company incorporated in January 2021 in general wholesale with IT consultancy as a second activity. It moved to the Peninsula Plaza unit in July 2026. The directory says this may be a virtual or registered-office address, shared by 517 live entities. No website or jobs are listed.
+- Supports: P4 premises (possible virtual office)

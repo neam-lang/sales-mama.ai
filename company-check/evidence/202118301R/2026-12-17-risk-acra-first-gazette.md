@@ -1,0 +1,5 @@
+- URL: https://isomer-user-content.by.gov.sg/277/2eefd682-eeb0-44f8-902c-be6a2841b13f/First%20Gazette%20Company%201%20to%2016%20November%202026.pdf
+- Item date: 2026-11-03
+- Headline: ACRA first gazette notification, striking off, 1 to 16 November 2026
+- Summary: The official notice lists CAR CHILLI PTE. LTD., matched by UEN, among companies to be struck off the register 60 days after publication on 3 November 2026. It is in the section 344A group, the route used when a company itself applies. No reason is given.
+- Supports: R1 adverse (registry status context, not misconduct)

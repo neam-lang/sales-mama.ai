@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/202022433G/resource-storm-global-pte-ltd
+- Item date: 2026-09-17 (status date on the page)
+- Headline: Directory profile for Resource Storm Global Pte. Ltd.
+- Summary: Unclaimed directory profile, matched by UEN. No user reports, reviews or flags were recorded and no contact channel is listed. It says 2,185 other entities share the registered Cecil Street address, which it describes as common for serviced or registered-office arrangements.
+- Supports: P4 premises, R1 adverse (none recorded)

@@ -1,0 +1,5 @@
+- URL: https://prnewswire.com/apac/news-releases/car-chilli-and-lylodrive-partners-to-enhance-car-sharing-options-in-singapore-302081098.html
+- Item date: 2024-03-06
+- Headline: Car Chilli and LyloDrive partner on car sharing in Singapore
+- Summary: A joint release says LyloDrive would place 100 cars on the Car Chilli app at first, then 300, at public parking locations. The cars are the partner's, not this company's. This is the latest activity found.
+- Supports: A4 activity (older than 12 months)

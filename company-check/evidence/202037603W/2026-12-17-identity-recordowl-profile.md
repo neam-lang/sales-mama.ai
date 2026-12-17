@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/ark-chartering-pte-ltd
+- Item date: 2026-11-05 (record last changed)
+- Headline: Ark Chartering Pte. Ltd., RecordOwl profile
+- Summary: Third-party directory profile matched by UEN. The company is live, founded in November 2020, and its main activity changed in August 2024 to ship chartering with crew (freight). The page warns that The Plaza unit may be a virtual or registered-office address. No website or news is listed.
+- Supports: A3 website (none listed), P4 premises

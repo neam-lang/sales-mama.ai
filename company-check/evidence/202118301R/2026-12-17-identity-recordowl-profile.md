@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/car-chilli-pte-ltd
+- Item date: unknown (seen 2026-12-17)
+- Headline: RecordOwl profile of CAR CHILLI PTE. LTD.
+- Summary: A third-party directory, matched by UEN, shows the company incorporated in May 2021 and now gazetted to be struck off. It names carchilli.com as the website and describes a car-sharing app. The registered Goldhill Plaza unit is shared by 230 other live entities, so it may be only a registered-office address.
+- Supports: A3 website, P4 premises (possible virtual office)

@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/202037603W/ark-chartering-pte-ltd
+- Item date: 2026-09-17 (last scan shown on page)
+- Headline: Ark Chartering Pte. Ltd., directory profile
+- Summary: Third-party directory profile matched by UEN. It shows a live company with no former names, no website and no flags at the scan date. It says about 2,700 other registered entities list the same address, which is common for serviced offices.
+- Supports: R1 adverse (none found), P4 premises

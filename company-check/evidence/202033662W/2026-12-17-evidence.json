@@ -1,0 +1,11 @@
+{
+  "uen": "202033662W",
+  "focus": "all",
+  "website": {"url": "https://taylormaritime.com/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202033662W/2026-12-17-identity-taylormaritime-contact.md"},
+  "premises": {"seen": true, "detail": "group's Singapore office at Capital Square level 7, 23 Church Street, matching the registered building and floor; the page does not say which entity occupies it", "snapshot": "company-check/evidence/202033662W/2026-12-17-identity-taylormaritime-contact.md"},
+  "sites": [{"kind": "office", "name": "Taylor Maritime Singapore office, Capital Square", "area": "Church Street (postal sector 04)", "count": null, "source": "group website", "snapshot": "company-check/evidence/202033662W/2026-12-17-identity-taylormaritime-contact.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Important context: the London-listed Taylor Maritime Limited announced on 2026-03-20 that it is selling its assets and winding down (snapshot 2026-12-17-people-group-wind-down.md); no source says what happens to this Singapore company. The site is the group's and names the parent, not this Pte. Ltd.; the link rests on the name plus the matching address and floor, and no source read states the ownership. Directories also list a separate Taylor Maritime (SG) Pte Ltd at Millenia Tower, which was not counted. No headcount, revenue, entity-level activity or MyCareersFuture posting found; the JobStreet page did not load. The adverse and MAS results mean nothing surfaced in web searches by name; the MAS list itself was not queried.",
+  "suspicious": []
+}

@@ -1,0 +1,5 @@
+- URL: https://www.emis.cn/php/company-profile/SG/Ark_Chartering_Pte_Ltd_en_14824049.html
+- Item date: 2026-07-14 (profile updated)
+- Headline: Ark Chartering Pte. Ltd., EMIS profile
+- Summary: Third-party business profile matched by name, address and incorporation date; no UEN was seen. It describes deep sea freight as the main activity. Staff numbers and financial values are sold in a paid report and were not seen. No website is listed.
+- Supports: A3 website (none listed)

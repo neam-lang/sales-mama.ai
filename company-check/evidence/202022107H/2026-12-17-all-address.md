@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/red-dot-networks-technologies-pte-ltd
+- Item date: unknown (mentions changes up to 2026-07); read 2026-12-17
+- Headline: Directory entry for Red Dot Networks & Technologies Pte. Ltd.
+- Summary: Directory entry, matched by UEN, says the registered Paya Lebar Square unit is a virtual office run by VOffice Singapore and shared with about 12,300 other entities. It lists no website and no open jobs.
+- Supports: P4 premises

@@ -1,0 +1,13 @@
+{
+  "uen": "202103231Z",
+  "focus": "all",
+  "premises": {
+    "seen": false,
+    "detail": "a directory says the registered unit may be a virtual or registered-office address, shared by 517 live entities; no operating premises found",
+    "snapshot": "company-check/evidence/202103231Z/2026-12-17-identity-recordowl-profile.md"
+  },
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "No website found. No headcount, revenue amount, job postings, operating sites or activity within 12 months found. EMIS shows only a 2.17% fall in net sales (2025 figures), with the amount behind a paid report (snapshot company-check/evidence/202103231Z/2026-12-17-size-emis-profile.md). Adverse and MAS results mean nothing surfaced in web searches by name; the MAS list itself was not queried.",
+  "suspicious": []
+}

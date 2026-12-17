@@ -1,0 +1,5 @@
+- URL: https://taylormaritime.com/
+- Item date: 2026-03-20
+- Headline: Taylor Maritime Limited notice of managed realisation
+- Summary: The London-listed group announced that it will sell its remaining assets, return capital to shareholders, wind down operations and make no new investments, effective 20 March 2026. The notice is about the group parent. It does not name the Singapore company or say what happens to it.
+- Supports: A4 activity (group context only)

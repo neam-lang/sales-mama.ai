@@ -1,0 +1,5 @@
+- URL: https://prnewswire.com/apac/news-releases/introducing-car-chilli-singapores-latest-car-sharing-app-301899541.html
+- Item date: 2023-08-14
+- Headline: Introducing Car Chilli, Singapore's latest car sharing app
+- Summary: The company's own release announces its car-sharing app, live in Jurong, Hougang, Serangoon and Sengkang, with a seven-figure investment raised. The fleet of over 100 cars belongs to the parent rental business. It links to carchilli.com. No staff number or revenue is given.
+- Supports: A3 website, A4 activity (older than 12 months)

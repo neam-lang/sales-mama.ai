@@ -1,0 +1,8 @@
+{"uen": "201932304K", "focus": "all", "date": "2026-12-17",
+ "website": {"url": "https://www.ssstc.com/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/201932304K/2026-12-17-all-ssstc-site.md"},
+ "premises": {"seen": true, "detail": "The group contact page lists a Singapore office at the registered Republic Plaza unit, but RecordOwl says that unit is a corporate secretary firm's office, so an operating office is not confirmed", "snapshot": "company-check/evidence/201932304K/2026-12-17-all-ssstc-site.md"},
+ "sites": [{"kind": "office", "name": "SSSTC Singapore office, Republic Plaza", "area": "Raffles Place (postal sector 04)", "count": null, "source": "group site", "snapshot": "company-check/evidence/201932304K/2026-12-17-all-ssstc-site.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "ssstc.com is the group site of Solid State Storage Technology Corporation (Taiwan, owned by KIOXIA). The two pages read do not name the Singapore entity; the link rests on the matching registered unit and RecordOwl's UEN-matched profile (company-check/evidence/201932304K/2026-12-17-all-recordowl-listing.md). The registered activity is a holding company. No Singapore headcount, revenue, job postings or activity in the last 12 months found; group product news was not counted. Adverse searches were by name; the Scam.SG listing, matched by UEN, shows no reports (company-check/evidence/201932304K/2026-12-17-all-scamsg-listing.md). MAS Investor Alert List search for 'solid state storage' returned 0 results (company-check/evidence/201932304K/2026-12-17-all-mas-ial-search.md).",
+ "suspicious": []}
