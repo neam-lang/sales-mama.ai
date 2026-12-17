@@ -1,0 +1,10 @@
+{
+  "uen": "T10LL1498L",
+  "focus": "all",
+  "website": {"url": "https://amiciziaworks.com/", "snapshot": "company-check/evidence/T10LL1498L/2026-12-17-all-recordowl.md"},
+  "premises": {"seen": false, "detail": "Home-based registration (postal sector 82); no separate operating premises found, address not searched"},
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "The website address comes from a third-party directory and did not resolve (DNS lookup failed) on 2026-12-17, so name and UEN display are unknown. The directory describes corporate gift sourcing, while the registered activity is event support. Home-based, so no outlets to list. No job postings, staff number, revenue or recent activity found. Adverse and MAS checks were by web search only, name match; the MAS list itself was not queried.",
+  "suspicious": []
+}

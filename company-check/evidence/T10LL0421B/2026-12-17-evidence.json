@@ -1,0 +1,47 @@
+{
+  "uen": "T10LL0421B",
+  "focus": "all",
+  "premises": {
+    "seen": true,
+    "detail": "Food caterer licence shown at the registered unit, 3020 Ubi Avenue 2 #03-123, per a third-party profile of public registers; licence date not shown",
+    "snapshot": "company-check/evidence/T10LL0421B/2026-12-17-all-recordowl-outlets.md"
+  },
+  "sites": [
+    {
+      "kind": "site",
+      "name": "Koneko LLP catering unit, Kampong Ubi Industrial Estate",
+      "area": "Ubi",
+      "count": null,
+      "source": "RecordOwl (public food licences)",
+      "snapshot": "company-check/evidence/T10LL0421B/2026-12-17-all-recordowl-outlets.md"
+    },
+    {
+      "kind": "outlet",
+      "name": "Koneko LLP at Chung Cheng High School (Main)",
+      "area": "Marine Parade",
+      "count": null,
+      "source": "RecordOwl (public food licences)",
+      "snapshot": "company-check/evidence/T10LL0421B/2026-12-17-all-recordowl-outlets.md"
+    },
+    {
+      "kind": "outlet",
+      "name": "Koneko LLP at Nan Chiau High School",
+      "area": "Sengkang",
+      "count": null,
+      "source": "RecordOwl (public food licences)",
+      "snapshot": "company-check/evidence/T10LL0421B/2026-12-17-all-recordowl-outlets.md"
+    },
+    {
+      "kind": "outlet",
+      "name": "Koneko LLP at Greendale Secondary School",
+      "area": "Punggol",
+      "count": null,
+      "source": "RecordOwl (public food licences)",
+      "snapshot": "company-check/evidence/T10LL0421B/2026-12-17-all-recordowl-outlets.md"
+    }
+  ],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Sites come from one third-party page with undated licences, so some may have ended; confirm before relying on them. A fifth listed outlet, Raffles Girls' Secondary at 20 Anderson Road, is not counted because the school left that address in 2019. No website, job postings, staff number, revenue or dated activity found. A 'Koneko' cookie brand on Grab and same-name UK and Australian companies were not linked to this LLP. Adverse and MAS checks were by web search only, name match.",
+  "suspicious": []
+}

@@ -1,0 +1,9 @@
+{
+  "uen": "T11LL0875B",
+  "focus": "all",
+  "premises": {"seen": false, "detail": "Only third-party directories repeating the registered Northstar @ AMK unit were found; no company contact page or map listing seen", "snapshot": "company-check/evidence/T11LL0875B/2026-12-17-all-recordowl.md"},
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "No official website, headcount, job postings, revenue, sites page or dated activity found. An undated, unclaimed ArchDaily profile under the near-identical name 'SS Design Consultant Engineers LLP' credits it with one Singapore house project; RecordOwl links that profile to this UEN, but the name differs slightly. RecordOwl lists other design firms at the same unit, with no confirmed connection. Adverse and MAS checks were by web search only, name match; the MAS list itself was not queried.",
+  "suspicious": []
+}
