@@ -1,0 +1,7 @@
+{"uen": "T14LL0967F", "focus": "all",
+ "website": {"url": "https://www.khengcheng.moe.edu.sg", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/T14LL0967F/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "Kheng Cheng School operates at the LLP's registered address per the school's contact page; the LLP itself is not named there", "snapshot": "company-check/evidence/T14LL0967F/2026-12-17-all-website.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The site belongs to Kheng Cheng School, a government-aided primary school; no source explains what the LLP does or whether it runs the school. School facts are therefore not counted for the LLP: 2026 school events, and the school management committee general fund income of S$210,906 in FY25 (see 2026-12-17-all-school-funds.md). No LLP headcount, revenue, job postings or activity found. MAS list checked by web search only.",
+ "suspicious": []}

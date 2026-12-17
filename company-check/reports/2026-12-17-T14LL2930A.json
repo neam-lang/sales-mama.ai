@@ -1,0 +1,242 @@
+{
+  "query": "T14LL2930A",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T14LL2930A",
+  "name": "RED DOT HOLDINGS LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2014-12-02",
+  "ssic": "47752 RETAIL, DISTRIBUTION OF PHOTOGRAPHY, VIDEOGRAPHY AND AUDIO GEAR.",
+  "address": "18 HOWARD ROAD #06-08 NOVELTY BIZCENTRE Singapore 369585",
+  "verdict": "Verified",
+  "score": 90,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T14LL2930A by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2016-03-02",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2014-12-02 (12.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 36",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "store at the registered address (18 Howard Road #06-08) per the site's contact page and a shop guide",
+      "source": "company-check/evidence/T14LL2930A/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "5 team profiles on the about page, 4 of them anonymous; no team total stated · company site",
+      "source": "company-check/evidence/T14LL2930A/2026-12-17-all-about.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.reddotphoto.com.sg shows the UEN",
+      "source": "company-check/evidence/T14LL2930A/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. product blog post on camera monitors on the company site; others dated 2026-12-08 and 2026-11-24",
+      "source": "company-check/evidence/T14LL2930A/2026-12-17-all-about.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Tai Seng (company site)",
+      "source": "company-check/evidence/T14LL2930A/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 5,
+        "max": null,
+        "detail": "5 team profiles on the about page, 4 of them anonymous; no team total stated",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T14LL2930A/2026-12-17-all-about.md",
+        "text": "5 team profiles on the about page, 4 of them anonymous; no team total stated · company site"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Tai Seng (company site)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "Red Dot Photo, Novelty BizCentre",
+          "area": "Tai Seng",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/T14LL2930A/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-12-15",
+        "what": "product blog post on camera monitors on the company site; others dated 2026-12-08 and 2026-11-24",
+        "snapshot": "company-check/evidence/T14LL2930A/2026-12-17-all-about.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 5,
+        "max": null,
+        "detail": "5 team profiles on the about page, 4 of them anonymous; no team total stated",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T14LL2930A/2026-12-17-all-about.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "Red Dot Photo, Novelty BizCentre",
+        "area": "Tai Seng",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/T14LL2930A/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "T14LL2930A",
+    "focus": "all",
+    "website": {
+      "url": "https://www.reddotphoto.com.sg",
+      "shows_name": false,
+      "shows_uen": true,
+      "snapshot": "company-check/evidence/T14LL2930A/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "store at the registered address (18 Howard Road #06-08) per the site's contact page and a shop guide",
+      "snapshot": "company-check/evidence/T14LL2930A/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Trades as Red Dot Photo. The site's terms show the exact UEN but name the operator as Red Dot Photo Holdings LLP, a variant of the legal name, so shows_name is false. The site says it began in 2008, before this LLP was registered in 2014. A job aggregator shows one part-time accounts/admin role under the exact legal name, undated, so not counted (2026-12-17-all-job.md). No revenue found. MAS list checked by web search only.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

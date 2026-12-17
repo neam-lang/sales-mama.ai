@@ -1,0 +1,12 @@
+{
+  "uen": "T16LL2332B",
+  "focus": "all",
+  "website": {"url": "https://yiantcm.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T16LL2332B/2026-12-17-all-website.md"},
+  "premises": {"seen": true, "detail": "the company's own site gives the registered address, 119 Aljunied Ave 2 #01-12, as the clinic's address", "snapshot": "company-check/evidence/T16LL2332B/2026-12-17-all-website.md"},
+  "headcount": [{"kind": "team_page", "min": 2, "max": null, "detail": "site presents two chief physicians; other staff not stated", "source": "company site", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/T16LL2332B/2026-12-17-all-website.md"}],
+  "sites": [{"kind": "clinic", "name": "YiAn TCM & Wellness", "area": "Aljunied", "count": null, "source": "company site", "snapshot": "company-check/evidence/T16LL2332B/2026-12-17-all-website.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "An AIA-sourced directory lists Kim Soon TCM & Healthcare Centre at the same unit #01-12; the relationship is unknown. A third-party profile says Yi Wellness and TCM (53485075L) publishes the same phone number, which does not show common ownership. No dated activity within 12 months, job postings or revenue found. The MAS check was a web search only; the list itself was not queried.",
+  "suspicious": []
+}

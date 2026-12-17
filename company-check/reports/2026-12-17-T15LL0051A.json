@@ -1,0 +1,233 @@
+{
+  "query": "T15LL0051A",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T15LL0051A",
+  "name": "MHC PARTNERSHIP LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2015-01-01",
+  "ssic": "69201 ",
+  "address": "163 TRAS STREET #02-03 LIAN HUAT BUILDING Singapore 079024",
+  "verdict": "Likely legitimate",
+  "score": 85,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T15LL0051A by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-09-11",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2015-01-01 (12.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 07",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "office at the registered address (163 Tras Street #02-03) from 2025-08-12 per the company site",
+      "source": "company-check/evidence/T15LL0051A/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "company site says about 30 professional and support staff; the figure is undated (site footer 2025) · company site",
+      "source": "company-check/evidence/T15LL0051A/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.mhcllp.com shows the legal name",
+      "source": "company-check/evidence/T15LL0051A/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Tanjong Pagar (company site)",
+      "source": "company-check/evidence/T15LL0051A/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 30,
+        "max": 30,
+        "detail": "company site says about 30 professional and support staff; the figure is undated (site footer 2025)",
+        "source": "company site",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T15LL0051A/2026-12-17-all-website.md",
+        "text": "company site says about 30 professional and support staff; the figure is undated (site footer 2025) · company site"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Tanjong Pagar (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "MHC Partnership LLP, Lian Huat Building",
+          "area": "Tanjong Pagar",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/T15LL0051A/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "stated",
+        "min": 30,
+        "max": 30,
+        "detail": "company site says about 30 professional and support staff; the figure is undated (site footer 2025)",
+        "source": "company site",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T15LL0051A/2026-12-17-all-website.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "MHC Partnership LLP, Lian Huat Building",
+        "area": "Tanjong Pagar",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/T15LL0051A/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "T15LL0051A",
+    "focus": "all",
+    "website": {
+      "url": "https://www.mhcllp.com",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T15LL0051A/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "office at the registered address (163 Tras Street #02-03) from 2025-08-12 per the company site",
+      "snapshot": "company-check/evidence/T15LL0051A/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Formerly MHC & Associates, DFK. The site states a merger with Smalley & Sims PAC from 2021-01-01; no independent source found, and it is unclear whether the 30 staff include that practice. The newest item seen on the site is the August 2025 move, so no activity within 12 months was found. No job postings or revenue found. MAS list checked by web search only.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

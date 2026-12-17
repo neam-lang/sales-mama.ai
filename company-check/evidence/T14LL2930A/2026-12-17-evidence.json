@@ -1,0 +1,10 @@
+{"uen": "T14LL2930A", "focus": "all",
+ "website": {"url": "https://www.reddotphoto.com.sg", "shows_name": false, "shows_uen": true, "snapshot": "company-check/evidence/T14LL2930A/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "store at the registered address (18 Howard Road #06-08) per the site's contact page and a shop guide", "snapshot": "company-check/evidence/T14LL2930A/2026-12-17-all-website.md"},
+ "headcount": [{"kind": "team_page", "min": 5, "max": null, "detail": "5 team profiles on the about page, 4 of them anonymous; no team total stated", "source": "company site", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/T14LL2930A/2026-12-17-all-about.md"}],
+ "sites": [{"kind": "outlet", "name": "Red Dot Photo, Novelty BizCentre", "area": "Tai Seng", "count": null, "source": "company site", "snapshot": "company-check/evidence/T14LL2930A/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-12-15", "what": "product blog post on camera monitors on the company site; others dated 2026-12-08 and 2026-11-24", "snapshot": "company-check/evidence/T14LL2930A/2026-12-17-all-about.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Trades as Red Dot Photo. The site's terms show the exact UEN but name the operator as Red Dot Photo Holdings LLP, a variant of the legal name, so shows_name is false. The site says it began in 2008, before this LLP was registered in 2014. A job aggregator shows one part-time accounts/admin role under the exact legal name, undated, so not counted (2026-12-17-all-job.md). No revenue found. MAS list checked by web search only.",
+ "suspicious": []}

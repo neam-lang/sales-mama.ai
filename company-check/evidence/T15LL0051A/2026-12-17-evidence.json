@@ -1,0 +1,9 @@
+{"uen": "T15LL0051A", "focus": "all",
+ "website": {"url": "https://www.mhcllp.com", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T15LL0051A/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "office at the registered address (163 Tras Street #02-03) from 2025-08-12 per the company site", "snapshot": "company-check/evidence/T15LL0051A/2026-12-17-all-website.md"},
+ "headcount": [{"kind": "stated", "min": 30, "max": 30, "detail": "company site says about 30 professional and support staff; the figure is undated (site footer 2025)", "source": "company site", "estimate": false, "snapshot": "company-check/evidence/T15LL0051A/2026-12-17-all-website.md"}],
+ "sites": [{"kind": "office", "name": "MHC Partnership LLP, Lian Huat Building", "area": "Tanjong Pagar", "count": null, "source": "company site", "snapshot": "company-check/evidence/T15LL0051A/2026-12-17-all-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Formerly MHC & Associates, DFK. The site states a merger with Smalley & Sims PAC from 2021-01-01; no independent source found, and it is unclear whether the 30 staff include that practice. The newest item seen on the site is the August 2025 move, so no activity within 12 months was found. No job postings or revenue found. MAS list checked by web search only.",
+ "suspicious": []}

@@ -1,0 +1,11 @@
+{
+  "uen": "T16LL1413K",
+  "focus": "all",
+  "website": {"url": "https://tls-asia.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T16LL1413K/2026-12-17-all-website.md"},
+  "premises": {"seen": true, "detail": "the company's contact page gives the registered address, 33 Ubi Avenue 3 #06-14, as its Singapore office; a third-party profile says about 2,700 entities share the address", "snapshot": "company-check/evidence/T16LL1413K/2026-12-17-all-website.md"},
+  "sites": [{"kind": "office", "name": "TLS Asia Singapore office", "area": "Ubi", "count": null, "source": "company site", "snapshot": "company-check/evidence/T16LL1413K/2026-12-17-all-website.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "The site shows 'TLS Asia' without 'LLP'; a third-party profile matched by UEN links the LLP to it and the address matches. The site also lists offices in Malaysia, Thailand, Vietnam and Cambodia; these are not counted because their legal owner is not stated. An undated Vietnamese job board page for TLS Asia gives fewer than 10 employees, but at a different Ubi address and with no legal name, so it is not counted. News on the site is undated, so no activity within 12 months was confirmed. No job postings or revenue found. Adverse and MAS searches were web searches by name; the MAS list itself was not queried.",
+  "suspicious": []
+}

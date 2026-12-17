@@ -1,0 +1,10 @@
+{"uen": "T14FC0130G", "focus": "all",
+ "website": {"url": "https://www.zicoholdings.com", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T14FC0130G/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "77 Robinson Road #06-03 (registered address) given as the Singapore address on the company site", "snapshot": "company-check/evidence/T14FC0130G/2026-12-17-all-website.md"},
+ "sites": [{"kind": "office", "name": "ZICO Holdings Singapore office", "area": "Robinson Road (06)", "count": null, "source": "company site", "snapshot": "company-check/evidence/T14FC0130G/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-08-13", "what": "listed company published 1H2026 results (SGX, search result only)", "snapshot": "company-check/evidence/T14FC0130G/2026-12-17-all-activity.md"},
+              {"date": "2026-04-23", "what": "listed company announced an interim special dividend (SGX, search result only)", "snapshot": "company-check/evidence/T14FC0130G/2026-12-17-all-activity.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Singapore branch of SGX Catalist-listed ZICO Holdings Inc. (Labuan). Group figures not counted: FY2025 revenue about S$16.3m, and 121 or 35 employees on conflicting aggregators (search results only). Subsidiary disputes, not the branch: ASA's S$6.79m claim against ZICO Capital (filed 2026-07-22, unresolved at 2026-11-23); older claims against ZICO Trust (2022, outcome not found) and ZICO RMC (reported settled). MAS alert on 'Zico Global Pro Station' (2024) is a look-alike, not this company. SGX filings returned 403. MAS list checked by web search only.",
+ "suspicious": []}

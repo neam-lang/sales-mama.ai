@@ -1,0 +1,11 @@
+{
+  "uen": "T17LL1325K",
+  "focus": "all",
+  "website": {"url": "https://kidzstart1.wixsite.com/studentcare", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T17LL1325K/2026-12-17-all-website.md"},
+  "premises": {"seen": true, "detail": "the company's own site and the Enabling Guide directory both give the registered address, 223 Choa Chu Kang Central #01-237, as the centre's address", "snapshot": "company-check/evidence/T17LL1325K/2026-12-17-all-enabling-guide.md"},
+  "sites": [{"kind": "site", "name": "KidzStart Student Care", "area": "Choa Chu Kang", "count": null, "source": "company site", "snapshot": "company-check/evidence/T17LL1325K/2026-12-17-all-website.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "The site shows the name without 'LLP'; the Enabling Guide listing links the LLP to it. No dated activity within 12 months, job postings, staff number or revenue found. KidSTART, the government programme, is unrelated. The MAS check was a web search only; the list itself was not queried.",
+  "suspicious": []
+}

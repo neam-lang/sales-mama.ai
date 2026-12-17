@@ -1,0 +1,11 @@
+{
+  "uen": "T16LL1976E",
+  "focus": "all",
+  "website": {"url": "https://www.getitright.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T16LL1976E/2026-12-17-all-website.md"},
+  "headcount": [{"kind": "team_page", "min": 2, "max": null, "detail": "about page describes two tutors", "source": "company site", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/T16LL1976E/2026-12-17-all-website.md"}],
+  "activity": [{"date": "2026-10-19", "what": "opened bookings for English consultation slots (own site)", "snapshot": "company-check/evidence/T16LL1976E/2026-12-17-all-website.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Home-based (postal sector 67), so premises and outlets were not searched. The website footer names the LLP; a third-party profile matched by UEN links the same domain. No MyCareersFuture postings or revenue found. Get It Write LLP (T14LL0649D) is a different entity. The MAS check was a web search only; the list itself was not queried.",
+  "suspicious": []
+}

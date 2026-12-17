@@ -1,0 +1,223 @@
+{
+  "query": "T14FC0130G",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T14FC0130G",
+  "name": "ZICO HOLDINGS INC. SINGAPORE BRANCH",
+  "status": "Live Company",
+  "entity_type": "Foreign Company Branch",
+  "registered": "2014-09-26",
+  "ssic": "64202 ",
+  "address": "77 ROBINSON ROAD #06-03 ROBINSON 77 Singapore 068896",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T14FC0130G by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-06-24 (4 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2014-09-26 (12.2 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 06",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "12 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "77 Robinson Road #06-03 (registered address) given as the Singapore address on the company site",
+      "source": "company-check/evidence/T14FC0130G/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.zicoholdings.com shows the legal name",
+      "source": "company-check/evidence/T14FC0130G/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. listed company published 1H2026 results (SGX, search result only)",
+      "source": "company-check/evidence/T14FC0130G/2026-12-17-all-activity.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 office (single site): Robinson Road (06) (company site)",
+      "source": "company-check/evidence/T14FC0130G/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 office (single site): Robinson Road (06) (company site)",
+      "items": [
+        {
+          "kind": "office",
+          "name": "ZICO Holdings Singapore office",
+          "area": "Robinson Road (06)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/T14FC0130G/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-08-13",
+        "what": "listed company published 1H2026 results (SGX, search result only)",
+        "snapshot": "company-check/evidence/T14FC0130G/2026-12-17-all-activity.md"
+      },
+      {
+        "date": "2026-04-23",
+        "what": "listed company announced an interim special dividend (SGX, search result only)",
+        "snapshot": "company-check/evidence/T14FC0130G/2026-12-17-all-activity.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "office",
+        "name": "ZICO Holdings Singapore office",
+        "area": "Robinson Road (06)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/T14FC0130G/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "T14FC0130G",
+    "focus": "all",
+    "website": {
+      "url": "https://www.zicoholdings.com",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T14FC0130G/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "77 Robinson Road #06-03 (registered address) given as the Singapore address on the company site",
+      "snapshot": "company-check/evidence/T14FC0130G/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Singapore branch of SGX Catalist-listed ZICO Holdings Inc. (Labuan). Group figures not counted: FY2025 revenue about S$16.3m, and 121 or 35 employees on conflicting aggregators (search results only). Subsidiary disputes, not the branch: ASA's S$6.79m claim against ZICO Capital (filed 2026-07-22, unresolved at 2026-11-23); older claims against ZICO Trust (2022, outcome not found) and ZICO RMC (reported settled). MAS alert on 'Zico Global Pro Station' (2024) is a look-alike, not this company. SGX filings returned 403. MAS list checked by web search only.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}
