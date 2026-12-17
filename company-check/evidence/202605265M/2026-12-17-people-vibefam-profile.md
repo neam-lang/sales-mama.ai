@@ -1,0 +1,5 @@
+- URL: https://vibefam.com/client/gifted-fight-academy/
+- Item date: 2026-10-31 (latest review shown)
+- Headline: Gifted Fight Academy studio profile on Vibefam
+- Summary: Booking-platform profile for the Muay Thai studio, with customer reviews running to the end of October 2026, which suggests it is trading. It links to the booking page and gives only Singapore as location. No legal name or UEN is shown.
+- Supports: A4 activity

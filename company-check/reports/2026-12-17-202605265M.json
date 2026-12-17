@@ -1,0 +1,245 @@
+{
+  "query": "202605265M",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202605265M",
+  "name": "GIFTED FIGHT PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2026-02-02",
+  "ssic": "93111 ",
+  "address": "291 SERANGOON ROAD #03-00 SERANGOON BUILDING Singapore 218107",
+  "verdict": "Likely legitimate",
+  "score": 65,
+  "reasons": [
+    "Age: new company: registered 2026-02-02 (10 months)",
+    "Website identity: https://bookings.vibefam.com/giftedfightacademy: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202605265M by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "incorporated 2026-02-02 (10 months): first annual return not due",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "warn",
+      "detail": "new company: registered 2026-02-02 (10 months)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 21",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Muay Thai studio at the registered unit, 291 Serangoon Road #03-00, per the Gifted Fight Academy booking page",
+      "source": "company-check/evidence/202605265M/2026-12-17-identity-booking-page.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "inconclusive: 3 instructors named on the booking page; whether they are employees is not stated · Gifted Fight Academy booking page",
+      "source": "company-check/evidence/202605265M/2026-12-17-identity-booking-page.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://bookings.vibefam.com/giftedfightacademy: name/UEN not shown",
+      "source": "company-check/evidence/202605265M/2026-12-17-identity-booking-page.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. customer reviews on the booking platform run to this date",
+      "source": "company-check/evidence/202605265M/2026-12-17-people-vibefam-profile.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Serangoon Road (postal sector 21) (Gifted Fight Academy booking page)",
+      "source": "company-check/evidence/202605265M/2026-12-17-identity-booking-page.md"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 3,
+        "max": null,
+        "detail": "3 instructors named on the booking page; whether they are employees is not stated",
+        "source": "Gifted Fight Academy booking page",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202605265M/2026-12-17-identity-booking-page.md",
+        "text": "3 instructors named on the booking page; whether they are employees is not stated · Gifted Fight Academy booking page"
+      }
+    ],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Serangoon Road (postal sector 21) (Gifted Fight Academy booking page)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "Gifted Fight Academy, Serangoon Road",
+          "area": "Serangoon Road (postal sector 21)",
+          "count": null,
+          "source": "Gifted Fight Academy booking page",
+          "snapshot": "company-check/evidence/202605265M/2026-12-17-identity-booking-page.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-10-31",
+        "what": "customer reviews on the booking platform run to this date",
+        "snapshot": "company-check/evidence/202605265M/2026-12-17-people-vibefam-profile.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 3,
+        "max": null,
+        "detail": "3 instructors named on the booking page; whether they are employees is not stated",
+        "source": "Gifted Fight Academy booking page",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/202605265M/2026-12-17-identity-booking-page.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "Gifted Fight Academy, Serangoon Road",
+        "area": "Serangoon Road (postal sector 21)",
+        "count": null,
+        "source": "Gifted Fight Academy booking page",
+        "snapshot": "company-check/evidence/202605265M/2026-12-17-identity-booking-page.md"
+      }
+    ],
+    "uen": "202605265M",
+    "focus": "all",
+    "website": {
+      "url": "https://bookings.vibefam.com/giftedfightacademy",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202605265M/2026-12-17-identity-booking-page.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Muay Thai studio at the registered unit, 291 Serangoon Road #03-00, per the Gifted Fight Academy booking page",
+      "snapshot": "company-check/evidence/202605265M/2026-12-17-identity-booking-page.md"
+    },
+    "mas_alert": false,
+    "notes": "Matched to Gifted Fight Academy by brand name and exact registered unit; no page seen shows the legal name or UEN. The website is a hosted booking page, not an own domain. The booking page also lists a Jalan Besar location with no classes; not counted, as the brand predates this 2026 company and the operator there is unclear. A similarly named LLP (Gifted Fight Alliance, T22LL1040A) is a separate entity; any link is unconfirmed. No MyCareersFuture posting or revenue figure found. MAS check was a web search of mas.gov.sg for the name with no hit.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

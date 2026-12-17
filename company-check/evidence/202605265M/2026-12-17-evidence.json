@@ -1,0 +1,13 @@
+{
+  "uen": "202605265M",
+  "focus": "all",
+  "website": {"url": "https://bookings.vibefam.com/giftedfightacademy", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202605265M/2026-12-17-identity-booking-page.md"},
+  "premises": {"seen": true, "detail": "Muay Thai studio at the registered unit, 291 Serangoon Road #03-00, per the Gifted Fight Academy booking page", "snapshot": "company-check/evidence/202605265M/2026-12-17-identity-booking-page.md"},
+  "headcount": [{"kind": "team_page", "min": 3, "max": null, "detail": "3 instructors named on the booking page; whether they are employees is not stated", "source": "Gifted Fight Academy booking page", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/202605265M/2026-12-17-identity-booking-page.md"}],
+  "sites": [{"kind": "outlet", "name": "Gifted Fight Academy, Serangoon Road", "area": "Serangoon Road (postal sector 21)", "count": null, "source": "Gifted Fight Academy booking page", "snapshot": "company-check/evidence/202605265M/2026-12-17-identity-booking-page.md"}],
+  "activity": [{"date": "2026-10-31", "what": "customer reviews on the booking platform run to this date", "snapshot": "company-check/evidence/202605265M/2026-12-17-people-vibefam-profile.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Matched to Gifted Fight Academy by brand name and exact registered unit; no page seen shows the legal name or UEN. The website is a hosted booking page, not an own domain. The booking page also lists a Jalan Besar location with no classes; not counted, as the brand predates this 2026 company and the operator there is unclear. A similarly named LLP (Gifted Fight Alliance, T22LL1040A) is a separate entity; any link is unconfirmed. No MyCareersFuture posting or revenue figure found. MAS check was a web search of mas.gov.sg for the name with no hit.",
+  "suspicious": []
+}

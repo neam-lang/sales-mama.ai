@@ -1,0 +1,5 @@
+- URL: https://bookings.vibefam.com/giftedfightacademy
+- Item date: unknown (seen 2026-12-17)
+- Headline: Gifted Fight Academy booking page
+- Summary: Booking page of a Muay Thai studio trading as Gifted Fight Academy. It lists 291 Serangoon Road #03-00, which is the registered unit, and schedules its classes there. A Jalan Besar location is also listed, without classes. Three instructors are named. No legal name or UEN is shown; the link is by brand name and exact unit.
+- Supports: A3 website, P4 premises, E1 employees, S2 sites
