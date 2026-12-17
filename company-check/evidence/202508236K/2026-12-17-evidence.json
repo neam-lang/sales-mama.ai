@@ -1,0 +1,7 @@
+{"uen": "202508236K", "focus": "all",
+ "website": {"url": "http://www.xizangzhufeng.com/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202508236K/2026-12-17-all-website.md"},
+ "premises": {"seen": false, "detail": "A directory says 585 live entities share the registered Raffles Quay unit, so it may be a virtual or registered-office address; the group site gives no Singapore address", "snapshot": "company-check/evidence/202508236K/2026-12-17-all-recordowl-listing.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The site belongs to the Shanghai-listed group (600338). It does not show the English legal name, but lists a Singapore company under a Chinese name (西藏珠峰新加坡有限公司) that appears to be this one. The group's 2025 annual report file was too large to open, so subsidiary details were not checked. No headcount, revenue, sites, job postings or dated activity for the Singapore company found. MAS check was by web search, not a direct list query.",
+ "suspicious": []}

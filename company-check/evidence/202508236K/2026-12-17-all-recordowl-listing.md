@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/tibet-summit-resources-singapore-pte-ltd
+- Item date: 2026-11-26 (record last changed, per page); read 2026-12-17
+- Headline: Directory entry for Tibet Summit Resources Singapore Pte. Ltd.
+- Summary: Matched by UEN. Links the company to xizangzhufeng.com, the group site. Says 585 live entities share the registered Raffles Quay unit, so it may be a virtual or registered-office address. Shows a lapsed legal entity identifier and no job openings.
+- Supports: P4 premises, A3 website

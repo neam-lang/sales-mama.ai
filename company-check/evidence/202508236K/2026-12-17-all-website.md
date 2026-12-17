@@ -1,0 +1,5 @@
+- URL: http://www.xizangzhufeng.com/
+- Item date: unknown; read 2026-12-17
+- Headline: Tibet Summit Resources group website (Chinese)
+- Summary: Site of the Shanghai-listed mining group. Its company list includes a Singapore entry under a Chinese name meaning Tibet Summit Singapore Co., Ltd. The English legal name, UEN and any Singapore address are not shown; only Lhasa and Shanghai addresses appear.
+- Supports: A3 website, P4 premises
