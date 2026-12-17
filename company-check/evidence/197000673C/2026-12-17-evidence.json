@@ -1,0 +1,7 @@
+{"uen": "197000673C", "focus": "all",
+ "premises": {"seen": false, "detail": "possibly residential: registered in a private residential estate, postal sector 42; NEA 2023 VCO list also shows a residential-area address (not stored)", "snapshot": "company-check/evidence/197000673C/2026-12-17-all-nea.md"},
+ "activity": [{"date": "2023-04", "what": "listed as an active NEA registered vector control operator (older than 12 months)", "snapshot": "company-check/evidence/197000673C/2026-12-17-all-nea.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No own website found. Rentokil Initial Singapore published an undated release on acquiring Fumiga Pte Ltd, so it may be a Rentokil group entity; date unconfirmed. No headcount, revenue or sites found; no activity within 12 months.",
+ "suspicious": []}

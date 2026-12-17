@@ -1,0 +1,9 @@
+{"uen": "197000648W", "focus": "all",
+ "website": {"url": "https://johnchen.sg", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/197000648W/2026-12-17-all-website.md"},
+ "premises": {"seen": false, "detail": "possibly residential, postal sector 53 (per caller); address not searched or stored. Note: RecordOwl places the registered address in a URA Business 1 (light industry) zone, so it may be a workplace - unverified", "snapshot": "company-check/evidence/197000648W/2026-12-17-all-profile-jobs.md"},
+ "headcount": [{"kind": "job_postings", "min": 3, "max": null, "detail": "3 MyCareersFuture postings under the legal name, 18 Nov - 9 Dec 2026, as relayed by RecordOwl (not seen directly on MCF; two finance/admin manager titles may overlap)", "source": "MyCareersFuture via RecordOwl", "date": "2026-12", "estimate": false, "snapshot": "company-check/evidence/197000648W/2026-12-17-all-profile-jobs.md"}],
+ "activity": [{"date": "2026-12-09", "what": "hiring finance, HR/admin and accounts staff (3 postings Nov-Dec 2026)", "snapshot": "company-check/evidence/197000648W/2026-12-17-all-profile-jobs.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Part of John Chen Group with sister John Chen (Singapore) Pte Ltd (197401585M) and John Chen Display Systems - not counted. A directory's 12-14 staff and ZoomInfo's USD 5.7m revenue are modelled/unclear-entity figures, not counted. Website shows only 'John Chen Group'.",
+ "suspicious": []}
