@@ -1,0 +1,11 @@
+{
+  "uen": "T11LL1208L",
+  "focus": "all",
+  "website": {"url": "https://yijiabakery.com.sg", "snapshot": "company-check/evidence/T11LL1208L/2026-12-17-all-website-not-loading.md"},
+  "premises": {"seen": true, "detail": "Bakery cafe trading as Yi Jia Bakery House Cafe at 229 Upper Thomson Road, the registered address, per a 2022 review; RecordOwl (undated) lists a food licence there for this UEN", "snapshot": "company-check/evidence/T11LL1208L/2026-12-17-all-eatbook.md"},
+  "sites": [{"kind": "outlet", "name": "Yi Jia Bakery House Cafe, Upper Thomson", "area": "Upper Thomson (574361)", "count": null, "source": "RecordOwl licence listing; Eatbook review (2022)", "snapshot": "company-check/evidence/T11LL1208L/2026-12-17-all-recordowl.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "The listed website did not load (certificate mismatch), so name and UEN on it are unknown. A separate company, Yi Jia Bakery & Cafe Pte. Ltd. (201528684C), is listed with the same website and phone and runs a Hougang outlet, which is not counted here. No headcount, job postings, revenue or activity within 12 months found; the latest press seen is from 2022. Adverse searches covered Yi Jia Bread and Yi Jia Bakery, name match; the MAS check was a web search on Yi Jia Bread only and the list itself was not queried.",
+  "suspicious": []
+}

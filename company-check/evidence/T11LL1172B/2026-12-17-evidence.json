@@ -1,0 +1,11 @@
+{
+  "uen": "T11LL1172B",
+  "focus": "all",
+  "website": {"url": "https://www.discoveryeducove.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T11LL1172B/2026-12-17-all-website.md"},
+  "premises": {"seen": true, "detail": "Contact page gives a tuition centre at 801 Tampines Avenue 4 #02-275 with daily opening hours; same block as the registered unit #01-275", "snapshot": "company-check/evidence/T11LL1172B/2026-12-17-all-website.md"},
+  "sites": [{"kind": "site", "name": "Discovery Edu Cove, Tampines (tuition centre)", "area": "Tampines (520801)", "count": null, "source": "company site", "snapshot": "company-check/evidence/T11LL1172B/2026-12-17-all-website.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "The site shows the name without the LLP suffix; it is tied to this UEN by RecordOwl and Scam.SG and by the matching block. The site says unit #02-275, the register says #01-275. A search result mentions a second centre in Hougang, but the company site lists only Tampines, so it is not counted. No headcount, job postings, revenue or dated activity in the last 12 months found; the site's holiday workshop page is undated. Adverse and MAS checks were by web search only, name match; the MAS list itself was not queried.",
+  "suspicious": []
+}

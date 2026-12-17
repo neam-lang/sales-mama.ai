@@ -1,0 +1,39 @@
+{
+  "uen": "T11LL2219C",
+  "focus": "all",
+  "website": {
+    "url": "https://www.nishimura.com/en/about-us/access",
+    "snapshot": "company-check/evidence/T11LL2219C/2026-12-17-all-website-access.md"
+  },
+  "premises": {
+    "seen": true,
+    "detail": "Singapore office listed at the registered address, 79 Robinson Road #14-01, per the Chambers directory (undated)",
+    "snapshot": "company-check/evidence/T11LL2219C/2026-12-17-all-chambers-profile.md"
+  },
+  "headcount": [
+    {
+      "kind": "news",
+      "min": 12,
+      "max": null,
+      "detail": "12 lawyers in the Singapore office in June 2020, excluding Bayfront Law; support staff not stated; figure is over six years old",
+      "source": "Asian Legal Business",
+      "date": "2020-06",
+      "estimate": false,
+      "snapshot": "company-check/evidence/T11LL2219C/2026-12-17-all-alb-alliance-2020.md"
+    }
+  ],
+  "sites": [
+    {
+      "kind": "office",
+      "name": "Nishimura & Asahi Singapore office",
+      "area": "Robinson Road",
+      "count": null,
+      "source": "Chambers directory",
+      "snapshot": "company-check/evidence/T11LL2219C/2026-12-17-all-chambers-profile.md"
+    }
+  ],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "The firm's website returned HTTP 403 to automated reading, so name and UEN display are left unknown; a search result for its access page does show the full LLP name at the registered address. Context, not adverse: the firm warned in March 2026 that fraudsters impersonate its staff, so check contact details against its own site. Firm-wide totals (Chambers: 280+ partners, 950+ lawyers) are not this LLP's. An undated Legal 500 result shows a different address, 50 Collyer Quay. No MyCareersFuture postings, Singapore revenue or dated activity for the LLP in the last 12 months found. Adverse and MAS checks were by web search only, name match.",
+  "suspicious": []
+}

@@ -1,0 +1,211 @@
+{
+  "query": "T11LL1172B",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T11LL1172B",
+  "name": "DISCOVERY EDU COVE LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2011-06-30",
+  "ssic": "85609 TUTORIAL CENTRE",
+  "address": "801 TAMPINES AVENUE 4 #01-275 TAMPINES POLYVIEW Singapore 520801",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T11LL1172B by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-05-22",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2011-06-30 (15.5 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 52",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Contact page gives a tuition centre at 801 Tampines Avenue 4 #02-275 with daily opening hours; same block as the registered unit #01-275",
+      "source": "company-check/evidence/T11LL1172B/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.discoveryeducove.com/ shows the legal name",
+      "source": "company-check/evidence/T11LL1172B/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): Tampines (520801) (company site)",
+      "source": "company-check/evidence/T11LL1172B/2026-12-17-all-website.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): Tampines (520801) (company site)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "Discovery Edu Cove, Tampines (tuition centre)",
+          "area": "Tampines (520801)",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/T11LL1172B/2026-12-17-all-website.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "Discovery Edu Cove, Tampines (tuition centre)",
+        "area": "Tampines (520801)",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/T11LL1172B/2026-12-17-all-website.md"
+      }
+    ],
+    "uen": "T11LL1172B",
+    "focus": "all",
+    "website": {
+      "url": "https://www.discoveryeducove.com/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T11LL1172B/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Contact page gives a tuition centre at 801 Tampines Avenue 4 #02-275 with daily opening hours; same block as the registered unit #01-275",
+      "snapshot": "company-check/evidence/T11LL1172B/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "The site shows the name without the LLP suffix; it is tied to this UEN by RecordOwl and Scam.SG and by the matching block. The site says unit #02-275, the register says #01-275. A search result mentions a second centre in Hougang, but the company site lists only Tampines, so it is not counted. No headcount, job postings, revenue or dated activity in the last 12 months found; the site's holiday workshop page is undated. Adverse and MAS checks were by web search only, name match; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

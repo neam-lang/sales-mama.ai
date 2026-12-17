@@ -1,0 +1,211 @@
+{
+  "query": "T12LL0994A",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T12LL0994A",
+  "name": "LIAN HUP HENG MOTOR LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2012-06-13",
+  "ssic": "95301 REPAIR AND MAINTENANCE OF ALL MOTORCYCLES AND SCOOTERS",
+  "address": "60 JALAN LAM HUAT #03-49 CARROS CENTRE Singapore 737869",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T12LL0994A by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-11-05",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2012-06-13 (14.5 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 73",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "3 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Motorcycle workshop at the registered Carros Centre unit, with opening hours, per LTA's workshop list of 1 July 2026",
+      "source": "company-check/evidence/T12LL0994A/2026-12-17-all-lta-workshops.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. named as a motorcycle workshop on LTA's updated workshop list, with opening hours from April 2026",
+      "source": "company-check/evidence/T12LL0994A/2026-12-17-all-lta-workshops.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 site (single site): Carros Centre, Jalan Lam Huat (737869) (LTA OneMotoring)",
+      "source": "company-check/evidence/T12LL0994A/2026-12-17-all-lta-workshops.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 site (single site): Carros Centre, Jalan Lam Huat (737869) (LTA OneMotoring)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "Lian Hup Heng Motor LLP workshop",
+          "area": "Carros Centre, Jalan Lam Huat (737869)",
+          "count": null,
+          "source": "LTA OneMotoring",
+          "snapshot": "company-check/evidence/T12LL0994A/2026-12-17-all-lta-workshops.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-07-01",
+        "what": "named as a motorcycle workshop on LTA's updated workshop list, with opening hours from April 2026",
+        "snapshot": "company-check/evidence/T12LL0994A/2026-12-17-all-lta-workshops.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "Lian Hup Heng Motor LLP workshop",
+        "area": "Carros Centre, Jalan Lam Huat (737869)",
+        "count": null,
+        "source": "LTA OneMotoring",
+        "snapshot": "company-check/evidence/T12LL0994A/2026-12-17-all-lta-workshops.md"
+      }
+    ],
+    "uen": "T12LL0994A",
+    "focus": "all",
+    "premises": {
+      "seen": true,
+      "detail": "Motorcycle workshop at the registered Carros Centre unit, with opening hours, per LTA's workshop list of 1 July 2026",
+      "snapshot": "company-check/evidence/T12LL0994A/2026-12-17-all-lta-workshops.md"
+    },
+    "mas_alert": false,
+    "notes": "No official website found; a third-party profile lists a business Facebook page (not opened). No job postings, staff number or revenue found. Adverse and MAS checks were web searches by name; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites"
+    ]
+  }
+}

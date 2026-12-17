@@ -1,0 +1,11 @@
+{
+  "uen": "T12LL0994A",
+  "focus": "all",
+  "premises": {"seen": true, "detail": "Motorcycle workshop at the registered Carros Centre unit, with opening hours, per LTA's workshop list of 1 July 2026", "snapshot": "company-check/evidence/T12LL0994A/2026-12-17-all-lta-workshops.md"},
+  "sites": [{"kind": "site", "name": "Lian Hup Heng Motor LLP workshop", "area": "Carros Centre, Jalan Lam Huat (737869)", "count": null, "source": "LTA OneMotoring", "snapshot": "company-check/evidence/T12LL0994A/2026-12-17-all-lta-workshops.md"}],
+  "activity": [{"date": "2026-07-01", "what": "named as a motorcycle workshop on LTA's updated workshop list, with opening hours from April 2026", "snapshot": "company-check/evidence/T12LL0994A/2026-12-17-all-lta-workshops.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "No official website found; a third-party profile lists a business Facebook page (not opened). No job postings, staff number or revenue found. Adverse and MAS checks were web searches by name; the MAS list itself was not queried.",
+  "suspicious": []
+}

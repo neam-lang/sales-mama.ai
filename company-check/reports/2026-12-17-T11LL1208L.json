@@ -1,0 +1,208 @@
+{
+  "query": "T11LL1208L",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T11LL1208L",
+  "name": "YI JIA BREAD & CAFE LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2011-07-05",
+  "ssic": "56112 MANUFACTURE OF BREAD, CAKES AND CONFECTIONERY",
+  "address": "229 UPPER THOMSON ROAD THOMSON RIDGE Singapore 574361",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T11LL1208L by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2026-12-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2011-07-05 (15.5 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 57",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "3 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Bakery cafe trading as Yi Jia Bakery House Cafe at 229 Upper Thomson Road, the registered address, per a 2022 review; RecordOwl (undated) lists a food licence there for this UEN",
+      "source": "company-check/evidence/T11LL1208L/2026-12-17-all-eatbook.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "https://yijiabakery.com.sg: identity not checked",
+      "source": "company-check/evidence/T11LL1208L/2026-12-17-all-website-not-loading.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Upper Thomson (574361) (RecordOwl licence listing; Eatbook review (2022))",
+      "source": "company-check/evidence/T11LL1208L/2026-12-17-all-recordowl.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Upper Thomson (574361) (RecordOwl licence listing; Eatbook review (2022))",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "Yi Jia Bakery House Cafe, Upper Thomson",
+          "area": "Upper Thomson (574361)",
+          "count": null,
+          "source": "RecordOwl licence listing; Eatbook review (2022)",
+          "snapshot": "company-check/evidence/T11LL1208L/2026-12-17-all-recordowl.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "Yi Jia Bakery House Cafe, Upper Thomson",
+        "area": "Upper Thomson (574361)",
+        "count": null,
+        "source": "RecordOwl licence listing; Eatbook review (2022)",
+        "snapshot": "company-check/evidence/T11LL1208L/2026-12-17-all-recordowl.md"
+      }
+    ],
+    "uen": "T11LL1208L",
+    "focus": "all",
+    "website": {
+      "url": "https://yijiabakery.com.sg",
+      "snapshot": "company-check/evidence/T11LL1208L/2026-12-17-all-website-not-loading.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Bakery cafe trading as Yi Jia Bakery House Cafe at 229 Upper Thomson Road, the registered address, per a 2022 review; RecordOwl (undated) lists a food licence there for this UEN",
+      "snapshot": "company-check/evidence/T11LL1208L/2026-12-17-all-eatbook.md"
+    },
+    "mas_alert": false,
+    "notes": "The listed website did not load (certificate mismatch), so name and UEN on it are unknown. A separate company, Yi Jia Bakery & Cafe Pte. Ltd. (201528684C), is listed with the same website and phone and runs a Hougang outlet, which is not counted here. No headcount, job postings, revenue or activity within 12 months found; the latest press seen is from 2022. Adverse searches covered Yi Jia Bread and Yi Jia Bakery, name match; the MAS check was a web search on Yi Jia Bread only and the list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites"
+    ]
+  }
+}
