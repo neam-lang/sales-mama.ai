@@ -1,0 +1,8 @@
+{"uen": "197600505C", "focus": "all",
+ "website": {"url": "https://pfmeng.com/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197600505C/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "Singapore office at the registered WCEGA Tower unit per the contact page", "snapshot": "company-check/evidence/197600505C/2026-12-17-all-contact.md"},
+ "sites": [{"kind": "office", "name": "PFM Engineering Singapore office, WCEGA Tower", "area": "Bukit Batok", "count": null, "source": "company site", "snapshot": "company-check/evidence/197600505C/2026-12-17-all-contact.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The contact page also lists a Malaysia office in Selangor; its legal entity is not stated, so it is not counted as a site. The site's news page did not return its items, so activity is unknown. No headcount, revenue or job postings found. Site says established 1983, while registry-derived directories give 1976. RecordOwl notes a UK company, PFM Engineering Limited, with no shown link. MAS check was a web search only, not a lookup on the list itself.",
+ "suspicious": []}
