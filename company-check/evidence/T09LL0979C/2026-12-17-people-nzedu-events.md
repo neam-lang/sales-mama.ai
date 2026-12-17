@@ -1,0 +1,5 @@
+- URL: https://nzedu.com.sg/education-events/
+- Item date: 2026-06-27 (event date)
+- Headline: Asia Business & Education events page
+- Summary: The events page lists one item, a registration-only personal consultation session on Saturday 27 June 2026 at The Octagon. The listing gives unit #22-00, while the rest of the site shows #22-88. No other past or coming events appear.
+- Supports: A4 activity

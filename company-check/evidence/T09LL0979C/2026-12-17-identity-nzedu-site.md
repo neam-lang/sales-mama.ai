@@ -1,0 +1,5 @@
+- URL: https://nzedu.com.sg/
+- Item date: unknown (seen 2026-12-17; footer copyright 2026)
+- Headline: Asia Business & Education LLP company website
+- Summary: The firm's site uses its exact legal name and presents it as a New Zealand study adviser, with roots in an older company, Asia Business Conventions. The home and contact pages give one office, 105 Cecil Street #22-88, which matches the registered address. No UEN or team number is shown.
+- Supports: A3 website, P4 premises, S2 sites

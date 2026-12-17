@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/T09LL0979C/asia-business-education-llp
+- Item date: 2026-12-15 (last scan shown on page)
+- Headline: Asia Business & Education LLP, directory profile
+- Summary: Third-party directory profile matched by UEN. It shows a live partnership registered in June 2009 and links it to nzedu.com.sg. No flags or scam reports were recorded at the scan date. The address is shared by many registered entities. The profile is unclaimed.
+- Supports: R1 adverse (none found)

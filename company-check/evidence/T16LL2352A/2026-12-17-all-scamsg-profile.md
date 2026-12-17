@@ -1,0 +1,5 @@
+- URL: https://scam.sg/companies/prinz-partners-llp
+- Item date: 2026-10-07 (page as-of date)
+- Headline: Prinz & Partners LLP business review page
+- Summary: Auto-generated, unclaimed profile matched by UEN. It reports no reviews, flags or scam reports, and no website or contact details. It says more than 5,000 entities share the registered address, typical of serviced offices, and that the registered address changed in June 2024.
+- Supports: P4 premises, R1 adverse (none found)

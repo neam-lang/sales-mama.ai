@@ -1,0 +1,5 @@
+- URL: https://recordowl.com/company/asia-business-education-llp
+- Item date: 2026-12-15 (record last changed)
+- Headline: Asia Business & Education LLP, RecordOwl profile
+- Summary: Third-party directory profile matched by UEN. It links the partnership to nzedu.com.sg and describes New Zealand student placement work. The registered unit changed from #22-00 to #22-88 in April 2026. Its only people counts come from registry partners and officers, not staff. No news is listed.
+- Supports: A3 website (link to UEN), P4 premises

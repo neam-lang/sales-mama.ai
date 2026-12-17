@@ -1,0 +1,12 @@
+{
+  "uen": "T09LL0979C",
+  "focus": "all",
+  "website": {"url": "https://nzedu.com.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/T09LL0979C/2026-12-17-identity-nzedu-site.md"},
+  "premises": {"seen": true, "detail": "office at the registered address (105 Cecil Street #22-88) per the company's contact page; visits by registration only", "snapshot": "company-check/evidence/T09LL0979C/2026-12-17-identity-nzedu-site.md"},
+  "sites": [{"kind": "office", "name": "Asia Business & Education LLP, The Octagon", "area": "Cecil Street (postal sector 06)", "count": null, "source": "company site", "snapshot": "company-check/evidence/T09LL0979C/2026-12-17-identity-nzedu-site.md"}],
+  "activity": [{"date": "2026-06-27", "what": "listed a registration-only student consultation session at its office (company events page)", "snapshot": "company-check/evidence/T09LL0979C/2026-12-17-people-nzedu-events.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Registered as a convention organiser, but its site describes New Zealand student placement. The address is shared with over 2,000 registered entities per scam.sg. The site says the business dates from 1990, RecordOwl says 2001, and the LLP was registered in 2009. No headcount, revenue or MyCareersFuture posting found; directory people counts are registry officers and were not used. The UEN check covers the home and contact pages. The adverse and MAS results mean nothing surfaced in one web search by name; the MAS list itself was not queried.",
+  "suspicious": []
+}
