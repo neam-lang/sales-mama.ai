@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/201506348C/codewerx-motorscience-pte-ltd
+- Item date: 2026-10-07 (page last scanned)
+- Headline: Codewerx Motorscience Pte. Ltd. directory listing
+- Summary: Directory listing of a separate, live company, Codewerx Motorscience Pte. Ltd. (201506348C), doing vehicle repair and parts retail. Its registered address is the same Kaki Bukit unit as Codewerx Services. The page does not mention Codewerx Services, so any relationship is unstated.
+- Supports: P4 premises (context only; a different company at the same unit)

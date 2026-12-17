@@ -1,0 +1,5 @@
+- URL: https://codewerx.tech/
+- Item date: unknown (seen 2026-12-17)
+- Headline: Codewerx Motorscience Singapore home page
+- Summary: Website of a BMW and MINI workshop offering servicing, tuning and coding, at 8 Kaki Bukit Avenue 4 #02-39, the same unit as this company's registered address. It brands itself Codewerx Motorscience and says it dates from 2013. It does not mention Codewerx Services, a legal name or a UEN.
+- Supports: P4 premises (context only; the site names a different Codewerx business)

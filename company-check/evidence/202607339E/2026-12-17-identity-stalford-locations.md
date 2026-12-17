@@ -1,0 +1,5 @@
+- URL: https://www.stalford.edu.sg/location
+- Item date: unknown (read 2026-12-17)
+- Headline: Stalford Learning Centre locations page
+- Summary: The tuition chain's own locations page lists a Parc Point centre at 302 Tengah Park Avenue #03-05, and an NTU@one-north centre at 11 Slim Barracks Rise #08-02, which is this company's registered unit. It names no legal entity or UEN for either, and gives no opening date.
+- Supports: A3 website, P4 premises, S2 sites

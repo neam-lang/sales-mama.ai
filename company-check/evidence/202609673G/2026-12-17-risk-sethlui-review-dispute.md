@@ -1,0 +1,5 @@
+- URL: https://sethlui.com/?p=190406
+- Item date: 2023-07-11 (page updated)
+- Headline: Wawa Lala Bee Hoon opens at Margaret Drive
+- Summary: Says the brand opened at Margaret Drive. Recalls that in March 2023 its Fortune Centre branch got 60 one-star reviews within 48 hours, which the restaurant considered spurious. The article names no legal entity and the events predate this 2026 company, so this is brand context only, not an adverse item.
+- Supports: R1 adverse (context only)

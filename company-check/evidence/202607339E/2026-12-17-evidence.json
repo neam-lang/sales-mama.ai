@@ -1,0 +1,8 @@
+{"uen": "202607339E", "focus": "all",
+ "website": {"url": "https://www.stalford.edu.sg", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202607339E/2026-12-17-identity-stalford-home.md"},
+ "premises": {"seen": true, "detail": "Stalford's locations page lists a centre at the registered unit (NTU@one-north, 11 Slim Barracks Rise #08-02) and a Parc Point centre in Tengah; the operating legal entity is not stated for either", "snapshot": "company-check/evidence/202607339E/2026-12-17-identity-stalford-locations.md"},
+ "sites": [{"kind": "outlet", "name": "Stalford Learning Centre, Parc Point", "area": "Tengah (postal sector 69)", "count": null, "source": "Stalford locations page; matched by the Parc Point name, legal entity not stated", "snapshot": "company-check/evidence/202607339E/2026-12-17-identity-stalford-locations.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Matched to the Stalford brand by name and exact registered unit; the site shows only the brand name. The Parc Point outlet is tied to this company by name only. The chain lists 23 centres, and other Stalford companies are separately registered, so the rest, including the NTU@one-north centre, were not counted. Job ads seen were for other Stalford entities and were not counted. No headcount, revenue or dated activity found for this company. MAS check was a web search of mas.gov.sg on the name with no hit; the Investor Alert List page opened but showed no entries, so the list itself was not read.",
+ "suspicious": []}

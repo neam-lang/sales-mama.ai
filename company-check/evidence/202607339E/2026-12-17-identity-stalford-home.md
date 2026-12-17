@@ -1,0 +1,5 @@
+- URL: https://www.stalford.edu.sg/
+- Item date: unknown (read 2026-12-17)
+- Headline: Stalford Learning Centre home page
+- Summary: Home page of the Stalford tuition brand. It names 23 centres across the whole chain, Parc Point among them. Only the brand name appears; no legal entity or UEN is shown. The chain total covers other Stalford companies and is not this company's own count.
+- Supports: A3 website

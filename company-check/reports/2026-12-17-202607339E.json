@@ -1,0 +1,214 @@
+{
+  "query": "202607339E",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202607339E",
+  "name": "STALFORD LEARNING CENTRE ( PARCPOINT) PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2026-02-13",
+  "ssic": "85609 ",
+  "address": "11 SLIM BARRACKS RISE #08-02 Singapore 138664",
+  "verdict": "Caution",
+  "score": 60,
+  "reasons": [
+    "Age: new company: registered 2026-02-13 (10 months)",
+    "Website identity: https://www.stalford.edu.sg: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202607339E by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "incorporated 2026-02-13 (10 months): first annual return not due",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2028-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "warn",
+      "detail": "new company: registered 2026-02-13 (10 months)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 13",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "group address: 48 of 64 entities here share the name “STALFORD…”",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Stalford's locations page lists a centre at the registered unit (NTU@one-north, 11 Slim Barracks Rise #08-02) and a Parc Point centre in Tengah; the operating legal entity is not stated for either",
+      "source": "company-check/evidence/202607339E/2026-12-17-identity-stalford-locations.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.stalford.edu.sg: name/UEN not shown",
+      "source": "company-check/evidence/202607339E/2026-12-17-identity-stalford-home.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Tengah (postal sector 69) (Stalford locations page; matched by the Parc Point name, leg)",
+      "source": "company-check/evidence/202607339E/2026-12-17-identity-stalford-locations.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Tengah (postal sector 69) (Stalford locations page; matched by the Parc Point name, leg)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "Stalford Learning Centre, Parc Point",
+          "area": "Tengah (postal sector 69)",
+          "count": null,
+          "source": "Stalford locations page; matched by the Parc Point name, legal entity not stated",
+          "snapshot": "company-check/evidence/202607339E/2026-12-17-identity-stalford-locations.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "Stalford Learning Centre, Parc Point",
+        "area": "Tengah (postal sector 69)",
+        "count": null,
+        "source": "Stalford locations page; matched by the Parc Point name, legal entity not stated",
+        "snapshot": "company-check/evidence/202607339E/2026-12-17-identity-stalford-locations.md"
+      }
+    ],
+    "uen": "202607339E",
+    "focus": "all",
+    "website": {
+      "url": "https://www.stalford.edu.sg",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202607339E/2026-12-17-identity-stalford-home.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "Stalford's locations page lists a centre at the registered unit (NTU@one-north, 11 Slim Barracks Rise #08-02) and a Parc Point centre in Tengah; the operating legal entity is not stated for either",
+      "snapshot": "company-check/evidence/202607339E/2026-12-17-identity-stalford-locations.md"
+    },
+    "mas_alert": false,
+    "notes": "Matched to the Stalford brand by name and exact registered unit; the site shows only the brand name. The Parc Point outlet is tied to this company by name only. The chain lists 23 centres, and other Stalford companies are separately registered, so the rest, including the NTU@one-north centre, were not counted. Job ads seen were for other Stalford entities and were not counted. No headcount, revenue or dated activity found for this company. MAS check was a web search of mas.gov.sg on the name with no hit; the Investor Alert List page opened but showed no entries, so the list itself was not read.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

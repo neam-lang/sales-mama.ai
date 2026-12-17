@@ -1,0 +1,5 @@
+- URL: https://eatbook.sg/wawa-lala-bee-hoon/
+- Item date: 2022-05-20
+- Headline: Wawa Lala Bee Hoon review (Fortune Centre)
+- Summary: Food review placing a Wawa Lala Bee Hoon restaurant at 190 Middle Road #01-11/12, which includes this company's registered unit. It calls it the brand's second outlet after Kovan, seating about 30. No legal entity is named, and the review predates this 2026 company, so the link rests on unit and similar name only.
+- Supports: P4 premises
