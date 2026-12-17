@@ -1,0 +1,5 @@
+- URL: https://www.tuv-nord.com/sg/en/editorial-information/
+- Item date: unknown (footer copyright 2026)
+- Headline: TUV NORD Singapore editorial information
+- Summary: The group's Singapore site names the operator only as "TÜV NORD Singapore" and gives 20 Bendemeer Road #04-06, BS Bendemeer Centre, 339914, matching the registered address. No full legal name or UEN is shown on this page.
+- Supports: A3 website, P4 premises, S2 sites

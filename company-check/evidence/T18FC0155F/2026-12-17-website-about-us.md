@@ -1,0 +1,5 @@
+- URL: https://www.tuv-nord.com/sg/en/our-company/about-us/
+- Item date: unknown (footer copyright 2026)
+- Headline: About TUV NORD Singapore
+- Summary: Repeats the Bendemeer Centre office as the only Singapore address. Gives a worldwide group workforce of about 15,000 people in over 100 countries, but no staff figure for Singapore.
+- Supports: A3 website, P4 premises

@@ -1,0 +1,5 @@
+- URL: https://www.scam.sg/companies/201928971N/mm-facilities-pte-ltd
+- Item date: 2026-10-07 (last scan date shown on the page)
+- Headline: MM Facilities Pte. Ltd. profile (Scam.SG)
+- Summary: Third-party directory page matched by UEN. Shows no website, no contact details, no company social media, no user reviews and no scam reports at its last scan. Address and registration details repeat the public register, so they do not prove operating premises. Much of the page is template text; its trust score is not relied on.
+- Supports: R1 adverse (none listed), A3 website (none listed)

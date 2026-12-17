@@ -1,0 +1,5 @@
+- URL: https://singmalls.app/en/malls/downtown-east/directory
+- Item date: unknown
+- Headline: Downtown East tenant directory (SingMalls)
+- Summary: Third-party mall directory shows a shop called "The Watch Kakis" (books, gifts and lifestyle) at E!Avenue #02-K10. The company's own name is not in the directory. Nothing on the page links that shop to the company, though the unit number is the registered one.
+- Supports: P4 premises

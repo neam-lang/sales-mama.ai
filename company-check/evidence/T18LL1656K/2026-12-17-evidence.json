@@ -1,0 +1,6 @@
+{"uen": "T18LL1656K", "focus": "all",
+ "premises": {"seen": false, "detail": "Company name not seen in the mall directory; unit #02-K10 is listed (undated) under another shop name, 'The Watch Kakis', with no stated link to this company", "snapshot": "company-check/evidence/T18LL1656K/2026-12-17-premises-mall-directory.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No web page found naming this company or its UEN. 'The Watch Kakis' may be its trading name or a different tenant; unconfirmed, so not counted as a site. The directory places #02-K10 in E!Avenue, while the registered address says E!Hub. Only page 1 of the mall's own shop directory was read. No website, MyCareersFuture postings, headcount, revenue or activity found. MAS alert list checked by web search only, not the live list.",
+ "suspicious": []}

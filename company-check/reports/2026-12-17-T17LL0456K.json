@@ -1,0 +1,217 @@
+{
+  "query": "T17LL0456K",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T17LL0456K",
+  "name": "MUSIC PLAYHOUSE LIMITED LIABILITY PARTNERSHIP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2017-03-06",
+  "ssic": "85509 EDUCATION",
+  "address": "Private residential address, postal sector 42",
+  "verdict": "Likely legitimate",
+  "score": 80,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T17LL0456K by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-10-02",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2017-03-06 (9.8 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 42",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "2 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "inconclusive: about page presents a founder-educator and two teachers · company site",
+      "source": "company-check/evidence/T17LL0456K/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "pass",
+      "detail": "https://www.musicplayhouse.rocks/ shows the legal name",
+      "source": "company-check/evidence/T17LL0456K/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. Autumn Recital 2026 shown on own site (exact date not given)",
+      "source": "company-check/evidence/T17LL0456K/2026-12-17-all-website.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 3,
+        "max": null,
+        "detail": "about page presents a founder-educator and two teachers",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T17LL0456K/2026-12-17-all-website.md",
+        "text": "about page presents a founder-educator and two teachers · company site"
+      }
+    ],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026",
+        "what": "Autumn Recital 2026 shown on own site (exact date not given)",
+        "snapshot": "company-check/evidence/T17LL0456K/2026-12-17-all-website.md"
+      },
+      {
+        "date": "2026-08-13",
+        "what": "included in a parenting guide to children's music schools",
+        "snapshot": "company-check/evidence/T17LL0456K/2026-12-17-all-directory.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 3,
+        "max": null,
+        "detail": "about page presents a founder-educator and two teachers",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T17LL0456K/2026-12-17-all-website.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [],
+    "uen": "T17LL0456K",
+    "focus": "all",
+    "website": {
+      "url": "https://www.musicplayhouse.rocks/",
+      "shows_name": true,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T17LL0456K/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Registered at a private residential address (postal sector 42), so premises and sites were not searched. The site shows the brand name only; a third-party profile matched by UEN links the domain to the LLP. An undated careers page seeks teachers; no MyCareersFuture postings or revenue found. Playhouse Music School Pte Ltd is a different entity. The MAS check was a web search only; the list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "website"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "uen": "T18LL0690H",
+  "focus": "all",
+  "website": {"url": "https://www.achronicvoice.com/", "shows_name": true, "shows_uen": true, "snapshot": "company-check/evidence/T18LL0690H/2026-12-17-all-website.md"},
+  "activity": [{"date": "2026-11-24", "what": "latest blog post on the company's own site", "snapshot": "company-check/evidence/T18LL0690H/2026-12-17-all-website.md"}],
+  "adverse": [],
+  "mas_alert": false,
+  "notes": "Premises not confirmed: the site gives no address, and the Mattar Road address was seen only in registry-based directories. Third-party listings (company-check/evidence/T18LL0690H/2026-12-17-all-directory.md) show under S$1 million revenue and 1-10 employees, but they conflict with each other, give no source and could not be opened, so neither is counted. Black & Web LLP is a separate business. No job postings or sites found. The MAS check was a web search only; the list itself was not queried.",
+  "suspicious": []
+}

@@ -1,0 +1,5 @@
+- URL: https://tuv-nord.com/sg/en/our-company/our-accreditation/
+- Item date: unknown
+- Headline: TUV NORD Singapore accreditation page
+- Summary: States that the Singapore operation is a branch of TÜV NORD Thailand, with German DAkkS accreditation through TÜV NORD Cert. This ties the site to the registered foreign branch. Read from search-result excerpts only; the page did not load.
+- Supports: A3 website

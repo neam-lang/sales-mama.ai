@@ -1,0 +1,6 @@
+{"uen": "201923971M", "focus": "all",
+ "website": {"url": "https://www.sunyu.com.sg/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/201923971M/2026-12-17-all-website.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "RecordOwl lists sunyu.com.sg for this UEN, but the home and contact pages (the only pages read) name only Sunyu Products & Services Pte Ltd (UEN 200706909K per RecordOwl), whose HQ is at the same T5 @ Tampines address. Its sites (T5, Northlink, Johor) are not counted here, and no page states how the two companies are related. No job postings, activity, headcount or revenue found for Sunyu Marketing. MAS list checked by web search only.",
+ "suspicious": []}

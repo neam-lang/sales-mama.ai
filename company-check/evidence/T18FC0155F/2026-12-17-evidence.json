@@ -1,0 +1,8 @@
+{"uen": "T18FC0155F", "focus": "all",
+ "website": {"url": "https://www.tuv-nord.com/sg/en/", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/T18FC0155F/2026-12-17-website-editorial-information.md"},
+ "premises": {"seen": true, "detail": "Office at the registered address (20 Bendemeer Road #04-06) per the company site", "snapshot": "company-check/evidence/T18FC0155F/2026-12-17-website-editorial-information.md"},
+ "sites": [{"kind": "office", "name": "TUV NORD Singapore, BS Bendemeer Centre #04-06", "area": "Bendemeer", "count": null, "source": "company site", "snapshot": "company-check/evidence/T18FC0155F/2026-12-17-website-editorial-information.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The pages read show 'TUV NORD Singapore', not the full legal name or UEN; the accreditation page (search excerpt) says it is a branch of TUV NORD Thailand. A 'locate us' page in search results gave 25 International Business Park, but it now returns 404, so that address is not counted. Group headcount is about 15,000 worldwide; no Singapore headcount or revenue found. No Singapore job postings or dated activity within 12 months found. TUV SUD and TUV Rheinland are different companies. MAS alert list checked by web search only, not the live list.",
+ "suspicious": []}
