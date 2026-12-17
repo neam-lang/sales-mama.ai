@@ -1,0 +1,10 @@
+{"uen": "197301979W", "focus": "all",
+ "website": {"url": "https://www.lambweston.com", "snapshot": "company-check/evidence/197301979W/2026-12-17-all-premises.md"},
+ "premises": {"seen": true, "detail": "industry directory and trade listings place Lamb Weston Singapore at the registered Tai Seng Street office (postal sector 53)", "snapshot": "company-check/evidence/197301979W/2026-12-17-all-premises.md"},
+ "headcount": [],
+ "sites": [{"kind": "office", "name": "Lamb Weston Singapore regional sales office", "area": "Tai Seng (postal sector 53)", "count": null, "source": "PotatoPro directory", "snapshot": "company-check/evidence/197301979W/2026-12-17-all-premises.md"}],
+ "activity": [{"date": "2025-11", "what": "Lamb Weston brand launched its first Southeast Asian retail range in Singapore via FairPrice (news; entity not named; just over 12 months old)", "snapshot": "company-check/evidence/197301979W/2026-12-17-all-activity.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Global parent website lambweston.com could not be read, so shows_name/shows_uen unknown; the Singapore entity appears to be a regional sales/marketing representative office of NYSE-listed Lamb Weston Holdings; a US securities class action concerns the parent only; a directory headcount estimate (<50) is unverified and not counted; no MyCareersFuture postings found.",
+ "suspicious": []}

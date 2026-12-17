@@ -1,0 +1,10 @@
+{"uen": "197302471N", "focus": "all",
+ "website": {"url": "https://www.cheefatt.com", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/197302471N/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "company site gives 54 Tanjong Penjuru (postal sector 60), matching the registered address; trade records show the same address", "snapshot": "company-check/evidence/197302471N/2026-12-17-all-website.md"},
+ "headcount": [],
+ "sites": [{"kind": "warehouse", "name": "Chee Fatt Tanjong Penjuru premises", "area": "Jurong / Tanjong Penjuru (postal sector 60)", "count": null, "source": "company site", "snapshot": "company-check/evidence/197302471N/2026-12-17-all-website.md"}],
+ "activity": [],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site shows 'Chee Fatt Co Pte Ltd' with GST no. but no UEN; self-reported Enterprise 50 award c.2008 (no revenue band captured); a third-party data site's 21-50 staff estimate is modelled and not counted; promotional blogs (cheefatt-signapore.blogspot.com, chee-fatt.odoo.com) posted 2025-2026 but ownership is unconfirmed; site kind 'warehouse' is inferred from distributor premises, not stated.",
+ "suspicious": []}

@@ -1,0 +1,193 @@
+{
+  "query": "197302113R",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "197302113R",
+  "name": "UNIVERSAL TRAVEL CORPORATION (PTE) LTD",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "1973-11-14",
+  "ssic": "79102 ",
+  "address": "161B JALAN LOYANG BESAR #01-15 LIGHTHOUSE Singapore 509410",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [
+    "Premises seen: no website, contact page or business listing found for the registered Loyang unit (postal sector 50)",
+    "Recent activity: nothing found in 12 months",
+    "Adverse media / MAS alert: historic, subsidiary or undated: PDPC found PDPA breaches (disclosed a 37-passenger tour list without consent); directions issued, no financial penalty; "
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "197302113R by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2025-11-25 (11 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-01-30",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 1973-11-14 (53.1 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 50",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "warn",
+      "detail": "no website, contact page or business listing found for the registered Loyang unit (postal sector 50)",
+      "source": "company-check/evidence/197302113R/2026-12-17-all-licence.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "warn",
+      "detail": "nothing found in 12 months",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "warn",
+      "detail": "historic, subsidiary or undated: PDPC found PDPA breaches (disclosed a 37-passenger tour list without consent); directions issued, no financial penalty; ",
+      "source": "company-check/evidence/197302113R/2026-12-17-all-risk.md"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [
+      {
+        "what": "PDPC found PDPA breaches (disclosed a 37-passenger tour list without consent); directions issued, no financial penalty; matched by UEN",
+        "date": "2016-04-20",
+        "about": "company",
+        "snapshot": "company-check/evidence/197302113R/2026-12-17-all-risk.md"
+      }
+    ],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "197302113R",
+    "focus": "all",
+    "premises": {
+      "seen": false,
+      "detail": "no website, contact page or business listing found for the registered Loyang unit (postal sector 50)",
+      "snapshot": "company-check/evidence/197302113R/2026-12-17-all-licence.md"
+    },
+    "mas_alert": false,
+    "notes": "No official website, recent news or job postings found; STB listed it as travel agent TA00161 in a 2015 list but current licence status is unconfirmed; the PDPC matter is old (2016) and minor; a struck-off 'Universal Travel Consortium' is a different company.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises"
+    ]
+  }
+}
