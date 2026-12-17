@@ -1,0 +1,353 @@
+{
+  "query": "202215539E",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202215539E",
+  "name": "N9 OFFICES PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2022-05-05",
+  "ssic": "68103 LETTING OF REAL ESTATE PROPERTIES, SERVICED OFFICES N APARTMENTS (FREE TEXT)",
+  "address": "1 COLEMAN STREET #B1-32 THE ADELPHI Singapore 179803",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [
+    "Website identity: https://n9offices.com.sg/: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202215539E by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-31 (2 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2022-05-05 (4.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 17",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "17 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "website lists a coworking centre at the registered address, The Adelphi #B1-32",
+      "source": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://n9offices.com.sg/: name/UEN not shown",
+      "source": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "2 item(s) in 12 months, e.g. three private offices listed for rent at The Adelphi on an office marketplace (search snippet)",
+      "source": "company-check/evidence/202215539E/2026-12-17-all-building-listing.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "9 sites: Tanjong Pagar / Peck Seah Street, City Hall / Coleman Street, Bedok North Avenue 1, Chinatown / New Bridge Road, River V (company site)",
+      "source": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 9,
+      "multi": true,
+      "text": "9 sites: Tanjong Pagar / Peck Seah Street, City Hall / Coleman Street, Bedok North Avenue 1, Chinatown / New Bridge Road, River V (company site)",
+      "items": [
+        {
+          "kind": "site",
+          "name": "N9 Offices Airview Building",
+          "area": "Tanjong Pagar / Peck Seah Street",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+        },
+        {
+          "kind": "site",
+          "name": "N9 Offices The Adelphi",
+          "area": "City Hall / Coleman Street",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+        },
+        {
+          "kind": "site",
+          "name": "N9 Offices Bedok",
+          "area": "Bedok North Avenue 1",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+        },
+        {
+          "kind": "site",
+          "name": "N9 Offices Chinatown Point",
+          "area": "Chinatown / New Bridge Road",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+        },
+        {
+          "kind": "site",
+          "name": "N9 Offices UE Square",
+          "area": "River Valley / Clemenceau Avenue",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+        },
+        {
+          "kind": "site",
+          "name": "N9 Offices Smith Street",
+          "area": "Chinatown / Smith Street",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+        },
+        {
+          "kind": "site",
+          "name": "N9 Offices Vidacity (One-North)",
+          "area": "one-north / Ayer Rajah Crescent",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+        },
+        {
+          "kind": "site",
+          "name": "N9 Offices Vidacity (Pasir Ris)",
+          "area": "Pasir Ris",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+        },
+        {
+          "kind": "site",
+          "name": "N9 Offices Woods Square Solo 1",
+          "area": "Woodlands",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-11-06",
+        "what": "three private offices listed for rent at The Adelphi on an office marketplace (search snippet)",
+        "snapshot": "company-check/evidence/202215539E/2026-12-17-all-building-listing.md"
+      },
+      {
+        "date": "2026-03-16",
+        "what": "N9 Offices app updated on the App Store (year inferred from release order)",
+        "snapshot": "company-check/evidence/202215539E/2026-12-17-all-app-store.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "site",
+        "name": "N9 Offices Airview Building",
+        "area": "Tanjong Pagar / Peck Seah Street",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+      },
+      {
+        "kind": "site",
+        "name": "N9 Offices The Adelphi",
+        "area": "City Hall / Coleman Street",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+      },
+      {
+        "kind": "site",
+        "name": "N9 Offices Bedok",
+        "area": "Bedok North Avenue 1",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+      },
+      {
+        "kind": "site",
+        "name": "N9 Offices Chinatown Point",
+        "area": "Chinatown / New Bridge Road",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+      },
+      {
+        "kind": "site",
+        "name": "N9 Offices UE Square",
+        "area": "River Valley / Clemenceau Avenue",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+      },
+      {
+        "kind": "site",
+        "name": "N9 Offices Smith Street",
+        "area": "Chinatown / Smith Street",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+      },
+      {
+        "kind": "site",
+        "name": "N9 Offices Vidacity (One-North)",
+        "area": "one-north / Ayer Rajah Crescent",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+      },
+      {
+        "kind": "site",
+        "name": "N9 Offices Vidacity (Pasir Ris)",
+        "area": "Pasir Ris",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+      },
+      {
+        "kind": "site",
+        "name": "N9 Offices Woods Square Solo 1",
+        "area": "Woodlands",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+      }
+    ],
+    "uen": "202215539E",
+    "focus": "all",
+    "website": {
+      "url": "https://n9offices.com.sg/",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "website lists a coworking centre at the registered address, The Adelphi #B1-32",
+      "snapshot": "company-check/evidence/202215539E/2026-12-17-all-website-locations.md"
+    },
+    "mas_alert": false,
+    "notes": "The site shows only the brand name; it is tied to this company by the registered address and by the App Store entry, which names N9 Offices Pte Ltd and links to the site. The site does not say which legal entity runs each of the nine centres. One undated operations executive posting under the legal name was seen in a search snippet (company-check/evidence/202215539E/2026-12-17-all-job-listing.md) and not counted as headcount. No headcount, revenue or news found. Adverse and MAS checks were by name through web search only; the MAS list itself could not be queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

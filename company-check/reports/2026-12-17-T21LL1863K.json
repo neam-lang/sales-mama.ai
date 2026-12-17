@@ -1,0 +1,220 @@
+{
+  "query": "T21LL1863K",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T21LL1863K",
+  "name": "HERD SG LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2021-12-31",
+  "ssic": "88999 ",
+  "address": "Home-based (HDB residential), postal sector 34",
+  "verdict": "Likely legitimate",
+  "score": 85,
+  "reasons": [
+    "Website identity: https://www.herdsingapore.org: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T21LL1863K by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-04-15",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2021-12-31 (5.0 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 34",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "1 live entity at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "info",
+      "detail": "HDB residential block: home-based business",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "contact page gives an address in the Turf Club area (postal sector 28), not the registered one; current use not confirmed, and the site says it is on hiatus",
+      "source": "company-check/evidence/T21LL1863K/2026-12-17-all-website.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "pass",
+      "detail": "5 team members shown on the about page; employment status not stated · company site",
+      "source": "company-check/evidence/T21LL1863K/2026-12-17-all-team-page.md"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.herdsingapore.org: name/UEN not shown",
+      "source": "company-check/evidence/T21LL1863K/2026-12-17-all-website.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. reported to be partnering with Riders Resort in Kulai, Malaysia, on retreats in 2026 (The Peak)",
+      "source": "company-check/evidence/T21LL1863K/2026-12-17-all-peak-partnership.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 5,
+        "max": 5,
+        "detail": "5 team members shown on the about page; employment status not stated",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T21LL1863K/2026-12-17-all-team-page.md",
+        "text": "5 team members shown on the about page; employment status not stated · company site"
+      }
+    ],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-01-27",
+        "what": "reported to be partnering with Riders Resort in Kulai, Malaysia, on retreats in 2026 (The Peak)",
+        "snapshot": "company-check/evidence/T21LL1863K/2026-12-17-all-peak-partnership.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [
+      {
+        "kind": "team_page",
+        "min": 5,
+        "max": 5,
+        "detail": "5 team members shown on the about page; employment status not stated",
+        "source": "company site",
+        "date": "2026-12",
+        "estimate": false,
+        "snapshot": "company-check/evidence/T21LL1863K/2026-12-17-all-team-page.md"
+      }
+    ],
+    "revenue": [],
+    "sites": [],
+    "uen": "T21LL1863K",
+    "focus": "all",
+    "website": {
+      "url": "https://www.herdsingapore.org",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T21LL1863K/2026-12-17-all-website.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "contact page gives an address in the Turf Club area (postal sector 28), not the registered one; current use not confirmed, and the site says it is on hiatus",
+      "snapshot": "company-check/evidence/T21LL1863K/2026-12-17-all-website.md"
+    },
+    "mas_alert": false,
+    "notes": "Website carries an undated notice that HERD is on hiatus and not taking new clients or bookings, so it may not be trading. The site shows the trading name 'HERD Singapore', not the legal name; the raiSE directory ties the domain to HERD SG LLP (company-check/evidence/T21LL1863K/2026-12-17-all-raise-directory.md, search-result text only). The headcount date is the date read; the team page is undated. Home-based registration, so no outlets listed. No MyCareersFuture postings or revenue found. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "headcount",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}

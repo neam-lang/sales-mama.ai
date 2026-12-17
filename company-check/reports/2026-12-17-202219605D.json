@@ -1,0 +1,204 @@
+{
+  "query": "202219605D",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202219605D",
+  "name": "EMKORE CLINIC MANAGEMENT PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2022-06-06",
+  "ssic": "96029 ",
+  "address": "6 EU TONG SEN STREET #08-14 THE CENTRAL Singapore 059817",
+  "verdict": "Caution",
+  "score": 70,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202219605D by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-27 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2022-06-06 (4.5 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 05",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "7 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "Emkore Clinic at the registered unit (#08-14 The Central) per two sponsored magazine features dated 2023-08-12; not confirmed as still operating in 2026",
+      "source": "company-check/evidence/202219605D/2026-12-17-all-herworld-feature.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 clinic (single site): Clarke Quay / Eu Tong Sen Street (Her World sponsored feature, 2023-08-12)",
+      "source": "company-check/evidence/202219605D/2026-12-17-all-herworld-feature.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 clinic (single site): Clarke Quay / Eu Tong Sen Street (Her World sponsored feature, 2023-08-12)",
+      "items": [
+        {
+          "kind": "clinic",
+          "name": "Emkore Clinic, SOHO 1 @ The Central (as of August 2023)",
+          "area": "Clarke Quay / Eu Tong Sen Street",
+          "count": null,
+          "source": "Her World sponsored feature, 2023-08-12",
+          "snapshot": "company-check/evidence/202219605D/2026-12-17-all-herworld-feature.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "clinic",
+        "name": "Emkore Clinic, SOHO 1 @ The Central (as of August 2023)",
+        "area": "Clarke Quay / Eu Tong Sen Street",
+        "count": null,
+        "source": "Her World sponsored feature, 2023-08-12",
+        "snapshot": "company-check/evidence/202219605D/2026-12-17-all-herworld-feature.md"
+      }
+    ],
+    "uen": "202219605D",
+    "focus": "all",
+    "premises": {
+      "seen": true,
+      "detail": "Emkore Clinic at the registered unit (#08-14 The Central) per two sponsored magazine features dated 2023-08-12; not confirmed as still operating in 2026",
+      "snapshot": "company-check/evidence/202219605D/2026-12-17-all-herworld-feature.md"
+    },
+    "mas_alert": false,
+    "notes": "No working company website found: emkoreclinic.sg, the domain a directory lists for this UEN, now redirects to a third-party health directory that does not mention Emkore (company-check/evidence/202219605D/2026-12-17-all-domain-redirect.md), so no website is recorded. No activity found in the last 12 months; the latest dated item is August 2023, so it is unclear whether the clinic still operates. No headcount, revenue or MyCareersFuture posting found. Emkore Limited (emkore.com, software) and the ceased Emcore Clinic are not treated as this company. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites"
+    ]
+  }
+}

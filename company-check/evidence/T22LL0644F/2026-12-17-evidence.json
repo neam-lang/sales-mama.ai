@@ -1,0 +1,12 @@
+{"uen": "T22LL0644F", "focus": "all",
+ "website": {"url": "https://www.bakerbotts.com/geographies/singapore", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/T22LL0644F/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "Singapore office at the registered address, 10 Collyer Quay Level 35-01, per the firm's own site", "snapshot": "company-check/evidence/T22LL0644F/2026-12-17-all-website.md"},
+ "headcount": [{"kind": "stated", "min": 7, "max": null, "detail": "seven-lawyer Singapore office at launch in May 2023; lawyers only, and dated", "source": "company press release", "date": "2023-05", "estimate": false, "snapshot": "company-check/evidence/T22LL0644F/2026-12-17-all-office-launch.md"}],
+ "sites": [{"kind": "office", "name": "Baker Botts Singapore", "area": "Raffles Place / Collyer Quay", "count": null, "source": "company site", "snapshot": "company-check/evidence/T22LL0644F/2026-12-17-all-website.md"}],
+ "activity": [{"date": "2026-12-10", "what": "Singapore practice ranked in Chambers Asia-Pacific 2027 (company release)", "snapshot": "company-check/evidence/T22LL0644F/2026-12-17-all-chambers-2027.md"},
+  {"date": "2026-03-18", "what": "added an international arbitration partner in Singapore (company release)", "snapshot": "company-check/evidence/T22LL0644F/2026-12-17-all-arbitration-partner.md"},
+  {"date": "2026-01-08", "what": "corporate practice hire in Singapore (trade press)", "snapshot": "company-check/evidence/T22LL0644F/2026-12-17-all-corporate-hire.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The pages read name the global firm Baker Botts L.L.P., not the Singapore LLP or its UEN; the link is by name and exact unit address. The current Singapore headcount is probably above 7: a September 2025 release names 13 lawyers in an award-winning team, but states a Singapore base only for the partners (company-check/evidence/T22LL0644F/2026-12-17-all-award-team.md). Global firm figures (about 680 lawyers) are group-level and not counted. The firm warns of look-alike domains and impersonators; this is context, not adverse (company-check/evidence/T22LL0644F/2026-12-17-all-fraud-alert.md). No Singapore revenue or MyCareersFuture posting found. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

@@ -1,0 +1,6 @@
+{"uen": "202216127H", "focus": "all",
+ "premises": {"seen": false, "detail": "only third-party directories repeating the registered address (North Point Bizhub) were found; no website or business listing showing an operating premises", "snapshot": "company-check/evidence/202216127H/2026-12-17-all-directory-profile.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No website, headcount, revenue, job postings or news found. A third-party directory shows a BCA TR09 registration to 2027-06-01 and bizSAFE Level 3; the BCA directory page returned 404, so this was not confirmed at source. The same directory logs a December 2024 move to International Plaza that conflicts with the current address it shows; confirm on ACRA BizFile. Hong Yun Engineering & Construction and Hong Yun Building Construction are different legal names and were not counted. A scam-checking site, matched by UEN, showed no reports as at 2026-09-17 (company-check/evidence/202216127H/2026-12-17-all-scam-sg-profile.md). Other adverse and MAS checks were by name through web search only; the MAS list itself could not be queried.",
+ "suspicious": []}
