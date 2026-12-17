@@ -1,0 +1,7 @@
+{"uen": "202543009G", "focus": "all",
+ "website": {"url": "https://www.ovivowater.sg", "snapshot": "company-check/evidence/202543009G/2026-12-17-all-scamsg-profile.md"},
+ "premises": {"seen": false, "detail": "the Techpoint landlord's tenant list shows Ovivo Singapore Pte Ltd, a separate entity, not this company by name", "snapshot": "company-check/evidence/202543009G/2026-12-17-all-techpoint-tenants.md"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The website link comes from a third-party directory and the site did not load (TLS error), so whether it shows the legal name or UEN is unknown. Job ads seen in search name Ovivo Singapore Pte Ltd, a separate entity, and are not counted; no postings found under this legal name. Group context: Ovivo Inc. closed the sale of its electronics division to Ecolab on 2025-12-16; any link between that and this company is not confirmed. No headcount, revenue or sites found for this entity. Adverse and MAS checks were web searches by name; the live MAS list was not queried.",
+ "suspicious": []}

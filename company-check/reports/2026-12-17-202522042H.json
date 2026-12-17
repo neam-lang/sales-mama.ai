@@ -1,0 +1,211 @@
+{
+  "query": "202522042H",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202522042H",
+  "name": "PANGOLIN 1 INVESTMENTS PRIVATE LIMITED",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2025-05-21",
+  "ssic": "56111 ",
+  "address": "101 UPPER CROSS STREET #04-15 PEOPLE'S PARK CENTRE Singapore 058357",
+  "verdict": "Likely legitimate",
+  "score": 75,
+  "reasons": [],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202522042H by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "pass",
+      "detail": "filed 2026-07-29 (3 months before the 2026-10-14 data)",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-07-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "pass",
+      "detail": "registered 2025-05-21 (1.6 years)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 05",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "3 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "restaurant Golden Chopsticks at Century Square, Tampines, tied to this UEN by a food shop licence on a third-party profile; not the registered address",
+      "source": "company-check/evidence/202522042H/2026-12-17-all-recordowl-profile.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "unknown",
+      "detail": "no web evidence yet",
+      "source": "web"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. Golden Chopsticks restaurant's Chinese New Year menus covered by a lifestyle site",
+      "source": "company-check/evidence/202522042H/2026-12-17-all-littledayout-menus.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Tampines (third-party profile showing the food shop licence)",
+      "source": "company-check/evidence/202522042H/2026-12-17-all-recordowl-profile.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Tampines (third-party profile showing the food shop licence)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "Golden Chopsticks, Century Square",
+          "area": "Tampines",
+          "count": null,
+          "source": "third-party profile showing the food shop licence",
+          "snapshot": "company-check/evidence/202522042H/2026-12-17-all-recordowl-profile.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-02-03",
+        "what": "Golden Chopsticks restaurant's Chinese New Year menus covered by a lifestyle site",
+        "snapshot": "company-check/evidence/202522042H/2026-12-17-all-littledayout-menus.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "Golden Chopsticks, Century Square",
+        "area": "Tampines",
+        "count": null,
+        "source": "third-party profile showing the food shop licence",
+        "snapshot": "company-check/evidence/202522042H/2026-12-17-all-recordowl-profile.md"
+      }
+    ],
+    "uen": "202522042H",
+    "focus": "all",
+    "premises": {
+      "seen": true,
+      "detail": "restaurant Golden Chopsticks at Century Square, Tampines, tied to this UEN by a food shop licence on a third-party profile; not the registered address",
+      "snapshot": "company-check/evidence/202522042H/2026-12-17-all-recordowl-profile.md"
+    },
+    "mas_alert": false,
+    "notes": "The link between the company and Golden Chopsticks rests on one third-party profile; the SFA register was not queried directly and the restaurant articles do not name the operator. Pangolin Investments Private Limited (200508181N) is a separate entity; its outlets and job adverts are not counted and any link is unconfirmed. No website, job postings, headcount or revenue found by web search. Adverse checks were web searches by company name and restaurant name; the MAS check was a web search by company name and the list was not queried directly.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites"
+    ]
+  }
+}

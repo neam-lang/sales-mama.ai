@@ -790,3 +790,10 @@
 - [2026-12-17 16:59] check | praveen | company-check/202525114R | Caution (70/100)
 - [2026-12-17 16:59] check | praveen | company-check/T25LL0746D | Caution (70/100)
 - [2026-12-17 16:59] check | praveen | company-check/batch | 1000 companies
+- [2026-12-17 17:00] check | praveen | company-check/202449503H | Caution (70/100)
+- [2026-12-17 17:00] check | praveen | company-check/202450336C | Caution (70/100)
+- [2026-12-17 17:00] check | praveen | company-check/202505760G | Likely legitimate (75/100)
+- [2026-12-17 17:00] check | praveen | company-check/202514394M | Caution (70/100)
+- [2026-12-17 17:00] check | praveen | company-check/202522042H | Likely legitimate (75/100)
+- [2026-12-17 17:00] check | praveen | company-check/202530634K | Caution (70/100)
+- [2026-12-17 17:00] check | praveen | company-check/202543009G | Caution (70/100)

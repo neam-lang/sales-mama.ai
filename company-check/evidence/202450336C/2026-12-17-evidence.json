@@ -1,0 +1,8 @@
+{"uen": "202450336C", "focus": "all",
+ "website": {"url": "https://wonderbeau.sg", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/202450336C/2026-12-17-all-wonderbeau-website.md"},
+ "premises": {"seen": true, "detail": "shop at the registered Bukit Merah Central unit per the company site and a Fresha booking listing", "snapshot": "company-check/evidence/202450336C/2026-12-17-all-fresha-listing.md"},
+ "sites": [{"kind": "outlet", "name": "Wonderbeau Lash & Nail, Bukit Merah Central", "area": "Bukit Merah", "count": null, "source": "company site", "snapshot": "company-check/evidence/202450336C/2026-12-17-all-wonderbeau-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The site shows only the brand Wonderbeau, not the full legal name or UEN; a directory profile under this UEN links the site and the shop unit matches. The site says the business began in 2019 and had an earlier shop at Vision Exchange from 2021, before this company was formed in December 2024; that shop is not counted. The 2025 move and rebrand has no exact date, so it is not listed as activity. No staff count, revenue or job postings found. Adverse and MAS checks were web searches by name; the live MAS list was not queried.",
+ "suspicious": []}

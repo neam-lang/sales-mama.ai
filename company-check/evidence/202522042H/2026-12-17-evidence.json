@@ -1,0 +1,8 @@
+{"uen": "202522042H", "focus": "all",
+ "premises": {"seen": true, "detail": "restaurant Golden Chopsticks at Century Square, Tampines, tied to this UEN by a food shop licence on a third-party profile; not the registered address", "snapshot": "company-check/evidence/202522042H/2026-12-17-all-recordowl-profile.md"},
+ "sites": [{"kind": "outlet", "name": "Golden Chopsticks, Century Square", "area": "Tampines", "count": null, "source": "third-party profile showing the food shop licence", "snapshot": "company-check/evidence/202522042H/2026-12-17-all-recordowl-profile.md"}],
+ "activity": [{"date": "2026-02-03", "what": "Golden Chopsticks restaurant's Chinese New Year menus covered by a lifestyle site", "snapshot": "company-check/evidence/202522042H/2026-12-17-all-littledayout-menus.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The link between the company and Golden Chopsticks rests on one third-party profile; the SFA register was not queried directly and the restaurant articles do not name the operator. Pangolin Investments Private Limited (200508181N) is a separate entity; its outlets and job adverts are not counted and any link is unconfirmed. No website, job postings, headcount or revenue found by web search. Adverse checks were web searches by company name and restaurant name; the MAS check was a web search by company name and the list was not queried directly.",
+ "suspicious": []}

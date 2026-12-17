@@ -1,0 +1,6 @@
+{"uen": "202530634K", "focus": "all",
+ "premises": {"seen": false, "detail": "no listing found that places the company at the registered address"},
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No official website, headcount, revenue, sites or dated activity found by web search. An undated foundit.sg posting by Olive Bridge Pte Ltd (company-check/evidence/202530634K/2026-12-17-people-job-posting.md) seeks a finance manager for 'International ACRO' and affiliates in cosmetics wholesale; match is by name only, the employer is another company, so it is not counted as headcount. A search extract from a Scam.SG directory page also lists this UEN under cosmetics wholesale (SSIC 46424), but the entry was not on the page when fetched. No source links the company to the Japanese cosmetics firm ACRO Inc. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}

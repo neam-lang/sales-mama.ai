@@ -1,0 +1,8 @@
+{"uen": "202505760G", "focus": "all",
+ "website": {"url": "https://arkrehab.com.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202505760G/2026-12-17-identity-website.md"},
+ "premises": {"seen": true, "detail": "clinic at the registered address and unit per the company site", "snapshot": "company-check/evidence/202505760G/2026-12-17-identity-website.md"},
+ "sites": [{"kind": "clinic", "name": "Ark Physio & Rehab", "area": "Tanjong Pagar", "count": null, "source": "company site", "snapshot": "company-check/evidence/202505760G/2026-12-17-identity-website.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The site shows the name without the Pte. Ltd. suffix; the link to this company rests on a directory matched by UEN plus the exact registered unit. No staff count stated, no MyCareersFuture postings, revenue or dated activity in the last 12 months found. Adverse and MAS alert checks were by name through web search, plus a Scam.SG profile matched by UEN with no reports; the MAS list itself was not queried.",
+ "suspicious": []}

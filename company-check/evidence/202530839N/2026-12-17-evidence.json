@@ -1,0 +1,7 @@
+{"uen": "202530839N", "focus": "all",
+ "premises": {"seen": true, "detail": "salon trading as San Brows Beauty listed at the registered address and unit; match by name and address, no UEN shown", "snapshot": "company-check/evidence/202530839N/2026-12-17-identity-fresha-listing.md"},
+ "sites": [{"kind": "outlet", "name": "San Brows Beauty, Toa Payoh", "area": "Toa Payoh", "count": null, "source": "Fresha directory listing", "snapshot": "company-check/evidence/202530839N/2026-12-17-identity-fresha-listing.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "No official website, job postings, headcount, revenue or dated activity in the last 12 months found by web search. A February 2023 article (company-check/evidence/202530839N/2026-12-17-identity-beautyinsider.md) shows the salon trading at this unit before the company's 2025 UEN; the earlier operator's registration was not found. Adverse and MAS alert checks were by name through web search only; the MAS list itself was not queried.",
+ "suspicious": []}
