@@ -1,0 +1,221 @@
+{
+  "query": "T26LL0327J",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "T26LL0327J",
+  "name": "CHASTORIES LLP",
+  "status": "Live",
+  "entity_type": "Limited Liability Partnership",
+  "registered": "2026-03-20",
+  "ssic": "47220 ",
+  "address": "138 ROBINSON ROAD #03-30 OXLEY TOWER Singapore 068906",
+  "verdict": "Likely legitimate",
+  "score": 65,
+  "reasons": [
+    "Age: new company: registered 2026-03-20 (9 months)",
+    "Website identity: https://www.cha-stories.com: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "T26LL0327J by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "Limited Liability Partnership: no annual return",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2027-06-20",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "warn",
+      "detail": "new company: registered 2026-03-20 (9 months)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 06",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "3 live entities at this address",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "the site's contact page gives the registered unit at 138 Robinson Road #03-30, and its teahouse page describes a shop with dine-in on Robinson Road",
+      "source": "company-check/evidence/T26LL0327J/2026-12-17-all-website-contact.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.cha-stories.com: name/UEN not shown",
+      "source": "company-check/evidence/T26LL0327J/2026-12-17-all-website-contact.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "pass",
+      "detail": "1 item(s) in 12 months, e.g. website privacy policy updated (company site)",
+      "source": "company-check/evidence/T26LL0327J/2026-12-17-all-website-privacy.md"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "info",
+      "detail": "1 outlet (single site): Robinson Road (company site)",
+      "source": "company-check/evidence/T26LL0327J/2026-12-17-all-website-teahouse.md"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {
+      "count": 1,
+      "multi": false,
+      "text": "1 outlet (single site): Robinson Road (company site)",
+      "items": [
+        {
+          "kind": "outlet",
+          "name": "Chastories Teahouse",
+          "area": "Robinson Road",
+          "count": null,
+          "source": "company site",
+          "snapshot": "company-check/evidence/T26LL0327J/2026-12-17-all-website-teahouse.md"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "activity": [
+      {
+        "date": "2026-11-18",
+        "what": "website privacy policy updated (company site)",
+        "snapshot": "company-check/evidence/T26LL0327J/2026-12-17-all-website-privacy.md"
+      }
+    ],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [
+      {
+        "kind": "outlet",
+        "name": "Chastories Teahouse",
+        "area": "Robinson Road",
+        "count": null,
+        "source": "company site",
+        "snapshot": "company-check/evidence/T26LL0327J/2026-12-17-all-website-teahouse.md"
+      }
+    ],
+    "uen": "T26LL0327J",
+    "focus": "all",
+    "website": {
+      "url": "https://www.cha-stories.com",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/T26LL0327J/2026-12-17-all-website-contact.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "the site's contact page gives the registered unit at 138 Robinson Road #03-30, and its teahouse page describes a shop with dine-in on Robinson Road",
+      "snapshot": "company-check/evidence/T26LL0327J/2026-12-17-all-website-contact.md"
+    },
+    "mas_alert": false,
+    "notes": "Site matched by brand name, the registered unit and the directory page's website field; it shows the brand Chastories but not 'LLP' or the UEN on the pages read (home, contact, about, teahouse, privacy). A closed entity also named Chastories is listed at the same unit; the brand may predate the LLP, but no page states a link. The teahouse is run in collaboration with Shiok Makan. No headcount, job postings or revenue found. Adverse and MAS alert list checked by name through web search only.",
+    "suspicious": [],
+    "searched": [
+      "activity",
+      "adverse",
+      "mas_alert",
+      "premises",
+      "sites",
+      "website"
+    ]
+  }
+}

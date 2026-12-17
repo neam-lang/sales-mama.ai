@@ -1,0 +1,11 @@
+{"uen": "202610617E", "focus": "all",
+ "website": {"url": "https://www.besthr.com.sg/", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/202610617E/2026-12-17-all-website.md"},
+ "premises": {"seen": true, "detail": "Office at the registered Bukit Timah Shopping Centre unit, with opening hours, per the site's contact page", "snapshot": "company-check/evidence/202610617E/2026-12-17-all-contact-page.md"},
+ "sites": [{"kind": "office", "name": "Main office, Far East Shopping Centre", "area": "Orchard", "count": null, "source": "company site", "snapshot": "company-check/evidence/202610617E/2026-12-17-all-contact-page.md"},
+  {"kind": "branch", "name": "Bukit Timah Shopping Centre", "area": "Upper Bukit Timah", "count": null, "source": "company site", "snapshot": "company-check/evidence/202610617E/2026-12-17-all-contact-page.md"},
+  {"kind": "branch", "name": "Katong Shopping Centre", "area": "Katong", "count": null, "source": "company site", "snapshot": "company-check/evidence/202610617E/2026-12-17-all-contact-page.md"}],
+ "activity": [{"date": "2026-05-04", "what": "MOM employment agency licence 26C3469 issued, per a directory page (UEN match); 23 placements and 0 demerit points recorded as of 26 November 2026", "snapshot": "company-check/evidence/202610617E/2026-12-17-all-recordowl-listing.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "The site spells the name BEST HR MAID PTE.LTD, without the final S; it is matched to this company by licence 26C3469 and the registered unit. Site text also cites licence 14C7071, which a MOM list gives to Best Human Resource; the relationship is not explained, so some of the three offices may be run under that older licence. A Yishun branch is mentioned without an address and is not counted. Licence details come from a directory, not checked in the MOM register. No headcount or revenue found. MAS alert list checked by web search only.",
+ "suspicious": []}

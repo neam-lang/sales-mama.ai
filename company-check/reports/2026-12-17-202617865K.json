@@ -1,0 +1,190 @@
+{
+  "query": "202617865K",
+  "how": "UEN",
+  "candidates": [],
+  "checked": "2026-12-17",
+  "dataset": "ACRA data updated 2026-10-14T17:21:16+08:00, index built 2026-11-05 08:12",
+  "uen": "202617865K",
+  "name": "DANCEPOINTE(BTV) PTE. LTD.",
+  "status": "Live Company",
+  "entity_type": "Local Company",
+  "registered": "2026-04-22",
+  "ssic": "85508 ",
+  "address": "712 ANG MO KIO AVENUE 6 #03-4056 Singapore 560712",
+  "verdict": "Caution",
+  "score": 60,
+  "reasons": [
+    "Age: new company: registered 2026-04-22 (8 months)",
+    "Website identity: https://www.dancepointe.com.sg: name/UEN not shown"
+  ],
+  "checks": [
+    {
+      "id": "G1",
+      "check": "Found in ACRA",
+      "result": "pass",
+      "detail": "202617865K by UEN",
+      "source": "ACRA"
+    },
+    {
+      "id": "G2",
+      "check": "Live",
+      "result": "pass",
+      "detail": "Live Company",
+      "source": "ACRA"
+    },
+    {
+      "id": "C1",
+      "check": "Annual return",
+      "result": "n/a",
+      "detail": "incorporated 2026-04-22 (8 months): first annual return not due",
+      "source": "ACRA"
+    },
+    {
+      "id": "C2",
+      "check": "Accounts due",
+      "result": "pass",
+      "detail": "next due 2028-10-31",
+      "source": "ACRA"
+    },
+    {
+      "id": "C3",
+      "check": "Age",
+      "result": "warn",
+      "detail": "new company: registered 2026-04-22 (8 months)",
+      "source": "ACRA"
+    },
+    {
+      "id": "P1",
+      "check": "Address on record",
+      "result": "pass",
+      "detail": "postal sector 56",
+      "source": "ACRA"
+    },
+    {
+      "id": "P2",
+      "check": "Physical or virtual",
+      "result": "pass",
+      "detail": "group address: 22 of 28 entities here share the name “DANCEPOINTE…”",
+      "source": "ACRA"
+    },
+    {
+      "id": "P3",
+      "check": "Home-based",
+      "result": "n/a",
+      "detail": "not an HDB residential block",
+      "source": "HDB"
+    },
+    {
+      "id": "P4",
+      "check": "Premises seen",
+      "result": "pass",
+      "detail": "The registered Ang Mo Kio unit is listed as the Dancepointe brand's head office and Ang Mo Kio branch; the page does not name this company",
+      "source": "company-check/evidence/202617865K/2026-12-17-all-branch-page.md"
+    },
+    {
+      "id": "E1",
+      "check": "Employees > 3",
+      "result": "unknown",
+      "detail": "no headcount found on the web or in the CRM",
+      "source": "web"
+    },
+    {
+      "id": "A1",
+      "check": "BCA contractor",
+      "result": "n/a",
+      "detail": "not a BCA registered contractor",
+      "source": "BCA"
+    },
+    {
+      "id": "A2",
+      "check": "GeBIZ supplier",
+      "result": "n/a",
+      "detail": "no government award since 2023-12-18",
+      "source": "GeBIZ"
+    },
+    {
+      "id": "A3",
+      "check": "Website identity",
+      "result": "warn",
+      "detail": "https://www.dancepointe.com.sg: name/UEN not shown",
+      "source": "company-check/evidence/202617865K/2026-12-17-all-branch-page.md"
+    },
+    {
+      "id": "A4",
+      "check": "Recent activity",
+      "result": "unknown",
+      "detail": "not searched yet",
+      "source": "web"
+    },
+    {
+      "id": "R1",
+      "check": "Adverse media / MAS alert",
+      "result": "pass",
+      "detail": "none found",
+      "source": "web"
+    },
+    {
+      "id": "R2",
+      "check": "Shell-like profile",
+      "result": "pass",
+      "detail": "no",
+      "source": "ACRA"
+    },
+    {
+      "id": "R3",
+      "check": "Name changes",
+      "result": "pass",
+      "detail": "0 former name(s)",
+      "source": "ACRA"
+    },
+    {
+      "id": "S1",
+      "check": "Revenue",
+      "result": "unknown",
+      "detail": "no revenue found on the web",
+      "source": "web"
+    },
+    {
+      "id": "S2",
+      "check": "Sites / outlets",
+      "result": "unknown",
+      "detail": "no sites or outlets found on the web",
+      "source": "web"
+    }
+  ],
+  "size": {
+    "headcount": [],
+    "revenue": [],
+    "sites": {}
+  },
+  "evidence": {
+    "activity": [],
+    "adverse": [],
+    "vendor": [],
+    "headcount": [],
+    "revenue": [],
+    "sites": [],
+    "uen": "202617865K",
+    "focus": "all",
+    "website": {
+      "url": "https://www.dancepointe.com.sg",
+      "shows_name": false,
+      "shows_uen": false,
+      "snapshot": "company-check/evidence/202617865K/2026-12-17-all-branch-page.md"
+    },
+    "premises": {
+      "seen": true,
+      "detail": "The registered Ang Mo Kio unit is listed as the Dancepointe brand's head office and Ang Mo Kio branch; the page does not name this company",
+      "snapshot": "company-check/evidence/202617865K/2026-12-17-all-branch-page.md"
+    },
+    "mas_alert": false,
+    "notes": "The website is the shared Dancepointe Academy brand site; the link to this company rests on the brand name and the matching registered address, as the pages read show no legal name or UEN. The site lists about 20 brand branches, none attributed to this company, so sites are not counted. A Bukit Timah branch at Bukit V Mall is due to open January 2027 (company-check/evidence/202617865K/2026-12-17-all-bukit-timah-branch.md); BTV may refer to it, but no source says so. Job ads found name other Dancepointe companies and are not counted. No headcount or revenue found for this entity. Registered 2026-04-22 (company-check/evidence/202617865K/2026-12-17-all-recordowl-listing.md). Scam.SG shows no reports as of 2026-09-17 (company-check/evidence/202617865K/2026-12-17-all-scamsg-profile.md). Adverse and MAS checks were by web search; the MAS list itself was not queried.",
+    "suspicious": [],
+    "searched": [
+      "adverse",
+      "mas_alert",
+      "premises",
+      "website"
+    ]
+  }
+}

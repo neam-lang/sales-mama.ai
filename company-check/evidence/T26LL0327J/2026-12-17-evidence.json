@@ -1,0 +1,9 @@
+{"uen": "T26LL0327J", "focus": "all",
+ "website": {"url": "https://www.cha-stories.com", "shows_name": false, "shows_uen": false, "snapshot": "company-check/evidence/T26LL0327J/2026-12-17-all-website-contact.md"},
+ "premises": {"seen": true, "detail": "the site's contact page gives the registered unit at 138 Robinson Road #03-30, and its teahouse page describes a shop with dine-in on Robinson Road", "snapshot": "company-check/evidence/T26LL0327J/2026-12-17-all-website-contact.md"},
+ "sites": [{"kind": "outlet", "name": "Chastories Teahouse", "area": "Robinson Road", "count": null, "source": "company site", "snapshot": "company-check/evidence/T26LL0327J/2026-12-17-all-website-teahouse.md"}],
+ "activity": [{"date": "2026-11-18", "what": "website privacy policy updated (company site)", "snapshot": "company-check/evidence/T26LL0327J/2026-12-17-all-website-privacy.md"}],
+ "adverse": [],
+ "mas_alert": false,
+ "notes": "Site matched by brand name, the registered unit and the directory page's website field; it shows the brand Chastories but not 'LLP' or the UEN on the pages read (home, contact, about, teahouse, privacy). A closed entity also named Chastories is listed at the same unit; the brand may predate the LLP, but no page states a link. The teahouse is run in collaboration with Shiok Makan. No headcount, job postings or revenue found. Adverse and MAS alert list checked by name through web search only.",
+ "suspicious": []}
