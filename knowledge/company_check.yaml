@@ -32,6 +32,16 @@ filters:
   group_address_share: 0.5      # P2: this share of entities at a shared address with the same leading name word = group HQ, not a virtual office
   virtual_office_postal_codes: []   # P2: known virtual-office / corporate-secretary postal codes (curate)
 
+email:                          # D1 business email check (scripts/email_check.py); shown only, not in the score
+  min_domain_age_days: 180      # a younger email domain -> warn
+  cache_days: 30                # DNS + RDAP results cached in company-check/data/email_cache.json
+  timeout_seconds: 8
+  rdap_url: https://rdap.org/domain/{domain}   # registration date; .sg may not publish it -> unknown
+  free_mail: [gmail.com, googlemail.com, yahoo.com, yahoo.com.sg, ymail.com, hotmail.com, hotmail.sg, outlook.com,
+              live.com, msn.com, icloud.com, me.com, aol.com, gmx.com, mail.com, proton.me, protonmail.com, zoho.com,
+              qq.com, 163.com, 126.com, singnet.com.sg, pacific.net.sg, starhub.net.sg, rediffmail.com]
+  # throwaway-inbox domains: knowledge/disposable_email_domains.txt (public CC0 list)
+
 name_match:                     # same thresholds as resolve.py
   auto: 0.90
   candidates: 0.70

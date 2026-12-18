@@ -1295,6 +1295,50 @@ def t_company_check(r: Runner) -> None:
     r.record("company_check: vendor headcount estimate <= 3 -> E1 warn, never fail",
              res(check("202012345K", "--evidence", str(est))).get("E1") == "warn")
 
+    # D1 business email (email_check.py): DNS answered from a fixture, nothing sent, never in the verdict or score
+    dnsfx = root.parent / "dns-fixture.json"
+    mc.write_text(dnsfx, json.dumps({
+        "brightpath.example": {"mx": ["mx1.brightpath.example"], "spf": True, "dmarc": True, "created": "2015-04-01"},
+        "gmail.com": {"mx": ["gmail-smtp-in.l.google.com"], "spf": True, "dmarc": True},
+        "nomail.example": {"mx": [], "has_a": False},
+        "brightpath-sg.example": {"mx": ["mx.brightpath-sg.example"], "created": "2026-10-01"},
+        "acme-other.example": {"mx": ["mx.acme-other.example"], "spf": True, "created": "2010-01-01"}}))
+    os.environ["MAMA_DNS_FIXTURE"] = str(dnsfx)
+    try:
+        def d1(*emails: str, evid: str = "") -> dict:
+            a = [x for e in emails for x in ("--email", e)] + (["--evidence", evid] if evid else [])
+            dd = check("202012345K", *a)
+            return {**next((c for c in dd.get("checks", []) if c["id"] == "D1"), {}), "_v": dd.get("verdict"),
+                    "_s": dd.get("score")}
+        base = check("202012345K", "--evidence", str(ev))
+        c = d1("sales@brightpath.example", evid=str(ev))
+        r.record("company_check: D1 company domain = website, MX, SPF/DMARC, old domain -> pass; verdict + score unchanged",
+                 c.get("result") == "pass" and c.get("_v") == base.get("verdict") and c.get("_s") == base.get("score"),
+                 str(c))
+        c = d1("brightpath.sg@gmail.com", evid=str(ev))
+        r.record("company_check: D1 free webmail -> warn, verdict unchanged",
+                 c.get("result") == "warn" and "free webmail" in c.get("detail", "") and c.get("_v") == "Verified", str(c))
+        r.record("company_check: D1 throwaway-inbox domain -> fail",
+                 d1("x@mailinator.com").get("result") == "fail")
+        r.record("company_check: D1 badly formed address -> fail", d1("sales@@brightpath").get("result") == "fail")
+        r.record("company_check: D1 domain with no mail servers -> fail",
+                 "no mail servers" in d1("a@nomail.example").get("detail", ""))
+        r.record("company_check: D1 domain that does not exist -> fail",
+                 "does not exist" in d1("a@ghost.example").get("detail", ""))
+        c = d1("info@brightpath-sg.example")
+        r.record("company_check: D1 lookalike domain registered last month, no SPF/DMARC -> warn",
+                 c.get("result") == "warn" and "days ago" in c.get("detail", "") and "SPF" in c.get("detail", ""), str(c))
+        c = d1("info@acme-other.example", evid=str(ev))
+        r.record("company_check: D1 domain matching neither website nor name -> warn",
+                 c.get("result") == "warn" and "does not match" in c.get("detail", ""), str(c))
+        c = d1("brightpath.sg@gmail.com", "sales@brightpath.example", evid=str(ev))
+        r.record("company_check: D1 several addresses -> the best-supported one", c.get("result") == "pass"
+                 and "best of 2" in c.get("detail", ""), str(c))
+        r.record("company_check: D1 unknown when no email is on record",
+                 d1(evid=str(ev)).get("result") == "unknown")
+    finally:
+        os.environ.pop("MAMA_DNS_FIXTURE", None)
+
     # size focus: web headcount + revenue; ACRA is never an employee signal
     def e1(d: dict) -> dict:
         return next((c for c in d.get("checks", []) if c["id"] == "E1"), {})

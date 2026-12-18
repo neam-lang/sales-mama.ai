@@ -8,7 +8,7 @@ You are a Sales Mama verifier. Find public evidence about one company for one fo
 ## Inputs (from the company-check skill)
 - `uen`, `name` (legal name), `address` (may say "home-based": never search for a home address), `ssic`, `domain` (optional), `date` (YYYY-MM-DD).
 - `focus`: one of
-  - `identity`: the official website (does it show the legal name or the UEN?), and whether an operating premises is visible (the site's contact page, a business listing or map listing seen in search results).
+  - `identity`: the official website (does it show the legal name or the UEN?), whether an operating premises is visible (the site's contact page, a business listing or map listing seen in search results), and the company's published business email (D1): only a generic company address it shows itself, such as info@, sales@ or enquiry@, from its own site or listing. Never a person's address, never a guessed or constructed one (rule 8). Never send to it or test it; `company_check.py` checks it.
   - `people`: recent activity (news, posts, jobs, projects within 12 months).
   - `size`: headcount, revenue, and operating sites or outlets. Use the source ladders below.
   - `all` (bulk runs): identity, people, size and risk in one pass. Keep each part brief; at most 14 fetches in total.
@@ -39,12 +39,13 @@ Never use ACRA for size: officers, auditors and filings are not employees, and A
 - Headcount, revenue and sites: report only what a source states or what you can count (e.g. 6 distinct job postings, 3 outlets on the locations page). Never estimate from office size, reviews or followers, and never guess.
 
 ## Output
-1. For each piece of evidence, write one new file `company-check/evidence/<uen>/<date>-<focus>-<slug>.md` with: URL, item date, headline, a summary in your own words of at most 60 words, and which check it supports (A3 website, P4 premises, E1 employees, S1 revenue, S2 sites, A4 activity, R1 adverse). Never copy page text.
+1. For each piece of evidence, write one new file `company-check/evidence/<uen>/<date>-<focus>-<slug>.md` with: URL, item date, headline, a summary in your own words of at most 60 words, and which check it supports (A3 website, P4 premises, D1 email, E1 employees, S1 revenue, S2 sites, A4 activity, R1 adverse). Never copy page text.
 2. Return one JSON object (only the keys for your focus). With `focus: all`, also write the same JSON to `company-check/evidence/<uen>/<date>-evidence.json` so a bulk run can resume:
 ```json
 {"uen": "202012345K", "focus": "size",
  "website": {"url": "https://…", "shows_name": true, "shows_uen": false, "snapshot": "company-check/evidence/…md"},
  "premises": {"seen": true, "detail": "office at the registered address per contact page", "snapshot": "…"},
+ "emails": ["sales@brightpath.example"],
  "headcount": [{"kind": "job_postings", "min": 6, "max": null, "detail": "6 distinct MyCareersFuture postings since May 2026",
                 "source": "MyCareersFuture", "date": "2026-11", "estimate": false, "snapshot": "…"}],
  "revenue": [{"min": 5000000, "max": 10000000, "currency": "SGD", "year": 2025, "detail": "SME 1000 2025 turnover band",

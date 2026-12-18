@@ -24,6 +24,9 @@ Revenue (S1) and sites/outlets (S2) are shown for information and never change t
 Vendor lookups (CompanyData, RocketReach, Apollo MCP) add {"vendor": [{"name", "employees", "industry",
 "website", "founded", "snapshot"}]} and may set employees {"min", "max", "estimate": true, "source"}.
 A vendor headcount is an estimate: it can pass E1 but never fails it on its own.
+Business emails ({"email": "sales@..."} or {"emails": [...]}, or `check --email`) get check D1 from
+scripts/email_check.py (format, mail servers, throwaway or free-mail domain, match to the company, domain age,
+SPF/DMARC; nothing is sent). D1 is shown for information and never changes the verdict or score.
 """
 from __future__ import annotations
 
@@ -39,6 +42,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import mama_common as mc  # noqa: E402
+import email_check as emc  # noqa: E402
 import registry_data as rd  # noqa: E402
 from resolve import legal_form, name_tokens, norm_name  # noqa: E402
 
@@ -120,7 +124,7 @@ def chk(cid: str, name: str, result: str, detail: str, source: str = "ACRA") -> 
     return {"id": cid, "check": name, "result": result, "detail": detail, "source": source}
 
 
-LIST_KEYS = ("activity", "adverse", "vendor", "headcount", "revenue", "sites")
+LIST_KEYS = ("activity", "adverse", "vendor", "headcount", "revenue", "sites", "emails")
 RISK_KEYS = {"adverse", "mas_alert"}
 
 
@@ -133,6 +137,8 @@ def merge_evidence(paths: list) -> dict:
         data = p if isinstance(p, (dict, list)) else json.loads(Path(p).read_text(encoding="utf-8"))
         for item in data if isinstance(data, list) else [data]:
             for k, v in (item or {}).items():
+                if k == "email":  # one address -> the emails list
+                    k, v = "emails", [v] if v else []
                 if k in LIST_KEYS or k == "mas_alert" or k == "premises":
                     searched.add(k)
                 elif k == "website" and isinstance(v, dict) and ("shows_name" in v or "shows_uen" in v):
@@ -409,6 +415,17 @@ def evaluate(root: Path, con: sqlite3.Connection, row: dict, cfg: dict, ev: dict
     out.append(chk("R3", "Name changes", "warn" if fn >= int(f.get("name_changes_flag", 3)) else "pass",
                    f"{fn} former name(s)"))
 
+    # D1 business email: shown for information, never part of the verdict or score
+    emails = list(dict.fromkeys(str(e).strip().lower() for e in ev.get("emails") or [] if str(e).strip()))
+    if emails:
+        site = (ev.get("website") or {}).get("url", "") or (
+            ((latest_report(root, row.get("uen", "")) or {}).get("evidence") or {}).get("website") or {}).get("url", "")
+        best = emc.best([emc.check_email(root, e, row.get("name", ""), site) for e in emails[:5]])
+        more = f" (best of {len(emails)} addresses)" if len(emails) > 1 else ""
+        out.append(chk("D1", "Business email", best["result"], best["detail"] + more, "DNS/RDAP"))
+    else:
+        out.append(chk("D1", "Business email", "unknown", "no business email on record", "web"))
+
     # S1-S2 size: shown for information, never part of the verdict or score
     rev = best_revenue(ev)
     out.append(chk("S1", "Revenue", "info" if rev else "unknown",
@@ -595,7 +612,7 @@ def latest_report(root: Path, uen: str) -> dict | None:
 
 TABLE_FIELDS = ("input", "uen", "name", "status", "verdict", "score", "evidence_level", "checked",
                 "employees", "employees_source", "employees_estimate", "revenue", "revenue_source", "revenue_estimate",
-                "sites_count", "multi_site", "sites_source", "website", "gebiz", "bca", "adverse", "issues", "report")
+                "sites_count", "multi_site", "sites_source", "website", "email", "email_check", "gebiz", "bca", "adverse", "issues", "report")
 UNRESOLVED = ("Not found", "Ambiguous", "Not active")
 
 
@@ -628,7 +645,10 @@ def table_row(root: Path, label: str, res: dict) -> dict:
         "revenue_estimate": ("yes" if rev.get("estimate") else "no") if rev else "",
         "sites_count": st.get("count", ""), "multi_site": ("yes" if st.get("multi") else "no") if st else "",
         "sites_source": ", ".join(srcs),
-        "website": (ev.get("website") or {}).get("url", ""), "gebiz": detail("A2"), "bca": detail("A1"),
+        "website": (ev.get("website") or {}).get("url", ""),
+        "email": (by.get("D1") or {}).get("detail", "").split(": ", 1)[0] if ev.get("emails") else "",
+        "email_check": (by.get("D1") or {}).get("result", "") if ev.get("emails") else "",
+        "gebiz": detail("A2"), "bca": detail("A1"),
         "adverse": detail("R1", ("warn", "fail")),
         "issues": "; ".join(res.get("reasons", [])[:3]), "report": res.get("report_file") or res.get("report", ""),
     }
@@ -658,6 +678,9 @@ def extra_evidence(x: dict, src: str) -> dict:
     if new30 > 0:
         ev["activity"] = [{"date": snap, "what": f"{new30} new job posting(s) in the 30 days to {snap} (MyCareersFuture)",
                            "snapshot": src}]
+    mails = [m for m in re.split(r"[;,\s]+", (x.get("email") or x.get("web_email") or "").strip()) if "@" in m]
+    if mails:
+        ev["emails"] = mails
     dom = (x.get("web_domain") or "").strip()
     if dom:
         ev["website"] = {"url": f"https://{dom}", "snapshot": src}
@@ -916,6 +939,7 @@ def main(argv: list[str] | None = None) -> int:
     c = sub.add_parser("check", help="one company by UEN or name")
     c.add_argument("query")
     c.add_argument("--evidence", action="append", default=[], help="verifier JSON (repeatable)")
+    c.add_argument("--email", action="append", default=[], help="business email to check as D1 (repeatable)")
     c.add_argument("--save", action="store_true", help="write company-check/reports/<date>-<uen>.md/.json")
     c.add_argument("--json", action="store_true", help="print JSON (the default for check)")
     b = sub.add_parser("batch", help="registry checks for many companies")
@@ -967,7 +991,8 @@ def main(argv: list[str] | None = None) -> int:
             print(f"{len(rows)} lead(s)")
         return 0
     if args.cmd == "check":
-        res = run_check(root, con, cfg, args.query, args.evidence)
+        ev_in = list(args.evidence) + ([{"emails": args.email}] if args.email else [])
+        res = run_check(root, con, cfg, args.query, ev_in or None)
         if args.save and res.get("uen"):
             res["report"] = mc.rel_posix(save(root, res, user), root)
         print(json.dumps(res, indent=2, ensure_ascii=False))
