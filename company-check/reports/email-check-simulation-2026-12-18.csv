@@ -1,0 +1,47 @@
+category,email,expected,first_run,result,correct,detail
+random gibberish,8ob3du6hd@cdp3eiw8.io,fail,fail,fail,yes,domain cdp3eiw8.io does not exist
+random gibberish,bhueptuuyd@xntcchypl.io,fail,fail,fail,yes,domain xntcchypl.io does not exist
+random gibberish,nig2ckrmqvc@p1frby1u5.sg,fail,fail,fail,yes,domain p1frby1u5.sg does not exist
+random gibberish,zvuq48rxc@luyqz5m7mv.com.sg,fail,fail,fail,yes,domain luyqz5m7mv.com.sg does not exist
+random gibberish,hk0o@cqt535ko.sg,fail,fail,fail,yes,domain cqt535ko.sg does not exist
+random gibberish,8fgiirvjap@vle48x0.com.sg,fail,fail,fail,yes,domain vle48x0.com.sg does not exist
+random gibberish,oodwcchfmbaf@8wchn.biz,fail,fail,fail,yes,domain 8wchn.biz does not exist
+random gibberish,8vrer9rl@dmj3fa.io,fail,fail,fail,yes,domain dmj3fa.io does not exist
+malformed,plainaddress,fail,fail,fail,yes,plainaddress
+malformed,@nodomain.com,fail,fail,fail,yes,@nodomain.com
+malformed,two@@ats.com,fail,fail,fail,yes,two@@ats.com
+malformed,space in@gmail.com,fail,fail,fail,yes,space in@gmail.com
+malformed,dot..dot@gmail.com,fail,warn (missed),fail,yes,"dots at the start, end or doubled in 'dot..dot'"
+malformed,trailing@dot.com.,fail,fail,fail,yes,trailing@dot.com.
+malformed,noTLD@localhost,fail,fail,fail,yes,noTLD@localhost
+malformed,a@b.c,fail,fail,fail,yes,domain b.c does not exist
+malformed,emoji😀@mail.com,fail,fail,fail,yes,emoji😀@mail.com
+malformed,.lead@gmail.com,fail,warn (missed),fail,yes,"dots at the start, end or doubled in '.lead'"
+malformed,x@-dash.com,fail,fail,fail,yes,x@-dash.com
+malformed,toolongaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@gmail.com,fail,fail,fail,yes,toolongaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@gmail.com
+throwaway inbox,ny61kx@mailinator.com,fail,fail,fail,yes,throwaway-inbox domain (mailinator.com)
+throwaway inbox,d4s6mi@guerrillamail.com,fail,fail,fail,yes,throwaway-inbox domain (guerrillamail.com)
+throwaway inbox,tsww21@10minutemail.com,fail,fail,fail,yes,throwaway-inbox domain (10minutemail.com); 10minutemail.com publishes a null MX: it accepts no email
+throwaway inbox,hio2hr@yopmail.com,fail,fail,fail,yes,throwaway-inbox domain (yopmail.com); looks like a misspelling of ymail.com
+throwaway inbox,092rgv@tempmail.dev,fail,warn (missed),fail,yes,tempmail.dev publishes a null MX: it accepts no email
+throwaway inbox,m30m9c@trashmail.com,fail,fail,fail,yes,throwaway-inbox domain (trashmail.com)
+throwaway inbox,dqmr9v@sharklasers.com,fail,fail,fail,yes,throwaway-inbox domain (sharklasers.com)
+throwaway inbox,a6mx4e@dispostable.com,fail,fail,fail,yes,throwaway-inbox domain (dispostable.com)
+typo domain,nzh6pw@gmial.com,fail,fail,fail,yes,throwaway-inbox domain (gmial.com); looks like a misspelling of gmail.com
+typo domain,d8zq0d@gmai.com,fail,warn,fail,yes,looks like a misspelling of gmail.com
+typo domain,f9avqx@yahooo.com,fail,warn,fail,yes,looks like a misspelling of yahoo.com; yahooo.com publishes a null MX: it accepts no email
+typo domain,wvr7ft@hotmial.com,fail,fail,fail,yes,throwaway-inbox domain (hotmial.com); looks like a misspelling of hotmail.com
+typo domain,a20d0f@outlok.com,fail,warn,fail,yes,looks like a misspelling of outlook.com
+typo domain,9h5bhs@gmail.co,fail,warn,fail,yes,gmail.co publishes a null MX: it accepts no email
+free webmail,nipponpaint.sg@gmail.com,warn,warn,warn,yes,"free webmail (gmail.com), not a company domain; mail servers alt3.gmail-smtp-in.l.google.com, alt2.gmail-smtp-"
+free webmail,vwr.singapore@yahoo.com,warn,warn,warn,yes,"free webmail (yahoo.com), not a company domain; mail servers mta7.am0.yahoodns.net, mta6.am0.yahoodns.net"
+free webmail,mofo.legal@outlook.com,warn,warn,warn,yes,"free webmail (outlook.com), not a company domain; mail servers outlook-com.olc.protection.outlook.com"
+free webmail,sales.brightpath@hotmail.com,warn,warn,warn,yes,"free webmail (hotmail.com), not a company domain; mail servers hotmail-com.olc.protection.outlook.com"
+lookalike domain,info@nipponpaint-sg.com,fail,fail,fail,yes,domain nipponpaint-sg.com does not exist
+lookalike domain,info@nippon-paint-singapore.net,fail,fail,fail,yes,domain nippon-paint-singapore.net does not exist
+lookalike domain,info@mofo-sg.com,fail,fail,fail,yes,domain mofo-sg.com does not exist
+lookalike domain,info@vwr-sg.biz,fail,fail,fail,yes,domain vwr-sg.biz does not exist
+lookalike domain,info@avantor-sciences.co,fail,fail,fail,yes,domain avantor-sciences.co does not exist
+control (real),info@nipponpaint.com.sg,pass,pass,pass,yes,mail servers nipponpaint-com-sg.mail.protection.outlook.com; same domain as the website nipponpaint.com.sg; SP
+control (real),info@mofo.com,pass,pass,pass,yes,"mail servers us-smtp-inbound-2.mimecast.com, inboundaw.mofo.com; same domain as the website mofo.com; SPF+DMAR"
+control (real),sales@vwr.com,pass,pass,pass,yes,"mail servers mxa-002ab603.gslb.pphosted.com, mxb-002ab603.gslb.pphosted.com; same domain as the website vwr.co"
