@@ -420,9 +420,11 @@ def evaluate(root: Path, con: sqlite3.Connection, row: dict, cfg: dict, ev: dict
     if emails:
         site = (ev.get("website") or {}).get("url", "") or (
             ((latest_report(root, row.get("uen", "")) or {}).get("evidence") or {}).get("website") or {}).get("url", "")
-        best = emc.best([emc.check_email(root, e, row.get("name", ""), site) for e in emails[:5]])
+        best = emc.best([emc.check_email(root, e, row.get("name", ""), site, want_mailbox=bool(cfg.get("_mailbox", True)))
+                         for e in emails[:5]])
         more = f" (best of {len(emails)} addresses)" if len(emails) > 1 else ""
-        out.append(chk("D1", "Business email", best["result"], best["detail"] + more, "DNS/RDAP"))
+        out.append({**chk("D1", "Business email", best["result"], best["detail"] + more, "DNS/RDAP/SMTP"),
+                    "email": best["email"], "mailbox": best.get("mailbox_status", "not checked")})
     else:
         out.append(chk("D1", "Business email", "unknown", "no business email on record", "web"))
 
@@ -612,7 +614,8 @@ def latest_report(root: Path, uen: str) -> dict | None:
 
 TABLE_FIELDS = ("input", "uen", "name", "status", "verdict", "score", "evidence_level", "checked",
                 "employees", "employees_source", "employees_estimate", "revenue", "revenue_source", "revenue_estimate",
-                "sites_count", "multi_site", "sites_source", "website", "email", "email_check", "gebiz", "bca", "adverse", "issues", "report")
+                "sites_count", "multi_site", "sites_source", "website", "email", "email_check", "email_mailbox",
+                "email_shared", "gebiz", "bca", "adverse", "issues", "report")
 UNRESOLVED = ("Not found", "Ambiguous", "Not active")
 
 
@@ -646,8 +649,11 @@ def table_row(root: Path, label: str, res: dict) -> dict:
         "sites_count": st.get("count", ""), "multi_site": ("yes" if st.get("multi") else "no") if st else "",
         "sites_source": ", ".join(srcs),
         "website": (ev.get("website") or {}).get("url", ""),
-        "email": (by.get("D1") or {}).get("detail", "").split(": ", 1)[0] if ev.get("emails") else "",
+        "email": ((by.get("D1") or {}).get("email") or (by.get("D1") or {}).get("detail", "").split(": ", 1)[0])
+        if ev.get("emails") else "",
         "email_check": (by.get("D1") or {}).get("result", "") if ev.get("emails") else "",
+        "email_mailbox": (by.get("D1") or {}).get("mailbox", "not checked") if ev.get("emails") else "",
+        "email_shared": "",
         "gebiz": detail("A2"), "bca": detail("A1"),
         "adverse": detail("R1", ("warn", "fail")),
         "issues": "; ".join(res.get("reasons", [])[:3]), "report": res.get("report_file") or res.get("report", ""),
@@ -703,6 +709,7 @@ def read_extra(path: str | None) -> tuple[dict, list[str], list[dict]]:
 
 def batch_rows(root: Path, con, cfg: dict, args) -> list[dict]:
     rows, seen = [], set()
+    cfg = {**cfg, "_mailbox": bool(getattr(args, "mailbox", False))}  # batches skip SMTP unless --mailbox
     cutoff = (mc.today() - dt.timedelta(days=int(args.max_age))).isoformat()
     extra, cols, _ = read_extra(getattr(args, "extra", None))
     try:
@@ -725,6 +732,17 @@ def batch_rows(root: Path, con, cfg: dict, args) -> list[dict]:
             continue
         seen.add(res.get("uen") or label)
         rows.append({**table_row(root, label, res), **{c: x.get(c, "") for c in cols}})
+    # D1 shared-address rule: the same email on many companies is a vendor/directory artefact, not their own
+    ecfg = emc.config(root)
+    counts = emc.shared_counts([r.get("email", "") for r in rows])
+    for r in rows:
+        n = counts.get((r.get("email") or "").strip().lower(), 0)
+        if n:
+            r["email_shared"] = n
+            if n >= ecfg["shared_fail"]:
+                r["email_check"] = "fail"
+                r["issues"] = "; ".join(x for x in (f"Business email: same address on {n} companies", r.get("issues"))
+                                        if x)
     return rows
 
 
@@ -953,6 +971,8 @@ def main(argv: list[str] | None = None) -> int:
     b.add_argument("--extra", help="bulk data extract CSV by UEN (scripts/universe_extract.py): acra_* columns, "
                                    "MyCareersFuture and web-presence values")
     b.add_argument("--order", choices=("caution", "score"), default="caution", help="--queue order")
+    b.add_argument("--mailbox", action="store_true", help="D1: also ask each mail server whether the mailbox exists "
+                                                         "(off in batches: many lookups can get your IP blocklisted)")
     b.add_argument("--queue", type=int, nargs="?", const=0, default=None,
                    help="print the companies that still need a web check (optionally the first N), as JSON")
     ld = sub.add_parser("leads", help="live ACRA companies that fit the SG ICP and pass the registry rules")

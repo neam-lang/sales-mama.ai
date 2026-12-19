@@ -1302,7 +1302,13 @@ def t_company_check(r: Runner) -> None:
         "gmail.com": {"mx": ["gmail-smtp-in.l.google.com"], "spf": True, "dmarc": True},
         "nomail.example": {"mx": [], "has_a": False},
         "brightpath-sg.example": {"mx": ["mx.brightpath-sg.example"], "created": "2026-10-01"},
-        "acme-other.example": {"mx": ["mx.acme-other.example"], "spf": True, "created": "2010-01-01"}}))
+        "acme-other.example": {"mx": ["mx.acme-other.example"], "spf": True, "created": "2010-01-01"},
+        "nullmx.example": {"mx": [""]},
+        "mbx.example": {"mx": ["mx.mbx.example"], "smtp": {"users": ["sales", "john.tan"]}},
+        "br1ghtpath.example": {"mx": ["mx.bl.example"], "spf": True},
+        "catchall.example": {"mx": ["mx.catchall.example"], "smtp": {"catch_all": True}},
+        "refuses.example": {"mx": ["mx.refuses.example"], "smtp": "blocked"},
+        "gmai.com": {"mx": ["mail.parked.example"]}}))
     os.environ["MAMA_DNS_FIXTURE"] = str(dnsfx)
     try:
         def d1(*emails: str, evid: str = "") -> dict:
@@ -1316,8 +1322,8 @@ def t_company_check(r: Runner) -> None:
                  c.get("result") == "pass" and c.get("_v") == base.get("verdict") and c.get("_s") == base.get("score"),
                  str(c))
         c = d1("brightpath.sg@gmail.com", evid=str(ev))
-        r.record("company_check: D1 free webmail -> warn, verdict unchanged",
-                 c.get("result") == "warn" and "free webmail" in c.get("detail", "") and c.get("_v") == "Verified", str(c))
+        r.record("company_check: D1 free webmail receives mail -> pass with a note, verdict unchanged",
+                 c.get("result") == "pass" and "free webmail" in c.get("detail", "") and c.get("_v") == "Verified", str(c))
         r.record("company_check: D1 throwaway-inbox domain -> fail",
                  d1("x@mailinator.com").get("result") == "fail")
         r.record("company_check: D1 badly formed address -> fail", d1("sales@@brightpath").get("result") == "fail")
@@ -1326,14 +1332,72 @@ def t_company_check(r: Runner) -> None:
         r.record("company_check: D1 domain that does not exist -> fail",
                  "does not exist" in d1("a@ghost.example").get("detail", ""))
         c = d1("info@brightpath-sg.example")
-        r.record("company_check: D1 lookalike domain registered last month, no SPF/DMARC -> warn",
-                 c.get("result") == "warn" and "days ago" in c.get("detail", "") and "SPF" in c.get("detail", ""), str(c))
+        r.record("company_check: D1 new domain without SPF/DMARC but receives mail -> pass, both noted",
+                 c.get("result") == "pass" and "new domain" in c.get("detail", "") and "SPF" in c.get("detail", ""), str(c))
         c = d1("info@acme-other.example", evid=str(ev))
-        r.record("company_check: D1 domain matching neither website nor name -> warn",
-                 c.get("result") == "warn" and "does not match" in c.get("detail", ""), str(c))
+        r.record("company_check: D1 domain matching neither website nor name -> pass, mismatch noted",
+                 c.get("result") == "pass" and "does not match" in c.get("detail", ""), str(c))
+        r.record("company_check: D1 placeholder or tracking address (example.com, sentry.wixpress.com) -> fail",
+                 d1("a@example.com").get("result") == "fail" and d1("x1@sentry.wixpress.com").get("result") == "fail")
+        r.record("company_check: D1 result is only ever pass, fail or unknown (no warn)",
+                 all(d1(e).get("result") in ("pass", "fail") for e in ("brightpath.sg@gmail.com", "info@acme-other.example",
+                                                                         "a@nomail.example", "info@brightpath-sg.example")))
         c = d1("brightpath.sg@gmail.com", "sales@brightpath.example", evid=str(ev))
         r.record("company_check: D1 several addresses -> the best-supported one", c.get("result") == "pass"
                  and "best of 2" in c.get("detail", ""), str(c))
+        r.record("company_check: D1 doubled or leading dot in the local part -> fail",
+                 d1("dot..dot@gmail.com").get("result") == "fail" and d1(".lead@gmail.com").get("result") == "fail")
+        r.record("company_check: D1 null MX (domain refuses all mail) -> fail",
+                 "null MX" in d1("a@nullmx.example").get("detail", ""))
+        c = d1("someone@gmai.com")
+        r.record("company_check: D1 misspelt free-mail domain (gmai.com) -> fail as a typo",
+                 c.get("result") == "fail" and "misspelling of gmail.com" in c.get("detail", ""), str(c))
+        c = d1("sales@mbx.example")
+        r.record("company_check: D1 mail server confirms the mailbox -> pass, 'mailbox confirmed'",
+                 c.get("result") == "pass" and "mailbox confirmed" in c.get("detail", ""), str(c))
+        c = d1("nobody@mbx.example")
+        r.record("company_check: D1 mail server says the mailbox does not exist -> fail",
+                 c.get("result") == "fail" and "mailbox does not exist" in c.get("detail", ""), str(c))
+        c = d1("anyone@catchall.example")
+        r.record("company_check: D1 catch-all server -> pass, noted as not confirmable",
+                 c.get("result") == "pass" and "accepts any mailbox" in c.get("detail", ""), str(c))
+        c = d1("anyone@refuses.example")
+        r.record("company_check: D1 server refuses the check -> not failed on that alone, noted",
+                 c.get("result") == "pass" and "refused the check" in c.get("detail", ""), str(c))
+        c = d1("info@br1ghtpath.example", evid=str(ev))
+        r.record("company_check: D1 lookalike of the company's own website domain -> fail",
+                 c.get("result") == "fail" and "lookalike" in c.get("detail", ""), str(c))
+        dd = check("202012345K", "--email", "sales@mbx.example")
+        c = next((x for x in dd.get("checks", []) if x["id"] == "D1"), {})
+        r.record("company_check: D1 carries the mailbox status (confirmed / not found / can't verify / not checked)",
+                 c.get("mailbox") == "confirmed", str(c))
+        ecsv = root.parent / "emails.csv"
+        mc.write_text(ecsv, "uen,name,website,email\n" + "".join(
+            f"2020{i:05d}K,Firm {i},,info@mbx.example\n" for i in range(12)) + "2021000001K,Solo,,nobody@mbx.example\n"
+            + "2021000002K,Uni,,s\u00e4les@mbx.example\n" + "2021000003K,Emo,,a\U0001F600@mbx.example\n")
+        code, out, err = r.py("email_check.py", "batch", "--file", str(ecsv), email=MEI)
+        rows = _json(out) if out.strip().startswith("[") else []
+        by = {x["uen"]: x for x in rows}
+        r.record("company_check: D1 batch: same address on 12 companies -> fail as shared; mailbox not checked by default",
+                 len(rows) == 15 and by.get("2020" + "00000K", {}).get("result") == "fail"
+                 and by.get("2020" + "00000K", {}).get("shared_by") == 12
+                 and by.get("2021000001K", {}).get("mailbox") == "not checked"
+                 and by.get("2021000001K", {}).get("result") == "pass", out[-400:] + err)
+        r.record("company_check: D1 unicode letters allowed, emoji refused",
+                 by.get("2021000002K", {}).get("result") == "pass" and by.get("2021000003K", {}).get("result") == "fail",
+                 str(by.get("2021000002K")) + str(by.get("2021000003K")))
+        sys.path.insert(0, str(root / "scripts"))
+        import email_check as emc  # noqa: E402
+        cls = {m: emc._classify(c_, m) for c_, m in [
+            (550, "5.1.1 The email account that you tried to reach does not exist"), (550, "No Such User Here"),
+            (550, "5.7.1 Service unavailable, Client host blocked using Spamhaus"), (550, "Recipient rejected"),
+            (450, "4.2.0 Greylisted, try again"), (550, "5.4.1 Recipient address rejected: Access denied. AS(201806281)"),
+            (553, "sorry, relaying denied")]}
+        r.record("company_check: D1 server replies: no-such-user -> not found; policy, vague or 4xx -> can't verify",
+                 list(cls.values()) == ["no_user", "no_user", "blocked", "blocked", "temp", "no_user", "blocked"], str(cls))
+        r.record("company_check: D1 generic vs possibly personal address noted (rule 8)",
+                 "personal" in d1("john.tan@mbx.example").get("detail", "")
+                 and "personal" not in d1("sales@mbx.example").get("detail", ""))
         r.record("company_check: D1 unknown when no email is on record",
                  d1(evid=str(ev)).get("result") == "unknown")
     finally:

@@ -32,8 +32,20 @@ filters:
   group_address_share: 0.5      # P2: this share of entities at a shared address with the same leading name word = group HQ, not a virtual office
   virtual_office_postal_codes: []   # P2: known virtual-office / corporate-secretary postal codes (curate)
 
-email:                          # D1 business email check (scripts/email_check.py); shown only, not in the score
-  min_domain_age_days: 180      # a younger email domain -> warn
+email:                          # D1 business email check (scripts/email_check.py): pass or fail only; not in the score
+  # fail: bad format, throwaway / placeholder / misspelt / lookalike domain, domain missing or no mail servers, mail
+  # server says the mailbox does not exist, or (batch) the address is on shared_fail+ companies. Everything else passes;
+  # free webmail, a domain that doesn't match the company, a new domain or no SPF/DMARC are notes in the detail.
+  min_domain_age_days: 180      # a younger email domain is noted as "new domain"
+  shared_fail: 10               # batch: the same address on this many companies or more -> fail (not their own)
+  mailbox_check: true           # ask the mail server whether the mailbox exists (single checks; batches need --mailbox)
+  negative_cache_days: 7        # re-ask about a "mailbox not found" after this many days
+  smtp_timeout_seconds: 12
+  smtp_pause_seconds: 1.5       # gap between questions to the same mail server
+  smtp_retry_seconds: 20        # greylisting: ask once more after this pause
+  smtp_helo: mail-check.localdomain
+  placeholder_domains: [example.com, example.org, example.net, domain.com, yourdomain.com, email.com, test.com,
+                        sentry.io, sentry.wixpress.com, sentry-next.wixpress.com, wixpress.com, ingest.sentry.io, localhost]
   cache_days: 30                # DNS + RDAP results cached in company-check/data/email_cache.json
   timeout_seconds: 8
   rdap_url: https://rdap.org/domain/{domain}   # registration date; .sg may not publish it -> unknown
