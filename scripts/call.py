@@ -10,11 +10,15 @@
     python3 scripts/call.py sync [--since YYYY-MM-DD]     pull status + outcomes; stop -> suppression; leads -> raw/
     python3 scripts/call.py status [<campaign>] [--json]
     python3 scripts/call.py test-call --to +65XXXXXXXX [--hold 1] [--say "Hi, I am Praveen. How are you?"]
+                                      [--flow intro]
                                                           manager: one test call to YOUR OWN phone. Twilio detects
                                                           whether a person answers (they say "hello"), waits --hold
                                                           seconds and hangs up. With --say: plays that line in the
                                                           Inworld voice (voice.yaml) as soon as it is answered, then
                                                           hangs up (audio hosted on a separate test Twilio service).
+                                                          With --flow intro: waits for the person to speak, greets
+                                                          in the Inworld voice and asks their name, thanks them by
+                                                          name, hangs up; prints the name it heard.
 
 A list campaign takes the output of phone_check.py (columns <col>_valid, <col>_e164, <col>_market) and is the
 manager's; a book campaign takes the business phone of contacts on accounts the rep owns.
@@ -727,7 +731,40 @@ def test_audio_url(root: Path, conf: dict, text: str, log=print) -> str:
     return f"https://{dep['domain']}{path}"
 
 
-def cmd_test_call(root: Path, user: dict, conf: dict, to: str, hold: int, say: str = "", log=print) -> dict:
+INTRO_LINES = {"greeting": "Hi, I am Praveen. How are you? May I know your name, please?",
+               "ask_again": "Sorry, I didn't catch that. What is your name?",
+               "bye": "No problem. Thank you, and have a great day. Goodbye."}
+
+
+def intro_flow_url(root: Path, conf: dict, log=print) -> str:
+    """Deploy the intro flow (listen, greet, ask name, thank by name) to the test service; return its entry URL."""
+    import secrets as _secrets
+    iw = conf.get("inworld") or {}
+    if not iw.get("voice"):
+        raise vc.VoiceError("set inworld.voice in knowledge/voice.yaml first")
+    assets, paths = {}, {}
+    for part, text in INTRO_LINES.items():
+        audio = vc.tts(text, voice=iw["voice"], model=iw.get("model") or "inworld-tts-2",
+                       speaking_rate=float(iw.get("speaking_rate") or 1.0))
+        path = f"/intro/{part}-{hashlib.sha256(audio).hexdigest()[:10]}.mp3"
+        assets[path] = (audio, "public", "audio/mpeg")
+        paths[part] = path
+    log(f"Rendered {len(assets)} lines in voice {iw['voice']}; deploying the intro flow to Twilio (test service)…")
+    fdir = root / "voice" / "functions"
+    sync_sid, map_sid = vc.ensure_sync()
+    dep = vc.deploy_flow(
+        functions={"/intro": (fdir / "intro.js").read_bytes(), "/say": ((fdir / "say.js").read_bytes(), "public")},
+        assets=assets, name="sales-mama-voice-test", log=log,
+        variables={"SYNC_SERVICE_SID": sync_sid, "SYNC_MAP_SID": map_sid, "GREETING_PATH": paths["greeting"],
+                   "ASK_AGAIN_PATH": paths["ask_again"], "BYE_PATH": paths["bye"], "LISTEN_SECONDS": "4",
+                   "LANGUAGE": (conf.get("gather") or {}).get("speech_language") or "en-US",
+                   "INWORLD_KEY": vc.inworld_key(), "INWORLD_VOICE": iw["voice"],
+                   "INWORLD_MODEL": iw.get("model") or "inworld-tts-2", "SAY_TOKEN": _secrets.token_urlsafe(24)})
+    return f"https://{dep['domain']}/intro?step=listen", sync_sid, map_sid
+
+
+def cmd_test_call(root: Path, user: dict, conf: dict, to: str, hold: int, say: str = "", flow: str = "",
+                  log=print) -> dict:
     """One call to the manager's own phone to prove the Twilio line works: answer -> AMD -> hold -> hang up."""
     if not is_manager(user):
         return {"ok": False, "error": "test calls are for the manager, to their own phone"}
@@ -741,12 +778,16 @@ def cmd_test_call(root: Path, user: dict, conf: dict, to: str, hold: int, say: s
         return {"ok": False, "error": "no caller_id in knowledge/voice.yaml"}
     hold = max(0, min(int(hold), 5))
     twiml = f'<Response><Pause length="{hold}"/><Hangup/></Response>' if hold else "<Response><Hangup/></Response>"
+    flow_url, sync_ids = "", None
     try:
-        if say:
+        if flow == "intro":
+            flow_url, *sync_ids = intro_flow_url(root, conf, log)
+        elif say:
             url = test_audio_url(root, conf, say, log)
             twiml = f"<Response><Play>{url}</Play><Hangup/></Response>"
-        sid = vc.create_call(to=v["e164"], from_=caller, twiml=twiml, ring_timeout=int(conf.get("ring_timeout_seconds") or 25),
-                             amd_timeout=3, amd=not say)
+        sid = vc.create_call(to=v["e164"], from_=caller, url=flow_url, twiml="" if flow_url else twiml,
+                             ring_timeout=int(conf.get("ring_timeout_seconds") or 25), amd_timeout=3,
+                             amd=not (say or flow_url))
         log(f"Calling {v['e164'][:-4]}**** from {caller} · {sid}")
         last = {}
         for _ in range(60):
@@ -754,9 +795,14 @@ def cmd_test_call(root: Path, user: dict, conf: dict, to: str, hold: int, say: s
             if mc.norm(last.get("status")) in FINAL_STATUS:
                 break
             time.sleep(0 if vc.fake() else 2)
+        heard = {}
+        if sync_ids:
+            time.sleep(0 if vc.fake() else 2)
+            heard = next((i.get("data") or {} for i in vc.outcomes(*sync_ids) if i.get("key") == sid), {})
     except vc.VoiceError as exc:
         return {"ok": False, "error": str(exc)}
-    note = "played the line, then hung up" if say and last.get("status") == "completed" else \
+    note = (f"heard name: {heard.get('name')}" if heard.get("name") else f"outcome: {heard.get('outcome') or 'none recorded'}") \
+        if flow else "played the line, then hung up" if say and last.get("status") == "completed" else \
         {"human": "a person answered and spoke: hung up", "unknown": "answered, nobody spoke within 3 s: hung up",
             "": ""}.get(last.get("answered_by", ""), f"answered by {last.get('answered_by')}: hung up")
     out_dir = root / "voice" / "data"
@@ -766,6 +812,7 @@ def cmd_test_call(root: Path, user: dict, conf: dict, to: str, hold: int, say: s
     mc.append_log("call", user["id"], "test-call", f"test call to own phone: {last.get('status')} "
                   f"{last.get('answered_by') or ''} {last.get('duration')}s", root)
     return {"ok": True, "sid": sid, "status": last.get("status"), "answered_by": last.get("answered_by"),
+            "name_heard": heard.get("name", "") if flow else None,
             "duration_s": last.get("duration"), "price": last.get("price"), "note": note}
 
 
@@ -832,6 +879,7 @@ def main(argv: list[str] | None = None) -> int:
     tc.add_argument("--to", required=True, help="your own phone number")
     tc.add_argument("--hold", type=int, default=1, help="seconds to stay on after a person is detected (0-5)")
     tc.add_argument("--say", default="", help="a short line to play in the Inworld voice when answered")
+    tc.add_argument("--flow", choices=["intro"], default="", help="intro: listen, greet, ask the name, thank by name")
     for sp in (r, dp, d, pv, ru, sy, st, tc):
         sp.add_argument("--json", action="store_true")
     args = ap.parse_args(argv)
@@ -866,7 +914,7 @@ def main(argv: list[str] | None = None) -> int:
     elif args.cmd == "sync":
         out = cmd_sync(root, user, conf, args.since)
     elif args.cmd == "test-call":
-        out = cmd_test_call(root, user, conf, args.to, args.hold, args.say)
+        out = cmd_test_call(root, user, conf, args.to, args.hold, args.say, args.flow)
     else:
         out = cmd_status(root, args.campaign)
     if args.json:

@@ -291,9 +291,10 @@ def deploy_flow(*, functions: dict[str, bytes], assets: dict[str, tuple[bytes, s
     as_ids = {a["friendly_name"]: a["sid"] for a in _pages(f"{SERVERLESS}/Services/{s}/Assets?PageSize=100", "assets")}
     fv, av = [], []
     for path, body in functions.items():
+        body, visibility = body if isinstance(body, tuple) else (body, "protected")
         fid = fn_ids.get(path) or _tw("POST", f"{SERVERLESS}/Services/{s}/Functions", form={"FriendlyName": path})["sid"]
         r = _tw("POST", f"{UPLOAD}/Services/{s}/Functions/{fid}/Versions",
-                raw=_multipart({"Path": path, "Visibility": "protected"}, "Content", path.strip("/") + ".js",
+                raw=_multipart({"Path": path, "Visibility": visibility}, "Content", path.strip("/") + ".js",
                                body, "application/javascript"))
         fv.append(r["sid"])
         log(f"  function {path}")
