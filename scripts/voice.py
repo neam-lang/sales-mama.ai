@@ -192,8 +192,8 @@ def _fake_save(d: dict) -> None:
     p.write_text(json.dumps(d, indent=1), encoding="utf-8")
 
 
-def create_call(*, to: str, from_: str, url: str, ring_timeout: int, amd_timeout: int) -> str:
-    """Place one call; Twilio queues it at the account's CPS. Returns the Call SID."""
+def create_call(*, to: str, from_: str, url: str = "", twiml: str = "", ring_timeout: int, amd_timeout: int) -> str:
+    """Place one call (the flow at `url`, or inline `twiml`); Twilio queues it at the account's CPS. Returns the SID."""
     if fake():
         store = _fake_load()
         sid = "CA" + hashlib.sha1(f"{to}{time.time_ns()}".encode()).hexdigest()[:32]
@@ -201,10 +201,22 @@ def create_call(*, to: str, from_: str, url: str, ring_timeout: int, amd_timeout
         _fake_save(store)
         return sid
     c = twilio_creds()
-    r = _tw("POST", f"{API}/Accounts/{c['account_sid']}/Calls.json", form={
-        "To": to, "From": from_, "Url": url, "Method": "POST", "Timeout": str(ring_timeout),
-        "MachineDetection": "Enable", "MachineDetectionTimeout": str(amd_timeout), "Record": "false"})
+    form = {"To": to, "From": from_, "Timeout": str(ring_timeout), "MachineDetection": "Enable",
+            "MachineDetectionTimeout": str(max(3, amd_timeout)), "Record": "false"}
+    form.update({"Twiml": twiml} if twiml else {"Url": url, "Method": "POST"})
+    r = _tw("POST", f"{API}/Accounts/{c['account_sid']}/Calls.json", form=form)
     return r.get("sid", "")
+
+
+def get_call(sid: str) -> dict:
+    if fake():
+        v = _fake_load().get(sid) or {"to": "+0"}
+        st, ab, _ = FAKE[v["to"][-1]]
+        return {"sid": sid, "status": st, "answered_by": ab, "duration": "3" if st == "completed" else "0"}
+    c = twilio_creds()
+    x = _tw("GET", f"{API}/Accounts/{c['account_sid']}/Calls/{sid}.json")
+    return {"sid": sid, "status": x.get("status"), "answered_by": x.get("answered_by") or "",
+            "duration": x.get("duration") or "0", "price": x.get("price"), "price_unit": x.get("price_unit")}
 
 
 def calls_since(day: str, from_: str) -> Iterator[dict]:

@@ -9,6 +9,10 @@
     python3 scripts/call.py run <campaign> [--max N]      dial (Claude Code asks a person to approve this command)
     python3 scripts/call.py sync [--since YYYY-MM-DD]     pull status + outcomes; stop -> suppression; leads -> raw/
     python3 scripts/call.py status [<campaign>] [--json]
+    python3 scripts/call.py test-call --to +65XXXXXXXX [--hold 1]
+                                                          manager: one test call to YOUR OWN phone. Twilio detects
+                                                          whether a person answers (they say "hello"), waits --hold
+                                                          seconds and hangs up. No script, no message, not a campaign.
 
 A list campaign takes the output of phone_check.py (columns <col>_valid, <col>_e164, <col>_market) and is the
 manager's; a book campaign takes the business phone of contacts on accounts the rep owns.
@@ -705,6 +709,44 @@ def cmd_sync(root: Path, user: dict, conf: dict, since: str) -> dict:
             "leads_file": lead_file}
 
 
+def cmd_test_call(root: Path, user: dict, conf: dict, to: str, hold: int, log=print) -> dict:
+    """One call to the manager's own phone to prove the Twilio line works: answer -> AMD -> hold -> hang up."""
+    if not is_manager(user):
+        return {"ok": False, "error": "test calls are for the manager, to their own phone"}
+    v = pc.classify(to, "SG")
+    if v["valid"] != "Y":
+        return {"ok": False, "error": f"{to}: {v['fail_reason']} ({v['detail']})"}
+    if v["market"] in NEVER:
+        return {"ok": False, "error": "Indian number: never called automatically (TRAI)"}
+    caller = mc.norm(conf.get("caller_id"))
+    if not caller:
+        return {"ok": False, "error": "no caller_id in knowledge/voice.yaml"}
+    hold = max(0, min(int(hold), 5))
+    twiml = f'<Response><Pause length="{hold}"/><Hangup/></Response>' if hold else "<Response><Hangup/></Response>"
+    try:
+        sid = vc.create_call(to=v["e164"], from_=caller, twiml=twiml, ring_timeout=int(conf.get("ring_timeout_seconds") or 25),
+                             amd_timeout=3)
+        log(f"Calling {v['e164'][:-4]}**** from {caller} · {sid}")
+        last = {}
+        for _ in range(60):
+            last = vc.get_call(sid)
+            if mc.norm(last.get("status")) in FINAL_STATUS:
+                break
+            time.sleep(0 if vc.fake() else 2)
+    except vc.VoiceError as exc:
+        return {"ok": False, "error": str(exc)}
+    note = {"human": "a person answered and spoke: hung up", "unknown": "answered, nobody spoke within 3 s: hung up",
+            "": ""}.get(last.get("answered_by", ""), f"answered by {last.get('answered_by')}: hung up")
+    out_dir = root / "voice" / "data"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    with open(out_dir / "test-calls.log", "a", encoding="utf-8") as fh:
+        fh.write(json.dumps({"ts": mc.now_stamp(), "by": user["id"], "sid": sid, **last}) + "\n")
+    mc.append_log("call", user["id"], "test-call", f"test call to own phone: {last.get('status')} "
+                  f"{last.get('answered_by') or ''} {last.get('duration')}s", root)
+    return {"ok": True, "sid": sid, "status": last.get("status"), "answered_by": last.get("answered_by"),
+            "duration_s": last.get("duration"), "price": last.get("price"), "note": note}
+
+
 def cmd_status(root: Path, cid: str) -> dict:
     latest = latest_by_sid([r for r in load_calls(root) if not cid or r.get("campaign") == cid])
     by_c: dict[str, collections.Counter] = collections.defaultdict(collections.Counter)
@@ -764,7 +806,10 @@ def main(argv: list[str] | None = None) -> int:
     sy.add_argument("--since", default="")
     st = sub.add_parser("status")
     st.add_argument("campaign", nargs="?", default="")
-    for sp in (r, dp, d, pv, ru, sy, st):
+    tc = sub.add_parser("test-call")
+    tc.add_argument("--to", required=True, help="your own phone number")
+    tc.add_argument("--hold", type=int, default=1, help="seconds to stay on after a person is detected (0-5)")
+    for sp in (r, dp, d, pv, ru, sy, st, tc):
         sp.add_argument("--json", action="store_true")
     args = ap.parse_args(argv)
     mc.setup_stdout()
@@ -774,7 +819,7 @@ def main(argv: list[str] | None = None) -> int:
     root = mc.repo_root()
     user = mc.current_user(root)
     conf = cfg(root)
-    if os.environ.get("MAMA_RUNNER") and args.cmd in ("render", "deploy", "dnc-import", "run"):
+    if os.environ.get("MAMA_RUNNER") and args.cmd in ("render", "deploy", "dnc-import", "run", "test-call"):
         out = {"ok": False, "error": "the nightly runner never calls or deploys (ADR-0011)"}
     elif not user:
         out = {"ok": False, "error": "unknown user: run mama-setup"}
@@ -797,6 +842,8 @@ def main(argv: list[str] | None = None) -> int:
         out = {"ok": False, "error": refusal} if refusal else cmd_run(root, user, conf, args.campaign, args.max)
     elif args.cmd == "sync":
         out = cmd_sync(root, user, conf, args.since)
+    elif args.cmd == "test-call":
+        out = cmd_test_call(root, user, conf, args.to, args.hold)
     else:
         out = cmd_status(root, args.campaign)
     if args.json:
