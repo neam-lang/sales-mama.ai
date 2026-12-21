@@ -1209,3 +1209,6 @@
 - [2026-12-18 09:24] check | praveen | company-check/197700105G | Caution (35/100)
 - [2026-12-18 09:24] check | praveen | company-check/batch | 1000 companies
 - [2026-12-21 16:51] call | praveen | test-call | test call to own phone: completed unknown 4s
+- [2026-12-21 16:57] call | praveen | test-call | test call to own phone: completed  2s
+- [2026-12-21 17:02] call | praveen | test-call | test call to own phone: no-answer  0s
+- [2026-12-21 17:05] call | praveen | test-call | test call to own phone: completed  22s
