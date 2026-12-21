@@ -104,6 +104,8 @@ def _ignore(src_root: Path):
             skip |= {"data", "reports", "evidence", "leads"}  # local index and real outputs never enter the test copy
         if rel == ".claude":
             skip |= {"settings.local.json"}
+        if rel == "voice":
+            skip |= {"build", "data"}  # rendered audio and phone-check / campaign data stay local
         return skip
     return ignore
 
@@ -2154,6 +2156,157 @@ def t_busy(r: Runner) -> None:
             f.unlink(missing_ok=True)
 
 
+VOICE_SCRIPT = """scripts:
+  t-sg:
+    status: approved
+    markets: [SG]
+    language: en
+    parts:
+      greeting: Hello, this is an automated call from Demo Co about IT care for small offices.
+      menu: Press 1 if interested, 2 to be called back, 3 if we have the wrong person, or press 9 or say stop.
+      interested: Thank you, our team will call you. Goodbye.
+      callback: We will call you back another day. Goodbye.
+      wrong_person: Sorry to have troubled you. Goodbye.
+      stop: You will not be called again. Goodbye.
+      no_input: Sorry, we did not catch that.
+      goodbye: Thank you. Goodbye.
+"""
+
+
+def t_voice(r: Runner) -> None:
+    """phone_check.py and call.py on the fake transport (ADR-0011)."""
+    root = r.root
+    import phone_check as pck
+    import guard as gd
+    cl = pck.classify
+    r.record("voice: phone_check tidies SG/MY/IN/other numbers and their line types",
+             cl("+65 6265 0506")["line_type"] == "landline" and cl("9123 4567")["e164"] == "+6591234567"
+             and cl("9123 4567")["line_type"] == "mobile" and cl("03-2161 1234")["market"] == "MY"
+             and cl("+91 98200 12345")["market"] == "IN" and cl("1800 123 4567")["line_type"] == "toll_free"
+             and cl("6265 0506 / 9123 4567")["e164"] == "+6562650506" and cl("+44 20 7946 0958")["market"] == "OTHER",
+             str([cl(x)["e164"] for x in ("+65 6265 0506", "03-2161 1234")]))
+    r.record("voice: phone_check fails junk and bad numbers with a reason",
+             cl("99999999")["fail_reason"] == "Placeholder number" and cl("5123 4567")["valid"] == "N"
+             and cl("912345")["valid"] == "N" and cl("91119999")["valid"] == "Y")
+    r.record("voice: guard blocks Twilio credential pairs and secrets",
+             bool(gd.SECRET_RE.search("AC" + "a1" * 16 + ":" + "b2" * 16))
+             and bool(gd.SECRET_RE.search('"api_key_secret": "' + "x" * 32 + '"'))
+             and not gd.SECRET_RE.search("hash " + "c3" * 16))
+    keep = [root / "knowledge" / "voice.yaml", root / "knowledge" / "voice_scripts.yaml", root / "wiki" / "suppression.csv",
+            root / "wiki" / "log.md"]
+    orig = {p_: mc.read_text(p_) for p_ in keep if p_.is_file()}
+    cfg_dir = root.parent / "voice-config"
+    data = root.parent / "voice-in"
+    data.mkdir(exist_ok=True)
+
+    def vp(script: str, *args: str, email: str = GRACE, now: str = "2026-11-03 10:30", **extra) -> tuple[int, str]:
+        env = r.env(email, MAMA_VOICE_TRANSPORT="fake", MAMA_NOW=now, MAMA_CONFIG_DIR=str(cfg_dir), **extra)
+        proc = subprocess.run([sys.executable, str(root / "scripts" / script), *args], cwd=str(root),
+                              capture_output=True, text=True, encoding="utf-8", errors="replace", env=env, timeout=300)
+        return proc.returncode, proc.stdout + proc.stderr
+
+    try:
+        # numbers: last digit drives the fake outcome (1 interested, 4 machine, 9 stop, 0 no answer …)
+        nums = ["9123 4561", "9123 4562", "9123 4564", "9123 4569", "9123 4560", "6123 4563", "+91 98200 12341",
+                "9123 4568", "9555 0001", "8123 4561"]
+        rows = "uen,name,phone\n" + "".join(f"2020{i:05d}A,Co {i},{n}\n" for i, n in enumerate(nums))
+        rows += "".join(f"2021{i:05d}B,Shared {i},6999 0000\n" for i in range(10))
+        src = data / "leads.csv"
+        mc.write_text(src, rows)
+        code, out = vp("phone_check.py", "batch", "--file", str(src), "--out-dir", str(root / "notes-out"))
+        r.record("voice: phone_check refuses an output folder inside the repo that git would commit",
+                 code == 1 and "Refused" in out, out[-300:])
+        code, out = vp("phone_check.py", "batch", "--file", str(src), "--out-dir", str(data / "pc"), "--lookup", "--json")
+        res = _json(out)
+        checked = data / "pc" / "leads_phone_checked.csv"
+        crow = mc.read_csv(checked) if checked.is_file() else []
+        r.record("voice: phone_check batch adds Y/N, reason, E.164, market and line type; shared number -> N",
+                 code == 0 and len(crow) == 20 and crow[0]["phone_valid"] == "Y" and crow[0]["phone_e164"] == "+6591234561"
+                 and all(x["phone_valid"] == "N" and x["phone_fail_reason"].startswith("Shared number") for x in crow[10:])
+                 and res.get("columns", {}).get("phone", {}).get("N") == 10, out[-400:])
+        # calling off -> run refused; preview still works
+        mc.write_text(root / "knowledge" / "voice_scripts.yaml", VOICE_SCRIPT)
+        conf = mc.read_text(root / "knowledge" / "voice.yaml").replace("voice: null", "voice: demo-voice")
+        mc.write_text(root / "knowledge" / "voice.yaml", conf)
+        code, out = vp("call.py", "render", email=MEI)
+        r.record("voice: render and deploy are for the manager", code == 1 and "manager" in out, out[-200:])
+        code, out = vp("call.py", "render", "--json")
+        code2, out2 = vp("call.py", "deploy", "--json")
+        dep = _json(out2)
+        r.record("voice: render makes audio once per script; deploy records the script hash",
+                 code == 0 and code2 == 0 and dep.get("deployment", {}).get("scripts", {}).get("t-sg"), out2[-300:])
+        code, out = vp("call.py", "render", "--json")
+        r.record("voice: render again leaves unchanged scripts alone",
+                 '"unchanged"' in out, out[-200:])
+        dnc = data / "dnc.csv"
+        mc.write_text(dnc, "Number,No Voice Call\n" + "".join(f"{n},{'Y' if n == '8123 4561' else 'N'}\n"
+                                                              for n in nums if not n.startswith(("+91", "9555"))))
+        code, out = vp("call.py", "dnc-import", "--file", str(dnc), "--checked-on", "2026-11-01", "--json")
+        r.record("voice: DNC results are added to raw/dnc/ by the manager", code == 0 and _json(out).get("numbers") == 8,
+                 out[-200:])
+        mc.append_csv(root / "wiki" / "suppression.csv", {"value": "+6591234568", "type": "phone", "reason": "test",
+                                                          "added_by": "grace", "added_on": "2026-11-01"},
+                      ("value", "type", "reason", "added_by", "added_on"))
+        code, out = vp("call.py", "preview", "--script", "t-sg", "--list", str(checked), "--json", email=MEI)
+        r.record("voice: a list campaign is the manager's", code == 1 and "manager" in out, out[-200:])
+        code, out = vp("call.py", "preview", "--script", "t-sg", "--list", str(checked), "--json")
+        pv = _json(out)
+        sk = pv.get("skipped", {})
+        r.record("voice: preview drops India, suppressed, no-DNC, DNC-registered and failed numbers",
+                 code == 0 and pv.get("eligible") == 6 and any("Indian" in k for k in sk) and sk.get("suppressed number") == 1
+                 and sk.get("no DNC Registry result") == 1 and sk.get("on the DNC No Voice Call register") == 1
+                 and sk.get("failed phone check") == 10, json.dumps(sk))
+        cid = pv.get("id", "")
+        code, out = vp("call.py", "run", cid, "--json")
+        r.record("voice: run refused while calling is off", code == 1 and "switched off" in out, out[-200:])
+        mc.write_text(root / "knowledge" / "voice.yaml", conf.replace("enabled: false", "enabled: true"))
+        code, out = vp("call.py", "run", cid, "--json", MAMA_RUNNER="1")
+        r.record("voice: the nightly runner never calls", code == 1 and "runner" in out, out[-200:])
+        code, out = vp("call.py", "run", cid, "--json", now="2026-11-03 13:00")
+        rr = _json(out)
+        r.record("voice: outside the call window nothing is dialled", rr.get("dialled") == 0 and "window" in rr.get("stopped", ""),
+                 out[-300:])
+        code, out = vp("call.py", "run", cid, "--json")
+        rr = _json(out)
+        r.record("voice: run dials the approved numbers and logs log/calls.csv and one approval row",
+                 code == 0 and rr.get("dialled") == 6 and len(mc.read_csv(root / "log" / "calls.csv")) == 6
+                 and any(a.get("ref") == f"campaign:{cid}" for a in mc.read_csv(root / "log" / "approvals.csv")), out[-300:])
+        code, out = vp("call.py", "sync", "--json")
+        sy = _json(out)
+        oc = sy.get("outcomes", {})
+        sup = [x["value"] for x in mc.read_csv(root / "wiki" / "suppression.csv") if x.get("type") == "phone"]
+        leads = sorted((root / "raw" / "lists").glob("*call-leads-*.csv"))
+        r.record("voice: sync records outcomes; machine/IVR for the rep; 9 -> suppression; interested -> raw/lists leads",
+                 code == 0 and oc.get("interested") == 1 and oc.get("machine") == 1 and oc.get("stop") == 1
+                 and oc.get("no_answer") == 1 and "+6591234569" in sup and len(leads) == 1, json.dumps(sy))
+        code, out = vp("eval.py", "--json")
+        ev = _json(out)
+        evc = {c["key"]: c["status"] for c in (ev.get("checks") if isinstance(ev, dict) else ev) or []}
+        r.record("voice: eval call checks pass for approved, in-window, DNC-checked calls",
+                 all(evc.get(k) == "PASS" for k in ("call_approval", "call_window", "call_suppressed", "call_dnc",
+                                                    "call_india")), json.dumps({k: v for k, v in evc.items() if "call" in k}))
+        code, out = vp("call.py", "run", cid, "--json")
+        rr = _json(out)
+        r.record("voice: a second run the same day dials nobody (no-answer retries wait gap_hours)",
+                 rr.get("dialled") == 0, out[-300:])
+        mc.write_text(root / "knowledge" / "voice_scripts.yaml", VOICE_SCRIPT.replace("Goodbye.", "Bye.", 1))
+        code, out = vp("call.py", "run", cid, "--json")
+        r.record("voice: a script changed after the preview is refused", code == 1 and "changed" in out, out[-200:])
+        mc.write_text(root / "knowledge" / "voice_scripts.yaml", VOICE_SCRIPT.replace("press 9 or say stop", "hang up"))
+        code, out = vp("call.py", "preview", "--script", "t-sg", "--list", str(checked), "--json")
+        r.record("voice: a script without the opt-out cannot be called",
+                 any("opt-out" in x for x in _json(out).get("script_problems", [])), out[-300:])
+    finally:
+        for p_, t in orig.items():
+            mc.write_text(p_, t)
+        for f in ("log/calls.csv", "log/voice/deployment.json"):
+            (root / f).unlink(missing_ok=True)
+        for f in list((root / "raw" / "dnc").glob("*.csv")) + list((root / "raw" / "lists").glob("*call-leads-*.csv")):
+            f.unlink()
+        shutil.rmtree(root / "voice" / "build", ignore_errors=True)
+        shutil.rmtree(root / "voice" / "data", ignore_errors=True)
+
+
 def t_help(r: Runner) -> None:
     bad = []
     for s in ("mama_common.py", "session_start.py", "sync.py", "build_index.py",
@@ -2188,7 +2341,7 @@ def main(argv: list[str] | None = None) -> int:
         for test in (t_help, t_no_presentation, t_frontmatter, t_guard, t_lint, t_lint_secrets, t_find, t_index, t_books, t_session,
                      t_sync, t_skills, t_ingest, t_fetch, t_resolve, t_score, t_recommend, t_eval,
                      t_draft_check, t_send, t_company_check, t_company_analytics, t_classify, t_suppress, t_claim, t_claim_race, t_allocate,
-                     t_weekly, t_crm_update, t_appointments, t_busy):
+                     t_weekly, t_crm_update, t_appointments, t_busy, t_voice):
             try:
                 test(runner)
             except Exception as exc:  # noqa: BLE001

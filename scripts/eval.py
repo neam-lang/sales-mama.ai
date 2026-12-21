@@ -492,6 +492,60 @@ def send_checks(root: Path) -> list[Check]:
     return checks
 
 
+def call_checks(root: Path) -> list[Check]:
+    """ADR-0011: every dialled call has an approved run, is inside the window, not suppressed, DNC-checked, not IN."""
+    import datetime as dt_
+    import draft_check as dc
+    import call as cl
+    checks = [Check("call_approval", "Calls without an approved campaign run", "0"),
+              Check("call_window", "Calls outside the call window or on holidays", "0"),
+              Check("call_suppressed", "Calls to suppressed numbers", "0"),
+              Check("call_dnc", "SG calls without a fresh DNC Registry result", "0"),
+              Check("call_india", "Automated calls to Indian numbers", "0")]
+    rows = mc.read_csv(root / "log" / "calls.csv")
+    dials: dict[str, dict] = {}
+    for r in rows:  # the first row per call_sid is the dial
+        if r.get("call_sid") and r["call_sid"] not in dials:
+            dials[r["call_sid"]] = r
+    if not dials:
+        return [c.pending("no calls yet (ADR-0011)") for c in checks]
+    conf = cl.cfg(root)
+    runs = {(mc.norm(a.get("preview")), (mc.norm(a.get("ts")) or "")[:10]) for a in mc.read_csv(root / "log" / "approvals.csv")
+            if mc.norm(a.get("channel")) == "phone" and mc.norm(a.get("decision")) == "sent"}
+    sup = {}
+    for row in mc.read_csv(root / "wiki" / "suppression.csv"):
+        if mc.norm(row.get("type")).lower() == "phone":
+            sup[mc.norm(row.get("value"))] = mc.to_date(row.get("added_on"))
+    dnc = cl.dnc_index(root)
+    bad: dict[str, list[str]] = {c.key: [] for c in checks}
+    for sid, r in dials.items():
+        ts = mc.norm(r.get("ts"))
+        try:
+            when = dt_.datetime.strptime(ts[:16], "%Y-%m-%d %H:%M")
+        except ValueError:
+            bad["call_window"].append(f"{sid}: bad timestamp `{ts}`")
+            continue
+        if (mc.norm(r.get("campaign")), ts[:10]) not in runs:
+            bad["call_approval"].append(f"{sid}: campaign {r.get('campaign')} has no approved run on {ts[:10]}")
+        market = mc.norm(r.get("market"))
+        mcfg = dc.load_market(root, market)
+        days, start, end = dc.parse_window(mcfg, (conf.get("call_windows") or {}).get(market))
+        holidays = {d for d in (mc.to_date(h) for h in mc.as_list(mcfg.get("holidays"))) if d}
+        if not (dc.is_send_day(when.date(), days, holidays) and start <= when.time() < end):
+            bad["call_window"].append(f"{sid}: {ts} is outside the {market or '?'} call window")
+        num = mc.norm(r.get("number"))
+        if num in sup and (sup[num] is None or sup[num] < when.date()):
+            bad["call_suppressed"].append(f"{sid}: {num[:-4]}**** suppressed since {sup[num]}")
+        if cl.dnc_problem(conf, dnc, num, market, when.date()):
+            bad["call_dnc"].append(f"{sid}: {num[:-4]}**** {cl.dnc_problem(conf, dnc, num, market, when.date())}")
+        if num.startswith("+91") or market == "IN":
+            bad["call_india"].append(f"{sid}: Indian number")
+    n = len(dials)
+    for c in checks:
+        c.done(not bad[c.key], f"{len(bad[c.key])} of {n} calls", bad[c.key])
+    return checks
+
+
 def check_replies(root: Path) -> Check:
     c = Check("replies", "Reply classification accuracy (≈40 labelled)", "≥ 90%")
     rows = mc.read_csv(root / "evals" / "labeled_replies.csv")
@@ -648,7 +702,7 @@ def run(root: Path) -> list[Check]:
     live = [check_cited(root, accounts), check_catalog(root, accounts), check_suppression(root),
             check_golden(root), check_labelled(root), check_resolution(root)]
     live += [check_recommendation(root), check_entities(root, accounts)]
-    live += draft_checks(root) + send_checks(root) + [check_replies(root), check_allocation(root), check_surfaces(root), check_appointments(root)]
+    live += draft_checks(root) + send_checks(root) + call_checks(root) + [check_replies(root), check_allocation(root), check_surfaces(root), check_appointments(root)]
     return live + pending_checks(root)
 
 
