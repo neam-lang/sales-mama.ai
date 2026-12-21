@@ -1208,3 +1208,4 @@
 - [2026-12-18 09:24] check | praveen | company-check/202633346N | Caution (45/100)
 - [2026-12-18 09:24] check | praveen | company-check/197700105G | Caution (35/100)
 - [2026-12-18 09:24] check | praveen | company-check/batch | 1000 companies
+- [2026-12-21 16:51] call | praveen | test-call | test call to own phone: completed unknown 4s
