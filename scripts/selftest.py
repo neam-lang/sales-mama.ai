@@ -1395,6 +1395,20 @@ def t_company_check(r: Runner) -> None:
             (553, "sorry, relaying denied")]}
         r.record("company_check: D1 server replies: no-such-user -> not found; policy, vague or 4xx -> can't verify",
                  list(cls.values()) == ["no_user", "no_user", "blocked", "blocked", "temp", "no_user", "blocked"], str(cls))
+        mc.write_text(ecsv, "uen,name,website,email\n" + "".join(
+            f"2022{i:05d}K,Mbx Fund {i},,info@mbx.example\n" for i in range(11)))
+        code, out, err = r.py("email_check.py", "batch", "--file", str(ecsv), email=MEI)
+        rows = _json(out) if out.strip().startswith("[") else []
+        r.record("company_check: D1 group address on 11 entities of the same brand (Mbx Fund -> mbx.example) -> pass",
+                 len(rows) == 11 and all(x["result"] == "pass" and "group address" in x["detail"] for x in rows), out[-300:])
+        r.record("company_check: D1 real short or own-website domains are not 'misspellings' (man.com, ycloud.com)",
+                 emc.typo_of("man.com", ["msn.com"]) == "" and emc.typo_of("ycloud.com", ["icloud.com"], "https://ycloud.com") == ""
+                 and emc.typo_of("gamil.com", ["gmail.com"]) == "gmail.com")
+        r.record("company_check: D1 own second domains are not lookalikes; digit swaps and near-misses are",
+                 emc.lookalike_of("trustifysg.com", "https://trustify.com.sg") == ""
+                 and emc.lookalike_of("sensenow.ai", "https://sensenowai.com") == ""
+                 and emc.lookalike_of("br1ghtpath.example", "https://brightpath.example") == "brightpath.example"
+                 and emc.lookalike_of("gingaporesecurityforce.com", "https://singaporesecurityforce.com") != "")
         r.record("company_check: D1 generic vs possibly personal address noted (rule 8)",
                  "personal" in d1("john.tan@mbx.example").get("detail", "")
                  and "personal" not in d1("sales@mbx.example").get("detail", ""))

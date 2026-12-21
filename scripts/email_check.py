@@ -399,9 +399,19 @@ def _words(name: str) -> list[str]:
     return [w for w in re.findall(r"[a-z0-9]+", (name or "").lower()) if w not in STOP]
 
 
-def typo_of(domain: str, free: list[str]) -> str:
-    """A near-miss of a free-mail domain (gmial.com, yahooo.com, gmail.co): a typo or a typo-squat, never a company."""
+def typo_of(domain: str, free: list[str], website: str = "") -> str:
+    """A near-miss of a free-mail domain (gmial.com, yahooo.com): a typo or a typo-squat, never a company.
+    Not for the company's own website domain (ycloud.com) or short names (man.com, home.com are real firms)."""
     d = domain.lower()
+    if website and registrable(_host(website)) == registrable(d):
+        return ""
+    label, tld = registrable(d).split(".", 1)[0], registrable(d).split(".", 1)[-1]
+    if len(label) < 5:  # short names: only a free-mail name with one letter dropped (gmai, gmal, yaho), same TLD
+        for f in free:
+            fl, ft = f.split(".", 1)
+            if len(fl) >= 5 and ft == tld and label in {fl[:i] + fl[i + 1:] for i in range(len(fl))}:
+                return f
+        return ""
     for f in free:
         if d != f and d.split(".")[0] != f.split(".")[0] and difflib.SequenceMatcher(None, d, f).ratio() >= 0.85:
             return f
@@ -419,7 +429,11 @@ def lookalike_of(domain: str, website: str) -> str:
     if a == b:  # same name on another TLD (brand.com vs brand.com.sg) is normal
         return ""
     swap = str.maketrans("01358", "olbes")
-    if a.replace("-", "") == b.replace("-", ""):  # kata-consulting vs kataconsulting: usually the same owner
+    norm = lambda x: re.sub(r"^(?:my|the|get|go)|(?:sg|singapore|asia|global|group|hq|online)$", "", x.replace("-", ""))
+    na, nb = norm(a), norm(b)
+    # the same brand with a hyphen, a my-/the- prefix or an -sg suffix, or one name containing the other
+    # (sensenow vs sensenowai, cmcexpertisedelivered vs expertisedelivered): usually the company's own second domain
+    if na == nb or (min(len(na), len(nb)) >= 5 and (na in nb or nb in na)):
         return ""
     if len(b) >= 5 and (a.translate(swap) == b or difflib.SequenceMatcher(None, a, b).ratio() >= 0.88):
         return site
@@ -515,7 +529,7 @@ def check_email(root: Path, email: str, name: str = "", website: str = "", want_
         parts["lookalike"] = "fail"
         fails.append(f"lookalike of the company's website domain {look}")
     if not free:
-        typo = typo_of(domain, cfg["free_mail"])
+        typo = typo_of(domain, cfg["free_mail"], website)
         if typo:
             parts["typo"] = "fail"
             fails.append(f"looks like a misspelling of {typo}")
@@ -588,10 +602,26 @@ def shared_counts(emails: list[str]) -> dict[str, int]:
     return c
 
 
-def apply_shared(res: dict, n: int, cfg: dict) -> dict:
-    """Batch rule: one address on many companies is a vendor or directory artefact, not this company's address."""
+def group_match(domain: str, name: str) -> bool:
+    """The domain carries the company's own brand: its first distinctive name word (Mapletree -> mapletree.com.sg,
+    KKR Asia II -> kkr.com). Group entities legitimately share one group address."""
+    label = registrable(domain).split(".")[0].replace("-", "")
+    words = _words(name)
+    if not label or not words:
+        return False
+    first = words[0]
+    return (len(first) >= 3 and (label == first or label.endswith(first) or (len(first) >= 4 and label.startswith(first)))) \
+        or (len(label) >= 5 and label in "".join(words))
+
+
+def apply_shared(res: dict, n: int, cfg: dict, name: str = "") -> dict:
+    """Batch rule: one address on many companies is a vendor or directory artefact, not this company's address,
+    unless the domain is the company's own brand (a group address shared by its entities)."""
     res["shared_by"] = n
-    if n >= cfg["shared_fail"] and res["result"] != "fail":
+    group = bool(name) and bool(res.get("domain")) and group_match(res["domain"], name)
+    if n >= cfg["shared_fail"] and group and res["result"] != "fail":
+        res["detail"] += f"; group address shared by {n} companies of the same brand"
+    elif n >= cfg["shared_fail"] and res["result"] != "fail":
         res["result"] = "fail"
         res["detail"] = f"{res['email']}: the same address is on {n} companies, so it is not this company's own"
     elif n > 1:
@@ -633,7 +663,7 @@ def batch(root: Path, path: Path, mailbox_on: bool, sample: int, seed: int) -> l
         site = col(r, "website")
         site = site if not site or site.startswith("http") else "https://" + site
         res = check_email(root, col(r, "email"), col(r, "name", "company name"), site, want_mailbox=mailbox_on)
-        res = apply_shared(res, counts.get(col(r, "email").strip().lower(), 1), cfg)
+        res = apply_shared(res, counts.get(col(r, "email").strip().lower(), 1), cfg, col(r, "name", "company name"))
         out.append({"uen": col(r, "uen"), "name": col(r, "name", "company name"), "website": col(r, "website"),
                     "email": res["email"], "result": res["result"], "mailbox": res["mailbox_status"],
                     "shared_by": res["shared_by"], "detail": res["detail"].split(": ", 1)[-1]})

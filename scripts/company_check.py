@@ -739,7 +739,8 @@ def batch_rows(root: Path, con, cfg: dict, args) -> list[dict]:
         n = counts.get((r.get("email") or "").strip().lower(), 0)
         if n:
             r["email_shared"] = n
-            if n >= ecfg["shared_fail"]:
+            dom = (r.get("email") or "").rsplit("@", 1)[-1]
+            if n >= ecfg["shared_fail"] and not emc.group_match(dom, r.get("name", "")):
                 r["email_check"] = "fail"
                 r["issues"] = "; ".join(x for x in (f"Business email: same address on {n} companies", r.get("issues"))
                                         if x)
