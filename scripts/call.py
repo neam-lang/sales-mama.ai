@@ -731,7 +731,8 @@ def test_audio_url(root: Path, conf: dict, text: str, log=print) -> str:
     return f"https://{dep['domain']}{path}"
 
 
-INTRO_LINES = {"greeting": "Hi, I am Praveen. How are you? May I know your name, please?",
+INTRO_LINES = {"greeting": "Hi, I am Praveen. How are you?",
+               "ask_name": "Good to hear. May I know your name, please?",
                "ask_again": "Sorry, I didn't catch that. What is your name?",
                "bye": "No problem. Thank you, and have a great day. Goodbye."}
 
@@ -756,7 +757,7 @@ def intro_flow_url(root: Path, conf: dict, log=print) -> str:
         functions={"/intro": (fdir / "intro.js").read_bytes(), "/say": ((fdir / "say.js").read_bytes(), "public")},
         assets=assets, name="sales-mama-voice-test", log=log,
         variables={"SYNC_SERVICE_SID": sync_sid, "SYNC_MAP_SID": map_sid, "GREETING_PATH": paths["greeting"],
-                   "ASK_AGAIN_PATH": paths["ask_again"], "BYE_PATH": paths["bye"], "LISTEN_SECONDS": "4",
+                   "ASK_NAME_PATH": paths["ask_name"], "ASK_AGAIN_PATH": paths["ask_again"], "BYE_PATH": paths["bye"], "LISTEN_SECONDS": "4",
                    "LANGUAGE": (conf.get("gather") or {}).get("speech_language") or "en-US",
                    "INWORLD_KEY": vc.inworld_key(), "INWORLD_VOICE": iw["voice"],
                    "INWORLD_MODEL": iw.get("model") or "inworld-tts-2", "SAY_TOKEN": _secrets.token_urlsafe(24)})
