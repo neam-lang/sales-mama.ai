@@ -4,6 +4,8 @@
     ! python3 scripts/connect.py whatsapp      # type the token yourself; it never reaches the chat
     ! python3 scripts/connect.py companydata   # company data vendors for /company-check (API key)
     python3 scripts/connect.py rocketreach | apollo   # OAuth: then sign in with /mcp
+    ! python3 scripts/connect.py twilio       # outbound voice (ADR-0011): type the API key secret yourself
+    ! python3 scripts/connect.py inworld      # Inworld text-to-speech for call scripts
     python3 scripts/connect.py status [--json]
 
 gmail     Opens Google sign-in in the browser (loopback + PKCE); you click Allow.
@@ -175,6 +177,51 @@ def connect_whatsapp(root: Path, phone_id: str | None, waba_id: str | None) -> i
 
 
 # ----------------------------------------------------------------------------
+# Voice (ADR-0011): Twilio and Inworld
+# ----------------------------------------------------------------------------
+def connect_twilio(root: Path) -> int:
+    import voice as vc
+    acct = os.environ.get("TWILIO_ACCOUNT_SID") or input("Twilio Account SID (AC…): ").strip()
+    key = os.environ.get("TWILIO_API_KEY") or input("Twilio API key SID (SK…; Console → Account → API keys): ").strip()
+    secret = os.environ.get("TWILIO_API_SECRET") or getpass.getpass("API key secret (hidden): ").strip()
+    if not (acct.startswith("AC") and key.startswith("SK") and secret):
+        print("Twilio not connected: an Account SID (AC…), an API key SID (SK…) and its secret are needed. "
+              "Use an API key, not the account Auth Token.")
+        return 1
+    ch.write_secret("twilio.json", {"account_sid": acct, "api_key_sid": key, "api_key_secret": secret,
+                                    "connected": mc.now_stamp()})
+    try:
+        caller = mc.norm((mc.load_yaml(root / "knowledge" / "voice.yaml", {}) or {}).get("caller_id"))
+        res = vc.lookup(caller or "+18554256114")
+    except vc.VoiceError as exc:
+        (ch.config_dir() / "twilio.json").unlink(missing_ok=True)
+        print(f"Twilio not connected: {exc}")
+        return 1
+    print(f"Twilio connected (account …{acct[-4:]}); test lookup of the caller ID: "
+          f"{'valid' if res.get('valid') else 'not valid'}. Saved to {ch.config_dir() / 'twilio.json'} (mode 600).")
+    return 0
+
+
+def connect_inworld(root: Path) -> int:
+    import voice as vc
+    key = os.environ.get("INWORLD_API_KEY") or getpass.getpass("Inworld API key, the Base64 one from the portal (hidden): ").strip()
+    if not key:
+        print("Inworld not connected: no key.")
+        return 1
+    ch.write_secret("inworld.json", {"api_key": key, "connected": mc.now_stamp()})
+    voice = mc.norm(((mc.load_yaml(root / "knowledge" / "voice.yaml", {}) or {}).get("inworld") or {}).get("voice"))
+    if voice:
+        try:
+            vc.tts("Test.", voice=voice, model="inworld-tts-2")
+        except vc.VoiceError as exc:
+            (ch.config_dir() / "inworld.json").unlink(missing_ok=True)
+            print(f"Inworld not connected: {exc}")
+            return 1
+    print("Inworld connected" + ("" if voice else " (not tested: set inworld.voice in knowledge/voice.yaml)") + ".")
+    return 0
+
+
+# ----------------------------------------------------------------------------
 # Company-data vendors (hosted MCP servers, /company-check)
 # ----------------------------------------------------------------------------
 def vendors_cfg(root: Path) -> dict:
@@ -240,7 +287,14 @@ def status(root: Path) -> dict:
                          "whatsapp": bool((cfg.get("channels") or {}).get("whatsapp", True))},
             "gmail": gm, "whatsapp": wa, "whatsapp_templates": len(wa_templates_cfg(root)),
             "vendors": vendor_status(root),
+            "voice": _voice_status(root),
             "user": (user or {}).get("id")}
+
+
+def _voice_status(root: Path) -> dict:
+    import voice as vc
+    vcfg = mc.load_yaml(root / "knowledge" / "voice.yaml", {}) or {}
+    return {"calling_enabled": bool(vcfg.get("enabled")), "twilio": vc.twilio_status(), "inworld": vc.inworld_status()}
 
 
 def status_line(root: Path) -> str:
@@ -263,6 +317,8 @@ def main(argv: list[str] | None = None) -> int:
     wsp.add_argument("--waba-id")
     for v in ("companydata", "rocketreach", "apollo"):
         sub.add_parser(v, help=f"add the {v} MCP server for /company-check (your user config)")
+    sub.add_parser("twilio", help="connect Twilio for phone checks and calls (run with `!` so you type the secret)")
+    sub.add_parser("inworld", help="connect Inworld text-to-speech (run with `!` so you type the key)")
     st = sub.add_parser("status", help="show what is connected (no secrets)")
     st.add_argument("--json", action="store_true")
     args = ap.parse_args(argv)
@@ -280,6 +336,10 @@ def main(argv: list[str] | None = None) -> int:
         return connect_whatsapp(root, args.phone_number_id, args.waba_id)
     if args.cmd in ("companydata", "rocketreach", "apollo"):
         return connect_vendor(root, args.cmd)
+    if args.cmd == "twilio":
+        return connect_twilio(root)
+    if args.cmd == "inworld":
+        return connect_inworld(root)
     s = status(root)
     if args.json:
         print(json.dumps(s, indent=2))
@@ -288,6 +348,9 @@ def main(argv: list[str] | None = None) -> int:
         print(f"  Gmail:    {s['gmail']['detail']}" + (f" ({s['gmail']['email']})" if s['gmail'].get('email') else ""))
         print(f"  WhatsApp: {s['whatsapp']['detail']}" + (f" ({s['whatsapp']['number']})" if s['whatsapp'].get('number') else ""))
         print(f"  WhatsApp templates mapped: {s['whatsapp_templates']}")
+        vs = s["voice"]
+        print(f"  Voice:    calling {'on' if vs['calling_enabled'] else 'off (knowledge/voice.yaml)'} · "
+              f"Twilio {vs['twilio']['detail']} · Inworld {vs['inworld']['detail']}")
         print("  Company data: " + (" · ".join(f"{k} {'ok' if v else 'not connected'}" for k, v in s["vendors"].items())
                                     or "no vendors configured"))
     return 0
