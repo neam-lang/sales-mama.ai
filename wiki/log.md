@@ -1212,3 +1212,4 @@
 - [2026-12-21 16:57] call | praveen | test-call | test call to own phone: completed  2s
 - [2026-12-21 17:02] call | praveen | test-call | test call to own phone: no-answer  0s
 - [2026-12-21 17:05] call | praveen | test-call | test call to own phone: completed  22s
+- [2026-12-21 17:09] call | praveen | test-call | test call to own phone: busy  0s
