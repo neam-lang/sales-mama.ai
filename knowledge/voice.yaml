@@ -29,7 +29,7 @@ answer_rate_guess: 0.35          # share of dialled calls expected to be answere
 minutes_per_answered_call: 0.75
 inworld:
   model: inworld-tts-2
-  voice: null                    # an Inworld voice id; render refuses until set
+  voice: sunny-cove-1399__praveen   # Inworld instant clone of Praveen's own voice (consent record 2026-11-28)
   speaking_rate: 1.0
 gather:
   timeout_seconds: 6

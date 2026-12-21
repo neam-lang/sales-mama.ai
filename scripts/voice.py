@@ -192,7 +192,8 @@ def _fake_save(d: dict) -> None:
     p.write_text(json.dumps(d, indent=1), encoding="utf-8")
 
 
-def create_call(*, to: str, from_: str, url: str = "", twiml: str = "", ring_timeout: int, amd_timeout: int) -> str:
+def create_call(*, to: str, from_: str, url: str = "", twiml: str = "", ring_timeout: int, amd_timeout: int,
+                amd: bool = True) -> str:
     """Place one call (the flow at `url`, or inline `twiml`); Twilio queues it at the account's CPS. Returns the SID."""
     if fake():
         store = _fake_load()
@@ -201,8 +202,9 @@ def create_call(*, to: str, from_: str, url: str = "", twiml: str = "", ring_tim
         _fake_save(store)
         return sid
     c = twilio_creds()
-    form = {"To": to, "From": from_, "Timeout": str(ring_timeout), "MachineDetection": "Enable",
-            "MachineDetectionTimeout": str(max(3, amd_timeout)), "Record": "false"}
+    form = {"To": to, "From": from_, "Timeout": str(ring_timeout), "Record": "false"}
+    if amd:
+        form.update({"MachineDetection": "Enable", "MachineDetectionTimeout": str(max(3, amd_timeout))})
     form.update({"Twiml": twiml} if twiml else {"Url": url, "Method": "POST"})
     r = _tw("POST", f"{API}/Accounts/{c['account_sid']}/Calls.json", form=form)
     return r.get("sid", "")
@@ -261,7 +263,7 @@ def outcomes(service: str, map_sid: str) -> Iterator[dict]:
             if oc:
                 yield {"key": sid, "data": {"outcome": oc, "answered_by": ab}}
         return
-    yield from _pages(f"{SYNC}/Services/{service}/Maps/{map_sid}/Items?PageSize=1000", "items")
+    yield from _pages(f"{SYNC}/Services/{service}/Maps/{map_sid}/Items?PageSize=100", "items")
 
 
 # ----------------------------------------------------------------------------
@@ -286,7 +288,7 @@ def deploy_flow(*, functions: dict[str, bytes], assets: dict[str, tuple[bytes, s
         _tw("POST", f"{SERVERLESS}/Services/{s}/Environments", form={"UniqueName": "production",
                                                                       "DomainSuffix": "production"})
     fn_ids = {f["friendly_name"]: f["sid"] for f in _pages(f"{SERVERLESS}/Services/{s}/Functions?PageSize=50", "functions")}
-    as_ids = {a["friendly_name"]: a["sid"] for a in _pages(f"{SERVERLESS}/Services/{s}/Assets?PageSize=200", "assets")}
+    as_ids = {a["friendly_name"]: a["sid"] for a in _pages(f"{SERVERLESS}/Services/{s}/Assets?PageSize=100", "assets")}
     fv, av = [], []
     for path, body in functions.items():
         fid = fn_ids.get(path) or _tw("POST", f"{SERVERLESS}/Services/{s}/Functions", form={"FriendlyName": path})["sid"]
@@ -302,6 +304,8 @@ def deploy_flow(*, functions: dict[str, bytes], assets: dict[str, tuple[bytes, s
                                body, ctype))
         av.append(r["sid"])
     log(f"  {len(av)} assets")
+    if not fv and not av:
+        raise VoiceError("nothing to deploy")
     deps = json.dumps([{"name": "twilio", "version": "^5.0.0"}, {"name": "@twilio/runtime-handler", "version": "2.0.1"}])
     b = _tw("POST", f"{SERVERLESS}/Services/{s}/Builds",
             form=[("FunctionVersions", v) for v in fv] + [("AssetVersions", v) for v in av] + [("Dependencies", deps)])
