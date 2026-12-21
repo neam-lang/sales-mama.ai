@@ -1,0 +1,28 @@
+# Voice scripts — manager-owned (ADR-0011). Only `status: approved` scripts can be called, and only after
+# `call.py render` and `call.py deploy` produced audio from exactly this text. Name only what knowledge/ holds
+# (rule 5): no per-company details. call.py refuses a script whose greeting lacks "automated call" or whose menu
+# lacks the 9 / stop opt-out, or that still contains a <PLACEHOLDER>. Each part: at most 2,000 characters.
+scripts:
+  intro-sg-v1:
+    status: draft                # draft | approved (manager, after the DPO has read it)
+    markets: [SG]
+    language: en
+    parts:
+      greeting: >-
+        Hello, this is an automated call from <COMPANY>. We help small businesses in Singapore with
+        <ONE-LINE OFFER FROM knowledge/products>.
+      menu: >-
+        If you would like a call from our team, press 1. To be called back at a better time, press 2.
+        If we have reached the wrong person, press 3. To not be called again, press 9 or say stop.
+      interested: >-
+        Thank you. Someone from our team will call you within two working days. Goodbye.
+      callback: >-
+        Thank you. We will call you back another day. Goodbye.
+      wrong_person: >-
+        Sorry to have troubled you. We will update our records. Goodbye.
+      stop: >-
+        Understood. You will not be called again. Goodbye.
+      no_input: >-
+        Sorry, we did not catch that.
+      goodbye: >-
+        Thank you for your time. Goodbye.

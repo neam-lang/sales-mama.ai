@@ -14,6 +14,12 @@
     ],
     "ask": [
       "Bash(python3 scripts/send.py --send *)",
+      "Bash(python3 scripts/call.py run *)",
+      "Bash(python3 scripts/call.py deploy*)",
+      "Bash(python3 scripts/call.py render*)",
+      "Bash(python3 scripts/phone_check.py * --line-type*)",
+      "Bash(python3 scripts/connect.py twilio*)",
+      "Bash(python3 scripts/connect.py inworld*)",
       "Bash(python3 scripts/connect.py whatsapp *)",
       "mcp__companydata__company_enrich",
       "mcp__companydata__field_lookup",

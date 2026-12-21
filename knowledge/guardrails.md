@@ -9,7 +9,16 @@
 - Spam Control Act: a bulk unsolicited commercial email gets the `<ADV>` subject prefix (see `<ADV>`
   policy); every email carries a working unsubscribe line; opt-outs are honoured within 10 working
   days and added to `wiki/suppression.csv` at once.
-- DNC Registry: check before any call or SMS to an SG number. Sales Mama never automates them.
+- DNC Registry: check before any call or SMS to an SG number. SMS is never automated.
+- Automated voice calls (ADR-0011, `scripts/call.py`): only after the approved preview; only scripts with
+  `status: approved` in `knowledge/voice_scripts.yaml`; every call opens with the company name and "this is an
+  automated call", says why, and offers the opt-out ("press 9 or say stop"); 9 or "stop" goes to
+  `wiki/suppression.csv` (type `phone`) at once. SG numbers need a DNC Registry result within `dnc_valid_days`
+  (`knowledge/voice.yaml`) and are refused if on the No Voice Call register. Calls only inside the call window
+  (`voice.yaml` `call_windows`, else the market's send window), never on a public holiday. No recording, no
+  transcripts; a machine, fax or IVR is hung up on with no message.
+  <!-- DPO: confirm the DNC validity period, whether B2B numbers are exempt, the call window and the disclosure
+  wording before knowledge/voice.yaml `enabled: true`. -->
 - Breach: tell the manager at once; the manager assesses PDPC notification (within 3 days of
   assessing it as notifiable).
 - Channels: email (sent by `send.py` after the rep approves the batch, ADR-0007), WhatsApp (below) and
@@ -28,13 +37,16 @@
   transfers since 1 Apr 2025 need a substantially similar law, equivalent protection, or another s129 basis.
 - Direct marketing: honour opt-outs at once (`wiki/suppression.csv`); every email carries an unsubscribe line.
 - WhatsApp only to contacts with recorded opt-in (as in Singapore), sent through the Cloud API after the rep
-  approves the batch (ADR-0007). Phone calls are made by the rep; never automated.
+  approves the batch (ADR-0007). Phone calls are made by the rep, or automated only as in Singapore
+  (ADR-0011: approved preview and script, disclosure, opt-out, call window) once MY is in `voice.yaml`
+  `live_markets`. <!-- DPO: confirm PDPA/CMA needs for automated calls to MY numbers. -->
 
 ## Compliance — India
 <!-- Not live, no real Indian data (ADR-0005). Not legal advice; confirm with your DPO before switching IN on. -->
 - DPDP Act 2023 + Rules 2025: notice/consent (or a legitimate use), security, breach notice and erasure duties
   from May 2027. Decide notice/consent handling before any outreach at scale.
-- TRAI TCCCPR for commercial calls and SMS; Sales Mama never automates them.
+- TRAI TCCCPR for commercial calls and SMS; Sales Mama never automates them. `call.py` refuses every Indian
+  number (+91), whatever the settings.
 - WhatsApp only to contacts with recorded opt-in, sent through the Cloud API after the rep approves the
   batch (ADR-0007).
 

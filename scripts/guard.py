@@ -50,11 +50,14 @@ PROTECTED_FILES = ("AGENTS.md", "CLAUDE.md")
 WRITE_TOOLS = {"Write", "Edit", "MultiEdit", "NotebookEdit"}
 CASE_INSENSITIVE_FS = sys.platform.startswith(("win", "darwin"))
 ROLE_MANAGER_RE = re.compile(r"""^\s*role\s*:\s*["']?manager\b""", re.M | re.I)
-SECRET_NAME_RE = re.compile(r"(^|/)(\.env(\.[^/]*)?|gmail\.json|whatsapp\.json|google-oauth-client[^/]*\.json|"
+SECRET_NAME_RE = re.compile(r"(^|/)(\.env(\.[^/]*)?|gmail\.json|whatsapp\.json|twilio\.json|inworld\.json|google-oauth-client[^/]*\.json|"
                             r"client_secret[^/]*\.json|[^/]*token[^/]*\.json)$", re.I)
-# Shared with lint.py: Google access token, Meta token, OAuth refresh token value, Google client secret, PEM key.
+# Shared with lint.py: Google access token, Meta token, OAuth refresh token value, Google client secret, PEM key,
+# Twilio credentials (Account SID:Auth Token or API key SID:secret pair, auth token / API secret values).
 SECRET_RE = re.compile(r"ya29\.[\w-]{20,}|EAA[A-Za-z0-9]{40,}|\"refresh_token\"\s*:\s*\"[^\"]{10,}\"|"
-                       r"GOCSPX-[\w-]{10,}|-----BEGIN [A-Z ]*PRIVATE KEY-----")
+                       r"GOCSPX-[\w-]{10,}|-----BEGIN [A-Z ]*PRIVATE KEY-----|"
+                       r"\b(?:AC|SK)[0-9a-f]{32}:[A-Za-z0-9]{32}\b|"
+                       r"\"(?:auth_token|api_key_secret|api_secret)\"\s*:\s*\"[A-Za-z0-9]{32}\"")
 
 
 class Block(Exception):

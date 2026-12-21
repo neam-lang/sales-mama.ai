@@ -11,6 +11,8 @@ __pycache__/
 node_modules/
 console/dist/
 company-check/data/
+voice/build/
+voice/data/
 
 # Film masters and scores: large, rebuilt from docs/assets/film/**/src; 720p copies live in docs/assets/video/
 docs/assets/film/**/*.mp4

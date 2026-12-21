@@ -1,0 +1,42 @@
+# Outbound voice — manager-owned (ADR-0011). Calls go only through scripts/call.py after an approved preview.
+# Keep `enabled: false` until the DPO has confirmed the voice guardrails (knowledge/guardrails.md) for each live market.
+enabled: false
+caller_id: "+18554256114"        # the Twilio number calls come from; a local SG number answers far better
+live_markets: [SG]               # markets calls may go to. IN is refused by call.py whatever this says (TRAI).
+call_windows:                    # per market, in its time zone; a market not listed uses its send window
+  SG: {days: [mon, tue, wed, thu, fri], hours: "10:00-12:00"}
+  MY: {days: [mon, tue, wed, thu], hours: "10:00-12:00"}
+calls_per_second: 1              # Twilio account limit: 1 by default, up to 5 with an approved Business Profile
+max_per_run: 2000                # most numbers one `call.py run` may dial
+daily_cap: 5000                  # most calls placed per day across all campaigns
+campaign_days: 14                # an approved preview can be run (again) for this many days
+no_repeat_days: 30               # a number answered in any campaign is not called again for this many days
+ring_timeout_seconds: 25
+amd_timeout_seconds: 6           # answering-machine detection; machine / fax / IVR -> hang up, logged for the rep
+stop_rules:                      # run stops itself when, after min_calls, too many fail or are refused by Twilio
+  min_calls: 50
+  failed_share: 0.30
+dnc:
+  required_for: [SG]             # markets whose numbers need a DNC Registry result before a call
+  valid_days: 21                 # DPO: confirm how long a DNC result stays valid
+  b2b_exempt: false              # DPO: true only if B2B numbers are confirmed exempt from the DNC check
+retry:
+  no_answer: 1                   # extra attempts for no-answer and busy, at least gap_hours apart
+  busy: 1
+  gap_hours: 24
+price_per_minute: {SG: null, MY: null}   # your Twilio rate in USD, for the preview's cost estimate (null = none)
+answer_rate_guess: 0.35          # share of dialled calls expected to be answered, for estimates only
+minutes_per_answered_call: 0.75
+inworld:
+  model: inworld-tts-2
+  voice: null                    # an Inworld voice id; render refuses until set
+  speaking_rate: 1.0
+gather:
+  timeout_seconds: 6
+  speech_language: en-US         # Twilio speech recognition; en-SG is not offered
+  speech_model: phone_call
+lookup:
+  workers: 8                     # parallel Twilio Lookup requests (phone_check.py)
+phone_check:
+  shared_fail: 10                # a number on this many rows or more is not the company's own -> N
+recording: false                 # never true without an ADR: no audio, no transcripts
